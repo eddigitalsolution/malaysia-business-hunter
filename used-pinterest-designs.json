@@ -1,18 +1,8 @@
 {
   "total_pinterest_designs": 300,
   "rule": "NEVER repeat a used Pinterest design ID, layout pattern, section structure, or font pairing until all 300 designs in pinterest-300-ideas.md have been used.",
-  "used_count": 40,
+  "used_count": 50,
   "remaining_unused_ids": [
-    "P041",
-    "P042",
-    "P043",
-    "P044",
-    "P045",
-    "P046",
-    "P047",
-    "P048",
-    "P049",
-    "P050",
     "P051",
     "P052",
     "P053",
@@ -503,6 +493,66 @@
       "id": "P040",
       "slug": "the-tamarra-penang",
       "pin": "KAMUI — Scenic Minimalist Heritage Hero",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "P041",
+      "slug": "koan-bakery-coffee",
+      "pin": "UNBORDERED — Dark Brutalist Editorial",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "P042",
+      "slug": "fleur-bakehouse",
+      "pin": "Dark Emerald Organic Texture",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "P043",
+      "slug": "muming-coftea",
+      "pin": "Save Nature — Split Editorial",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "P044",
+      "slug": "chucafe8-penang",
+      "pin": "Nature — Rounded Framed Card",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "P045",
+      "slug": "yi-ping-fang-pottery",
+      "pin": "Volta — Bold High-Contrast Hero",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "P046",
+      "slug": "kotakfoto-studio",
+      "pin": "Roamly — Inline Bar Studio Hero",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "P047",
+      "slug": "fotopause-penang",
+      "pin": "Expressive Typography Magazine",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "P048",
+      "slug": "arjuna-wedding-space",
+      "pin": "Sleek Dark-Mode Luxury Showcase",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "P049",
+      "slug": "capredoca-white-palace",
+      "pin": "GAZU — Monochrome Editorial Hall",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "P050",
+      "slug": "bixzee-event-space",
+      "pin": "Interactive Swiss Pill Modern",
       "date": "2026-12-22"
     }
   ]

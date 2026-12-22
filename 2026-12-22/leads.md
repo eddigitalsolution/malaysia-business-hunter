@@ -202,3 +202,20 @@
 | 38 | **Laman Nur Kasih Wedding Garden** | Wedding Hall / Event Venue (Garden Wedding Venue) | Hulu Langat, Selangor | +60 13-385 1213 | @lamannurkasih | `P038` | [Open Site](https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-22/sample-websites/laman-nur-kasih/) |
 | 39 | **The Skye Penang** | Wedding Hall / Event Venue (Rooftop Glasshouse Hall) | George Town, Penang | +60 16-451 8232 | @theskyepg | `P039` | [Open Site](https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-22/sample-websites/the-skye-penang/) |
 | 40 | **The Tamarra by Irama Dining** | Wedding Hall / Event Venue (Heritage Seaside Bungalow) | George Town, Penang | Not publicly listed | @the_tamarra | `P040` | [Open Site](https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-22/sample-websites/the-tamarra-penang/) |
+
+---
+
+## Batch 5 — 10 New Verified No-Website Businesses (P041–P050)
+
+| # | Business | Category | Location | Phone / WhatsApp | Social | Design | Live Website |
+|---|---|---|---|---|---|---|---|
+| 41 | **Koan Bakery & Coffee** | Local Business (Neighborhood Bakery & Cafe) | Taman OUG, Kuala Lumpur | Not publicly listed | @spaceofkoan | `P041` | [Open Site](https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-22/sample-websites/koan-bakery-coffee/) |
+| 42 | **Fleur Bakehouse** | Local Business (French-Asian Artisanal Bakehouse) | Petaling Jaya, Selangor | Not publicly listed | @fleur_bakehouse_ | `P042` | [Open Site](https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-22/sample-websites/fleur-bakehouse/) |
+| 43 | **Muming Coftea** | Local Business (Specialty Tea & Coffee Bar) | George Town, Penang | Not publicly listed | @mumingcoftea | `P043` | [Open Site](https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-22/sample-websites/muming-coftea/) |
+| 44 | **chucafe8** | Local Business (Heritage Toast & Drip Coffee Nook) | George Town, Penang | Not publicly listed | #chucafe8 | `P044` | [Open Site](https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-22/sample-websites/chucafe8-penang/) |
+| 45 | **Yi Ping Fang Pottery Art Studio** | Creative Studio (Pottery & Ceramic Art Studio) | George Town, Penang | Not publicly listed | @yipingfangpottery | `P045` | [Open Site](https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-22/sample-websites/yi-ping-fang-pottery/) |
+| 46 | **Kotakfoto Studio** | Creative Studio (Self-Photo Studio) | Subang Jaya, Selangor | Not publicly listed | @kotakfotostudio | `P046` | [Open Site](https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-22/sample-websites/kotakfoto-studio/) |
+| 47 | **Fotopause Penang** | Creative Studio (24-Hour Vintage Self-Photo Studio) | George Town, Penang | Not publicly listed | #fotopause | `P047` | [Open Site](https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-22/sample-websites/fotopause-penang/) |
+| 48 | **Arjuna Wedding Space** | Wedding Hall / Event Venue | Bandar Baru Bangi, Selangor | +60 14-314 0182 | @arjunaweddingspace | `P048` | [Open Site](https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-22/sample-websites/arjuna-wedding-space/) |
+| 49 | **Capredoca White Palace** | Wedding Hall / Event Venue (White Palace & English Garden) | Bangi, Selangor | Not publicly listed | #capredocawhitepalace | `P049` | [Open Site](https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-22/sample-websites/capredoca-white-palace/) |
+| 50 | **Bixzee Event Space** | Event Venue (Training, Seminar & Boutique Event Space) | Bukit Mertajam, Penang | Not publicly listed | Bixzee Alma | `P050` | [Open Site](https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-22/sample-websites/bixzee-event-space/) |

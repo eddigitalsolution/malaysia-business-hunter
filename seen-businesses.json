@@ -278,5 +278,75 @@
     "state": "Penang",
     "city": "George Town",
     "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "Koan Bakery & Coffee",
+    "category": "Local Business (Neighborhood Bakery & Cafe)",
+    "state": "Kuala Lumpur",
+    "city": "Taman OUG",
+    "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "Fleur Bakehouse",
+    "category": "Local Business (French-Asian Artisanal Bakehouse)",
+    "state": "Selangor",
+    "city": "Petaling Jaya",
+    "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "Muming Coftea",
+    "category": "Local Business (Specialty Tea & Coffee Bar)",
+    "state": "Penang",
+    "city": "George Town",
+    "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "chucafe8",
+    "category": "Local Business (Heritage Toast & Drip Coffee Nook)",
+    "state": "Penang",
+    "city": "George Town",
+    "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "Yi Ping Fang Pottery Art Studio",
+    "category": "Creative Studio (Pottery & Ceramic Art Studio)",
+    "state": "Penang",
+    "city": "George Town",
+    "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "Kotakfoto Studio",
+    "category": "Creative Studio (Self-Photo Studio)",
+    "state": "Selangor",
+    "city": "Subang Jaya",
+    "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "Fotopause Penang",
+    "category": "Creative Studio (24-Hour Vintage Self-Photo Studio)",
+    "state": "Penang",
+    "city": "George Town",
+    "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "Arjuna Wedding Space",
+    "category": "Wedding Hall / Event Venue",
+    "state": "Selangor",
+    "city": "Bandar Baru Bangi",
+    "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "Capredoca White Palace",
+    "category": "Wedding Hall / Event Venue (White Palace & English Garden)",
+    "state": "Selangor",
+    "city": "Bangi",
+    "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "Bixzee Event Space",
+    "category": "Event Venue (Training, Seminar & Boutique Event Space)",
+    "state": "Penang",
+    "city": "Bukit Mertajam",
+    "dateAdded": "2026-12-22"
   }
 ]
