@@ -9,12 +9,12 @@
   <title>AyFa Wedding & Event Hall — Bukit Mertajam, Penang | Malaysia</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root { --bg:#FDF9F7; --surf:#FFFFFF; --alt:#F5E7EA; --ink:#291D1F; --muted:#6B595C; --acc:#9C545E; --acc-t:#FFFFFF; --bdr:#ECDCE0; }
     * { box-sizing:border-box; margin:0; padding:0; }
     html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; overflow-x:clip; }
-    body { font-family:'Plus Jakarta Sans',sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; overflow-x:clip; -webkit-tap-highlight-color:transparent; touch-action:manipulation; }
+    body { font-family:'Outfit',sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; overflow-x:clip; -webkit-tap-highlight-color:transparent; touch-action:manipulation; }
     h1,h2,h3,.brand { font-family:'Cormorant Garamond',Georgia,serif; letter-spacing:-0.02em; }
     .wrap { width:min(1180px,92%); margin:0 auto; }
     .progress { position:fixed; top:0; left:0; height:3px; width:0; background:var(--acc); z-index:120; }
@@ -265,6 +265,26 @@
       body { padding-bottom:calc(68px + env(safe-area-inset-bottom,0px)); }
       .map-box iframe { height:260px; }
     }
+  
+    /* === UNIQUE-COMPOSITION-AND-ICONS === */
+    /* Font Pairing: Cormorant Garamond + Outfit | Order #3 | Comp #3 */
+    .gal-split { grid-template-columns:1fr !important; } .gal-frame { min-height:420px; } .gal-side { grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); }
+    
+    /* === PIXEL-ALIGNED SVG ICON SYSTEM === */
+    .ico { width: 17px; height: 17px; flex-shrink: 0; display: inline-block; vertical-align: middle; }
+    .btn-solid, .btn-line, .btn-ghost, .cta-pill, .soc-cta, .wa-float, .mob-bar a, .hb-cta, .gal-bar strong {
+      display: inline-flex !important; align-items: center !important; justify-content: center !important; gap: 8px !important; line-height: 1.2 !important;
+    }
+    .mob-bar a { gap: 6px !important; }
+    .faq-plus { display: inline-flex !important; align-items: center !important; justify-content: center !important; }
+    .faq-row.open .faq-plus .chev { transform: rotate(180deg); }
+    .faq-row.open .faq-plus { transform: none !important; }
+    .faq-plus .chev { transition: transform 0.28s ease; }
+    .c-addr, .c-meta { display: flex; align-items: flex-start; gap: 10px; }
+    .c-addr .ico, .c-meta .ico { margin-top: 3px; color: var(--acc); }
+    .row-arrow { display: inline-flex; align-items: center; justify-content: center; }
+    .hb-links a .ico { opacity: 0.55; width: 16px; height: 16px; }
+
   </style>
 </head>
 <body>
@@ -278,7 +298,7 @@
             <span class="clay-pill">Malaysia</span>
             <h1>Romantic wedding venue &amp; <em>bespoke</em> pelamin decor.</h1>
             <p>AyFa Wedding & Event Hall unites an intimate Bukit Mertajam celebration hall with signature floral pelamin styling — bringing warmth, elegance, and ease to your wedding day.</p>
-            <div class="btn-row"><a class="btn-solid" href="#offerings">See Highlights</a><a class="btn-line" href="https://www.google.com/maps/search/?api=1&query=No.+25%2C+Lorong+Berjaya+Setia+5%2C+Taman+Berjaya+Setia%2C+14000+Bukit+Mertajam%2C+Penang%2C+Malaysia" target="_blank" rel="noopener noreferrer">Directions</a></div>
+            <div class="btn-row"><a class="btn-solid" href="#offerings">See Highlights</a><a class="btn-line" href="https://www.google.com/maps/search/?api=1&query=No.+25%2C+Lorong+Berjaya+Setia+5%2C+Taman+Berjaya+Setia%2C+14000+Bukit+Mertajam%2C+Penang%2C+Malaysia" target="_blank" rel="noopener noreferrer"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> Directions</a></div>
           </div>
           <div class="clay-photo"><img src="./hero.jpg" alt="AyFa Wedding & Event Hall — Bukit Mertajam, Penang (Malaysia)" /></div>
         </div></section>
@@ -299,49 +319,37 @@
               <h3>Direct Penang Mainland Access</h3>
               <p>Located in Taman Berjaya Setia, Bukit Mertajam — message +60 17-553 0900 directly to confirm capacity and weekend dates.</p>
             </article></div>
-    </div></section><section id="gallery" class="sec alt"><div class="wrap reveal">
+    </div></section>
+  <section id="socials" class="sec alt"><div class="wrap reveal">
+      <div class="sec-top"><span class="eyebrow">Connect &amp; Navigate</span><h2>Official Channels &amp; Location</h2></div>
+      <div class="soc-grid"><article class="soc-box">
+          <div><span class="soc-plat">Instagram Decor Showcase</span><h3>@ayfa_wedding_decor</h3><p>Browse real floral pelamin arches, banquet setups, and wedding styling reels.</p></div>
+          <a class="soc-cta" href="https://www.instagram.com/ayfa_wedding_decor/" target="_blank" rel="noopener noreferrer">Follow @ayfa_wedding_decor <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+        </article><article class="soc-box">
+          <div><span class="soc-plat">Beacons Booking Hub</span><h3>beacons.ai/ayfawedding</h3><p>Access all official social profiles and WhatsApp booking channels in one place.</p></div>
+          <a class="soc-cta" href="https://beacons.ai/ayfawedding" target="_blank" rel="noopener noreferrer">Open Beacons Hub <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+        </article><article class="soc-box">
+          <div><span class="soc-plat">WhatsApp Direct</span><h3>+60 17-553 0900</h3><p>Confirm hall capacity, weekend availability, and decor packages.</p></div>
+          <a class="soc-cta" href="https://wa.me/60175530900" target="_blank" rel="noopener noreferrer">Chat on WhatsApp <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+        </article></div>
+      <div class="map-box"><iframe title="AyFa Wedding & Event Hall Map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=No.+25%2C+Lorong+Berjaya+Setia+5%2C+Taman+Berjaya+Setia%2C+14000+Bukit+Mertajam%2C+Penang%2C+Malaysia&t=&z=16&ie=UTF8&iwloc=&output=embed"></iframe></div>
+    </div></section>
+  <section id="gallery" class="sec"><div class="wrap reveal">
       <div class="sec-top"><span class="eyebrow">Visual Showcase</span><h2>Inside AyFa Wedding & Event Hall</h2></div>
       <div class="gal-split">
         <div class="gal-frame arch-frame" onclick="openLB('./hero.jpg','AyFa Wedding & Event Hall — Bukit Mertajam, Penang (Malaysia)')">
           <img src="./hero.jpg" alt="AyFa Wedding & Event Hall — Bukit Mertajam, Penang (Malaysia)" />
-          <div class="gal-bar"><span>AyFa Wedding & Event Hall — Bukit Mertajam, Penang (Malaysia)</span><strong>Zoom +</strong></div>
+          <div class="gal-bar"><span>AyFa Wedding & Event Hall — Bukit Mertajam, Penang (Malaysia)</span><strong><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg> Zoom</strong></div>
         </div>
         <div class="gal-side"><article class="proof-box"><span class="p-num">01</span><h3>Listed on Pengantin.my & Wedding Venue MY</h3><p>Recognized Bukit Mertajam wedding venue combining dedicated hall rental with custom floral pelamin styling under one roof.</p></article><article class="proof-box"><span class="p-num">02</span><h3>Custom Decor Craftsmanship</h3><p>Regularly showcases romantic blush, ivory, and floral pelamin transformations on @ayfa_wedding_decor.</p></article><article class="proof-box"><span class="p-num">03</span><h3>Seamless Penang Mainland Booking</h3><p>Centralized booking hub via beacons.ai/ayfawedding and direct WhatsApp +60 17-553 0900.</p></article></div>
       </div>
-    </div></section><section id="faq" class="sec alt"><div class="wrap reveal">
-      <div class="sec-top"><span class="eyebrow">Questions &amp; Answers</span><h2>Good to know before visiting</h2></div>
-      <div class="faq-wrap"><div class="faq-row open">
-          <button class="faq-btn" type="button"><span>Where is AyFa Wedding & Event Hall located?</span><span class="faq-plus">+</span></button>
-          <div class="faq-body" style="max-height:220px;"><p>We are located at No. 25, Lorong Berjaya Setia 5, Taman Berjaya Setia, 14000 Bukit Mertajam, Penang.</p></div>
-        </div><div class="faq-row">
-          <button class="faq-btn" type="button"><span>Do you provide both the hall and pelamin wedding decor?</span><span class="faq-plus">+</span></button>
-          <div class="faq-body"><p>Yes — we offer event hall bookings alongside bespoke wedding decor and pelamin styling. View our latest setups on Instagram @ayfa_wedding_decor.</p></div>
-        </div><div class="faq-row">
-          <button class="faq-btn" type="button"><span>How do I check guest capacity and weekend date availability?</span><span class="faq-plus">+</span></button>
-          <div class="faq-body"><p>Capacity varies depending on sit-down banquet vs. buffet layout. Message us on WhatsApp at +60 17-553 0900 with your estimated guest count and target date.</p></div>
-        </div><div class="faq-row">
-          <button class="faq-btn" type="button"><span>Where can I access all of AyFa Wedding's booking links?</span><span class="faq-plus">+</span></button>
-          <div class="faq-body"><p>You can access our central booking hub at beacons.ai/ayfawedding or message us directly via the WhatsApp form below.</p></div>
-        </div></div>
-    </div></section><section id="socials" class="sec"><div class="wrap reveal">
-      <div class="sec-top"><span class="eyebrow">Connect &amp; Navigate</span><h2>Official Channels &amp; Location</h2></div>
-      <div class="soc-grid"><article class="soc-box">
-          <div><span class="soc-plat">Instagram Decor Showcase</span><h3>@ayfa_wedding_decor</h3><p>Browse real floral pelamin arches, banquet setups, and wedding styling reels.</p></div>
-          <a class="soc-cta" href="https://www.instagram.com/ayfa_wedding_decor/" target="_blank" rel="noopener noreferrer">Follow @ayfa_wedding_decor &rarr;</a>
-        </article><article class="soc-box">
-          <div><span class="soc-plat">Beacons Booking Hub</span><h3>beacons.ai/ayfawedding</h3><p>Access all official social profiles and WhatsApp booking channels in one place.</p></div>
-          <a class="soc-cta" href="https://beacons.ai/ayfawedding" target="_blank" rel="noopener noreferrer">Open Beacons Hub &rarr;</a>
-        </article><article class="soc-box">
-          <div><span class="soc-plat">WhatsApp Direct</span><h3>+60 17-553 0900</h3><p>Confirm hall capacity, weekend availability, and decor packages.</p></div>
-          <a class="soc-cta" href="https://wa.me/60175530900" target="_blank" rel="noopener noreferrer">Chat on WhatsApp &rarr;</a>
-        </article></div>
-      <div class="map-box"><iframe title="AyFa Wedding & Event Hall Map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=No.+25%2C+Lorong+Berjaya+Setia+5%2C+Taman+Berjaya+Setia%2C+14000+Bukit+Mertajam%2C+Penang%2C+Malaysia&t=&z=16&ie=UTF8&iwloc=&output=embed"></iframe></div>
-    </div></section><section id="contact" class="sec"><div class="wrap reveal">
+    </div></section>
+  <section id="contact" class="sec alt"><div class="wrap reveal">
       <div class="contact-grid">
         <div class="contact-info">
           <span class="eyebrow">Malaysia</span>
           <h2>Visit or Message AyFa Wedding & Event Hall</h2>
-          <p class="c-addr">No. 25, Lorong Berjaya Setia 5, Taman Berjaya Setia, 14000 Bukit Mertajam, Penang, Malaysia</p>
+          <p class="c-addr"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>No. 25, Lorong Berjaya Setia 5, Taman Berjaya Setia, 14000 Bukit Mertajam, Penang, Malaysia</span></p>
           <p class="c-meta">Message ahead to confirm daily hours<br/>Contact: <strong>+60 17-553 0900</strong></p>
           <div class="btn-row"><a class="btn-solid" href="https://wa.me/60175530900?text=Hi%20AyFa%20Wedding%20%26%20Event%20Hall%2C%20I%27d%20like%20to%20inquire%21" target="_blank" rel="noopener noreferrer">WhatsApp Us</a><a class="btn-line" href="https://www.google.com/maps/search/?api=1&query=No.+25%2C+Lorong+Berjaya+Setia+5%2C+Taman+Berjaya+Setia%2C+14000+Bukit+Mertajam%2C+Penang%2C+Malaysia" target="_blank" rel="noopener noreferrer">Google Maps</a></div>
         </div>
@@ -350,9 +358,25 @@
           <div><label for="fName">Your Name</label><input id="fName" type="text" placeholder="Your name" required /></div>
           <div><label for="fTopic">Topic</label><select id="fTopic"><option>General Inquiry &amp; Availability</option><option>Booking / Reservation Request</option><option>Packages &amp; Services</option></select></div>
           <div><label for="fNotes">Preferred Date / Notes</label><textarea id="fNotes" rows="2" placeholder="Optional details..."></textarea></div>
-          <button type="submit" class="btn-solid" style="width:100%;">Send Message &rarr;</button>
+          <button type="submit" class="btn-solid" style="width:100%;">Send Message <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></button>
         </form>
       </div>
+    </div></section>
+  <section id="faq" class="sec"><div class="wrap reveal">
+      <div class="sec-top"><span class="eyebrow">Questions &amp; Answers</span><h2>Good to know before visiting</h2></div>
+      <div class="faq-wrap"><div class="faq-row open">
+          <button class="faq-btn" type="button"><span>Where is AyFa Wedding & Event Hall located?</span><span class="faq-plus"><svg class="ico chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></button>
+          <div class="faq-body" style="max-height:220px;"><p>We are located at No. 25, Lorong Berjaya Setia 5, Taman Berjaya Setia, 14000 Bukit Mertajam, Penang.</p></div>
+        </div><div class="faq-row">
+          <button class="faq-btn" type="button"><span>Do you provide both the hall and pelamin wedding decor?</span><span class="faq-plus"><svg class="ico chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></button>
+          <div class="faq-body"><p>Yes — we offer event hall bookings alongside bespoke wedding decor and pelamin styling. View our latest setups on Instagram @ayfa_wedding_decor.</p></div>
+        </div><div class="faq-row">
+          <button class="faq-btn" type="button"><span>How do I check guest capacity and weekend date availability?</span><span class="faq-plus"><svg class="ico chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></button>
+          <div class="faq-body"><p>Capacity varies depending on sit-down banquet vs. buffet layout. Message us on WhatsApp at +60 17-553 0900 with your estimated guest count and target date.</p></div>
+        </div><div class="faq-row">
+          <button class="faq-btn" type="button"><span>Where can I access all of AyFa Wedding's booking links?</span><span class="faq-plus"><svg class="ico chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></button>
+          <div class="faq-body"><p>You can access our central booking hub at beacons.ai/ayfawedding or message us directly via the WhatsApp form below.</p></div>
+        </div></div>
     </div></section>
   <div class="lb" id="lb" onclick="if(event.target===this) closeLB()"><div class="lb-box"><button class="lb-x" type="button" onclick="closeLB()">Close &times;</button><img id="lbI" src="" alt="" /><p class="lb-cap" id="lbC"></p></div></div>
   <div class="hb-bg" id="hbBg"></div>
@@ -360,17 +384,17 @@
     <div>
       <div class="hb-top"><strong>AyFa Wedding & Event Hall</strong><button class="hb-close" id="hbClose" type="button" aria-label="Close menu">&times;</button></div>
       <nav class="hb-links">
-        <a href="#offerings"><span>Offerings</span><span>&rarr;</span></a>
-        <a href="#gallery"><span>Gallery</span><span>&rarr;</span></a>
-        <a href="#socials"><span>Socials &amp; Map</span><span>&rarr;</span></a>
-        <a href="#faq"><span>FAQ</span><span>&rarr;</span></a>
-        <a href="#contact"><span>Visit &amp; Inquire</span><span>&rarr;</span></a>
+        <a href="#offerings"><span>Offerings</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+        <a href="#gallery"><span>Gallery</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+        <a href="#socials"><span>Socials &amp; Map</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+        <a href="#faq"><span>FAQ</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+        <a href="#contact"><span>Visit &amp; Inquire</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
       </nav>
     </div>
     <a class="hb-cta" href="https://wa.me/60175530900?text=Hi%20AyFa%20Wedding%20%26%20Event%20Hall%2C%20I%27d%20like%20to%20inquire%21" target="_blank" rel="noopener noreferrer">WhatsApp Us</a>
   </aside>
-  <a class="wa-float" href="https://wa.me/60175530900?text=Hi%20AyFa%20Wedding%20%26%20Event%20Hall%2C%20I%27d%20like%20to%20inquire%21" target="_blank" rel="noopener noreferrer">WhatsApp Us</a>
-  <div class="mob-bar"><a href="tel:+6017-5530900">Call</a><a href="https://wa.me/60175530900?text=Hi%20AyFa%20Wedding%20%26%20Event%20Hall%2C%20I%27d%20like%20to%20inquire%21" target="_blank" rel="noopener noreferrer" class="primary">WhatsApp</a><a href="https://www.google.com/maps/search/?api=1&query=No.+25%2C+Lorong+Berjaya+Setia+5%2C+Taman+Berjaya+Setia%2C+14000+Bukit+Mertajam%2C+Penang%2C+Malaysia" target="_blank" rel="noopener noreferrer">Directions</a></div>
+  <a class="wa-float" href="https://wa.me/60175530900?text=Hi%20AyFa%20Wedding%20%26%20Event%20Hall%2C%20I%27d%20like%20to%20inquire%21" target="_blank" rel="noopener noreferrer"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>WhatsApp Us</a>
+  <div class="mob-bar"><a href="tel:+6017-5530900"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call</a><a href="https://wa.me/60175530900?text=Hi%20AyFa%20Wedding%20%26%20Event%20Hall%2C%20I%27d%20like%20to%20inquire%21" target="_blank" rel="noopener noreferrer" class="primary"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg> WhatsApp</a><a href="https://www.google.com/maps/search/?api=1&query=No.+25%2C+Lorong+Berjaya+Setia+5%2C+Taman+Berjaya+Setia%2C+14000+Bukit+Mertajam%2C+Penang%2C+Malaysia" target="_blank" rel="noopener noreferrer"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> Directions</a></div>
   <footer><div class="wrap" style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px;"><span>&copy; AyFa Wedding & Event Hall · Malaysia. All rights reserved.</span><span>+60 17-553 0900</span></div></footer>
   <script>
     window.addEventListener('scroll', () => { const h = document.documentElement; document.getElementById('prog').style.width = ((h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100) + '%'; });

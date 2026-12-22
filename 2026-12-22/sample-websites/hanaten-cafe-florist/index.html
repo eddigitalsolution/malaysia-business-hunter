@@ -9,13 +9,13 @@
   <title>Hanaten Cafe & Florist — Botanical Floral Studio, Bouquets & Cafe | Edusphere · Cyberjaya, Selangor</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root { --bg:#FCF8F6; --surf:#FFFFFF; --alt:#F3E8E3; --ink:#2A1E20; --muted:#6D5C5F; --acc:#B55D6E; --acc-t:#FFFFFF; --bdr:#EADAD5; }
     * { box-sizing:border-box; margin:0; padding:0; }
     html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; overflow-x:clip; }
-    body { font-family:'Plus Jakarta Sans',sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; overflow-x:clip; -webkit-tap-highlight-color:transparent; touch-action:manipulation; }
-    h1,h2,h3,.brand { font-family:'Cormorant Garamond',Georgia,serif; letter-spacing:-0.02em; }
+    body { font-family:'Manrope',sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; overflow-x:clip; -webkit-tap-highlight-color:transparent; touch-action:manipulation; }
+    h1,h2,h3,.brand { font-family:'Oswald',Georgia,serif; letter-spacing:-0.02em; }
     .wrap { width:min(1180px,92%); margin:0 auto; }
     .progress { position:fixed; top:0; left:0; height:3px; width:0; background:var(--acc); z-index:120; }
 
@@ -134,7 +134,7 @@
 
     /* Marquee & Press */
     .marquee { background:var(--ink); color:var(--bg); overflow:hidden; padding:14px 0; }
-    .mq-track { display:flex; gap:36px; white-space:nowrap; animation:mq 26s linear infinite; font-family:'Cormorant Garamond',serif; font-size:1.05rem; }
+    .mq-track { display:flex; gap:36px; white-space:nowrap; animation:mq 26s linear infinite; font-family:'Oswald',serif; font-size:1.05rem; }
     @keyframes mq { from{transform:translateX(0);} to{transform:translateX(-50%);} }
     .press-bar { background:var(--alt); border-bottom:1px solid var(--bdr); padding:18px 0; }
     .press-row { display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:10px 28px; }
@@ -203,7 +203,7 @@
     .faq-wrap { display:grid; gap:12px; max-width:860px; }
     .faq-row { background:var(--surf); border:1px solid var(--bdr); border-radius:16px; overflow:hidden; }
     .faq-row.open { border-color:var(--acc); }
-    .faq-btn { width:100%; background:none; border:none; padding:20px 24px; text-align:left; display:flex; justify-content:space-between; align-items:center; gap:14px; cursor:pointer; font-family:'Cormorant Garamond',serif; font-size:1.15rem; font-weight:600; color:var(--ink); min-height:48px; }
+    .faq-btn { width:100%; background:none; border:none; padding:20px 24px; text-align:left; display:flex; justify-content:space-between; align-items:center; gap:14px; cursor:pointer; font-family:'Oswald',serif; font-size:1.15rem; font-weight:600; color:var(--ink); min-height:48px; }
     .faq-plus { width:28px; height:28px; border-radius:50%; background:var(--alt); color:var(--acc); display:inline-flex; align-items:center; justify-content:center; flex-shrink:0; transition:transform 0.28s; font-family:'Plus Jakarta Sans',sans-serif; }
     .faq-row.open .faq-plus { transform:rotate(45deg); background:var(--acc); color:var(--acc-t); }
     .faq-body { max-height:0; overflow:hidden; transition:max-height 0.35s ease; }
@@ -265,6 +265,26 @@
       body { padding-bottom:calc(68px + env(safe-area-inset-bottom,0px)); }
       .map-box iframe { height:260px; }
     }
+  
+    /* === UNIQUE-COMPOSITION-AND-ICONS === */
+    /* Font Pairing: Oswald + Manrope | Order #1 | Comp #2 */
+    .gal-split { grid-template-columns:0.75fr 1.25fr; } .gal-frame { order:2; } .gal-side { order:1; }
+    
+    /* === PIXEL-ALIGNED SVG ICON SYSTEM === */
+    .ico { width: 17px; height: 17px; flex-shrink: 0; display: inline-block; vertical-align: middle; }
+    .btn-solid, .btn-line, .btn-ghost, .cta-pill, .soc-cta, .wa-float, .mob-bar a, .hb-cta, .gal-bar strong {
+      display: inline-flex !important; align-items: center !important; justify-content: center !important; gap: 8px !important; line-height: 1.2 !important;
+    }
+    .mob-bar a { gap: 6px !important; }
+    .faq-plus { display: inline-flex !important; align-items: center !important; justify-content: center !important; }
+    .faq-row.open .faq-plus .chev { transform: rotate(180deg); }
+    .faq-row.open .faq-plus { transform: none !important; }
+    .faq-plus .chev { transition: transform 0.28s ease; }
+    .c-addr, .c-meta { display: flex; align-items: flex-start; gap: 10px; }
+    .c-addr .ico, .c-meta .ico { margin-top: 3px; color: var(--acc); }
+    .row-arrow { display: inline-flex; align-items: center; justify-content: center; }
+    .hb-links a .ico { opacity: 0.55; width: 16px; height: 16px; }
+
   </style>
 </head>
 <body>
@@ -289,16 +309,7 @@
         </section>
   <div class="marquee" aria-hidden="true"><div class="mq-track"><span>Bespoke Floral Bouquets</span><span>✦</span><span>Floral Workshops</span><span>✦</span><span>Cafe & Florist</span><span>✦</span><span>Edusphere Cyberjaya</span><span>✦</span><span>@hanatenflorist</span><span>✦</span><span>Bespoke Floral Bouquets</span><span>✦</span><span>Floral Workshops</span><span>✦</span><span>Cafe & Florist</span><span>✦</span><span>Edusphere Cyberjaya</span><span>✦</span><span>@hanatenflorist</span><span>✦</span></div></div>
   <div class="press-bar"><div class="wrap press-row"><span class="press-lbl">Featured &amp; Verified On</span><span class="p-tag">Linktree Verified</span><span class="p-tag">Cyberjaya Botanical Studio</span><span class="p-tag">Klang Valley Florists</span></div></div>
-  <section id="gallery" class="sec alt"><div class="wrap reveal">
-      <div class="sec-top"><span class="eyebrow">Visual Showcase</span><h2>Inside Hanaten Cafe & Florist</h2></div>
-      <div class="gal-split">
-        <div class="gal-frame arch-frame" onclick="openLB('./hero.jpg','Hanaten Cafe & Florist — Botanical Floral Studio, Bouquets & Cafe (Edusphere · Cyberjaya, Selangor)')">
-          <img src="./hero.jpg" alt="Hanaten Cafe & Florist — Botanical Floral Studio, Bouquets & Cafe (Edusphere · Cyberjaya, Selangor)" />
-          <div class="gal-bar"><span>Hanaten Cafe & Florist — Botanical Floral Studio, Bouquets & Cafe (Edusphere · Cyberjaya, Selangor)</span><strong>Zoom +</strong></div>
-        </div>
-        <div class="gal-side"><article class="proof-box"><span class="p-num">01</span><h3>Floral Studio + Cafe Concept</h3><p>A serene Cyberjaya destination combining fresh floristry with cozy cafe hospitality.</p></article><article class="proof-box"><span class="p-num">02</span><h3>Direct Linktree & WhatsApp Ordering</h3><p>Browse arrangements on @hanatenflorist and place custom orders via +60 11-1515 8710.</p></article><article class="proof-box"><span class="p-num">03</span><h3>Accessible Edusphere Address</h3><p>D01-01, 08A, Jalan Atelier 1, Edusphere, 63000 Cyberjaya.</p></article></div>
-      </div>
-    </div></section><section id="offerings" class="sec"><div class="wrap reveal">
+  <section id="offerings" class="sec"><div class="wrap reveal">
       <div class="sec-top"><span class="eyebrow">Botanical Floral Studio, Bouquets & Cafe</span><h2>Curated Highlights &amp; Services</h2></div>
       <div class="card-grid"><article class="o-card span-2">
               <span class="o-pill">Signature Floristry</span>
@@ -313,37 +324,50 @@
               <h3>Coffee & Blooms Under One Roof</h3>
               <p>Unwind surrounded by fresh flowers at Edusphere, Persiaran Multimedia.</p>
             </article></div>
-    </div></section><section id="faq" class="sec alt"><div class="wrap reveal">
-      <div class="sec-top"><span class="eyebrow">Questions &amp; Answers</span><h2>Good to know before visiting</h2></div>
-      <div class="faq-wrap"><div class="faq-row open">
-          <button class="faq-btn" type="button"><span>Where is Hanaten Cafe & Florist located?</span><span class="faq-plus">+</span></button>
-          <div class="faq-body" style="max-height:220px;"><p>D01-01, 08A, Jalan Atelier 1, Edusphere, Persiaran Multimedia, 63000 Cyberjaya, Selangor.</p></div>
-        </div><div class="faq-row">
-          <button class="faq-btn" type="button"><span>Can I pre-order a custom bouquet via WhatsApp?</span><span class="faq-plus">+</span></button>
-          <div class="faq-body"><p>Yes! Message +60 11-1515 8710 with your preferred color palette, occasion, and pickup/delivery date.</p></div>
-        </div><div class="faq-row">
-          <button class="faq-btn" type="button"><span>Where can I see your latest floral designs?</span><span class="faq-plus">+</span></button>
-          <div class="faq-body"><p>Visit @hanatenflorist on Instagram or our Linktree at linktr.ee/hanatenflorist.</p></div>
-        </div></div>
-    </div></section><section id="socials" class="sec"><div class="wrap reveal">
+    </div></section>
+  <section id="gallery" class="sec alt"><div class="wrap reveal">
+      <div class="sec-top"><span class="eyebrow">Visual Showcase</span><h2>Inside Hanaten Cafe & Florist</h2></div>
+      <div class="gal-split">
+        <div class="gal-frame arch-frame" onclick="openLB('./hero.jpg','Hanaten Cafe & Florist — Botanical Floral Studio, Bouquets & Cafe (Edusphere · Cyberjaya, Selangor)')">
+          <img src="./hero.jpg" alt="Hanaten Cafe & Florist — Botanical Floral Studio, Bouquets & Cafe (Edusphere · Cyberjaya, Selangor)" />
+          <div class="gal-bar"><span>Hanaten Cafe & Florist — Botanical Floral Studio, Bouquets & Cafe (Edusphere · Cyberjaya, Selangor)</span><strong><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg> Zoom</strong></div>
+        </div>
+        <div class="gal-side"><article class="proof-box"><span class="p-num">01</span><h3>Floral Studio + Cafe Concept</h3><p>A serene Cyberjaya destination combining fresh floristry with cozy cafe hospitality.</p></article><article class="proof-box"><span class="p-num">02</span><h3>Direct Linktree & WhatsApp Ordering</h3><p>Browse arrangements on @hanatenflorist and place custom orders via +60 11-1515 8710.</p></article><article class="proof-box"><span class="p-num">03</span><h3>Accessible Edusphere Address</h3><p>D01-01, 08A, Jalan Atelier 1, Edusphere, 63000 Cyberjaya.</p></article></div>
+      </div>
+    </div></section>
+  <section id="socials" class="sec"><div class="wrap reveal">
       <div class="sec-top"><span class="eyebrow">Connect &amp; Navigate</span><h2>Official Channels &amp; Location</h2></div>
       <div class="soc-grid"><article class="soc-box">
           <div><span class="soc-plat">Instagram Official</span><h3>@hanatenflorist</h3><p>Explore custom bouquets, floral styling, and workshop dates.</p></div>
-          <a class="soc-cta" href="https://www.instagram.com/hanatenflorist" target="_blank" rel="noopener noreferrer">Follow @hanatenflorist &rarr;</a>
+          <a class="soc-cta" href="https://www.instagram.com/hanatenflorist" target="_blank" rel="noopener noreferrer">Follow @hanatenflorist <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
         </article><article class="soc-box">
           <div><span class="soc-plat">Official Linktree</span><h3>linktr.ee/hanatenflorist</h3><p>Quick access to bouquet ordering, WhatsApp, and studio links.</p></div>
-          <a class="soc-cta" href="https://linktr.ee/hanatenflorist" target="_blank" rel="noopener noreferrer">Open Linktree &rarr;</a>
+          <a class="soc-cta" href="https://linktr.ee/hanatenflorist" target="_blank" rel="noopener noreferrer">Open Linktree <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
         </article><article class="soc-box">
           <div><span class="soc-plat">WhatsApp Direct</span><h3>+60 11-1515 8710</h3><p>Order custom flowers or ask about upcoming floral workshops.</p></div>
-          <a class="soc-cta" href="https://wa.me/601115158710" target="_blank" rel="noopener noreferrer">Chat on WhatsApp &rarr;</a>
+          <a class="soc-cta" href="https://wa.me/601115158710" target="_blank" rel="noopener noreferrer">Chat on WhatsApp <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
         </article></div>
       <div class="map-box"><iframe title="Hanaten Cafe & Florist Map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=D01-01%2C+08A%2C+Jalan+Atelier+1%2C+Edusphere%2C+Persiaran+Multimedia%2C+63000+Cyberjaya%2C+Selangor%2C+Malaysia&t=&z=16&ie=UTF8&iwloc=&output=embed"></iframe></div>
-    </div></section><section id="contact" class="sec"><div class="wrap reveal">
+    </div></section>
+  <section id="faq" class="sec alt"><div class="wrap reveal">
+      <div class="sec-top"><span class="eyebrow">Questions &amp; Answers</span><h2>Good to know before visiting</h2></div>
+      <div class="faq-wrap"><div class="faq-row open">
+          <button class="faq-btn" type="button"><span>Where is Hanaten Cafe & Florist located?</span><span class="faq-plus"><svg class="ico chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></button>
+          <div class="faq-body" style="max-height:220px;"><p>D01-01, 08A, Jalan Atelier 1, Edusphere, Persiaran Multimedia, 63000 Cyberjaya, Selangor.</p></div>
+        </div><div class="faq-row">
+          <button class="faq-btn" type="button"><span>Can I pre-order a custom bouquet via WhatsApp?</span><span class="faq-plus"><svg class="ico chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></button>
+          <div class="faq-body"><p>Yes! Message +60 11-1515 8710 with your preferred color palette, occasion, and pickup/delivery date.</p></div>
+        </div><div class="faq-row">
+          <button class="faq-btn" type="button"><span>Where can I see your latest floral designs?</span><span class="faq-plus"><svg class="ico chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></button>
+          <div class="faq-body"><p>Visit @hanatenflorist on Instagram or our Linktree at linktr.ee/hanatenflorist.</p></div>
+        </div></div>
+    </div></section>
+  <section id="contact" class="sec"><div class="wrap reveal">
       <div class="contact-grid">
         <div class="contact-info">
           <span class="eyebrow">Edusphere · Cyberjaya, Selangor</span>
           <h2>Visit or Message Hanaten Cafe & Florist</h2>
-          <p class="c-addr">D01-01, 08A, Jalan Atelier 1, Edusphere, Persiaran Multimedia, 63000 Cyberjaya, Selangor, Malaysia</p>
+          <p class="c-addr"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>D01-01, 08A, Jalan Atelier 1, Edusphere, Persiaran Multimedia, 63000 Cyberjaya, Selangor, Malaysia</span></p>
           <p class="c-meta">Check @hanatenflorist or WhatsApp +60 11-1515 8710<br/>Contact: <strong>+60 11-1515 8710</strong></p>
           <div class="btn-row"><a class="btn-solid" href="https://wa.me/601115158710?text=Hi%20Hanaten%20Cafe%20%26%20Florist%2C%20I%27d%20like%20to%20inquire%21" target="_blank" rel="noopener noreferrer">WhatsApp Us</a><a class="btn-line" href="https://www.google.com/maps/search/?api=1&query=D01-01%2C+08A%2C+Jalan+Atelier+1%2C+Edusphere%2C+Persiaran+Multimedia%2C+63000+Cyberjaya%2C+Selangor%2C+Malaysia" target="_blank" rel="noopener noreferrer">Google Maps</a></div>
         </div>
@@ -352,7 +376,7 @@
           <div><label for="fName">Your Name</label><input id="fName" type="text" placeholder="Your name" required /></div>
           <div><label for="fTopic">Topic</label><select id="fTopic"><option>General Inquiry &amp; Availability</option><option>Booking / Reservation Request</option><option>Packages &amp; Services</option></select></div>
           <div><label for="fNotes">Preferred Date / Notes</label><textarea id="fNotes" rows="2" placeholder="Optional details..."></textarea></div>
-          <button type="submit" class="btn-solid" style="width:100%;">Send Message &rarr;</button>
+          <button type="submit" class="btn-solid" style="width:100%;">Send Message <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></button>
         </form>
       </div>
     </div></section>
@@ -362,17 +386,17 @@
     <div>
       <div class="hb-top"><strong>Hanaten Cafe & Florist</strong><button class="hb-close" id="hbClose" type="button" aria-label="Close menu">&times;</button></div>
       <nav class="hb-links">
-        <a href="#offerings"><span>Offerings</span><span>&rarr;</span></a>
-        <a href="#gallery"><span>Gallery</span><span>&rarr;</span></a>
-        <a href="#socials"><span>Socials &amp; Map</span><span>&rarr;</span></a>
-        <a href="#faq"><span>FAQ</span><span>&rarr;</span></a>
-        <a href="#contact"><span>Visit &amp; Inquire</span><span>&rarr;</span></a>
+        <a href="#offerings"><span>Offerings</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+        <a href="#gallery"><span>Gallery</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+        <a href="#socials"><span>Socials &amp; Map</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+        <a href="#faq"><span>FAQ</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+        <a href="#contact"><span>Visit &amp; Inquire</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
       </nav>
     </div>
     <a class="hb-cta" href="https://wa.me/601115158710?text=Hi%20Hanaten%20Cafe%20%26%20Florist%2C%20I%27d%20like%20to%20inquire%21" target="_blank" rel="noopener noreferrer">WhatsApp Us</a>
   </aside>
-  <a class="wa-float" href="https://wa.me/601115158710?text=Hi%20Hanaten%20Cafe%20%26%20Florist%2C%20I%27d%20like%20to%20inquire%21" target="_blank" rel="noopener noreferrer">WhatsApp Us</a>
-  <div class="mob-bar"><a href="tel:+6011-15158710">Call</a><a href="https://wa.me/601115158710?text=Hi%20Hanaten%20Cafe%20%26%20Florist%2C%20I%27d%20like%20to%20inquire%21" target="_blank" rel="noopener noreferrer" class="primary">WhatsApp</a><a href="https://www.google.com/maps/search/?api=1&query=D01-01%2C+08A%2C+Jalan+Atelier+1%2C+Edusphere%2C+Persiaran+Multimedia%2C+63000+Cyberjaya%2C+Selangor%2C+Malaysia" target="_blank" rel="noopener noreferrer">Directions</a></div>
+  <a class="wa-float" href="https://wa.me/601115158710?text=Hi%20Hanaten%20Cafe%20%26%20Florist%2C%20I%27d%20like%20to%20inquire%21" target="_blank" rel="noopener noreferrer"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>WhatsApp Us</a>
+  <div class="mob-bar"><a href="tel:+6011-15158710"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call</a><a href="https://wa.me/601115158710?text=Hi%20Hanaten%20Cafe%20%26%20Florist%2C%20I%27d%20like%20to%20inquire%21" target="_blank" rel="noopener noreferrer" class="primary"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg> WhatsApp</a><a href="https://www.google.com/maps/search/?api=1&query=D01-01%2C+08A%2C+Jalan+Atelier+1%2C+Edusphere%2C+Persiaran+Multimedia%2C+63000+Cyberjaya%2C+Selangor%2C+Malaysia" target="_blank" rel="noopener noreferrer"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> Directions</a></div>
   <footer><div class="wrap" style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px;"><span>&copy; Hanaten Cafe & Florist · Edusphere · Cyberjaya, Selangor. All rights reserved.</span><span>+60 11-1515 8710</span></div></footer>
   <script>
     window.addEventListener('scroll', () => { const h = document.documentElement; document.getElementById('prog').style.width = ((h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100) + '%'; });
