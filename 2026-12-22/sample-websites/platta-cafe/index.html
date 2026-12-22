@@ -229,11 +229,9 @@
     .lb-x { position:absolute; top:-42px; right:0; background:rgba(255,255,255,0.16); border:1px solid rgba(255,255,255,0.3); color:#fff; padding:6px 14px; border-radius:999px; cursor:pointer; font-weight:700; }
 
     .wa-float { position:fixed; bottom:24px; right:24px; z-index:90; background:#25D366; color:#fff; text-decoration:none; padding:13px 20px; border-radius:999px; font-weight:700; font-size:0.9rem; box-shadow:0 12px 30px rgba(37,211,102,0.38); }
-    .mob-bar { display:none; position:fixed; bottom:0; left:0; right:0; z-index:95; background:rgba(14,15,20,0.96); backdrop-filter:blur(14px); border-top:1px solid rgba(255,255,255,0.12); padding:10px 12px max(10px,env(safe-area-inset-bottom,10px)); gap:8px; }
-    .mob-bar a { flex:1; text-align:center; padding:11px 8px; border-radius:10px; font-size:0.84rem; font-weight:700; text-decoration:none; color:#fff; background:rgba(255,255,255,0.1); min-height:44px; display:flex; align-items:center; justify-content:center; }
-    .mob-bar a.primary { background:#25D366; color:#0B1F12; }
 
-    .hb-btn { display:none; flex-direction:column; justify-content:center; align-items:center; gap:5px; width:44px; height:44px; border-radius:12px; border:1px solid var(--bdr); background:transparent; color:var(--ink); cursor:pointer; flex-shrink:0; }
+
+.hb-btn { display:none; flex-direction:column; justify-content:center; align-items:center; gap:5px; width:44px; height:44px; border-radius:12px; border:1px solid var(--bdr); background:transparent; color:var(--ink); cursor:pointer; flex-shrink:0; }
     .hdr-steel .hb-btn { color:#fff; border-color:rgba(255,255,255,0.28); }
     .hb-btn span { display:block; width:20px; height:2px; background:currentColor; border-radius:2px; }
     .hb-bg { position:fixed; inset:0; z-index:140; background:rgba(8,10,15,0.62); backdrop-filter:blur(6px); opacity:0; pointer-events:none; transition:opacity 0.25s; }
@@ -261,8 +259,7 @@
       .mag-frame { padding:20px; }
       .contact-info, .contact-form { padding:24px; }
       .wa-float { display:none !important; }
-      .mob-bar { display:flex !important; }
-      body { padding-bottom:calc(68px + env(safe-area-inset-bottom,0px)); }
+body { padding-bottom:calc(68px + env(safe-area-inset-bottom,0px)); }
       .map-box iframe { height:260px; }
     }
   
@@ -272,11 +269,9 @@
     
     /* === PIXEL-ALIGNED SVG ICON SYSTEM === */
     .ico { width: 17px; height: 17px; flex-shrink: 0; display: inline-block; vertical-align: middle; }
-    .btn-solid, .btn-line, .btn-ghost, .cta-pill, .soc-cta, .wa-float, .mob-bar a, .hb-cta, .gal-bar strong {
-      display: inline-flex !important; align-items: center !important; justify-content: center !important; gap: 8px !important; line-height: 1.2 !important;
-    }
-    .mob-bar a { gap: 6px !important; }
-    .faq-plus { display: inline-flex !important; align-items: center !important; justify-content: center !important; }
+    .btn-solid, .btn-line, .btn-ghost, .cta-pill, .soc-cta, .wa-float,
+
+.faq-plus { display: inline-flex !important; align-items: center !important; justify-content: center !important; }
     .faq-row.open .faq-plus .chev { transform: rotate(180deg); }
     .faq-row.open .faq-plus { transform: none !important; }
     .faq-plus .chev { transition: transform 0.28s ease; }
@@ -399,8 +394,7 @@
     <a class="hb-cta" href="https://wa.me/60126334397?text=Hi%20Platta%20Cafe%2C%20I%27d%20like%20to%20inquire%21" target="_blank" rel="noopener noreferrer">WhatsApp Us</a>
   </aside>
   <a class="wa-float" href="https://wa.me/60126334397?text=Hi%20Platta%20Cafe%2C%20I%27d%20like%20to%20inquire%21" target="_blank" rel="noopener noreferrer"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>WhatsApp Us</a>
-  <div class="mob-bar"><a href="tel:+6012-6334397"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call</a><a href="https://wa.me/60126334397?text=Hi%20Platta%20Cafe%2C%20I%27d%20like%20to%20inquire%21" target="_blank" rel="noopener noreferrer" class="primary"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg> WhatsApp</a><a href="https://www.google.com/maps/search/?api=1&query=36%2C+Jalan+Dunn%2C+10400+George+Town%2C+Penang%2C+Malaysia" target="_blank" rel="noopener noreferrer"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> Directions</a></div>
-  <footer><div class="wrap" style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px;"><span>&copy; Platta Cafe · Jalan Dunn · George Town, Penang. All rights reserved.</span><span>+60 12-633 4397</span></div></footer>
+<footer><div class="wrap" style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px;"><span>&copy; Platta Cafe · Jalan Dunn · George Town, Penang. All rights reserved.</span><span>+60 12-633 4397</span></div></footer>
   <script>
     window.addEventListener('scroll', () => { const h = document.documentElement; document.getElementById('prog').style.width = ((h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100) + '%'; });
     document.querySelectorAll('.faq-btn').forEach(btn => btn.addEventListener('click', () => {
