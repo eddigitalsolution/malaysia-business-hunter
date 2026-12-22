@@ -1,18 +1,8 @@
 {
   "total_pinterest_designs": 300,
   "rule": "NEVER repeat a used Pinterest design ID, layout pattern, section structure, or font pairing until all 300 designs in pinterest-300-ideas.md have been used.",
-  "used_count": 30,
+  "used_count": 40,
   "remaining_unused_ids": [
-    "P031",
-    "P032",
-    "P033",
-    "P034",
-    "P035",
-    "P036",
-    "P037",
-    "P038",
-    "P039",
-    "P040",
     "P041",
     "P042",
     "P043",
@@ -453,6 +443,66 @@
       "id": "P030",
       "slug": "zp-wedding-event-hall",
       "pin": "Architect Grand Hall",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "P031",
+      "slug": "the-baking-xperiment",
+      "pin": "RedSun — Scroll Animation Lighting Effect",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "P032",
+      "slug": "the-foxhole-bakery-cafe",
+      "pin": "Bili — Dark Premium Orange Accent",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "P033",
+      "slug": "brew-and-groom-kl",
+      "pin": "Destination Discovery — Full-Bleed Editorial",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "P034",
+      "slug": "ban-ke-cafe",
+      "pin": "Eco Modern Nature UI — Split Editorial",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "P035",
+      "slug": "clay-pu-studio",
+      "pin": "Modern Luxury Purple Ambient Dark UI",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "P036",
+      "slug": "pakaitekan-voc-studio",
+      "pin": "Growth-Focused Business Hero — Swiss Inline Pill",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "P037",
+      "slug": "snapmomen-studio",
+      "pin": "2026 Modern Grid & Motion Reel — Magazine Cover",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "P038",
+      "slug": "laman-nur-kasih",
+      "pin": "BLUEBIRD — Glassmorphic Serene Garden Hero",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "P039",
+      "slug": "the-skye-penang",
+      "pin": "Cryptox — Dark Structured Luxury Showcase",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "P040",
+      "slug": "the-tamarra-penang",
+      "pin": "KAMUI — Scenic Minimalist Heritage Hero",
       "date": "2026-12-22"
     }
   ]

@@ -2,191 +2,372 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#0B0D13" />
-  <title>Malaysia Business Opportunity Hunter — 30 Revamped Pinterest Websites</title>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Malaysia Business Opportunity Hunter — 40 Unique Pinterest Websites</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
   <style>
-    :root { --bg:#0B0D13; --card:#141824; --ink:#F4F6FA; --muted:#97A1B5; --accent:#E2A857; --border:#242A3A; }
     * { box-sizing:border-box; margin:0; padding:0; }
-    body { font-family:'Plus Jakarta Sans',sans-serif; background:var(--bg); color:var(--ink); padding:44px 0 72px; line-height:1.55; }
-    .wrap { width:min(1200px,92%); margin:0 auto; }
-    .eyebrow { color:var(--accent); font-size:0.76rem; font-weight:700; text-transform:uppercase; letter-spacing:0.18em; display:block; margin-bottom:10px; }
-    h1 { font-family:'Fraunces',serif; font-size:clamp(2.1rem,4.6vw,3.4rem); letter-spacing:-0.02em; margin-bottom:10px; }
-    .sub { color:var(--muted); margin-bottom:26px; max-width:740px; font-size:0.98rem; }
-    .controls { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:14px; margin-bottom:30px; }
-    .pills { display:flex; gap:8px; flex-wrap:wrap; }
-    .pill { padding:9px 16px; border-radius:999px; border:1px solid var(--border); background:var(--card); color:var(--muted); font-weight:600; font-size:0.86rem; cursor:pointer; min-height:42px; }
-    .pill.active, .pill:hover { background:var(--accent); color:#0B0D13; border-color:var(--accent); }
-    .search { padding:10px 16px; border-radius:999px; border:1px solid var(--border); background:var(--card); color:#fff; font-size:16px; width:min(300px,100%); outline:none; }
-    .search:focus { border-color:var(--accent); }
-    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr)); gap:22px; }
-    .card { background:var(--card); border:1px solid var(--border); border-radius:20px; overflow:hidden; display:flex; flex-direction:column; transition:border-color 0.25s, transform 0.25s; }
-    .card:hover { border-color:var(--accent); transform:translateY(-4px); }
-    .thumb { position:relative; aspect-ratio:16/10; overflow:hidden; background:#1B2030; }
-    .thumb img { width:100%; height:100%; object-fit:cover; transition:transform 0.5s; }
-    .card:hover .thumb img { transform:scale(1.06); }
-    .badge { position:absolute; top:12px; left:12px; background:rgba(11,13,19,0.82); backdrop-filter:blur(8px); color:var(--accent); font-size:0.68rem; font-weight:700; text-transform:uppercase; letter-spacing:0.1em; padding:5px 10px; border-radius:999px; border:1px solid rgba(226,168,87,0.3); }
-    .pin-b { position:absolute; bottom:10px; left:12px; background:rgba(11,13,19,0.82); color:#E5E7EB; font-size:0.7rem; font-weight:600; padding:4px 10px; border-radius:8px; }
-    .body { padding:20px; display:flex; flex-direction:column; justify-content:space-between; flex:1; gap:14px; }
-    .body h2 { font-family:'Fraunces',serif; font-size:1.3rem; margin-bottom:4px; }
-    .meta { color:var(--muted); font-size:0.86rem; }
-    .btn { display:inline-flex; align-items:center; justify-content:center; padding:10px 18px; border-radius:999px; background:var(--accent); color:#0B0D13; font-weight:700; font-size:0.86rem; text-decoration:none; width:fit-content; min-height:42px; }
+    img { display:block; max-width:100%; }
+    body { font-family:'Plus Jakarta Sans',sans-serif; background:#0F1115; color:#F5F5F7; padding:48px 0 80px; }
+    .wrap { width:min(1240px,92%); margin:0 auto; }
+    h1 { font-family:'Instrument Serif',serif; font-size:clamp(2.4rem,5vw,4rem); font-weight:400; margin-bottom:10px; }
+    .sub { color:#A1A7B3; margin-bottom:28px; }
+    .filters { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:28px; }
+    .fbtn { padding:9px 18px; border-radius:999px; border:1px solid rgba(255,255,255,0.16); background:#181B22; color:#fff; font-weight:600; cursor:pointer; }
+    .fbtn.active { background:#E2B86B; color:#0F1115; border-color:#E2B86B; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:20px; }
+    .card { display:block; background:#171A21; border:1px solid rgba(255,255,255,0.1); border-radius:20px; overflow:hidden; color:inherit; text-decoration:none; transition:transform 0.22s; }
+    .card:hover { transform:translateY(-4px); border-color:#E2B86B; }
+    .thumb { position:relative; height:190px; overflow:hidden; }
+    .thumb img { width:100%; height:100%; object-fit:cover; }
+    .badge-new { position:absolute; top:12px; left:12px; background:#E2B86B; color:#0F1115; font-size:0.72rem; font-weight:800; padding:4px 10px; border-radius:999px; }
+    .badge-pin { position:absolute; top:12px; left:12px; background:rgba(15,17,21,0.82); color:#fff; font-size:0.72rem; font-weight:700; padding:4px 10px; border-radius:999px; border:1px solid rgba(255,255,255,0.2); }
+    .meta { padding:18px; }
+    .meta small { display:block; font-size:0.74rem; color:#E2B86B; margin-bottom:6px; }
+    .meta h3 { font-size:1.12rem; margin-bottom:6px; }
+    .meta p { font-size:0.84rem; color:#9CA3AF; }
   </style>
 </head>
 <body>
   <div class="wrap">
-    <span class="eyebrow">Malaysia Business Opportunity Hunter · 10 Pinterest Layout Engines</span>
-    <h1>30 Fully Revamped Websites</h1>
-    <p class="sub">Rebuilt from scratch across 10 genuinely distinct structural layouts inspired by your 100 extracted Pinterest designs — fully responsive on iOS, Android &amp; Desktop.</p>
-    <div class="controls">
-      <div class="pills">
-        <button class="pill active" data-f="all" type="button">All (30)</button>
-        <button class="pill" data-f="local" type="button">Local Businesses (12)</button>
-        <button class="pill" data-f="studio" type="button">Creative Studios (9)</button>
-        <button class="pill" data-f="wedding" type="button">Wedding Venues (9)</button>
-      </div>
-      <input class="search" id="q" type="search" placeholder="Search business, city, or style..." />
+    <h1>Malaysia Business Opportunity Hunter</h1>
+    <p class="sub">40 Verified No-Website Malaysian Businesses · 40 Unique Pinterest Designs (P001–P040)</p>
+    <div class="filters">
+      <button class="fbtn active" data-f="all">All 40 Websites</button>
+      <button class="fbtn" data-f="new">Latest Batch 4 (10 New · P031–P040)</button>
+      <button class="fbtn" data-f="prev">Previous 30 (P001–P030)</button>
     </div>
-    <div class="grid" id="grid">
-      <article class="card" data-cat="wedding" data-q="astana impian event hall butterworth penang pin #76 dark prestige glow">
-        <div class="thumb"><img src="./astana-impian-event-hall/hero.jpg" alt="Astana Impian Event Hall" loading="lazy" /><span class="badge">Wedding Hall / Event Venue · Penang</span><span class="pin-b">Pin #76 Dark Prestige Glow</span></div>
-        <div class="body"><div><h2>1. Astana Impian Event Hall</h2><p class="meta">Butterworth, Penang · +60 11-3240 0374</p></div><a class="btn" href="./astana-impian-event-hall/index.html">Open Live Site &rarr;</a></div>
-      </article>
-      <article class="card" data-cat="wedding" data-q="awan space event & wedding halls wangsa maju & kl kuala lumpur pin #46 roamly multi-venue hero">
-        <div class="thumb"><img src="./awan-space-event-halls/hero.jpg" alt="AWAN Space Event & Wedding Halls" loading="lazy" /><span class="badge">Wedding Hall / Event Venue · Kuala Lumpur</span><span class="pin-b">Pin #46 Roamly Multi-Venue Hero</span></div>
-        <div class="body"><div><h2>2. AWAN Space Event & Wedding Halls</h2><p class="meta">Wangsa Maju & KL, Kuala Lumpur · +60 10-246 2966</p></div><a class="btn" href="./awan-space-event-halls/index.html">Open Live Site &rarr;</a></div>
-      </article>
-      <article class="card" data-cat="wedding" data-q="ayfa wedding & event hall bukit mertajam penang pin #25 havenly soft editorial">
-        <div class="thumb"><img src="./ayfa-wedding-hall/hero.jpg" alt="AyFa Wedding & Event Hall" loading="lazy" /><span class="badge">Wedding Hall / Event Venue · Penang</span><span class="pin-b">Pin #25 Havenly Soft Editorial</span></div>
-        <div class="body"><div><h2>3. AyFa Wedding & Event Hall</h2><p class="meta">Bukit Mertajam, Penang · +60 17-553 0900</p></div><a class="btn" href="./ayfa-wedding-hall/index.html">Open Live Site &rarr;</a></div>
-      </article>
-      <article class="card" data-cat="wedding" data-q="azue event hall bandar baru bangi selangor pin #65 booking-first venue">
-        <div class="thumb"><img src="./azue-event-hall/hero.jpg" alt="Azue Event Hall" loading="lazy" /><span class="badge">Wedding Hall / Event Venue · Selangor</span><span class="pin-b">Pin #65 Booking-First Venue</span></div>
-        <div class="body"><div><h2>4. Azue Event Hall</h2><p class="meta">Bandar Baru Bangi, Selangor · +60 19-266 6167</p></div><a class="btn" href="./azue-event-hall/index.html">Open Live Site &rarr;</a></div>
-      </article>
-      <article class="card" data-cat="wedding" data-q="biznaz amza hall kajang kajang selangor pin #20 luxury resort & #65 booking">
-        <div class="thumb"><img src="./biznaz-amza-hall/hero.jpg" alt="Biznaz Amza Hall Kajang" loading="lazy" /><span class="badge">Wedding Hall / Event Venue · Selangor</span><span class="pin-b">Pin #20 Luxury Resort & #65 Booking</span></div>
-        <div class="body"><div><h2>5. Biznaz Amza Hall Kajang</h2><p class="meta">Kajang, Selangor · +60 10-369 0529</p></div><a class="btn" href="./biznaz-amza-hall/index.html">Open Live Site &rarr;</a></div>
-      </article>
-      <article class="card" data-cat="studio" data-q="d'rug studio bangsar kuala lumpur pin #29 lab.® swiss orange">
-        <div class="thumb"><img src="./drug-studio-kl/hero.jpg" alt="D'Rug Studio" loading="lazy" /><span class="badge">Creative Studio · Kuala Lumpur</span><span class="pin-b">Pin #29 Lab.® Swiss Orange</span></div>
-        <div class="body"><div><h2>6. D'Rug Studio</h2><p class="meta">Bangsar, Kuala Lumpur · +60 14-699 7137</p></div><a class="btn" href="./drug-studio-kl/index.html">Open Live Site &rarr;</a></div>
-      </article>
-      <article class="card" data-cat="studio" data-q="hanaten cafe & florist cyberjaya selangor pin #82 artisan botanical craft">
-        <div class="thumb"><img src="./hanaten-cafe-florist/hero.jpg" alt="Hanaten Cafe & Florist" loading="lazy" /><span class="badge">Creative Studio · Selangor</span><span class="pin-b">Pin #82 Artisan Botanical Craft</span></div>
-        <div class="body"><div><h2>7. Hanaten Cafe & Florist</h2><p class="meta">Cyberjaya, Selangor · +60 11-1515 8710</p></div><a class="btn" href="./hanaten-cafe-florist/index.html">Open Live Site &rarr;</a></div>
-      </article>
-      <article class="card" data-cat="local" data-q="lunabar coffee george town penang pin #88 pure botanical green">
-        <div class="thumb"><img src="./lunabar-coffee/hero.jpg" alt="Lunabar Coffee" loading="lazy" /><span class="badge">Local Business · Penang</span><span class="pin-b">Pin #88 Pure Botanical Green</span></div>
-        <div class="body"><div><h2>8. Lunabar Coffee</h2><p class="meta">George Town, Penang · +60 10-387 2382</p></div><a class="btn" href="./lunabar-coffee/index.html">Open Live Site &rarr;</a></div>
-      </article>
-      <article class="card" data-cat="local" data-q="md barber shop subang jaya selangor pin #26 brighter tomorrow glow">
-        <div class="thumb"><img src="./md-barber-shop/hero.jpg" alt="MD Barber Shop" loading="lazy" /><span class="badge">Local Business · Selangor</span><span class="pin-b">Pin #26 Brighter Tomorrow Glow</span></div>
-        <div class="body"><div><h2>9. MD Barber Shop</h2><p class="meta">Subang Jaya, Selangor · +60 18-217 3415</p></div><a class="btn" href="./md-barber-shop/index.html">Open Live Site &rarr;</a></div>
-      </article>
-      <article class="card" data-cat="local" data-q="moody cow dessert cafe george town penang pin #35 modern luxury dark">
-        <div class="thumb"><img src="./moody-cow-cafe/hero.jpg" alt="Moody Cow Dessert Cafe" loading="lazy" /><span class="badge">Local Business · Penang</span><span class="pin-b">Pin #35 Modern Luxury Dark</span></div>
-        <div class="body"><div><h2>10. Moody Cow Dessert Cafe</h2><p class="meta">George Town, Penang · +60 10-249 5111</p></div><a class="btn" href="./moody-cow-cafe/index.html">Open Live Site &rarr;</a></div>
-      </article>
-      <article class="card" data-cat="wedding" data-q="mz banquet hall kepala batas penang pin #42 dark emerald luxe">
-        <div class="thumb"><img src="./mz-banquet-hall/hero.jpg" alt="MZ Banquet Hall" loading="lazy" /><span class="badge">Wedding Hall / Event Venue · Penang</span><span class="pin-b">Pin #42 Dark Emerald Luxe</span></div>
-        <div class="body"><div><h2>11. MZ Banquet Hall</h2><p class="meta">Kepala Batas, Penang · +60 16-504 2709</p></div><a class="btn" href="./mz-banquet-hall/index.html">Open Live Site &rarr;</a></div>
-      </article>
-      <article class="card" data-cat="studio" data-q="onesight self photo studio petaling jaya selangor pin #51 syvann monochrome">
-        <div class="thumb"><img src="./onesight-photo-studio/hero.jpg" alt="ONESIGHT Self Photo Studio" loading="lazy" /><span class="badge">Creative Studio · Selangor</span><span class="pin-b">Pin #51 Syvann Monochrome</span></div>
-        <div class="body"><div><h2>12. ONESIGHT Self Photo Studio</h2><p class="meta">Petaling Jaya, Selangor · +60 10-382 4569</p></div><a class="btn" href="./onesight-photo-studio/index.html">Open Live Site &rarr;</a></div>
-      </article>
-      <article class="card" data-cat="local" data-q="ophelia bakery taman tun dr ismail kuala lumpur pin #9 bocado olive editorial">
-        <div class="thumb"><img src="./ophelia-bakery/hero.jpg" alt="Ophelia Bakery" loading="lazy" /><span class="badge">Local Business · Kuala Lumpur</span><span class="pin-b">Pin #9 Bocado Olive Editorial</span></div>
-        <div class="body"><div><h2>13. Ophelia Bakery</h2><p class="meta">Taman Tun Dr Ismail, Kuala Lumpur · +60 19-941 8862</p></div><a class="btn" href="./ophelia-bakery/index.html">Open Live Site &rarr;</a></div>
-      </article>
-      <article class="card" data-cat="local" data-q="pentagon 5 studio butterworth penang pin #83 editorial collage 2026">
-        <div class="thumb"><img src="./pentagon-5-studio/hero.jpg" alt="Pentagon 5 Studio" loading="lazy" /><span class="badge">Local Business · Penang</span><span class="pin-b">Pin #83 Editorial Collage 2026</span></div>
-        <div class="body"><div><h2>14. Pentagon 5 Studio</h2><p class="meta">Butterworth, Penang · +604-3137707</p></div><a class="btn" href="./pentagon-5-studio/index.html">Open Live Site &rarr;</a></div>
-      </article>
-      <article class="card" data-cat="studio" data-q="photopia self photo studio mont kiara kuala lumpur pin #91 warm pastel claymorphic">
-        <div class="thumb"><img src="./photopia-kl/hero.jpg" alt="Photopia Self Photo Studio" loading="lazy" /><span class="badge">Creative Studio · Kuala Lumpur</span><span class="pin-b">Pin #91 Warm Pastel Claymorphic</span></div>
-        <div class="body"><div><h2>15. Photopia Self Photo Studio</h2><p class="meta">Mont Kiara, Kuala Lumpur · +60 18-664 2000</p></div><a class="btn" href="./photopia-kl/index.html">Open Live Site &rarr;</a></div>
-      </article>
-      <article class="card" data-cat="local" data-q="platta cafe george town penang pin #27 dark green botanical">
-        <div class="thumb"><img src="./platta-cafe/hero.jpg" alt="Platta Cafe" loading="lazy" /><span class="badge">Local Business · Penang</span><span class="pin-b">Pin #27 Dark Green Botanical</span></div>
-        <div class="body"><div><h2>16. Platta Cafe</h2><p class="meta">George Town, Penang · +60 12-633 4397</p></div><a class="btn" href="./platta-cafe/index.html">Open Live Site &rarr;</a></div>
-      </article>
-      <article class="card" data-cat="studio" data-q="platz studio pantai hillpark kuala lumpur pin #77 steelform & #90 gdweb">
-        <div class="thumb"><img src="./platz-studio/hero.jpg" alt="Platz Studio" loading="lazy" /><span class="badge">Creative Studio · Kuala Lumpur</span><span class="pin-b">Pin #77 SteelForm & #90 GDWeb</span></div>
-        <div class="body"><div><h2>17. Platz Studio</h2><p class="meta">Pantai Hillpark, Kuala Lumpur · linktr.ee/platzstudio</p></div><a class="btn" href="./platz-studio/index.html">Open Live Site &rarr;</a></div>
-      </article>
-      <article class="card" data-cat="wedding" data-q="royal astana event hall bandar baru bangi selangor pin #40 k a m u i regal issue">
-        <div class="thumb"><img src="./royal-astana-event-hall/hero.jpg" alt="Royal Astana Event Hall" loading="lazy" /><span class="badge">Wedding Hall / Event Venue · Selangor</span><span class="pin-b">Pin #40 K A M U I Regal Issue</span></div>
-        <div class="body"><div><h2>18. Royal Astana Event Hall</h2><p class="meta">Bandar Baru Bangi, Selangor · +60 19-998 1054</p></div><a class="btn" href="./royal-astana-event-hall/index.html">Open Live Site &rarr;</a></div>
-      </article>
-      <article class="card" data-cat="local" data-q="scrappy dough chow kit / sungai besi kuala lumpur pin #58 kairyu bakehouse">
-        <div class="thumb"><img src="./scrappy-dough/hero.jpg" alt="Scrappy Dough" loading="lazy" /><span class="badge">Local Business · Kuala Lumpur</span><span class="pin-b">Pin #58 Kairyu Bakehouse</span></div>
-        <div class="body"><div><h2>19. Scrappy Dough</h2><p class="meta">Chow Kit / Sungai Besi, Kuala Lumpur · +60 13-427 6740</p></div><a class="btn" href="./scrappy-dough/index.html">Open Live Site &rarr;</a></div>
-      </article>
-      <article class="card" data-cat="wedding" data-q="sekamat grand palace event hall kajang selangor pin #77 steelform palace grid">
-        <div class="thumb"><img src="./sekamat-grand-palace/hero.jpg" alt="Sekamat Grand Palace Event Hall" loading="lazy" /><span class="badge">Wedding Hall / Event Venue · Selangor</span><span class="pin-b">Pin #77 SteelForm Palace Grid</span></div>
-        <div class="body"><div><h2>20. Sekamat Grand Palace Event Hall</h2><p class="meta">Kajang, Selangor · +60 17-257 8101</p></div><a class="btn" href="./sekamat-grand-palace/index.html">Open Live Site &rarr;</a></div>
-      </article>
-      <article class="card" data-cat="studio" data-q="seramitha studio balik pulau penang pin #86 warm neutrals & ceramics">
-        <div class="thumb"><img src="./seramitha-studio/hero.jpg" alt="Seramitha Studio" loading="lazy" /><span class="badge">Creative Studio · Penang</span><span class="pin-b">Pin #86 Warm Neutrals & Ceramics</span></div>
-        <div class="body"><div><h2>21. Seramitha Studio</h2><p class="meta">Balik Pulau, Penang · +60 16-245 4946</p></div><a class="btn" href="./seramitha-studio/index.html">Open Live Site &rarr;</a></div>
-      </article>
-      <article class="card" data-cat="local" data-q="shoko cafe shah alam selangor pin #9 bocado & #55 mellow café">
-        <div class="thumb"><img src="./shoko-cafe/hero.jpg" alt="Shoko Cafe" loading="lazy" /><span class="badge">Local Business · Selangor</span><span class="pin-b">Pin #9 Bocado & #55 Mellow Café</span></div>
-        <div class="body"><div><h2>22. Shoko Cafe</h2><p class="meta">Shah Alam, Selangor · +60 10-222 6270</p></div><a class="btn" href="./shoko-cafe/index.html">Open Live Site &rarr;</a></div>
-      </article>
-      <article class="card" data-cat="local" data-q="ska kopi taman tun dr ismail kuala lumpur pin #89 we protect nature pills">
-        <div class="thumb"><img src="./ska-kopi/hero.jpg" alt="Ska Kopi" loading="lazy" /><span class="badge">Local Business · Kuala Lumpur</span><span class="pin-b">Pin #89 We Protect Nature Pills</span></div>
-        <div class="body"><div><h2>23. Ska Kopi</h2><p class="meta">Taman Tun Dr Ismail, Kuala Lumpur · @ska.kopi</p></div><a class="btn" href="./ska-kopi/index.html">Open Live Site &rarr;</a></div>
-      </article>
-      <article class="card" data-cat="studio" data-q="sotplugs studio puchong selangor pin #100 dimension studio 3d">
-        <div class="thumb"><img src="./sotplugs-studio/hero.jpg" alt="Sotplugs Studio" loading="lazy" /><span class="badge">Creative Studio · Selangor</span><span class="pin-b">Pin #100 Dimension Studio 3D</span></div>
-        <div class="body"><div><h2>24. Sotplugs Studio</h2><p class="meta">Puchong, Selangor · +60 16-295 2477</p></div><a class="btn" href="./sotplugs-studio/index.html">Open Live Site &rarr;</a></div>
-      </article>
-      <article class="card" data-cat="local" data-q="swift coffee subang jaya selangor pin #1 glacé dark café">
-        <div class="thumb"><img src="./swift-coffee/hero.jpg" alt="Swift Coffee" loading="lazy" /><span class="badge">Local Business · Selangor</span><span class="pin-b">Pin #1 Glacé Dark Café</span></div>
-        <div class="body"><div><h2>25. Swift Coffee</h2><p class="meta">Subang Jaya, Selangor · +60 13-922 3429</p></div><a class="btn" href="./swift-coffee/index.html">Open Live Site &rarr;</a></div>
-      </article>
-      <article class="card" data-cat="local" data-q="tingkap kopi butterworth penang pin #74 magazine cover 2026">
-        <div class="thumb"><img src="./tingkap-kopi/hero.jpg" alt="Tingkap Kopi" loading="lazy" /><span class="badge">Local Business · Penang</span><span class="pin-b">Pin #74 Magazine Cover 2026</span></div>
-        <div class="body"><div><h2>26. Tingkap Kopi</h2><p class="meta">Butterworth, Penang · +60 11-6280 0554</p></div><a class="btn" href="./tingkap-kopi/index.html">Open Live Site &rarr;</a></div>
-      </article>
-      <article class="card" data-cat="studio" data-q="tufting society cheras kuala lumpur pin #5 make ideas move orange">
-        <div class="thumb"><img src="./tufting-society/hero.jpg" alt="Tufting Society" loading="lazy" /><span class="badge">Creative Studio · Kuala Lumpur</span><span class="pin-b">Pin #5 Make Ideas Move Orange</span></div>
-        <div class="body"><div><h2>27. Tufting Society</h2><p class="meta">Cheras, Kuala Lumpur · +60 10-273 0119</p></div><a class="btn" href="./tufting-society/index.html">Open Live Site &rarr;</a></div>
-      </article>
-      <article class="card" data-cat="local" data-q="utoo boho cafe & patisserie george town penang pin #24 ripe & #79 dessert motion">
-        <div class="thumb"><img src="./utoo-boho-cafe/hero.jpg" alt="Utoo Boho Cafe & Patisserie" loading="lazy" /><span class="badge">Local Business · Penang</span><span class="pin-b">Pin #24 Ripe & #79 Dessert Motion</span></div>
-        <div class="body"><div><h2>28. Utoo Boho Cafe & Patisserie</h2><p class="meta">George Town, Penang · +60 12-423 7147</p></div><a class="btn" href="./utoo-boho-cafe/index.html">Open Live Site &rarr;</a></div>
-      </article>
-      <article class="card" data-cat="wedding" data-q="wake & shoot studio shah alam selangor pin #28 halden & #80 segesta">
-        <div class="thumb"><img src="./wake-and-shoot-studio/hero.jpg" alt="Wake & Shoot Studio" loading="lazy" /><span class="badge">Creative Studio · Selangor</span><span class="pin-b">Pin #28 Halden & #80 SEGESTA</span></div>
-        <div class="body"><div><h2>29. Wake & Shoot Studio</h2><p class="meta">Shah Alam, Selangor · +60 19-577 7611</p></div><a class="btn" href="./wake-and-shoot-studio/index.html">Open Live Site &rarr;</a></div>
-      </article>
-      <article class="card" data-cat="wedding" data-q="zp wedding & event hall kepala batas penang pin #17 architect grand hall">
-        <div class="thumb"><img src="./zp-wedding-event-hall/hero.jpg" alt="ZP Wedding & Event Hall" loading="lazy" /><span class="badge">Wedding Hall / Event Venue · Penang</span><span class="pin-b">Pin #17 Architect Grand Hall</span></div>
-        <div class="body"><div><h2>30. ZP Wedding & Event Hall</h2><p class="meta">Kepala Batas, Penang · +60 17-492 7326</p></div><a class="btn" href="./zp-wedding-event-hall/index.html">Open Live Site &rarr;</a></div>
-      </article>
-    </div>
+    <div class="grid">
+      <a class="card" href="./the-baking-xperiment/" data-group="local" data-batch="new">
+        <div class="thumb"><img src="./the-baking-xperiment/hero.jpg" alt="The Baking Xperiment" /><span class="badge-new">NEW · P031</span></div>
+        <div class="meta">
+          <small>Local Business (Artisanal Bakery & Cafe) · Subang Jaya, Selangor</small>
+          <h3>The Baking Xperiment</h3>
+          <p>RedSun — Scroll Animation Lighting Effect</p>
+        </div>
+      </a>
+      <a class="card" href="./the-foxhole-bakery-cafe/" data-group="local" data-batch="new">
+        <div class="thumb"><img src="./the-foxhole-bakery-cafe/hero.jpg" alt="The Foxhole Bakery Cafe" /><span class="badge-new">NEW · P032</span></div>
+        <div class="meta">
+          <small>Local Business (Australian-Inspired Bakery & Cafe) · Subang Jaya, Selangor</small>
+          <h3>The Foxhole Bakery Cafe</h3>
+          <p>Bili — Dark Premium Orange Accent</p>
+        </div>
+      </a>
+      <a class="card" href="./brew-and-groom-kl/" data-group="local" data-batch="new">
+        <div class="thumb"><img src="./brew-and-groom-kl/hero.jpg" alt="B&G KL by Brew & Groom" /><span class="badge-new">NEW · P033</span></div>
+        <div class="meta">
+          <small>Local Business (Barbershop & Late-Night Coffee Bar) · Setapak, Kuala Lumpur</small>
+          <h3>B&G KL by Brew & Groom</h3>
+          <p>Destination Discovery — Full-Bleed Editorial</p>
+        </div>
+      </a>
+      <a class="card" href="./ban-ke-cafe/" data-group="local" data-batch="new">
+        <div class="thumb"><img src="./ban-ke-cafe/hero.jpg" alt="Ban Ke Cafe" /><span class="badge-new">NEW · P034</span></div>
+        <div class="meta">
+          <small>Local Business (Neighborhood Cafe) · Petaling Jaya, Selangor</small>
+          <h3>Ban Ke Cafe</h3>
+          <p>Eco Modern Nature UI — Split Editorial</p>
+        </div>
+      </a>
+      <a class="card" href="./clay-pu-studio/" data-group="creative" data-batch="new">
+        <div class="thumb"><img src="./clay-pu-studio/hero.jpg" alt="Clay.pu Pottery Studio" /><span class="badge-new">NEW · P035</span></div>
+        <div class="meta">
+          <small>Creative Studio (Pottery & Ceramic Workshop) · Tanjung Bungah, Penang</small>
+          <h3>Clay.pu Pottery Studio</h3>
+          <p>Modern Luxury Purple Ambient Dark UI</p>
+        </div>
+      </a>
+      <a class="card" href="./pakaitekan-voc-studio/" data-group="creative" data-batch="new">
+        <div class="thumb"><img src="./pakaitekan-voc-studio/hero.jpg" alt="Pakaitekan Self Photo Studio" /><span class="badge-new">NEW · P036</span></div>
+        <div class="meta">
+          <small>Creative Studio (Self-Photo Studio) · Shah Alam, Selangor</small>
+          <h3>Pakaitekan Self Photo Studio</h3>
+          <p>Growth-Focused Business Hero — Swiss Inline Pill</p>
+        </div>
+      </a>
+      <a class="card" href="./snapmomen-studio/" data-group="creative" data-batch="new">
+        <div class="thumb"><img src="./snapmomen-studio/hero.jpg" alt="SnapMomen Self Photo Studio" /><span class="badge-new">NEW · P037</span></div>
+        <div class="meta">
+          <small>Creative Studio (Self-Service Portrait Studio) · Petaling Jaya, Selangor</small>
+          <h3>SnapMomen Self Photo Studio</h3>
+          <p>2026 Modern Grid & Motion Reel — Magazine Cover</p>
+        </div>
+      </a>
+      <a class="card" href="./laman-nur-kasih/" data-group="venue" data-batch="new">
+        <div class="thumb"><img src="./laman-nur-kasih/hero.jpg" alt="Laman Nur Kasih Wedding Garden" /><span class="badge-new">NEW · P038</span></div>
+        <div class="meta">
+          <small>Wedding Hall / Event Venue (Garden Wedding Venue) · Hulu Langat, Selangor</small>
+          <h3>Laman Nur Kasih Wedding Garden</h3>
+          <p>BLUEBIRD — Glassmorphic Serene Garden Hero</p>
+        </div>
+      </a>
+      <a class="card" href="./the-skye-penang/" data-group="venue" data-batch="new">
+        <div class="thumb"><img src="./the-skye-penang/hero.jpg" alt="The Skye Penang" /><span class="badge-new">NEW · P039</span></div>
+        <div class="meta">
+          <small>Wedding Hall / Event Venue (Rooftop Glasshouse Hall) · George Town, Penang</small>
+          <h3>The Skye Penang</h3>
+          <p>Cryptox — Dark Structured Luxury Showcase</p>
+        </div>
+      </a>
+      <a class="card" href="./the-tamarra-penang/" data-group="venue" data-batch="new">
+        <div class="thumb"><img src="./the-tamarra-penang/hero.jpg" alt="The Tamarra by Irama Dining" /><span class="badge-new">NEW · P040</span></div>
+        <div class="meta">
+          <small>Wedding Hall / Event Venue (Heritage Seaside Bungalow) · George Town, Penang</small>
+          <h3>The Tamarra by Irama Dining</h3>
+          <p>KAMUI — Scenic Minimalist Heritage Hero</p>
+        </div>
+      </a>
+      <a class="card" href="./swift-coffee/" data-group="prev" data-batch="prev">
+        <div class="thumb"><img src="./swift-coffee/hero.jpg" alt="Swift Coffee" /><span class="badge-pin">P001</span></div>
+        <div class="meta">
+          <small>Verified Malaysian Business</small>
+          <h3>Swift Coffee</h3>
+          <p>Glace Dark Cafe</p>
+        </div>
+      </a>
+      <a class="card" href="./md-barber-shop/" data-group="prev" data-batch="prev">
+        <div class="thumb"><img src="./md-barber-shop/hero.jpg" alt="Md Barber Shop" /><span class="badge-pin">P002</span></div>
+        <div class="meta">
+          <small>Verified Malaysian Business</small>
+          <h3>Md Barber Shop</h3>
+          <p>Brighter Tomorrow Dark Glow</p>
+        </div>
+      </a>
+      <a class="card" href="./moody-cow-cafe/" data-group="prev" data-batch="prev">
+        <div class="thumb"><img src="./moody-cow-cafe/hero.jpg" alt="Moody Cow Cafe" /><span class="badge-pin">P003</span></div>
+        <div class="meta">
+          <small>Verified Malaysian Business</small>
+          <h3>Moody Cow Cafe</h3>
+          <p>Modern Luxury Purple Dark</p>
+        </div>
+      </a>
+      <a class="card" href="./shoko-cafe/" data-group="prev" data-batch="prev">
+        <div class="thumb"><img src="./shoko-cafe/hero.jpg" alt="Shoko Cafe" /><span class="badge-pin">P004</span></div>
+        <div class="meta">
+          <small>Verified Malaysian Business</small>
+          <h3>Shoko Cafe</h3>
+          <p>Mellow Specialty Coffee</p>
+        </div>
+      </a>
+      <a class="card" href="./ophelia-bakery/" data-group="prev" data-batch="prev">
+        <div class="thumb"><img src="./ophelia-bakery/hero.jpg" alt="Ophelia Bakery" /><span class="badge-pin">P005</span></div>
+        <div class="meta">
+          <small>Verified Malaysian Business</small>
+          <h3>Ophelia Bakery</h3>
+          <p>Bocado Olive Editorial</p>
+        </div>
+      </a>
+      <a class="card" href="./scrappy-dough/" data-group="prev" data-batch="prev">
+        <div class="thumb"><img src="./scrappy-dough/hero.jpg" alt="Scrappy Dough" /><span class="badge-pin">P006</span></div>
+        <div class="meta">
+          <small>Verified Malaysian Business</small>
+          <h3>Scrappy Dough</h3>
+          <p>Kairyu Heritage Editorial</p>
+        </div>
+      </a>
+      <a class="card" href="./seramitha-studio/" data-group="prev" data-batch="prev">
+        <div class="thumb"><img src="./seramitha-studio/hero.jpg" alt="Seramitha Studio" /><span class="badge-pin">P007</span></div>
+        <div class="meta">
+          <small>Verified Malaysian Business</small>
+          <h3>Seramitha Studio</h3>
+          <p>Warm Neutrals & Handmade Ceramics</p>
+        </div>
+      </a>
+      <a class="card" href="./wake-and-shoot-studio/" data-group="prev" data-batch="prev">
+        <div class="thumb"><img src="./wake-and-shoot-studio/hero.jpg" alt="Wake And Shoot Studio" /><span class="badge-pin">P008</span></div>
+        <div class="meta">
+          <small>Verified Malaysian Business</small>
+          <h3>Wake And Shoot Studio</h3>
+          <p>Halden Minimalist & SEGESTA</p>
+        </div>
+      </a>
+      <a class="card" href="./hanaten-cafe-florist/" data-group="prev" data-batch="prev">
+        <div class="thumb"><img src="./hanaten-cafe-florist/hero.jpg" alt="Hanaten Cafe Florist" /><span class="badge-pin">P009</span></div>
+        <div class="meta">
+          <small>Verified Malaysian Business</small>
+          <h3>Hanaten Cafe Florist</h3>
+          <p>Artisan Botanical & Floral Craft</p>
+        </div>
+      </a>
+      <a class="card" href="./sotplugs-studio/" data-group="prev" data-batch="prev">
+        <div class="thumb"><img src="./sotplugs-studio/hero.jpg" alt="Sotplugs Studio" /><span class="badge-pin">P010</span></div>
+        <div class="meta">
+          <small>Verified Malaysian Business</small>
+          <h3>Sotplugs Studio</h3>
+          <p>Dimension Studio Bold 3D</p>
+        </div>
+      </a>
+      <a class="card" href="./tufting-society/" data-group="prev" data-batch="prev">
+        <div class="thumb"><img src="./tufting-society/hero.jpg" alt="Tufting Society" /><span class="badge-pin">P011</span></div>
+        <div class="meta">
+          <small>Verified Malaysian Business</small>
+          <h3>Tufting Society</h3>
+          <p>Make Ideas Move Orange/Black</p>
+        </div>
+      </a>
+      <a class="card" href="./drug-studio-kl/" data-group="prev" data-batch="prev">
+        <div class="thumb"><img src="./drug-studio-kl/hero.jpg" alt="Drug Studio Kl" /><span class="badge-pin">P012</span></div>
+        <div class="meta">
+          <small>Verified Malaysian Business</small>
+          <h3>Drug Studio Kl</h3>
+          <p>Lab Swiss Orange & Black</p>
+        </div>
+      </a>
+      <a class="card" href="./ska-kopi/" data-group="prev" data-batch="prev">
+        <div class="thumb"><img src="./ska-kopi/hero.jpg" alt="Ska Kopi" /><span class="badge-pin">P013</span></div>
+        <div class="meta">
+          <small>Verified Malaysian Business</small>
+          <h3>Ska Kopi</h3>
+          <p>We Protect Nature Rounded Pills</p>
+        </div>
+      </a>
+      <a class="card" href="./lunabar-coffee/" data-group="prev" data-batch="prev">
+        <div class="thumb"><img src="./lunabar-coffee/hero.jpg" alt="Lunabar Coffee" /><span class="badge-pin">P014</span></div>
+        <div class="meta">
+          <small>Verified Malaysian Business</small>
+          <h3>Lunabar Coffee</h3>
+          <p>Pure Green & White Botanical</p>
+        </div>
+      </a>
+      <a class="card" href="./onesight-photo-studio/" data-group="prev" data-batch="prev">
+        <div class="thumb"><img src="./onesight-photo-studio/hero.jpg" alt="Onesight Photo Studio" /><span class="badge-pin">P015</span></div>
+        <div class="meta">
+          <small>Verified Malaysian Business</small>
+          <h3>Onesight Photo Studio</h3>
+          <p>Syvann Monochrome + Accent</p>
+        </div>
+      </a>
+      <a class="card" href="./biznaz-amza-hall/" data-group="prev" data-batch="prev">
+        <div class="thumb"><img src="./biznaz-amza-hall/hero.jpg" alt="Biznaz Amza Hall" /><span class="badge-pin">P016</span></div>
+        <div class="meta">
+          <small>Verified Malaysian Business</small>
+          <h3>Biznaz Amza Hall</h3>
+          <p>Luxury Resort Editorial</p>
+        </div>
+      </a>
+      <a class="card" href="./azue-event-hall/" data-group="prev" data-batch="prev">
+        <div class="thumb"><img src="./azue-event-hall/hero.jpg" alt="Azue Event Hall" /><span class="badge-pin">P017</span></div>
+        <div class="meta">
+          <small>Verified Malaysian Business</small>
+          <h3>Azue Event Hall</h3>
+          <p>Luxury Glamping Booking-First</p>
+        </div>
+      </a>
+      <a class="card" href="./awan-space-event-halls/" data-group="prev" data-batch="prev">
+        <div class="thumb"><img src="./awan-space-event-halls/hero.jpg" alt="Awan Space Event Halls" /><span class="badge-pin">P018</span></div>
+        <div class="meta">
+          <small>Verified Malaysian Business</small>
+          <h3>Awan Space Event Halls</h3>
+          <p>Roamly Multi-Venue Hero</p>
+        </div>
+      </a>
+      <a class="card" href="./platta-cafe/" data-group="prev" data-batch="prev">
+        <div class="thumb"><img src="./platta-cafe/hero.jpg" alt="Platta Cafe" /><span class="badge-pin">P019</span></div>
+        <div class="meta">
+          <small>Verified Malaysian Business</small>
+          <h3>Platta Cafe</h3>
+          <p>Dark Green Indoor Plant</p>
+        </div>
+      </a>
+      <a class="card" href="./mz-banquet-hall/" data-group="prev" data-batch="prev">
+        <div class="thumb"><img src="./mz-banquet-hall/hero.jpg" alt="Mz Banquet Hall" /><span class="badge-pin">P020</span></div>
+        <div class="meta">
+          <small>Verified Malaysian Business</small>
+          <h3>Mz Banquet Hall</h3>
+          <p>Dark Emerald Organic Texture</p>
+        </div>
+      </a>
+      <a class="card" href="./astana-impian-event-hall/" data-group="prev" data-batch="prev">
+        <div class="thumb"><img src="./astana-impian-event-hall/hero.jpg" alt="Astana Impian Event Hall" /><span class="badge-pin">P021</span></div>
+        <div class="meta">
+          <small>Verified Malaysian Business</small>
+          <h3>Astana Impian Event Hall</h3>
+          <p>Dark Adventure Prestige Glow</p>
+        </div>
+      </a>
+      <a class="card" href="./tingkap-kopi/" data-group="prev" data-batch="prev">
+        <div class="thumb"><img src="./tingkap-kopi/hero.jpg" alt="Tingkap Kopi" /><span class="badge-pin">P022</span></div>
+        <div class="meta">
+          <small>Verified Malaysian Business</small>
+          <h3>Tingkap Kopi</h3>
+          <p>Magazine Cover UI 2026</p>
+        </div>
+      </a>
+      <a class="card" href="./pentagon-5-studio/" data-group="prev" data-batch="prev">
+        <div class="thumb"><img src="./pentagon-5-studio/hero.jpg" alt="Pentagon 5 Studio" /><span class="badge-pin">P023</span></div>
+        <div class="meta">
+          <small>Verified Malaysian Business</small>
+          <h3>Pentagon 5 Studio</h3>
+          <p>Magazine Collage Motion</p>
+        </div>
+      </a>
+      <a class="card" href="./royal-astana-event-hall/" data-group="prev" data-batch="prev">
+        <div class="thumb"><img src="./royal-astana-event-hall/hero.jpg" alt="Royal Astana Event Hall" /><span class="badge-pin">P024</span></div>
+        <div class="meta">
+          <small>Verified Malaysian Business</small>
+          <h3>Royal Astana Event Hall</h3>
+          <p>KAMUI Regal Spaced Hero</p>
+        </div>
+      </a>
+      <a class="card" href="./utoo-boho-cafe/" data-group="prev" data-batch="prev">
+        <div class="thumb"><img src="./utoo-boho-cafe/hero.jpg" alt="Utoo Boho Cafe" /><span class="badge-pin">P025</span></div>
+        <div class="meta">
+          <small>Verified Malaysian Business</small>
+          <h3>Utoo Boho Cafe</h3>
+          <p>Ripe & Animated Dessert Motion</p>
+        </div>
+      </a>
+      <a class="card" href="./photopia-kl/" data-group="prev" data-batch="prev">
+        <div class="thumb"><img src="./photopia-kl/hero.jpg" alt="Photopia Kl" /><span class="badge-pin">P026</span></div>
+        <div class="meta">
+          <small>Verified Malaysian Business</small>
+          <h3>Photopia Kl</h3>
+          <p>Warm Pastel Claymorphic</p>
+        </div>
+      </a>
+      <a class="card" href="./ayfa-wedding-hall/" data-group="prev" data-batch="prev">
+        <div class="thumb"><img src="./ayfa-wedding-hall/hero.jpg" alt="Ayfa Wedding Hall" /><span class="badge-pin">P027</span></div>
+        <div class="meta">
+          <small>Verified Malaysian Business</small>
+          <h3>Ayfa Wedding Hall</h3>
+          <p>Havenly Soft Editorial</p>
+        </div>
+      </a>
+      <a class="card" href="./platz-studio/" data-group="prev" data-batch="prev">
+        <div class="thumb"><img src="./platz-studio/hero.jpg" alt="Platz Studio" /><span class="badge-pin">P028</span></div>
+        <div class="meta">
+          <small>Verified Malaysian Business</small>
+          <h3>Platz Studio</h3>
+          <p>SteelForm & GDWeb Architect</p>
+        </div>
+      </a>
+      <a class="card" href="./sekamat-grand-palace/" data-group="prev" data-batch="prev">
+        <div class="thumb"><img src="./sekamat-grand-palace/hero.jpg" alt="Sekamat Grand Palace" /><span class="badge-pin">P029</span></div>
+        <div class="meta">
+          <small>Verified Malaysian Business</small>
+          <h3>Sekamat Grand Palace</h3>
+          <p>SteelForm Palace Grid</p>
+        </div>
+      </a>
+      <a class="card" href="./zp-wedding-event-hall/" data-group="prev" data-batch="prev">
+        <div class="thumb"><img src="./zp-wedding-event-hall/hero.jpg" alt="Zp Wedding Event Hall" /><span class="badge-pin">P030</span></div>
+        <div class="meta">
+          <small>Verified Malaysian Business</small>
+          <h3>Zp Wedding Event Hall</h3>
+          <p>Architect Grand Hall</p>
+        </div>
+      </a></div>
   </div>
   <script>
-    let cur = 'all';
-    const cards = Array.from(document.querySelectorAll('.card'));
-    function apply() {
-      const q = document.getElementById('q').value.trim().toLowerCase();
-      cards.forEach(c => {
-        const okC = cur === 'all' || c.dataset.cat === cur;
-        const okQ = !q || c.dataset.q.includes(q);
-        c.style.display = (okC && okQ) ? 'flex' : 'none';
+    document.querySelectorAll('.fbtn').forEach(b => b.addEventListener('click', () => {
+      document.querySelectorAll('.fbtn').forEach(x => x.classList.remove('active'));
+      b.classList.add('active');
+      const f = b.dataset.f;
+      document.querySelectorAll('.card').forEach(c => {
+        c.style.display = (f === 'all' || c.dataset.batch === f) ? '' : 'none';
       });
-    }
-    document.querySelectorAll('.pill').forEach(p => p.addEventListener('click', () => {
-      document.querySelectorAll('.pill').forEach(x => x.classList.remove('active'));
-      p.classList.add('active'); cur = p.dataset.f; apply();
     }));
-    document.getElementById('q').addEventListener('input', apply);
   </script>
 </body>
 </html>

@@ -185,3 +185,20 @@
   - *Visual & Brand Style:* Sleek contemporary architectural banquet aesthetic — warm amber stone, slate charcoal, champagne gold flatware, crisp symmetrical elegance.
 - **Website Opportunity & Outreach Notes:** Currently relies on a basic Beacons.ai link page despite serving Penang mainland's booming Setia Fontaines township — an authoritative banquet showcase with office-hour clarity and WhatsApp quotation flow positions it as the premier northern Penang venue.
 - **Verification Sources:** Beacons.ai (`beacons.ai/mzbanquethall`), Magicpin (`magicpin.com`), Dewankahwin (`dewankahwin.com.my`).
+
+---
+
+## Batch 4 — 10 New Verified No-Website Businesses (2026-12-22 Test Run)
+
+| # | Business | Category | Location | Phone / WhatsApp | Social | Pinterest Design | Live Website |
+|---|---|---|---|---|---|---|---|
+| 31 | **The Baking Xperiment** | Local Business (Artisanal Bakery & Cafe) | Subang Jaya, Selangor | +60 11-6102 3004 | @thebakingxperiment | `P031` | [Open Site](https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-22/sample-websites/the-baking-xperiment/) |
+| 32 | **The Foxhole Bakery Cafe** | Local Business (Australian-Inspired Bakery & Cafe) | Subang Jaya, Selangor | Not publicly listed | @thefoxhole_subang | `P032` | [Open Site](https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-22/sample-websites/the-foxhole-bakery-cafe/) |
+| 33 | **B&G KL by Brew & Groom** | Local Business (Barbershop & Late-Night Coffee Bar) | Setapak, Kuala Lumpur | Not publicly listed | @brewandgroom | `P033` | [Open Site](https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-22/sample-websites/brew-and-groom-kl/) |
+| 34 | **Ban Ke Cafe** | Local Business (Neighborhood Cafe) | Petaling Jaya, Selangor | +60 16-577 1828 | linktr.ee/bankecafe | `P034` | [Open Site](https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-22/sample-websites/ban-ke-cafe/) |
+| 35 | **Clay.pu Pottery Studio** | Creative Studio (Pottery & Ceramic Workshop) | Tanjung Bungah, Penang | +60 14-906 1303 | @clay.pu | `P035` | [Open Site](https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-22/sample-websites/clay-pu-studio/) |
+| 36 | **Pakaitekan Self Photo Studio** | Creative Studio (Self-Photo Studio) | Shah Alam, Selangor | +60 14-910 9905 | @visualopscollective | `P036` | [Open Site](https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-22/sample-websites/pakaitekan-voc-studio/) |
+| 37 | **SnapMomen Self Photo Studio** | Creative Studio (Self-Service Portrait Studio) | Petaling Jaya, Selangor | +60 11-6946 2572 | @snapmomen | `P037` | [Open Site](https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-22/sample-websites/snapmomen-studio/) |
+| 38 | **Laman Nur Kasih Wedding Garden** | Wedding Hall / Event Venue (Garden Wedding Venue) | Hulu Langat, Selangor | +60 13-385 1213 | @lamannurkasih | `P038` | [Open Site](https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-22/sample-websites/laman-nur-kasih/) |
+| 39 | **The Skye Penang** | Wedding Hall / Event Venue (Rooftop Glasshouse Hall) | George Town, Penang | +60 16-451 8232 | @theskyepg | `P039` | [Open Site](https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-22/sample-websites/the-skye-penang/) |
+| 40 | **The Tamarra by Irama Dining** | Wedding Hall / Event Venue (Heritage Seaside Bungalow) | George Town, Penang | Not publicly listed | @the_tamarra | `P040` | [Open Site](https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-22/sample-websites/the-tamarra-penang/) |

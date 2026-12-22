@@ -208,5 +208,75 @@
     "state": "Penang",
     "city": "Butterworth",
     "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "The Baking Xperiment",
+    "category": "Local Business (Artisanal Bakery & Cafe)",
+    "state": "Selangor",
+    "city": "Subang Jaya",
+    "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "The Foxhole Bakery Cafe",
+    "category": "Local Business (Australian-Inspired Bakery & Cafe)",
+    "state": "Selangor",
+    "city": "Subang Jaya",
+    "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "B&G KL by Brew & Groom",
+    "category": "Local Business (Barbershop & Late-Night Coffee Bar)",
+    "state": "Kuala Lumpur",
+    "city": "Setapak",
+    "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "Ban Ke Cafe",
+    "category": "Local Business (Neighborhood Cafe)",
+    "state": "Selangor",
+    "city": "Petaling Jaya",
+    "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "Clay.pu Pottery Studio",
+    "category": "Creative Studio (Pottery & Ceramic Workshop)",
+    "state": "Penang",
+    "city": "Tanjung Bungah",
+    "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "Pakaitekan Self Photo Studio",
+    "category": "Creative Studio (Self-Photo Studio)",
+    "state": "Selangor",
+    "city": "Shah Alam",
+    "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "SnapMomen Self Photo Studio",
+    "category": "Creative Studio (Self-Service Portrait Studio)",
+    "state": "Selangor",
+    "city": "Petaling Jaya",
+    "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "Laman Nur Kasih Wedding Garden",
+    "category": "Wedding Hall / Event Venue (Garden Wedding Venue)",
+    "state": "Selangor",
+    "city": "Hulu Langat",
+    "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "The Skye Penang",
+    "category": "Wedding Hall / Event Venue (Rooftop Glasshouse Hall)",
+    "state": "Penang",
+    "city": "George Town",
+    "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "The Tamarra by Irama Dining",
+    "category": "Wedding Hall / Event Venue (Heritage Seaside Bungalow)",
+    "state": "Penang",
+    "city": "George Town",
+    "dateAdded": "2026-12-22"
   }
 ]

@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#FBF8F3" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="pinterest-design" content="P040 — KAMUI — Scenic Minimalist Heritage Hero" />
+  <meta property="og:title" content="The Tamarra by Irama Dining | George Town, Penang" />
+  <meta property="og:description" content="Heritage Seaside Bungalow Wedding & Modern Malay Culinary Venue on Millionaire's Row" />
+  <meta property="og:image" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-22/sample-websites/the-tamarra-penang/hero.jpg" />
+  <meta property="og:url" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-22/sample-websites/the-tamarra-penang/" />
+  <meta property="og:type" content="website" />
+  <title>The Tamarra by Irama Dining — Heritage Seaside Bungalow Wedding & Modern Malay Culinary Venue on Millionaire's Row | George Town, Penang</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#FBF8F3; --surf:#FFFFFF; --alt:#F2ECE2; --ink:#1F1A15; --muted:#645B50; --acc:#9E7740; --acc-t:#FFFFFF; --bdr:#E2D7C6; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    img { display:block; max-width:100%; }
+    html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; overflow-x:clip; }
+    body { font-family:'Plus Jakarta Sans',sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; overflow-x:clip; -webkit-tap-highlight-color:transparent; touch-action:manipulation; padding-bottom:env(safe-area-inset-bottom); }
+    h1,h2,h3,.brand { font-family:'Cinzel',Georgia,serif; letter-spacing:-0.02em; }
+    .wrap { width:min(1180px,92%); margin:0 auto; }
+    .progress { position:fixed; top:0; left:0; height:3px; width:0; background:var(--acc); z-index:130; }
+
+    .hdr { position:sticky; top:0; z-index:80; background:color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px); border-bottom:1px solid var(--bdr); }
+    .hdr-pill { position:fixed; top:14px; left:50%; transform:translateX(-50%); width:min(1140px,92%); border-radius:999px; border:1px solid var(--bdr); box-shadow:0 12px 32px rgba(0,0,0,0.12); }
+    .hdr-brutal { border-bottom:2px solid var(--ink); }
+    .hdr-steel { background:#0B101B; color:#fff; border-bottom:1px solid rgba(255,255,255,0.12); }
+    .hdr-steel .brand, .hdr-steel .d-nav a { color:#fff; }
+    .hdr-inner { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:14px 0; }
+    .hdr-pill .hdr-inner { padding:10px 18px; }
+    .brand { font-size:1.25rem; font-weight:700; color:var(--ink); text-decoration:none; white-space:nowrap; }
+    .hdr-right { display:flex; align-items:center; gap:18px; }
+    .d-nav { display:flex; gap:20px; }
+    .d-nav a { text-decoration:none; color:var(--ink); opacity:0.84; font-size:0.9rem; font-weight:600; }
+    .d-nav a:hover { opacity:1; color:var(--acc); }
+    .status-badge { display:inline-flex; align-items:center; gap:6px; padding:5px 11px; border-radius:999px; font-size:0.74rem; font-weight:700; background:var(--alt); border:1px solid var(--bdr); color:var(--ink); }
+    .status-dot { width:7px; height:7px; border-radius:50%; background:#22C55E; }
+    .cta-pill { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:10px 18px; border-radius:999px; background:var(--acc); color:var(--acc-t); font-weight:700; font-size:0.85rem; text-decoration:none; min-height:42px; }
+    .hb-btn { display:none; width:44px; height:44px; border-radius:12px; border:1px solid var(--bdr); background:var(--surf); color:var(--ink); align-items:center; justify-content:center; cursor:pointer; }
+
+    .btn-row { display:flex; flex-wrap:wrap; gap:12px; margin-top:24px; }
+    .btn-solid,.btn-line,.btn-ghost { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:13px 24px; border-radius:999px; font-weight:700; font-size:0.9rem; text-decoration:none; min-height:46px; cursor:pointer; border:none; transition:transform 0.2s, opacity 0.2s; }
+    .btn-solid { background:var(--acc); color:var(--acc-t); }
+    .btn-solid:hover { transform:translateY(-2px); opacity:0.94; }
+    .btn-line { background:transparent; border:1.5px solid var(--ink); color:var(--ink); }
+    .btn-ghost { background:rgba(255,255,255,0.14); border:1px solid rgba(255,255,255,0.34); color:#fff; backdrop-filter:blur(8px); }
+    .eyebrow { display:inline-block; font-size:0.76rem; font-weight:700; text-transform:uppercase; letter-spacing:0.16em; color:var(--acc); margin-bottom:10px; }
+
+    /* Distinct Hero Engines */
+    .hero-glace { position:relative; min-height:92dvh; display:flex; align-items:flex-end; padding:110px 0 56px; color:#fff; overflow:hidden; }
+    .hero-full-img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; filter:brightness(0.62); }
+    .hero-glow-scrim { position:absolute; inset:0; background:linear-gradient(180deg,rgba(8,10,14,0.28),rgba(8,10,14,0.94)); }
+    .glace-content { position:relative; z-index:2; }
+    .glace-content h1 { font-size:clamp(2.8rem,6vw,5rem); line-height:1.02; margin-bottom:16px; }
+    .glace-content p { color:rgba(255,255,255,0.86); max-width:580px; font-size:1.05rem; }
+    .glace-strip { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:14px; margin-top:34px; padding-top:22px; border-top:1px solid rgba(255,255,255,0.16); }
+    .g-strip-item { background:rgba(255,255,255,0.08); backdrop-filter:blur(10px); border:1px solid rgba(255,255,255,0.15); border-radius:14px; padding:14px 16px; font-size:0.9rem; }
+    .g-strip-item span { display:block; font-size:0.7rem; color:var(--acc); font-weight:700; margin-bottom:4px; letter-spacing:0.12em; }
+
+    .hero-split { display:grid; grid-template-columns:1fr 1fr; min-height:88dvh; }
+    .split-left { padding:72px 7% 64px 8%; display:flex; flex-direction:column; justify-content:center; }
+    .split-left h1 { font-size:clamp(2.5rem,4.6vw,4.1rem); line-height:1.05; margin-bottom:18px; }
+    .split-left p { color:var(--muted); font-size:1.04rem; margin-bottom:24px; }
+    .split-facts { display:grid; gap:12px; padding:18px 0; border-top:1px solid var(--bdr); border-bottom:1px solid var(--bdr); }
+    .split-facts small { display:block; font-size:0.72rem; text-transform:uppercase; letter-spacing:0.14em; color:var(--acc); }
+    .split-right img { width:100%; height:100%; object-fit:cover; min-height:420px; }
+
+    .hero-dimension { padding:56px 0 76px; }
+    .dim-title { font-size:clamp(2.6rem,6.5vw,5.2rem); line-height:0.96; text-transform:uppercase; margin-bottom:28px; }
+    .dim-stage { display:grid; grid-template-columns:1.3fr 0.7fr; gap:22px; }
+    .dim-photo { border-radius:18px; overflow:hidden; border:2px solid var(--acc); min-height:380px; }
+    .dim-photo img { width:100%; height:100%; object-fit:cover; }
+    .dim-cards { display:grid; gap:14px; }
+    .dim-card { background:var(--surf); border:1px solid var(--bdr); border-radius:16px; padding:20px; }
+    .dim-card span { display:block; font-size:0.72rem; font-weight:800; letter-spacing:0.14em; color:var(--acc); margin-bottom:6px; }
+
+    .hero-qclay { padding:64px 0 72px; }
+    .qclay-top h1 { font-size:clamp(2.3rem,5.2vw,4.4rem); line-height:1.08; margin-bottom:18px; }
+    .inline-pill { display:inline-flex; align-items:center; justify-content:center; width:clamp(80px,11vw,140px); height:clamp(38px,5.2vw,62px); border-radius:999px; overflow:hidden; vertical-align:middle; margin:0 6px; border:2px solid var(--acc); line-height:0; font-size:0; }
+    .inline-pill img { display:block; width:100%; height:100%; object-fit:cover; object-position:center; }
+    .qclay-top p { color:var(--muted); max-width:600px; font-size:1.04rem; }
+    .qclay-banner { margin-top:34px; border-radius:36px; overflow:hidden; height:clamp(280px,48vh,460px); }
+    .qclay-banner img { width:100%; height:100%; object-fit:cover; }
+
+    .hero-kamui { position:relative; min-height:92dvh; display:flex; align-items:center; text-align:center; padding:110px 0 72px; color:#fff; overflow:hidden; }
+    .kamui-scrim { position:absolute; inset:0; background:linear-gradient(180deg,rgba(12,16,22,0.46),rgba(12,16,22,0.88)); }
+    .kamui-center { position:relative; z-index:2; max-width:860px; }
+    .kamui-center h1 { font-size:clamp(2.4rem,5.2vw,4.3rem); line-height:1.08; letter-spacing:0.04em; margin-bottom:18px; }
+    .kamui-center p { color:rgba(255,255,255,0.88); max-width:640px; margin:0 auto 30px; font-size:1.04rem; }
+    .booking-bar { background:rgba(255,255,255,0.12); backdrop-filter:blur(16px); border:1px solid rgba(255,255,255,0.28); border-radius:20px; padding:18px 22px; display:grid; grid-template-columns:1fr 1fr auto; gap:18px; align-items:center; text-align:left; }
+    .booking-bar small { display:block; font-size:0.7rem; text-transform:uppercase; letter-spacing:0.14em; color:#F2D29B; }
+
+    .hero-botanical { padding:112px 0 80px; background:radial-gradient(circle at 80% 20%, color-mix(in srgb, var(--acc) 22%, transparent), transparent 48%), var(--bg); }
+    .bot-grid { display:grid; grid-template-columns:1.1fr 0.9fr; gap:40px; align-items:center; }
+    .bot-grid h1 { font-size:clamp(2.5rem,5vw,4.3rem); line-height:1.04; margin-bottom:18px; }
+    .bot-grid p { color:var(--muted); font-size:1.05rem; }
+    .bot-card { background:var(--surf); border:1px solid var(--bdr); border-radius:28px; overflow:hidden; box-shadow:0 24px 60px rgba(0,0,0,0.35); }
+    .bot-card img { width:100%; height:360px; object-fit:cover; }
+    .bot-info { padding:20px 22px; display:grid; gap:4px; }
+    .bot-info span { font-size:0.88rem; color:var(--muted); }
+
+    .hero-mag { padding:44px 0 72px; }
+    .mag-frame { border:2px solid var(--ink); padding:32px; background:var(--surf); }
+    .mag-meta { display:flex; justify-content:space-between; font-size:0.78rem; font-weight:700; text-transform:uppercase; letter-spacing:0.14em; color:var(--acc); padding-bottom:14px; border-bottom:1px solid var(--bdr); margin-bottom:22px; }
+    .mag-frame h1 { font-size:clamp(2.4rem,5.2vw,4.3rem); line-height:1.02; margin-bottom:24px; }
+    .mag-grid { display:grid; grid-template-columns:1.3fr 0.7fr; gap:26px; }
+    .mag-photo img { width:100%; height:100%; min-height:340px; object-fit:cover; }
+    .mag-side { display:flex; flex-direction:column; justify-content:space-between; gap:16px; }
+    .mag-box { padding:14px 16px; background:var(--alt); border-left:3px solid var(--acc); }
+    .mag-box small { display:block; font-size:0.7rem; text-transform:uppercase; letter-spacing:0.12em; color:var(--acc); }
+
+    .hero-clay { padding:112px 0 72px; }
+    .clay-shell { background:var(--surf); border:1px solid var(--bdr); border-radius:36px; padding:42px; display:grid; grid-template-columns:1.05fr 0.95fr; gap:36px; align-items:center; box-shadow:0 24px 60px rgba(18,36,48,0.08); }
+    .clay-shell h1 { font-size:clamp(2.4rem,4.8vw,4rem); line-height:1.06; margin-bottom:16px; }
+    .clay-shell p { color:var(--muted); font-size:1.04rem; }
+    .clay-photo { border-radius:26px; overflow:hidden; height:400px; }
+    .clay-photo img { width:100%; height:100%; object-fit:cover; }
+
+    .hero-steel { padding:56px 0 76px; }
+    .steel-top { display:grid; grid-template-columns:1.1fr 0.9fr; gap:28px; align-items:end; margin-bottom:32px; }
+    .steel-top h1 { font-size:clamp(2.3rem,4.8vw,3.9rem); line-height:1.06; }
+    .steel-top p { color:var(--muted); font-size:1.02rem; }
+    .steel-grid { display:grid; grid-template-columns:1.35fr 0.65fr; gap:22px; }
+    .steel-photo { border-radius:16px; overflow:hidden; border:1px solid var(--bdr); min-height:400px; }
+    .steel-photo img { width:100%; height:100%; object-fit:cover; }
+    .steel-meta { background:var(--surf); border:1px solid var(--bdr); border-radius:16px; padding:24px; display:flex; flex-direction:column; justify-content:space-between; gap:16px; }
+    .steel-row { padding-bottom:14px; border-bottom:1px solid var(--bdr); }
+    .steel-row small { display:block; font-size:0.7rem; letter-spacing:0.14em; color:var(--acc); margin-bottom:4px; }
+
+    /* Shared Sections */
+    .marquee-wrap { overflow:hidden; border-top:1px solid var(--bdr); border-bottom:1px solid var(--bdr); padding:14px 0; background:var(--alt); }
+    .marquee-track { display:flex; gap:22px; white-space:nowrap; font-size:0.86rem; font-weight:700; text-transform:uppercase; letter-spacing:0.12em; animation:marq 26s linear infinite; }
+    .marquee-track .dot { color:var(--acc); }
+    @keyframes marq { from { transform:translateX(0); } to { transform:translateX(-33.33%); } }
+
+    .press-strip { padding:28px 0; border-bottom:1px solid var(--bdr); }
+    .press-inner { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px; }
+    .press-label { font-size:0.76rem; font-weight:700; text-transform:uppercase; letter-spacing:0.14em; color:var(--muted); }
+    .press-list { display:flex; flex-wrap:wrap; gap:10px; }
+    .press-pill { padding:8px 16px; border-radius:999px; background:var(--surf); border:1px solid var(--bdr); font-size:0.84rem; font-weight:600; }
+
+    .sec { padding:76px 0; }
+    .sec-alt { background:var(--alt); }
+    .sec-title { font-size:clamp(1.9rem,3.6vw,2.9rem); line-height:1.1; margin-bottom:24px; }
+    .tab-row { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:28px; }
+    .tab-btn { padding:9px 18px; border-radius:999px; border:1px solid var(--bdr); background:var(--surf); color:var(--ink); font-weight:600; font-size:0.86rem; cursor:pointer; min-height:42px; }
+    .tab-btn.active { background:var(--acc); color:var(--acc-t); border-color:var(--acc); }
+    .offer-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:18px; }
+    .offer-card { background:var(--surf); border:1px solid var(--bdr); border-radius:20px; padding:24px; transition:transform 0.22s; }
+    .offer-card:hover { transform:translateY(-4px); }
+    .offer-tag { display:inline-block; font-size:0.72rem; font-weight:700; text-transform:uppercase; letter-spacing:0.12em; color:var(--acc); margin-bottom:8px; }
+    .offer-card h3 { font-size:1.25rem; margin-bottom:8px; }
+    .offer-card p { color:var(--muted); font-size:0.94rem; }
+
+    .story-grid { display:grid; grid-template-columns:1.05fr 0.95fr; gap:40px; align-items:center; }
+    .story-lead { color:var(--muted); font-size:1.04rem; margin-bottom:22px; }
+    .info-list { display:grid; gap:12px; }
+    .info-row { display:flex; align-items:center; gap:10px; font-size:0.95rem; }
+    .story-photo { border-radius:24px; overflow:hidden; height:380px; border:1px solid var(--bdr); }
+    .story-photo img { width:100%; height:100%; object-fit:cover; }
+
+    .gal-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; }
+    .gal-item { border-radius:18px; overflow:hidden; height:260px; cursor:zoom-in; border:1px solid var(--bdr); }
+    .gal-item img { width:100%; height:100%; object-fit:cover; transition:transform 0.35s; }
+    .gal-item:hover img { transform:scale(1.05); }
+
+    .loc-grid { display:grid; grid-template-columns:1fr 1.1fr; gap:32px; align-items:stretch; }
+    .social-cards { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:18px; }
+    .soc-card { display:flex; align-items:center; gap:12px; padding:16px; border-radius:16px; background:var(--surf); border:1px solid var(--bdr); color:var(--ink); text-decoration:none; min-height:68px; }
+    .soc-card strong { display:block; font-size:0.92rem; }
+    .soc-card span { font-size:0.8rem; color:var(--muted); }
+    .map-box { border-radius:22px; overflow:hidden; border:1px solid var(--bdr); min-height:340px; }
+    .map-box iframe { width:100%; height:100%; min-height:340px; border:0; display:block; }
+
+    .faq-wrap { max-width:820px; }
+    .faq-list { display:grid; gap:12px; }
+    .faq-item { background:var(--surf); border:1px solid var(--bdr); border-radius:16px; overflow:hidden; }
+    .faq-q { width:100%; display:flex; align-items:center; justify-content:space-between; gap:16px; padding:18px 20px; background:none; border:none; color:var(--ink); font-size:1rem; font-weight:700; text-align:left; cursor:pointer; }
+    .faq-a { max-height:0; overflow:hidden; transition:max-height 0.25s ease; padding:0 20px; color:var(--muted); }
+    .faq-item.open .faq-a { max-height:220px; padding:0 20px 18px; }
+
+    .book-box { background:var(--surf); border:1px solid var(--bdr); border-radius:28px; padding:38px; display:grid; grid-template-columns:1fr 1fr; gap:32px; align-items:center; }
+    .wa-form { display:grid; gap:12px; }
+    .wa-form input,.wa-form textarea { width:100%; padding:13px 16px; border-radius:14px; border:1px solid var(--bdr); background:var(--bg); color:var(--ink); font-family:inherit; font-size:16px; }
+
+    footer { padding:42px 0 90px; border-top:1px solid var(--bdr); font-size:0.88rem; color:var(--muted); }
+    .foot-inner { display:flex; flex-wrap:wrap; justify-content:space-between; gap:16px; }
+
+    /* Lightbox + Mobile Drawer + Sticky Mobile Bar */
+    #lbModal { position:fixed; inset:0; background:rgba(0,0,0,0.9); z-index:200; display:none; align-items:center; justify-content:center; padding:24px; flex-direction:column; gap:14px; }
+    #lbModal.open { display:flex; }
+    #lbModal img { max-height:80vh; border-radius:16px; }
+    #lbCap { color:#fff; font-size:0.95rem; }
+    #lbClose { position:absolute; top:20px; right:20px; width:44px; height:44px; border-radius:50%; border:none; background:rgba(255,255,255,0.16); color:#fff; font-size:1.4rem; cursor:pointer; }
+
+    #hbBackdrop { position:fixed; inset:0; background:rgba(0,0,0,0.55); z-index:140; display:none; }
+    #hbBackdrop.open { display:block; }
+    #hbDrawer { position:fixed; top:0; right:-100%; width:min(320px,86vw); height:100dvh; background:var(--surf); color:var(--ink); z-index:150; padding:24px; transition:right 0.28s ease; display:flex; flex-direction:column; gap:18px; border-left:1px solid var(--bdr); }
+    #hbDrawer.open { right:0; }
+    #hbDrawer a { color:var(--ink); text-decoration:none; font-size:1.1rem; font-weight:700; padding:10px 0; border-bottom:1px solid var(--bdr); }
+    .mob-bar { display:none; position:fixed; bottom:0; left:0; right:0; z-index:90; background:var(--surf); border-top:1px solid var(--bdr); padding:10px 12px calc(10px + env(safe-area-inset-bottom)); grid-template-columns:1fr 1fr 1fr; gap:8px; }
+    .mob-bar a { display:inline-flex; align-items:center; justify-content:center; gap:6px; min-height:44px; border-radius:12px; font-size:0.84rem; font-weight:700; text-decoration:none; background:var(--alt); color:var(--ink); }
+    .mob-bar a.mob-acc { background:var(--acc); color:var(--acc-t); }
+
+    .reveal { opacity:0; transform:translateY(18px); transition:opacity 0.55s ease, transform 0.55s ease; }
+    .reveal.in { opacity:1; transform:none; }
+
+    @media (max-width:920px) {
+      .d-nav, .cta-pill, .status-badge { display:none; }
+      .hb-btn { display:inline-flex; }
+      .hero-split, .dim-stage, .bot-grid, .mag-grid, .clay-shell, .steel-top, .steel-grid, .story-grid, .loc-grid, .book-box, .booking-bar { grid-template-columns:1fr; }
+      .gal-grid { grid-template-columns:1fr 1fr; }
+      .social-cards { grid-template-columns:1fr; }
+      .mob-bar { display:grid; }
+      .clay-shell, .mag-frame, .book-box { padding:24px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="progress" id="progBar"></div>
+  <header class="hdr hdr-pill">
+    <div class="wrap hdr-inner">
+      <a class="brand" href="#">The Tamarra</a>
+      <div class="hdr-right">
+        <nav class="d-nav">
+          <a href="#offerings">Offerings</a>
+          <a href="#story">Story</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#location">Location</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <span class="status-badge" id="myStatus" style="display:none;"><span class="status-dot"></span><span id="myStatusTxt">Open Now</span></span>
+        <a class="cta-pill" href="https://www.instagram.com/the_tamarra/" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg><span>Message on Instagram</span></a>
+        <button class="hb-btn" id="hbOpen" aria-label="Open menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="hbBackdrop"></div>
+  <aside id="hbDrawer">
+    <div style="display:flex;justify-content:space-between;align-items:center;">
+      <strong class="brand">The Tamarra</strong>
+      <button id="hbClose" aria-label="Close menu" style="width:44px;height:44px;border-radius:12px;border:1px solid var(--bdr);background:var(--alt);color:var(--ink);font-size:1.3rem;cursor:pointer;">&times;</button>
+    </div>
+    <a href="#offerings" class="hb-link">Offerings</a>
+    <a href="#story" class="hb-link">Story & Space</a>
+    <a href="#gallery" class="hb-link">Gallery</a>
+    <a href="#location" class="hb-link">Location & Maps</a>
+    <a href="#faq" class="hb-link">FAQ</a>
+    <a href="#contact" class="hb-link">Book / Inquire</a>
+    <a class="btn-solid" style="margin-top:auto;border:none;" href="https://www.instagram.com/the_tamarra/" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg><span>Message on Instagram</span></a>
+  </aside>
+
+  <main>
+    
+<section class="hero-kamui">
+  <img src="./hero.jpg" alt="The Tamarra by Irama Dining" class="hero-full-img" />
+  <div class="kamui-scrim"></div>
+  <div class="wrap kamui-center">
+    <span class="eyebrow" style="color:#F2D29B;">George Town · Penang</span>
+    <h1>The Tamarra by Irama Dining</h1>
+    <p>Gracefully positioned along George Town's historic Millionaire's Row on Jalan Sultan Ahmad Shah, The Tamarra pairs coastal garden charm and skylight elegance with acclaimed modern Malay hospitality.</p>
+    <div class="booking-bar">
+      <div><small>LOCATION</small><strong>George Town, Penang</strong></div>
+      <div><small>HOURS</small><strong>Tue – Sun: 12:00 PM – 11:00 PM (Mon Closed)</strong></div>
+      <a class="btn-solid" href="https://www.instagram.com/the_tamarra/" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg><span>Message on Instagram</span></a>
+    </div>
+  </div>
+</section>
+    
+<div class="marquee-wrap"><div class="marquee-track"><span>Millionaire's Row George Town</span><span class="dot">•</span><span>Seaside Heritage Bungalow</span><span class="dot">•</span><span>Skylight Garden Weddings</span><span class="dot">•</span><span>Modern Malay Culinary Art</span><span class="dot">•</span><span>Private Events & Dining</span><span class="dot">•</span><span>Millionaire's Row George Town</span><span class="dot">•</span><span>Seaside Heritage Bungalow</span><span class="dot">•</span><span>Skylight Garden Weddings</span><span class="dot">•</span><span>Modern Malay Culinary Art</span><span class="dot">•</span><span>Private Events & Dining</span><span class="dot">•</span><span>Millionaire's Row George Town</span><span class="dot">•</span><span>Seaside Heritage Bungalow</span><span class="dot">•</span><span>Skylight Garden Weddings</span><span class="dot">•</span><span>Modern Malay Culinary Art</span><span class="dot">•</span><span>Private Events & Dining</span><span class="dot">•</span></div></div>
+<section id="story" class="sec sec-alt">
+  <div class="wrap story-grid">
+    <div class="reveal">
+      <span class="eyebrow">Our Space & Craft</span>
+      <h2 class="sec-title">Heritage Seaside Bungalow Wedding & Modern Malay Culinary Venue on Millionaire's Row</h2>
+      <p class="story-lead">Gracefully positioned along George Town's historic Millionaire's Row on Jalan Sultan Ahmad Shah, The Tamarra pairs coastal garden charm and skylight elegance with acclaimed modern Malay hospitality.</p>
+      <div class="info-list">
+        <div class="info-row"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span>36A, Jalan Sultan Ahmad Shah, 10050 George Town, Penang</span></div>
+        <div class="info-row"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>Tue – Sun: 12:00 PM – 11:00 PM (Mon Closed)</span></div>
+        <div class="info-row"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>Not publicly listed</span></div>
+      </div>
+    </div>
+    <div class="story-photo reveal"><img src="./gallery-2.jpg" alt="The Tamarra by Irama Dining atmosphere" /></div>
+  </div>
+</section>
+<section id="offerings" class="sec">
+  <div class="wrap">
+    <span class="eyebrow">Signature Offerings</span>
+    <h2 class="sec-title">Crafted for George Town</h2>
+    <div class="tab-row"><button class="tab-btn active" data-cat="All">All</button><button class="tab-btn" data-cat="Weddings">Weddings</button><button class="tab-btn" data-cat="Culinary">Culinary</button><button class="tab-btn" data-cat="Private Events">Private Events</button><button class="tab-btn" data-cat="Dining">Dining</button><button class="tab-btn" data-cat="Heritage">Heritage</button><button class="tab-btn" data-cat="Reservations">Reservations</button></div>
+    <div class="offer-grid"><article class="offer-card reveal" data-cat="Weddings"><span class="offer-tag">Weddings</span><h3>Seaside & Skylight Garden Reception</h3><p>Romantic heritage bungalow grounds opening onto sea breezes and luminous glass-roofed spaces.</p></article><article class="offer-card reveal" data-cat="Culinary"><span class="offer-tag">Culinary</span><h3>Modern Malay Banquet Dining</h3><p>Elevated traditional Malay flavors crafted by the acclaimed Irama Dining culinary team.</p></article><article class="offer-card reveal" data-cat="Private Events"><span class="offer-tag">Private Events</span><h3>Intimate Solemnizations & Gala Nights</h3><p>Tailored layouts for akad nikah, anniversary banquets, and VIP corporate hospitality.</p></article><article class="offer-card reveal" data-cat="Dining"><span class="offer-tag">Dining</span><h3>Lunch & Dinner Service</h3><p>Open Tuesday to Sunday from 12:00 PM to 11:00 PM for unforgettable coastal dining.</p></article><article class="offer-card reveal" data-cat="Heritage"><span class="offer-tag">Heritage</span><h3>Historic Northam Road Setting</h3><p>Architectural charm along 36A Jalan Sultan Ahmad Shah — iconic for bridal portraits.</p></article><article class="offer-card reveal" data-cat="Reservations"><span class="offer-tag">Reservations</span><h3>Instagram Direct Concierge</h3><p>Message @the_tamarra on Instagram for private event dates, menus, and venue walkthroughs.</p></article></div>
+  </div>
+</section>
+<section id="gallery" class="sec">
+  <div class="wrap">
+    <span class="eyebrow">Visual Showcase</span>
+    <h2 class="sec-title">Inside The Tamarra by Irama Dining</h2>
+    <div class="gal-grid">
+      <figure class="gal-item reveal" data-src="./hero.jpg" data-cap="The Tamarra by Irama Dining — Signature Highlight"><img src="./hero.jpg" alt="The Tamarra by Irama Dining highlight" /></figure>
+      <figure class="gal-item reveal" data-src="./gallery-1.jpg" data-cap="The Tamarra by Irama Dining — Craft & Detail"><img src="./gallery-1.jpg" alt="The Tamarra by Irama Dining detail" /></figure>
+      <figure class="gal-item reveal" data-src="./gallery-2.jpg" data-cap="The Tamarra by Irama Dining — Space & Ambiance"><img src="./gallery-2.jpg" alt="The Tamarra by Irama Dining ambiance" /></figure>
+      <figure class="gal-item reveal" data-src="./gallery-3.jpg" data-cap="The Tamarra by Irama Dining — Experience"><img src="./gallery-3.jpg" alt="The Tamarra by Irama Dining experience" /></figure>
+    </div>
+  </div>
+</section>
+<section class="press-strip">
+  <div class="wrap press-inner">
+    <span class="press-label">Featured & Verified On</span>
+    <div class="press-list"><div class="press-pill">Pakej.my Penang</div><div class="press-pill">Penang Traveltips</div><div class="press-pill">Live2Makan</div></div>
+  </div>
+</section>
+<section id="location" class="sec sec-alt">
+  <div class="wrap loc-grid">
+    <div class="reveal">
+      <span class="eyebrow">Visit & Connect</span>
+      <h2 class="sec-title">Find Us in George Town</h2>
+      <p class="story-lead">36A, Jalan Sultan Ahmad Shah, 10050 George Town, Penang</p>
+      <div class="social-cards">
+        <a class="soc-card" href="https://www.instagram.com/the_tamarra/" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg><div><strong>Instagram</strong><span>@the_tamarra</span></div></a>
+        <a class="soc-card" href="https://www.instagram.com/the_tamarra/" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg><div><strong>Instagram @the_tamarra</strong><span>Official Channel</span></div></a>
+        <a class="soc-card" href="https://waze.com/ul?q=The+Tamarra+by+Irama+Dining%2C+36A%2C+Jalan+Sultan+Ahmad+Shah%2C+10050+George+Town%2C+Penang&navigate=yes" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg><div><strong>Open in Waze</strong><span>One-Tap Navigation</span></div></a>
+        <a class="soc-card" href="https://www.google.com/maps/search/?api=1&query=The+Tamarra+by+Irama+Dining%2C+36A%2C+Jalan+Sultan+Ahmad+Shah%2C+10050+George+Town%2C+Penang" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><div><strong>Google Maps</strong><span>Get Directions</span></div></a>
+      </div>
+    </div>
+    <div class="map-box reveal">
+      <iframe title="Map for The Tamarra by Irama Dining" src="https://maps.google.com/maps?q=The+Tamarra+by+Irama+Dining%2C+36A%2C+Jalan+Sultan+Ahmad+Shah%2C+10050+George+Town%2C+Penang&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</section>
+<section id="faq" class="sec">
+  <div class="wrap faq-wrap">
+    <span class="eyebrow">Helpful Answers</span>
+    <h2 class="sec-title">Frequently Asked Questions</h2>
+    <div class="faq-list"><div class="faq-item"><button class="faq-q" type="button"><span>Where is The Tamarra by Irama Dining located?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>36A, Jalan Sultan Ahmad Shah (Northam Road), 10050 George Town, Penang.</p></div></div><div class="faq-item"><button class="faq-q" type="button"><span>What are your operating hours?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>We open Tuesday to Sunday from 12:00 PM to 11:00 PM and are closed on Mondays.</p></div></div><div class="faq-item"><button class="faq-q" type="button"><span>Can we book The Tamarra for a private wedding or solemnization?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>Yes! Our seaside heritage bungalow and garden space are highly sought after for weddings and private functions.</p></div></div><div class="faq-item"><button class="faq-q" type="button"><span>How do we contact the events team?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>Send a direct message to @the_tamarra on Instagram to inquire about event dates and customized dining packages.</p></div></div></div>
+  </div>
+</section>
+<section id="contact" class="sec sec-alt">
+  <div class="wrap book-box reveal">
+    <div>
+      <span class="eyebrow">Direct Inquiry</span>
+      <h2 class="sec-title">Plan Your Visit or Booking</h2>
+      <p class="story-lead">Fill in your quick details below to open a pre-filled message straight to The Tamarra by Irama Dining.</p>
+    </div>
+    <form id="waForm" class="wa-form">
+      <input type="text" id="fName" placeholder="Your Name" required />
+      <input type="text" id="fTopic" placeholder="Service / Date / Party Size" required />
+      <textarea id="fNote" rows="3" placeholder="Any notes or questions..."></textarea>
+      <button type="submit" class="btn-solid"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg><span>Message on Instagram</span></button>
+    </form>
+  </div>
+</section>
+  </main>
+
+  <footer>
+    <div class="wrap foot-inner">
+      <div><strong>The Tamarra by Irama Dining</strong> · 36A, Jalan Sultan Ahmad Shah, 10050 George Town, Penang</div>
+      <div>Tue – Sun: 12:00 PM – 11:00 PM (Mon Closed)</div>
+    </div>
+  </footer>
+
+  <div class="mob-bar">
+    <a href="https://www.instagram.com/the_tamarra/" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>Call / IG</span></a>
+    <a class="mob-acc" href="https://www.instagram.com/the_tamarra/" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg><span>Message</span></a>
+    <a href="https://waze.com/ul?q=The+Tamarra+by+Irama+Dining%2C+36A%2C+Jalan+Sultan+Ahmad+Shah%2C+10050+George+Town%2C+Penang&navigate=yes" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg><span>Waze</span></a>
+  </div>
+
+  <div id="lbModal">
+    <button id="lbClose" aria-label="Close">&times;</button>
+    <img id="lbImg" src="" alt="" />
+    <div id="lbCap"></div>
+  </div>
+
+  <script>
+    window.addEventListener('scroll', () => {
+      const h = document.documentElement.scrollHeight - window.innerHeight;
+      document.getElementById('progBar').style.width = h > 0 ? (window.scrollY / h * 100) + '%' : '0%';
+    }, { passive: true });
+
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab-btn').forEach(x => x.classList.remove('active'));
+        btn.classList.add('active');
+        const cat = btn.dataset.cat;
+        document.querySelectorAll('.offer-card').forEach(card => {
+          card.style.display = (cat === 'All' || card.dataset.cat === cat) ? '' : 'none';
+        });
+      });
+    });
+
+    document.querySelectorAll('.faq-q').forEach(q => {
+      q.addEventListener('click', () => q.parentElement.classList.toggle('open'));
+    });
+
+    const lb = document.getElementById('lbModal'), lbImg = document.getElementById('lbImg'), lbCap = document.getElementById('lbCap');
+    document.querySelectorAll('.gal-item').forEach(item => {
+      item.addEventListener('click', () => {
+        lbImg.src = item.dataset.src; lbCap.textContent = item.dataset.cap; lb.classList.add('open');
+      });
+    });
+    const closeLb = () => lb.classList.remove('open');
+    document.getElementById('lbClose').addEventListener('click', closeLb);
+    lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
+
+    const drw = document.getElementById('hbDrawer'), bkd = document.getElementById('hbBackdrop');
+    const toggleHb = (open) => { drw.classList.toggle('open', open); bkd.classList.toggle('open', open); };
+    document.getElementById('hbOpen').addEventListener('click', () => toggleHb(true));
+    document.getElementById('hbClose').addEventListener('click', () => toggleHb(false));
+    bkd.addEventListener('click', () => toggleHb(false));
+    document.querySelectorAll('.hb-link').forEach(a => a.addEventListener('click', () => toggleHb(false)));
+
+    const hoursSpec = {"days": [2, 3, 4, 5, 6, 0], "open": 12, "close": 23};
+    if (hoursSpec) {
+      try {
+        const now = new Date(new Date().toLocaleString('en-US', { timeZone: 'Asia/Kuala_Lumpur' }));
+        const isOpen = hoursSpec.days.includes(now.getDay()) && now.getHours() >= hoursSpec.open && now.getHours() < hoursSpec.close;
+        const badge = document.getElementById('myStatus');
+        badge.style.display = 'inline-flex';
+        document.getElementById('myStatusTxt').textContent = isOpen ? 'Open Now (MYT)' : 'Closed Now (MYT)';
+        badge.querySelector('.status-dot').style.background = isOpen ? '#22C55E' : '#EF4444';
+      } catch (e) {}
+    }
+
+    document.getElementById('waForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const msg = `Hi The Tamarra by Irama Dining, my name is ${document.getElementById('fName').value}. Inquiry: ${document.getElementById('fTopic').value}. Notes: ${document.getElementById('fNote').value}`;
+      const target = "" ? `?text=${encodeURIComponent(msg)}` : "https://www.instagram.com/the_tamarra/";
+      window.open(target, '_blank', 'noopener');
+    });
+  </script>
+</body>
+</html>
