@@ -161,6 +161,96 @@
       header .btn { padding: 9px 14px; font-size: 0.82rem; }
     }
 
+  
+    /* Archetype C: Botanical & Heritage Arch */
+    .gal-item { border-radius:180px 180px 24px 24px !important; }
+    .hero-photo, .hero-frame { border-radius:160px 160px 26px 26px !important; }
+    .menu-card, .card, .proof-card, .soc-card { border-radius:26px !important; box-shadow:0 16px 38px rgba(42,32,27,0.06); }
+    .press-strip { letter-spacing:0.06em; }
+    .press-badge { padding:6px 14px; border-radius:999px; border:1px solid rgba(140,110,90,0.22); background:rgba(255,255,255,0.45); }
+    
+    /* === FIXED BULLETPROOF iOS & ANDROID HAMBURGER MENU + DRAWER === */
+    html { -webkit-text-size-adjust: 100%; overflow-x: clip; }
+    body { overflow-x: clip; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+    .hero { min-height: 92svh; min-height: 92dvh; }
+    input, select, textarea { font-size: 16px !important; }
+    .btn, .tab, .faq-q, .soc-btn { min-height: 44px; }
+
+    .hb-btn {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      border: 1px solid rgba(150,150,150,0.35);
+      background: rgba(150,150,150,0.1);
+      color: inherit;
+      cursor: pointer;
+      flex-shrink: 0;
+      padding: 0;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+    .hb-btn:active { transform: scale(0.94); }
+    .hb-lines { display: flex; flex-direction: column; gap: 5px; width: 20px; }
+    .hb-lines span { display: block; height: 2px; width: 100%; background: currentColor; border-radius: 2px; transition: transform 0.25s ease, opacity 0.2s ease; }
+
+    .hb-backdrop {
+      position: fixed; inset: 0; z-index: 140;
+      background: rgba(8, 10, 15, 0.62);
+      backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+      opacity: 0; pointer-events: none; transition: opacity 0.28s ease;
+    }
+    .hb-backdrop.open { opacity: 1; pointer-events: auto; }
+
+    .hb-drawer {
+      position: fixed; top: 0; right: 0; bottom: 0; z-index: 150;
+      width: min(320px, 84vw);
+      background: #12141B;
+      color: #F5F6FA;
+      border-left: 1px solid rgba(255,255,255,0.12);
+      padding: calc(20px + env(safe-area-inset-top, 0px)) 20px calc(24px + env(safe-area-inset-bottom, 0px));
+      display: flex; flex-direction: column; justify-content: space-between; gap: 20px;
+      transform: translateX(104%);
+      transition: transform 0.32s cubic-bezier(.22,1,.36,1);
+      box-shadow: -20px 0 60px rgba(0,0,0,0.5);
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+    .hb-drawer.open { transform: translateX(0); }
+    .hb-head { display: flex; align-items: center; justify-content: space-between; padding-bottom: 14px; border-bottom: 1px solid rgba(255,255,255,0.1); }
+    .hb-title { font-weight: 700; font-size: 1.05rem; color: #FFFFFF; }
+    .hb-close { width: 40px; height: 40px; border-radius: 10px; border: 1px solid rgba(255,255,255,0.2); background: rgba(255,255,255,0.08); color: #FFFFFF; font-size: 1.35rem; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; }
+    .hb-links { display: flex; flex-direction: column; gap: 6px; margin-top: 12px; }
+    .hb-links a { color: #E5E7EB; text-decoration: none; font-size: 1rem; font-weight: 600; padding: 13px 14px; border-radius: 12px; min-height: 46px; display: flex; align-items: center; justify-content: space-between; transition: background 0.18s; }
+    .hb-links a:hover, .hb-links a:active { background: rgba(255,255,255,0.1); color: #FFFFFF; }
+    .hb-cta { display: flex; flex-direction: column; gap: 10px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,0.1); }
+    .hb-cta a { display: flex; align-items: center; justify-content: center; min-height: 46px; border-radius: 12px; font-weight: 700; font-size: 0.94rem; text-decoration: none; background: #25D366; color: #0B1F12; }
+    .hb-cta a.sec { background: rgba(255,255,255,0.1); color: #FFFFFF; }
+
+    /* Hide any legacy duplicate mob-menu-btn/mob-drawer */
+    .mob-menu-btn, .mob-drawer { display: none !important; }
+
+    @media (max-width: 900px) {
+      header {
+        top: max(10px, env(safe-area-inset-top, 10px)) !important;
+        width: 94% !important;
+        padding: 8px 10px 8px 16px !important;
+      }
+      header .nav { flex-wrap: nowrap !important; gap: 10px !important; }
+      header .brand { font-size: 1.12rem !important; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 68vw; }
+      header .nav-links,
+      header .btn,
+      header .live-badge { display: none !important; }
+      .hb-btn { display: inline-flex !important; }
+      .hero { padding-top: calc(108px + env(safe-area-inset-top, 0px)) !important; padding-bottom: 52px !important; }
+      .hero h1 { font-size: clamp(2rem, 8.2vw, 3rem) !important; }
+      .mob-bar { display: flex !important; padding-bottom: max(10px, env(safe-area-inset-bottom, 10px)) !important; }
+      .wa-float { display: none !important; }
+      body { padding-bottom: calc(68px + env(safe-area-inset-bottom, 0px)) !important; }
+      .map-wrap iframe { height: 270px !important; }
+    }
+
   </style>
 </head>
 <body>
@@ -400,6 +490,98 @@
         nav.appendChild(btn);
         document.body.appendChild(drawer);
       }
+    })();
+
+  
+    /* === FIXED BULLETPROOF iOS & ANDROID HAMBURGER DRAWER === */
+    (function(){
+      if (document.getElementById('hbDrawer')) return;
+      const header = document.querySelector('header');
+      const nav = document.querySelector('header .nav');
+      if (!header || !nav) return;
+
+      const brandEl = nav.querySelector('.brand');
+      const brandText = brandEl ? brandEl.textContent.trim() : document.title.split('—')[0].trim();
+      const navLinks = Array.from(nav.querySelectorAll('.nav-links a'));
+      const fallbackSections = [
+        { href: '#menu', text: 'Menu' },
+        { href: '#offerings', text: 'Offerings' },
+        { href: '#gallery', text: 'Gallery' },
+        { href: '#reviews', text: 'Highlights' },
+        { href: '#socials', text: 'Socials & Map' },
+        { href: '#faq', text: 'FAQ' },
+        { href: '#visit', text: 'Visit Us' },
+        { href: '#inquire', text: 'Inquire' },
+        { href: '#book', text: 'Book Now' }
+      ].filter(s => document.querySelector(s.href));
+
+      const items = navLinks.length
+        ? navLinks.map(a => ({ href: a.getAttribute('href'), text: a.textContent.trim() }))
+        : fallbackSections;
+
+      // Ensure Gallery & Socials are always reachable in mobile drawer
+      if (document.querySelector('#gallery') && !items.some(i => i.href === '#gallery')) items.push({ href: '#gallery', text: 'Gallery' });
+      if (document.querySelector('#socials') && !items.some(i => i.href === '#socials')) items.push({ href: '#socials', text: 'Socials & Map' });
+      if (document.querySelector('#faq') && !items.some(i => i.href === '#faq')) items.push({ href: '#faq', text: 'FAQ' });
+
+      // Hamburger button
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'hb-btn';
+      btn.setAttribute('aria-label', 'Open menu');
+      btn.setAttribute('aria-expanded', 'false');
+      btn.style.color = brandEl ? getComputedStyle(brandEl).color : 'inherit';
+      btn.innerHTML = '<span class="hb-lines"><span></span><span></span><span></span></span>';
+      nav.appendChild(btn);
+
+      // Backdrop + Slide-In Drawer
+      const backdrop = document.createElement('div');
+      backdrop.className = 'hb-backdrop';
+
+      const drawer = document.createElement('aside');
+      drawer.id = 'hbDrawer';
+      drawer.className = 'hb-drawer';
+      drawer.setAttribute('aria-label', 'Mobile menu');
+
+      const waEl = document.querySelector('.wa-float') || nav.querySelector('a.btn');
+      const waHref = waEl ? waEl.getAttribute('href') : '#';
+      const waLabel = waEl ? waEl.textContent.trim() : 'Contact Us';
+
+      const linksMarkup = items.map(i => `<a href="${i.href}"><span>${i.text}</span><span style="opacity:0.45;">&rarr;</span></a>`).join('');
+      drawer.innerHTML = `
+        <div>
+          <div class="hb-head">
+            <span class="hb-title">${brandText}</span>
+            <button type="button" class="hb-close" aria-label="Close menu">&times;</button>
+          </div>
+          <nav class="hb-links">${linksMarkup}</nav>
+        </div>
+        <div class="hb-cta">
+          <a href="${waHref}" target="_blank" rel="noopener noreferrer">${waLabel}</a>
+        </div>
+      `;
+
+      document.body.appendChild(backdrop);
+      document.body.appendChild(drawer);
+
+      function openMenu() {
+        backdrop.classList.add('open');
+        drawer.classList.add('open');
+        btn.setAttribute('aria-expanded', 'true');
+        document.body.style.overflow = 'hidden';
+      }
+      function closeMenu() {
+        backdrop.classList.remove('open');
+        drawer.classList.remove('open');
+        btn.setAttribute('aria-expanded', 'false');
+        document.body.style.overflow = '';
+      }
+
+      btn.addEventListener('click', (e) => { e.stopPropagation(); drawer.classList.contains('open') ? closeMenu() : openMenu(); });
+      backdrop.addEventListener('click', closeMenu);
+      drawer.querySelector('.hb-close').addEventListener('click', closeMenu);
+      drawer.querySelectorAll('.hb-links a').forEach(a => a.addEventListener('click', closeMenu));
+      document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
     })();
 
   </script>
