@@ -285,8 +285,8 @@
     <div class="wrap hdr-inner">
       <a class="brand" href="#">SnapMomen</a>
       <div class="hdr-right">
-        <nav class="d-nav"><a href="#environment">Space</a><a href="#offerings">Packages</a><a href="#facilities">Facilities</a><a href="#location">Location</a><a href="#contact">Book</a></nav>
-        <span class="status-badge" id="myStatus" style="display:none;"><span class="status-dot"></span><span id="myStatusTxt">Open Now</span></span>
+        <nav class="d-nav"><a href="#environment">Space</a><a href="#offerings">Packages</a><a href="#facilities">Highlights</a><a href="#location">Location</a><a href="#contact">Book</a></nav>
+<span id="myStatusTxt">Open Now</span></span>
         <a class="cta-pill" href="https://wa.me/601169462572?text=Hi+SnapMomen+Self+Photo+Studio%2C+I+would+like+to+check+availability+%2F+details." target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg><span>WhatsApp Us</span></a>
         <button class="hb-btn" id="hbOpen" aria-label="Open menu">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
@@ -302,8 +302,8 @@
       <button id="hbClose" aria-label="Close menu" style="width:44px;height:44px;border-radius:12px;border:1px solid var(--bdr);background:var(--alt);color:var(--ink);font-size:1.3rem;cursor:pointer;">&times;</button>
     </div>
     <a href="#offerings" class="hb-link">Packages</a>
-    <a href="#environment" class="hb-link">Environment & Gallery</a>
-    <a href="#facilities" class="hb-link">Facilities</a>
+    <a href="#environment" class="hb-link">Our Space & Gallery</a>
+    <a href="#facilities" class="hb-link">Highlights</a>
     <a href="#location" class="hb-link">Location & Waze</a>
     <a href="#faq" class="hb-link">FAQ</a>
     <a class="btn-solid" style="margin-top:auto;border:none;" href="https://wa.me/601169462572?text=Hi+SnapMomen+Self+Photo+Studio%2C+I+would+like+to+check+availability+%2F+details." target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg><span>WhatsApp Us</span></a>
@@ -335,7 +335,7 @@
 <section id="environment" class="sec sec-alt">
   <div class="wrap">
     <div class="env-head reveal">
-      <div><span class="eyebrow">Environment & Atmosphere</span><h2 class="sec-title">Minimalist Portrait Space in Taman Medan</h2></div>
+      <div><span class="eyebrow">Atmosphere &amp; Vibe</span><h2 class="sec-title">Minimalist Portrait Space in Taman Medan</h2></div>
       <p class="env-desc">Crisp editorial lighting, curated stools and props, and a welcoming studio team that sets everything up before your private timer starts.</p>
     </div>
     <div class="bento-gal">
@@ -399,7 +399,7 @@
 </section>
 <section id="facilities" class="sec">
   <div class="wrap">
-    <span class="eyebrow">Facilities & Highlights</span>
+    <span class="eyebrow">Space Highlights</span>
     <h2 class="sec-title">Designed for Comfort & Quality</h2>
     <div class="fac-grid"><div class="fac-card reveal"><span class="fac-idx">01</span><h3>Open 7 Days A Week</h3><p>Convenient weekday & weekend slots from 10:00 AM to 9:00 PM.</p></div><div class="fac-card reveal"><span class="fac-idx">02</span><h3>Props & Styling Stools</h3><p>Minimalist studio stools and fun props ready for every shoot.</p></div><div class="fac-card reveal"><span class="fac-idx">03</span><h3>Family & Grad Ready</h3><p>Spacious framing for couples, families, Raya, and convocations.</p></div><div class="fac-card reveal"><span class="fac-idx">04</span><h3>Setmore Instant Booking</h3><p>Book online at snapmomen.setmore.com with WhatsApp support.</p></div></div>
   </div>
@@ -503,20 +503,7 @@
     document.getElementById('hbClose').addEventListener('click', () => toggleHb(false));
     bkd.addEventListener('click', () => toggleHb(false));
     document.querySelectorAll('.hb-link').forEach(a => a.addEventListener('click', () => toggleHb(false)));
-
-    const hoursSpec = {"days": [0, 1, 2, 3, 4, 5, 6], "open": 10, "close": 21};
-    if (hoursSpec) {
-      try {
-        const now = new Date(new Date().toLocaleString('en-US', { timeZone: 'Asia/Kuala_Lumpur' }));
-        const isOpen = hoursSpec.days.includes(now.getDay()) && now.getHours() >= hoursSpec.open && now.getHours() < hoursSpec.close;
-        const badge = document.getElementById('myStatus');
-        badge.style.display = 'inline-flex';
-        document.getElementById('myStatusTxt').textContent = isOpen ? 'Open Now (MYT)' : 'Closed Now (MYT)';
-        badge.querySelector('.status-dot').style.background = isOpen ? '#22C55E' : '#EF4444';
-      } catch (e) {}
-    }
-    
-    const waF = document.getElementById('waForm');
+const waF = document.getElementById('waForm');
     if (waF) {
       waF.addEventListener('submit', (e) => {
         e.preventDefault();
