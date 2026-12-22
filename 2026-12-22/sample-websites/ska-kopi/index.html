@@ -264,7 +264,7 @@
       .mag-frame { padding:20px; }
       .contact-info, .contact-form { padding:24px; }
       .wa-float { display:none !important; }
-body { padding-bottom:calc(68px + env(safe-area-inset-bottom,0px)); }
+
       .map-box iframe { height:260px; }
     }
   
@@ -315,6 +315,12 @@ body { padding-bottom:calc(68px + env(safe-area-inset-bottom,0px)); }
       .g-rev-card { padding:24px; }
     }
 
+  
+    /* Final Mobile Header Guard (Zero Double CTA on Mobile) */
+    @media (max-width:920px) {
+      .d-nav, .cta-pill, .hdr-loc, .wa-float { display:none !important; }
+      .hb-btn { display:inline-flex !important; }
+    }
   </style>
 </head>
 <body>
