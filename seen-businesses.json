@@ -138,5 +138,75 @@
     "state": "Penang",
     "city": "Kepala Batas",
     "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "Lunabar Coffee",
+    "category": "Local Business (Greenhouse Cafe)",
+    "state": "Penang",
+    "city": "George Town",
+    "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "Tingkap Kopi",
+    "category": "Local Business (Muslim-Owned Cafe)",
+    "state": "Penang",
+    "city": "Butterworth",
+    "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "Moody Cow Dessert Cafe",
+    "category": "Local Business (Artisanal Cake Cafe)",
+    "state": "Penang",
+    "city": "George Town",
+    "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "Pentagon 5 Studio",
+    "category": "Local Business (Cafe & Comfort Dining)",
+    "state": "Penang",
+    "city": "Butterworth",
+    "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "ONESIGHT Self Photo Studio",
+    "category": "Creative Studio (Self-Photo Studio)",
+    "state": "Selangor",
+    "city": "Petaling Jaya",
+    "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "Hanaten Cafe & Florist",
+    "category": "Creative Studio (Floral Studio & Cafe)",
+    "state": "Selangor",
+    "city": "Cyberjaya",
+    "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "D'Rug Studio",
+    "category": "Creative Studio (Rug Tufting Studio)",
+    "state": "Kuala Lumpur",
+    "city": "Bangsar",
+    "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "AWAN Space Event & Wedding Halls",
+    "category": "Wedding Hall / Event Venue",
+    "state": "Kuala Lumpur",
+    "city": "Wangsa Maju & KL",
+    "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "ZP Wedding & Event Hall",
+    "category": "Wedding Hall / Event Venue",
+    "state": "Penang",
+    "city": "Kepala Batas",
+    "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "Astana Impian Event Hall",
+    "category": "Wedding Hall / Event Venue",
+    "state": "Penang",
+    "city": "Butterworth",
+    "dateAdded": "2026-12-22"
   }
 ]
