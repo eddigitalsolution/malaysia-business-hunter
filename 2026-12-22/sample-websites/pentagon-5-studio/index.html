@@ -229,6 +229,32 @@
       .map-wrap iframe { height: 270px !important; }
     }
 
+  
+    /* === PINTEREST-REDESIGN-START === */
+    /* Design Direction: Pin #32 Bili Dark Orange (dimension_bold_studio) */
+    :root { --p-bg:#101218; --p-surf:#181C26; --p-ink:#F4F6FA; --p-acc:#E69B38; --p-acc-t:#101218; }
+    
+    /* ENGINE 5: Dimension Studio Bold Edge-to-Edge + Brutalist Offset Cards (Pinterest #100, #5, #29) */
+    header { border-radius: 12px !important; border-width: 2px !important; }
+    .hero { min-height: 94dvh !important; }
+    .hero-scrim {
+      background: linear-gradient(135deg, color-mix(in srgb, var(--p-acc) 36%, rgba(8,8,14,0.85)) 0%, rgba(8,8,14,0.88) 70%) !important;
+    }
+    .hero h1 { font-size: clamp(2.9rem, 6.4vw, 5.4rem) !important; text-transform: uppercase; letter-spacing: -0.03em !important; line-height: 0.95 !important; }
+    .menu-card, .card, .proof-card, .soc-card, .panel, .faq-item {
+      border-radius: 10px !important;
+      border: 2px solid color-mix(in srgb, var(--p-acc) 45%, currentColor) !important;
+      transition: transform 0.2s cubic-bezier(.22,1,.36,1), box-shadow 0.2s ease !important;
+    }
+    .menu-card:hover, .card:hover, .proof-card:hover, .soc-card:hover {
+      transform: translate(-4px, -4px) !important;
+      box-shadow: 7px 7px 0 var(--p-acc) !important;
+    }
+    .btn { border-radius: 10px !important; text-transform: uppercase; letter-spacing: 0.06em; font-size: 0.84rem !important; }
+    .gal-item { border-radius: 12px !important; border: 2px solid var(--p-acc) !important; }
+    
+    /* === PINTEREST-REDESIGN-END === */
+
   </style>
 </head>
 <body>

@@ -228,6 +228,33 @@
       .map-wrap iframe { height: 270px !important; }
     }
 
+  
+    /* === PINTEREST-REDESIGN-START === */
+    /* Design Direction: Pin #46 Roamly Venue Selector Hero (luxury_resort_regal) */
+    :root { --p-bg:#FAF9F6; --p-surf:#FFFFFF; --p-ink:#1B2228; --p-acc:#355868; --p-acc-t:#FFFFFF; }
+    
+    /* ENGINE 6: Luxury Resort & Ballroom Regal Crest Showcase (Pinterest #20, #65, #77, #40) */
+    .hero { min-height: 96dvh !important; align-items: center !important; text-align: center !important; }
+    .hero-inner, .hero-grid { grid-template-columns: 1fr !important; max-width: 860px !important; margin: 0 auto !important; text-align: center !important; justify-items: center !important; }
+    .hero p { margin-left: auto !important; margin-right: auto !important; }
+    .hero .hero-actions, .hero div[style*="flex-wrap"] { justify-content: center !important; }
+    .hero h1 { font-size: clamp(2.6rem, 5.4vw, 4.6rem) !important; letter-spacing: 0.03em !important; }
+    .float-panel, .float-card {
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)) !important;
+      width: 100% !important;
+      text-align: left !important;
+      border: 1px solid rgba(209,175,108,0.55) !important;
+      box-shadow: inset 0 0 0 4px rgba(209,175,108,0.09), 0 26px 56px rgba(0,0,0,0.34) !important;
+    }
+    .menu-card, .card, .proof-card, .soc-card {
+      border-radius: 16px !important;
+      border-top: 3px solid var(--p-acc) !important;
+      box-shadow: 0 18px 42px rgba(15,23,42,0.07) !important;
+    }
+    .gal-item { border: 2px solid color-mix(in srgb, var(--p-acc) 55%, transparent) !important; }
+    
+    /* === PINTEREST-REDESIGN-END === */
+
   </style>
 </head>
 <body>

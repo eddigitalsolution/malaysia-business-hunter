@@ -312,6 +312,51 @@
       .map-wrap iframe { height: 270px !important; }
     }
 
+  
+    /* === PINTEREST-REDESIGN-START === */
+    /* Design Direction: Pin #55 Mellow Specialty Coffee (bocado_overlap_editorial) */
+    :root { --p-bg:#FBF7F1; --p-surf:#FFFFFF; --p-ink:#1E1510; --p-acc:#B86D35; --p-acc-t:#FFFFFF; }
+    
+    /* ENGINE 2: Bocado Overlapping Display Wordmark + Warm Editorial (Pinterest #9, #55, #82) */
+    body { background: var(--p-bg) !important; }
+    .hero {
+      min-height: auto !important;
+      padding: 118px 0 64px !important;
+      background: var(--p-bg) !important;
+      color: var(--p-ink) !important;
+      display: block !important;
+    }
+    .hero-bg {
+      position: relative !important;
+      width: min(1160px, 92%) !important;
+      height: clamp(320px, 54vh, 540px) !important;
+      margin: 0 auto 36px !important;
+      display: block !important;
+      border-radius: 32px !important;
+      box-shadow: 0 30px 70px rgba(30,20,14,0.16) !important;
+      filter: brightness(0.94) contrast(1.04) !important;
+      animation: none !important;
+    }
+    .hero-scrim { display: none !important; }
+    .hero-inner, .hero-grid { color: var(--p-ink) !important; align-items: start !important; }
+    .hero h1 { color: var(--p-ink) !important; font-size: clamp(2.8rem, 5.8vw, 4.9rem) !important; line-height: 0.98 !important; }
+    .hero h1 em { color: var(--p-acc) !important; }
+    .hero p { color: #5C5149 !important; }
+    .hero .eyebrow { color: var(--p-acc) !important; }
+    .hero .btn-glass { background: transparent !important; border: 1.5px solid var(--p-ink) !important; color: var(--p-ink) !important; }
+    .hero .btn-glass:hover { background: var(--p-ink) !important; color: #fff !important; }
+    .floating-card, .float-card, .float-info {
+      background: var(--p-surf) !important;
+      color: var(--p-ink) !important;
+      border: 1px solid rgba(30,21,16,0.12) !important;
+      box-shadow: 0 20px 50px rgba(30,21,16,0.08) !important;
+    }
+    .floating-card strong, .float-card strong, .float-info strong { color: var(--p-ink) !important; }
+    .floating-card small, .float-card small, .float-info small { color: var(--p-acc) !important; }
+    .menu-card, .card, .proof-card, .soc-card { border-radius: 26px !important; box-shadow: 0 12px 32px rgba(30,21,16,0.05) !important; }
+    
+    /* === PINTEREST-REDESIGN-END === */
+
   </style>
 </head>
 <body>

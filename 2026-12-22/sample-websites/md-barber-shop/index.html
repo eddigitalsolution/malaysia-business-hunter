@@ -254,6 +254,40 @@
       .map-wrap iframe { height: 270px !important; }
     }
 
+  
+    /* === PINTEREST-REDESIGN-START === */
+    /* Design Direction: Pin #26 Brighter Tomorrow Dark Glow (glace_dark_cinema) */
+    :root { --p-bg:#0C0B0E; --p-surf:#16141A; --p-ink:#F6F4EF; --p-acc:#D4A359; --p-acc-t:#0C0B0E; }
+    
+    /* ENGINE 1: Glacé Dark Cinema & Single Luminous Glow (Pinterest #1, #26, #35) */
+    body { background: var(--p-bg) !important; color: var(--p-ink) !important; }
+    .hero {
+      min-height: 96dvh !important; align-items: flex-end !important;
+      background: var(--p-bg) !important;
+    }
+    .hero-scrim {
+      background: radial-gradient(circle at 75% 22%, color-mix(in srgb, var(--p-acc) 26%, transparent), transparent 48%),
+                  linear-gradient(180deg, rgba(8,9,13,0.22) 0%, rgba(8,9,13,0.52) 48%, var(--p-bg) 100%) !important;
+    }
+    .hero h1 { font-size: clamp(2.9rem, 6.2vw, 5.2rem) !important; line-height: 0.98 !important; }
+    .float-card, .glass-panel, .glass-card {
+      background: rgba(18, 20, 28, 0.72) !important;
+      border: 1px solid color-mix(in srgb, var(--p-acc) 40%, transparent) !important;
+      box-shadow: 0 0 40px color-mix(in srgb, var(--p-acc) 14%, transparent) !important;
+    }
+    .menu-card, .tile, .card, .proof-card, .soc-card, .panel, .faq-item {
+      background: var(--p-surf) !important;
+      border: 1px solid rgba(255,255,255,0.09) !important;
+      border-radius: 18px !important;
+    }
+    .menu-card:hover, .tile:hover, .card:hover, .proof-card:hover, .soc-card:hover {
+      border-color: var(--p-acc) !important;
+      box-shadow: 0 22px 48px rgba(0,0,0,0.5), 0 0 24px color-mix(in srgb, var(--p-acc) 18%, transparent) !important;
+      transform: translateY(-5px) !important;
+    }
+    
+    /* === PINTEREST-REDESIGN-END === */
+
   </style>
 </head>
 <body>
