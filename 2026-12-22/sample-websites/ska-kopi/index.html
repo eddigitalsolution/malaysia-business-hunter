@@ -3,606 +3,395 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#121318" />
+  <meta name="theme-color" content="#F5F7F3" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="template-id" content="T015" />
+  <meta name="pinterest-engine" content="qclay_swiss_pills (Pin #89 We Protect Nature Pills)" />
   <title>Ska Kopi — Neighborhood Coffee Bar | Pasar Besar TTDI, Kuala Lumpur</title>
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,600;0,6..72,700;1,6..72,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
-    :root { --bg:#F4F0E6; --bg-2:#E9E2D2; --green:#15382B; --green-2:#21503E; --ink:#17211C; --muted:#54625A; --border:#D8D0BE; --white:#FFFFFF; --gold:#D4A55B; }
+    :root { --bg:#F5F7F3; --surf:#FFFFFF; --alt:#E9EEE5; --ink:#13291F; --muted:#506158; --acc:#1E5C3E; --acc-t:#FFFFFF; --bdr:#D4DFD5; }
     * { box-sizing:border-box; margin:0; padding:0; }
-    html { scroll-behavior:smooth; }
-    body { font-family:'DM Sans',sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; overflow-x:hidden; }
-    h1,h2,h3,.serif { font-family:'Newsreader',Georgia,serif; }
-    .container { width:min(1160px,92%); margin:0 auto; }
-    .progress-bar { position:fixed; top:0; left:0; height:3px; width:0; background:linear-gradient(90deg,var(--green),var(--gold)); z-index:100; }
+    html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; overflow-x:clip; }
+    body { font-family:'DM Sans',sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; overflow-x:clip; -webkit-tap-highlight-color:transparent; touch-action:manipulation; }
+    h1,h2,h3,.brand { font-family:'Newsreader',Georgia,serif; letter-spacing:-0.02em; }
+    .wrap { width:min(1180px,92%); margin:0 auto; }
+    .progress { position:fixed; top:0; left:0; height:3px; width:0; background:var(--acc); z-index:120; }
 
-    header { position:sticky; top:0; z-index:50; background:rgba(244,240,230,0.9); backdrop-filter:blur(14px); border-bottom:1px solid var(--border); }
-    .nav { display:flex; align-items:center; justify-content:space-between; padding:14px 0; }
-    .brand { font-family:'Newsreader',serif; font-size:1.65rem; font-weight:700; color:var(--green); text-decoration:none; }
-    .nav-links { display:flex; gap:26px; list-style:none; }
-    .nav-links a { color:var(--ink); text-decoration:none; font-weight:500; font-size:0.92rem; }
-    .nav-links a:hover { color:var(--green-2); }
-    .btn { display:inline-flex; align-items:center; gap:8px; padding:12px 24px; border-radius:999px; font-weight:600; font-size:0.9rem; text-decoration:none; transition:0.25s; }
-    .btn:hover { transform:translateY(-2px); }
-    .btn-green { background:var(--green); color:var(--bg); }
-    .btn-green:hover { background:var(--green-2); }
-    .btn-outline { border:1.5px solid var(--green); color:var(--green); }
-    .btn-outline:hover { background:var(--green); color:var(--bg); }
+    /* Headers */
+    .hdr { position:sticky; top:0; z-index:70; background:rgba(255,253,249,0.9); backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px); border-bottom:1px solid var(--bdr); }
+    .hdr-pill { position:fixed; top:14px; left:50%; transform:translateX(-50%); width:min(1140px,92%); border-radius:999px; border:1px solid var(--bdr); box-shadow:0 12px 32px rgba(0,0,0,0.09); }
+    .hdr-brutal { border-bottom:2px solid var(--ink); }
+    .hdr-steel { background:#0E1525; color:#fff; border-bottom:1px solid rgba(255,255,255,0.12); }
+    .hdr-steel .brand, .hdr-steel .d-nav a { color:#fff; }
+    .hdr-inner { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:14px 0; }
+    .hdr-pill .hdr-inner { padding:10px 16px; }
+    .brand { font-size:1.35rem; font-weight:700; color:var(--ink); text-decoration:none; white-space:nowrap; }
+    .hdr-loc { font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.14em; color:var(--muted); }
+    .hdr-right { display:flex; align-items:center; gap:20px; }
+    .d-nav { display:flex; gap:22px; }
+    .d-nav a { text-decoration:none; color:var(--ink); opacity:0.8; font-size:0.9rem; font-weight:600; }
+    .d-nav a:hover { opacity:1; color:var(--acc); }
+    .cta-pill { display:inline-flex; align-items:center; justify-content:center; padding:10px 20px; border-radius:999px; background:var(--acc); color:var(--acc-t); font-weight:700; font-size:0.86rem; text-decoration:none; min-height:42px; }
 
-    .hero { padding:56px 0 84px; }
-    .hero-grid { display:grid; grid-template-columns:1fr 1.08fr; gap:44px; align-items:center; }
-    .eyebrow { display:inline-block; color:var(--green-2); font-size:0.78rem; font-weight:700; text-transform:uppercase; letter-spacing:0.16em; margin-bottom:14px; }
-    .hero h1 { font-size:clamp(2.8rem,5.2vw,4.5rem); line-height:1.02; margin-bottom:20px; color:var(--green); }
-    .hero h1 em { font-style:italic; color:#8A5A2B; }
-    .hero p { color:var(--muted); font-size:1.06rem; margin-bottom:28px; max-width:480px; }
-    .hero-photo { position:relative; border-radius:28px; overflow:hidden; box-shadow:0 28px 60px rgba(21,56,43,0.18); aspect-ratio:16/11; }
-    .hero-photo img { width:100%; height:100%; object-fit:cover; transition:transform 0.6s ease; }
-    .hero-photo:hover img { transform:scale(1.04); }
-    .photo-badge { position:absolute; bottom:18px; left:18px; background:rgba(21,56,43,0.9); backdrop-filter:blur(10px); color:var(--bg); padding:10px 16px; border-radius:14px; font-size:0.84rem; font-weight:600; }
+    /* Buttons */
+    .btn-row { display:flex; flex-wrap:wrap; gap:12px; margin-top:24px; }
+    .btn-solid, .btn-line, .btn-ghost { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:13px 26px; border-radius:999px; font-weight:700; font-size:0.9rem; text-decoration:none; min-height:46px; cursor:pointer; border:none; transition:transform 0.22s, opacity 0.2s; }
+    .btn-solid { background:var(--acc); color:var(--acc-t); }
+    .btn-solid:hover { transform:translateY(-2px); opacity:0.94; }
+    .btn-line { background:transparent; border:1.5px solid var(--ink); color:var(--ink); }
+    .btn-ghost { background:rgba(255,255,255,0.14); border:1px solid rgba(255,255,255,0.38); color:#fff; backdrop-filter:blur(8px); }
+    .eyebrow { display:inline-block; font-size:0.76rem; font-weight:700; text-transform:uppercase; letter-spacing:0.18em; color:var(--acc); margin-bottom:12px; }
 
-    .marquee { background:var(--green); color:#F0D6A8; overflow:hidden; padding:15px 0; }
-    .marquee-track { display:flex; gap:44px; white-space:nowrap; animation:scrollX 24s linear infinite; font-family:'Newsreader',serif; font-size:1.1rem; }
-    @keyframes scrollX { from { transform:translateX(0); } to { transform:translateX(-50%); } }
+    /* 10 Distinct Hero Engines */
+    .hero-bocado { padding:42px 0 68px; }
+    .bocado-top { text-align:center; margin-bottom:-28px; position:relative; z-index:2; }
+    .bocado-wordmark { font-size:clamp(3.2rem,9.5vw,7.4rem); line-height:0.92; letter-spacing:-0.04em; color:var(--ink); }
+    .bocado-photo-wrap { position:relative; border-radius:32px; overflow:hidden; height:clamp(300px,54vh,520px); cursor:zoom-in; box-shadow:0 30px 70px rgba(24,18,12,0.16); }
+    .bocado-photo-wrap img { width:100%; height:100%; object-fit:cover; }
+    .bocado-caption { position:absolute; bottom:18px; left:18px; right:18px; background:rgba(16,14,12,0.75); backdrop-filter:blur(10px); color:#fff; padding:12px 18px; border-radius:14px; display:flex; justify-content:space-between; font-size:0.86rem; }
+    .bocado-meta { display:grid; grid-template-columns:1.2fr 0.8fr; gap:28px; align-items:center; margin-top:32px; }
+    .bocado-meta p { font-size:1.08rem; color:var(--muted); }
+    .bocado-actions { display:flex; gap:12px; flex-wrap:wrap; justify-content:flex-end; }
 
-    section.pad { padding:88px 0; }
-    .reveal { opacity:0; transform:translateY(24px); transition:all 0.7s ease; }
+    .hero-split { display:grid; grid-template-columns:1fr 1fr; min-height:90dvh; }
+    .split-left { padding:72px 7% 64px 8%; display:flex; flex-direction:column; justify-content:center; }
+    .split-left h1 { font-size:clamp(2.5rem,4.6vw,4.1rem); line-height:1.05; margin-bottom:18px; }
+    .split-left p { color:var(--muted); font-size:1.04rem; margin-bottom:26px; }
+    .split-facts { display:grid; gap:12px; padding:20px 0; border-top:1px solid var(--bdr); border-bottom:1px solid var(--bdr); }
+    .split-facts small { display:block; font-size:0.72rem; text-transform:uppercase; letter-spacing:0.14em; color:var(--acc); }
+    .split-right img { width:100%; height:100%; object-fit:cover; display:block; min-height:420px; }
+
+    .hero-glace { position:relative; min-height:92dvh; display:flex; align-items:flex-end; padding:110px 0 56px; color:#fff; overflow:hidden; }
+    .hero-full-img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; filter:brightness(0.65); }
+    .hero-glow-scrim { position:absolute; inset:0; background:radial-gradient(circle at 78% 22%, color-mix(in srgb, var(--acc) 30%, transparent), transparent 46%), linear-gradient(180deg,rgba(8,9,13,0.25),rgba(8,9,13,0.94)); }
+    .glace-content { position:relative; z-index:2; }
+    .glace-content h1 { font-size:clamp(2.8rem,6vw,5rem); line-height:1.01; max-width:780px; margin-bottom:16px; }
+    .glace-content p { color:rgba(255,255,255,0.84); max-width:560px; font-size:1.05rem; }
+    .glace-strip { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:14px; margin-top:38px; padding-top:24px; border-top:1px solid rgba(255,255,255,0.16); }
+    .g-strip-item { background:rgba(255,255,255,0.08); backdrop-filter:blur(12px); border:1px solid rgba(255,255,255,0.14); border-radius:14px; padding:14px 16px; }
+    .g-strip-item span { display:block; font-size:0.72rem; color:var(--acc); font-weight:700; margin-bottom:4px; }
+
+    .hero-dimension { padding:56px 0 76px; }
+    .dim-title { font-size:clamp(2.8rem,7vw,5.8rem); line-height:0.94; text-transform:uppercase; letter-spacing:-0.03em; margin-bottom:32px; }
+    .dim-stage { display:grid; grid-template-columns:1.35fr 0.65fr; gap:22px; align-items:stretch; }
+    .dim-photo { border-radius:16px; overflow:hidden; border:2px solid var(--ink); min-height:380px; }
+    .dim-photo img { width:100%; height:100%; object-fit:cover; display:block; }
+    .dim-cards { display:grid; gap:14px; }
+    .dim-card { background:var(--surf); border:2px solid var(--ink); border-radius:14px; padding:20px; box-shadow:6px 6px 0 var(--acc); }
+    .dim-card span { display:block; font-size:0.72rem; font-weight:800; letter-spacing:0.14em; color:var(--acc); margin-bottom:4px; }
+
+    .hero-qclay { padding:64px 0 72px; }
+    .qclay-top h1 { font-size:clamp(2.4rem,5.4vw,4.5rem); line-height:1.06; margin-bottom:18px; }
+    .inline-pill { display:inline-block; width:clamp(80px,11vw,140px); height:clamp(38px,5.2vw,62px); border-radius:999px; overflow:hidden; vertical-align:middle; margin:0 6px; border:2px solid var(--acc); }
+    .inline-pill img { width:100%; height:100%; object-fit:cover; }
+    .qclay-top p { color:var(--muted); max-width:600px; font-size:1.05rem; }
+    .qclay-banner { margin-top:38px; border-radius:40px; overflow:hidden; height:clamp(280px,48vh,460px); }
+    .qclay-banner img { width:100%; height:100%; object-fit:cover; }
+
+    .hero-kamui { position:relative; min-height:92dvh; display:flex; align-items:center; text-align:center; padding:110px 0 72px; color:#fff; overflow:hidden; }
+    .kamui-scrim { position:absolute; inset:0; background:linear-gradient(180deg,rgba(12,16,22,0.48),rgba(12,16,22,0.88)); }
+    .kamui-center { position:relative; z-index:2; max-width:860px; }
+    .kamui-center h1 { font-size:clamp(2.6rem,5.4vw,4.5rem); line-height:1.08; letter-spacing:0.03em; margin-bottom:18px; }
+    .kamui-center p { color:rgba(255,255,255,0.86); max-width:620px; margin:0 auto 32px; font-size:1.05rem; }
+    .booking-bar { background:rgba(255,255,255,0.12); backdrop-filter:blur(18px); border:1px solid rgba(255,255,255,0.28); border-radius:20px; padding:18px 22px; display:grid; grid-template-columns:1fr 1fr auto; gap:18px; align-items:center; text-align:left; }
+    .booking-bar small { display:block; font-size:0.7rem; text-transform:uppercase; letter-spacing:0.14em; color:#F2D29B; }
+
+    .hero-botanical { padding:72px 0 84px; background:radial-gradient(circle at 80% 20%, color-mix(in srgb, var(--acc) 22%, transparent), transparent 48%), var(--bg); }
+    .bot-grid { display:grid; grid-template-columns:1.1fr 0.9fr; gap:44px; align-items:center; }
+    .bot-grid h1 { font-size:clamp(2.6rem,5.2vw,4.4rem); line-height:1.04; margin-bottom:18px; }
+    .bot-grid p { color:var(--muted); font-size:1.05rem; }
+    .bot-card { background:var(--surf); border:1px solid var(--bdr); border-radius:28px; overflow:hidden; box-shadow:0 28px 60px rgba(0,0,0,0.4); }
+    .bot-card img { width:100%; height:360px; object-fit:cover; display:block; }
+    .bot-info { padding:22px; display:grid; gap:4px; }
+    .bot-info span { font-size:0.88rem; color:var(--muted); }
+
+    .hero-mag { padding:44px 0 72px; }
+    .mag-frame { border:2px solid var(--ink); padding:32px; background:var(--surf); }
+    .mag-meta { display:flex; justify-content:space-between; font-size:0.78rem; font-weight:700; text-transform:uppercase; letter-spacing:0.14em; color:var(--acc); padding-bottom:14px; border-bottom:1px solid var(--bdr); margin-bottom:22px; }
+    .mag-frame h1 { font-size:clamp(2.5rem,5.4vw,4.4rem); line-height:1.02; margin-bottom:26px; }
+    .mag-grid { display:grid; grid-template-columns:1.35fr 0.65fr; gap:28px; align-items:stretch; }
+    .mag-photo img { width:100%; height:100%; min-height:340px; object-fit:cover; display:block; }
+    .mag-side { display:flex; flex-direction:column; justify-content:space-between; gap:18px; }
+    .mag-box { padding:16px; background:var(--alt); border-left:3px solid var(--acc); }
+    .mag-box small { display:block; font-size:0.72rem; text-transform:uppercase; letter-spacing:0.12em; color:var(--acc); }
+
+    .hero-clay { padding:110px 0 64px; }
+    .clay-card { background:var(--surf); border-radius:36px; padding:40px; display:grid; grid-template-columns:1.05fr 0.95fr; gap:36px; align-items:center; box-shadow:0 26px 60px rgba(30,20,16,0.08), inset 0 2px 0 rgba(255,255,255,0.9); border:1px solid var(--bdr); }
+    .clay-pill { display:inline-block; background:var(--alt); color:var(--acc); padding:7px 16px; border-radius:999px; font-size:0.78rem; font-weight:700; margin-bottom:16px; }
+    .clay-copy h1 { font-size:clamp(2.5rem,4.8vw,4rem); line-height:1.04; margin-bottom:16px; }
+    .clay-copy p { color:var(--muted); font-size:1.04rem; }
+    .clay-photo { border-radius:28px; overflow:hidden; height:400px; }
+    .clay-photo img { width:100%; height:100%; object-fit:cover; }
+
+    .hero-steel { background:#0E1525; color:#fff; padding:78px 0; }
+    .steel-grid { display:grid; grid-template-columns:1.05fr 0.95fr; gap:44px; align-items:center; }
+    .steel-grid h1 { font-size:clamp(2.5rem,4.8vw,4.1rem); line-height:1.06; margin-bottom:18px; }
+    .steel-grid p { color:#C7D0E0; font-size:1.04rem; }
+    .steel-photo { border:1px solid rgba(255,255,255,0.2); overflow:hidden; height:400px; }
+    .steel-photo img { width:100%; height:100%; object-fit:cover; }
+
+    /* Marquee & Press */
+    .marquee { background:var(--ink); color:var(--bg); overflow:hidden; padding:14px 0; }
+    .mq-track { display:flex; gap:36px; white-space:nowrap; animation:mq 26s linear infinite; font-family:'Newsreader',serif; font-size:1.05rem; }
+    @keyframes mq { from{transform:translateX(0);} to{transform:translateX(-50%);} }
+    .press-bar { background:var(--alt); border-bottom:1px solid var(--bdr); padding:18px 0; }
+    .press-row { display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:10px 28px; }
+    .press-lbl { font-size:0.72rem; font-weight:700; text-transform:uppercase; letter-spacing:0.16em; color:var(--muted); }
+    .p-tag { font-weight:700; font-size:0.92rem; }
+
+    /* Sections & Offering Variants */
+    .sec { padding:86px 0; }
+    .sec.alt { background:var(--alt); border-top:1px solid var(--bdr); border-bottom:1px solid var(--bdr); }
+    .sec-top { margin-bottom:36px; }
+    .sec-top h2 { font-size:clamp(2rem,3.6vw,2.9rem); line-height:1.08; }
+    .reveal { opacity:0; transform:translateY(22px); transition:all 0.7s ease; }
     .reveal.visible { opacity:1; transform:none; }
-    .grid-3 { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:22px; margin-top:34px; }
-    .card { background:var(--white); border:1px solid var(--border); border-radius:22px; padding:30px; transition:transform 0.25s, border-color 0.25s; }
-    .card:hover { transform:translateY(-4px); border-color:var(--green); }
-    .card h3 { font-size:1.45rem; color:var(--green); margin-bottom:8px; }
-    .card p { color:var(--muted); font-size:0.94rem; }
 
-    .faq-list { display:grid; gap:14px; max-width:860px; margin-top:30px; }
-    .faq-item { background:var(--white); border:1px solid var(--border); border-radius:18px; overflow:hidden; }
-    .faq-item.open { border-color:var(--green); }
-    .faq-q { width:100%; background:none; border:none; padding:22px 26px; text-align:left; display:flex; justify-content:space-between; align-items:center; gap:16px; cursor:pointer; font-family:'Newsreader',serif; font-size:1.22rem; font-weight:600; color:var(--green); }
-    .faq-icon { width:28px; height:28px; border-radius:50%; background:var(--bg-2); display:inline-flex; align-items:center; justify-content:center; color:var(--green); flex-shrink:0; transition:transform 0.3s; }
-    .faq-item.open .faq-icon { transform:rotate(45deg); background:var(--green); color:var(--bg); }
-    .faq-a { max-height:0; overflow:hidden; transition:max-height 0.35s ease; }
-    .faq-a p { padding:0 26px 22px; color:var(--muted); font-size:0.95rem; }
+    .card-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(270px,1fr)); gap:22px; }
+    .o-card { background:var(--surf); border:1px solid var(--bdr); border-radius:20px; padding:28px; transition:transform 0.25s, border-color 0.25s; }
+    .o-card:hover { transform:translateY(-4px); border-color:var(--acc); }
+    .o-pill { font-size:0.72rem; font-weight:700; text-transform:uppercase; letter-spacing:0.12em; color:var(--acc); display:block; margin-bottom:8px; }
+    .o-card h3 { font-size:1.38rem; margin-bottom:8px; }
+    .o-card p { color:var(--muted); font-size:0.94rem; }
 
-    .visit-box { background:var(--green); color:var(--bg); border-radius:28px; padding:48px; display:grid; grid-template-columns:1.1fr 0.9fr; gap:32px; align-items:center; }
-    footer { padding:44px 0 30px; border-top:1px solid var(--border); color:var(--muted); font-size:0.86rem; }
-    @media(max-width:860px){ .hero-grid,.visit-box{ grid-template-columns:1fr; } .nav-links{ display:none; } }
-  
-    /* Agency Upgrades: Press Strip, Live Status, Lightbox, Embedded Maps, Social Hub & Floating CTAs */
-    .press-strip { background:#E9E2D2; border-bottom:1px solid #D8D0BE; padding:22px 0; }
-    .press-inner { display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:14px 36px; }
-    .press-label { font-size:0.72rem; font-weight:700; text-transform:uppercase; letter-spacing:0.16em; color:#54625A; }
-    .press-badge { font-weight:700; font-size:0.95rem; color:#17211C; opacity:0.86; letter-spacing:0.02em; }
+    .row-list { display:grid; border-top:1px solid var(--bdr); }
+    .row-item { display:grid; grid-template-columns:56px 1fr 40px; gap:18px; align-items:center; padding:24px 12px; border-bottom:1px solid var(--bdr); text-decoration:none; color:inherit; transition:background 0.2s, padding-left 0.2s; }
+    .row-item:hover { background:var(--surf); padding-left:20px; }
+    .row-idx { font-weight:800; color:var(--acc); font-size:0.9rem; }
+    .row-pill { font-size:0.72rem; font-weight:700; text-transform:uppercase; letter-spacing:0.12em; color:var(--acc); }
+    .row-main h3 { font-size:1.35rem; margin:2px 0 4px; }
+    .row-main p { color:var(--muted); font-size:0.93rem; }
+    .row-arrow { font-size:1.3rem; color:var(--acc); }
 
-    .live-badge { display:inline-flex; align-items:center; gap:7px; padding:5px 12px; border-radius:999px; font-size:0.75rem; font-weight:700; background:rgba(34,197,94,0.16); color:#22C55E; border:1px solid rgba(34,197,94,0.35); margin-left:10px; vertical-align:middle; }
-    .live-badge.closed { background:rgba(239,68,68,0.14); color:#F87171; border-color:rgba(239,68,68,0.3); }
-    .live-dot { width:7px; height:7px; border-radius:50%; background:currentColor; animation:blink 1.8s infinite; }
-    @keyframes blink { 0%,100% { opacity:1; } 50% { opacity:0.35; } }
+    .menu-cols { display:grid; grid-template-columns:1fr 1fr; gap:24px 44px; }
+    .menu-row { padding-bottom:20px; border-bottom:1px dashed var(--bdr); }
+    .menu-row-top { display:flex; justify-content:space-between; align-items:baseline; gap:12px; margin-bottom:6px; }
+    .menu-row h3 { font-size:1.35rem; }
+    .menu-tag { font-size:0.72rem; font-weight:700; text-transform:uppercase; letter-spacing:0.1em; color:var(--acc); white-space:nowrap; }
+    .menu-row p { color:var(--muted); font-size:0.94rem; }
 
-    .enh-sec { padding:84px 0; }
-    .enh-alt { background:#E9E2D2; border-top:1px solid #D8D0BE; border-bottom:1px solid #D8D0BE; }
-    .enh-eyebrow { color:#15382B; font-size:0.76rem; font-weight:700; text-transform:uppercase; letter-spacing:0.18em; display:block; margin-bottom:10px; }
-    .enh-title { font-size:clamp(1.9rem,3.4vw,2.75rem); line-height:1.1; margin-bottom:12px; color:#17211C; }
-    .enh-sub { color:#54625A; max-width:620px; font-size:0.96rem; margin-bottom:32px; }
+    .arch-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); border-top:1.5px solid var(--ink); border-left:1.5px solid var(--ink); }
+    .arch-cell { background:var(--surf); padding:30px; border-right:1.5px solid var(--ink); border-bottom:1.5px solid var(--ink); }
+    .arch-num { font-size:2rem; font-family:'Newsreader',serif; color:var(--acc); display:block; margin-bottom:10px; }
+    .arch-cat { font-size:0.72rem; font-weight:700; text-transform:uppercase; letter-spacing:0.14em; color:var(--muted); display:block; margin-bottom:6px; }
+    .arch-cell h3 { font-size:1.32rem; margin-bottom:8px; }
+    .arch-cell p { color:var(--muted); font-size:0.93rem; }
 
-    .proof-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:20px; }
-    .proof-card { background:#FFFFFF; border:1px solid #D8D0BE; border-radius:20px; padding:26px; display:flex; flex-direction:column; gap:10px; transition:transform 0.25s; }
-    .proof-card:hover { transform:translateY(-4px); border-color:#15382B; }
-    .proof-card h3 { font-size:1.18rem; color:#17211C; }
-    .proof-card p { color:#54625A; font-size:0.93rem; }
+    /* Gallery, Socials, Map, FAQ, Contact */
+    .gal-split { display:grid; grid-template-columns:1.25fr 0.75fr; gap:24px; align-items:stretch; }
+    .gal-frame { position:relative; border-radius:24px; overflow:hidden; cursor:zoom-in; border:1px solid var(--bdr); min-height:360px; }
+    .arch-frame { border-radius:200px 200px 24px 24px; }
+    .gal-frame img { width:100%; height:100%; object-fit:cover; display:block; }
+    .gal-bar { position:absolute; bottom:14px; left:14px; right:14px; background:rgba(12,12,16,0.8); backdrop-filter:blur(10px); color:#fff; padding:10px 14px; border-radius:12px; font-size:0.82rem; display:flex; justify-content:space-between; }
+    .gal-side { display:grid; gap:16px; }
+    .proof-box { background:var(--surf); border:1px solid var(--bdr); border-radius:18px; padding:22px; }
+    .p-num { font-size:0.74rem; font-weight:800; color:var(--acc); letter-spacing:0.12em; display:block; margin-bottom:4px; }
+    .proof-box h3 { font-size:1.15rem; margin-bottom:4px; }
+    .proof-box p { color:var(--muted); font-size:0.9rem; }
 
-    .gal-grid { display:grid; grid-template-columns:1.35fr 0.65fr; gap:20px; align-items:stretch; }
-    .gal-item { position:relative; border-radius:22px; overflow:hidden; cursor:zoom-in; border:1px solid #D8D0BE; min-height:290px; }
-    .gal-item img { width:100%; height:100%; object-fit:cover; transition:transform 0.55s ease; display:block; }
-    .gal-item:hover img { transform:scale(1.05); }
-    .gal-cap { position:absolute; bottom:14px; left:14px; right:14px; background:rgba(12,12,16,0.78); backdrop-filter:blur(10px); color:#fff; padding:10px 14px; border-radius:12px; font-size:0.82rem; display:flex; justify-content:space-between; align-items:center; gap:10px; }
+    .soc-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:20px; }
+    .soc-box { background:var(--surf); border:1px solid var(--bdr); border-radius:20px; padding:26px; display:flex; flex-direction:column; justify-content:space-between; gap:14px; }
+    .soc-plat { font-size:0.74rem; font-weight:700; text-transform:uppercase; letter-spacing:0.12em; color:var(--acc); }
+    .soc-box h3 { font-size:1.25rem; margin:4px 0; }
+    .soc-box p { color:var(--muted); font-size:0.92rem; }
+    .soc-cta { display:inline-flex; padding:10px 18px; border-radius:999px; background:var(--acc); color:var(--acc-t); font-weight:700; font-size:0.85rem; text-decoration:none; width:fit-content; }
+    .map-box { margin-top:26px; border-radius:22px; overflow:hidden; border:1px solid var(--bdr); }
+    .map-box iframe { width:100%; height:340px; border:0; display:block; }
 
-    .soc-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; }
-    .soc-card { background:#FFFFFF; border:1px solid #D8D0BE; border-radius:20px; padding:26px; display:flex; flex-direction:column; justify-content:space-between; gap:16px; transition:transform 0.25s, border-color 0.25s; }
-    .soc-card:hover { transform:translateY(-4px); border-color:#15382B; }
-    .soc-handle { font-size:0.78rem; font-weight:700; text-transform:uppercase; letter-spacing:0.12em; color:#15382B; }
-    .soc-card h3 { font-size:1.25rem; color:#17211C; margin:4px 0 6px; }
-    .soc-card p { color:#54625A; font-size:0.92rem; }
-    .soc-btn { display:inline-flex; align-items:center; justify-content:center; padding:10px 18px; border-radius:999px; background:#15382B; color:#F4F0E6; font-weight:700; font-size:0.86rem; text-decoration:none; width:fit-content; transition:opacity 0.2s; }
-    .soc-btn:hover { opacity:0.9; }
+    .faq-wrap { display:grid; gap:12px; max-width:860px; }
+    .faq-row { background:var(--surf); border:1px solid var(--bdr); border-radius:16px; overflow:hidden; }
+    .faq-row.open { border-color:var(--acc); }
+    .faq-btn { width:100%; background:none; border:none; padding:20px 24px; text-align:left; display:flex; justify-content:space-between; align-items:center; gap:14px; cursor:pointer; font-family:'Newsreader',serif; font-size:1.15rem; font-weight:600; color:var(--ink); min-height:48px; }
+    .faq-plus { width:28px; height:28px; border-radius:50%; background:var(--alt); color:var(--acc); display:inline-flex; align-items:center; justify-content:center; flex-shrink:0; transition:transform 0.28s; font-family:'DM Sans',sans-serif; }
+    .faq-row.open .faq-plus { transform:rotate(45deg); background:var(--acc); color:var(--acc-t); }
+    .faq-body { max-height:0; overflow:hidden; transition:max-height 0.35s ease; }
+    .faq-body p { padding:0 24px 20px; color:var(--muted); font-size:0.94rem; }
 
-    .map-wrap { border-radius:24px; overflow:hidden; border:1px solid #D8D0BE; margin-top:28px; box-shadow:0 18px 40px rgba(0,0,0,0.12); background:#FFFFFF; }
-    .map-wrap iframe { width:100%; height:360px; border:0; display:block; }
+    .contact-grid { display:grid; grid-template-columns:1fr 1fr; gap:30px; align-items:stretch; }
+    .contact-info, .contact-form { background:var(--surf); border:1px solid var(--bdr); border-radius:24px; padding:38px; }
+    .contact-info h2 { font-size:2rem; margin-bottom:12px; }
+    .c-addr { font-size:1.02rem; font-weight:600; margin-bottom:8px; }
+    .c-meta { color:var(--muted); font-size:0.94rem; }
+    .contact-form { display:grid; gap:14px; }
+    .contact-form h3 { font-size:1.55rem; margin-bottom:4px; }
+    label { display:block; font-size:0.82rem; font-weight:600; color:var(--muted); margin-bottom:5px; }
+    input, select, textarea { width:100%; padding:13px 15px; border-radius:12px; border:1px solid var(--bdr); background:var(--bg); color:var(--ink); font-family:inherit; font-size:16px; outline:none; }
+    input:focus, select:focus, textarea:focus { border-color:var(--acc); }
 
-    /* Lightbox Modal */
-    .lb-modal { position:fixed; inset:0; background:rgba(8,8,12,0.92); backdrop-filter:blur(10px); z-index:200; display:none; align-items:center; justify-content:center; padding:24px; }
-    .lb-modal.open { display:flex; }
-    .lb-inner { max-width:1020px; width:100%; position:relative; }
-    .lb-inner img { width:100%; max-height:78vh; object-fit:contain; border-radius:18px; display:block; }
-    .lb-caption { color:#E5E7EB; text-align:center; margin-top:12px; font-size:0.92rem; }
-    .lb-close { position:absolute; top:-44px; right:0; background:rgba(255,255,255,0.15); border:1px solid rgba(255,255,255,0.3); color:#fff; padding:6px 14px; border-radius:999px; cursor:pointer; font-weight:700; font-size:0.85rem; }
+    /* Lightbox + Floating WhatsApp + Mobile Hamburger Drawer */
+    .lb { position:fixed; inset:0; background:rgba(8,8,12,0.92); backdrop-filter:blur(10px); z-index:200; display:none; align-items:center; justify-content:center; padding:24px; }
+    .lb.open { display:flex; }
+    .lb-box { max-width:1000px; width:100%; position:relative; }
+    .lb-box img { width:100%; max-height:78vh; object-fit:contain; border-radius:16px; display:block; }
+    .lb-cap { color:#E5E7EB; text-align:center; margin-top:10px; font-size:0.9rem; }
+    .lb-x { position:absolute; top:-42px; right:0; background:rgba(255,255,255,0.16); border:1px solid rgba(255,255,255,0.3); color:#fff; padding:6px 14px; border-radius:999px; cursor:pointer; font-weight:700; }
 
-    /* Floating WhatsApp + Mobile Bottom Bar */
-    .wa-float { position:fixed; bottom:24px; right:24px; z-index:90; background:#25D366; color:#fff; text-decoration:none; padding:13px 20px; border-radius:999px; font-weight:700; font-size:0.9rem; display:inline-flex; align-items:center; gap:8px; box-shadow:0 12px 30px rgba(37,211,102,0.38); transition:transform 0.25s; }
-    .wa-float:hover { transform:translateY(-3px) scale(1.03); }
-    .mob-bar { display:none; position:fixed; bottom:0; left:0; right:0; z-index:95; background:rgba(15,15,20,0.95); backdrop-filter:blur(14px); border-top:1px solid rgba(255,255,255,0.12); padding:10px 12px; gap:8px; }
-    .mob-bar a { flex:1; text-align:center; padding:10px 8px; border-radius:10px; font-size:0.82rem; font-weight:700; text-decoration:none; color:#fff; background:rgba(255,255,255,0.1); }
+    .wa-float { position:fixed; bottom:24px; right:24px; z-index:90; background:#25D366; color:#fff; text-decoration:none; padding:13px 20px; border-radius:999px; font-weight:700; font-size:0.9rem; box-shadow:0 12px 30px rgba(37,211,102,0.38); }
+    .mob-bar { display:none; position:fixed; bottom:0; left:0; right:0; z-index:95; background:rgba(14,15,20,0.96); backdrop-filter:blur(14px); border-top:1px solid rgba(255,255,255,0.12); padding:10px 12px max(10px,env(safe-area-inset-bottom,10px)); gap:8px; }
+    .mob-bar a { flex:1; text-align:center; padding:11px 8px; border-radius:10px; font-size:0.84rem; font-weight:700; text-decoration:none; color:#fff; background:rgba(255,255,255,0.1); min-height:44px; display:flex; align-items:center; justify-content:center; }
     .mob-bar a.primary { background:#25D366; color:#0B1F12; }
-    @media(max-width:768px) {
-      .gal-grid { grid-template-columns:1fr; }
-      .wa-float { display:none; }
-      .mob-bar { display:flex; }
-      body { padding-bottom:66px; }
-    }
-    
-  
-    /* Bulletproof iOS Safari + Android Chrome + Desktop Responsive Polish */
-    html { -webkit-text-size-adjust: 100%; overflow-x: clip; }
-    body { overflow-x: clip; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
-    .hero { min-height: 92svh; min-height: 92dvh; }
-    input, select, textarea { font-size: 16px !important; } /* Prevents iOS Safari auto-zoom on focus */
-    .btn, .tab, .faq-q, .soc-btn { min-height: 44px; } /* Apple HIG & Android Material touch target */
-    .mob-menu-btn { display: none; align-items: center; justify-content: center; width: 42px; height: 42px; border-radius: 999px; border: 1px solid rgba(150,150,150,0.35); background: transparent; color: inherit; cursor: pointer; font-size: 1.15rem; font-weight: 700; flex-shrink: 0; }
-    .mob-drawer { display: none; position: fixed; top: calc(74px + env(safe-area-inset-top, 0px)); left: 4%; right: 4%; z-index: 80; background: rgba(16,16,22,0.96); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid rgba(255,255,255,0.14); border-radius: 20px; padding: 16px; flex-direction: column; gap: 6px; box-shadow: 0 24px 48px rgba(0,0,0,0.42); }
-    .mob-drawer.open { display: flex; }
-    .mob-drawer a { color: #F5F6F8; text-decoration: none; padding: 12px 16px; border-radius: 12px; font-weight: 600; font-size: 0.96rem; min-height: 44px; display: flex; align-items: center; }
-    .mob-drawer a:hover, .mob-drawer a:active { background: rgba(255,255,255,0.1); }
-    @media (max-width: 900px) {
-      header { top: max(10px, env(safe-area-inset-top, 10px)); width: 94%; padding: 8px 10px 8px 16px; }
-      .mob-menu-btn { display: inline-flex; }
-      .hero { padding-top: calc(112px + env(safe-area-inset-top, 0px)); padding-bottom: 52px; }
-      .hero h1 { font-size: clamp(2.1rem, 8.5vw, 3.1rem); }
-      .mob-bar { padding-bottom: max(10px, env(safe-area-inset-bottom, 10px)); }
-      body { padding-bottom: calc(68px + env(safe-area-inset-bottom, 0px)); }
-      .map-wrap iframe { height: 280px; }
-    }
-    @media (max-width: 430px) {
-      .container { width: 93%; }
-      .panel, .form-card, .visit-info, .visit-dark, .visit-card, .visit-box, .cta-panel, .cta-bar, .cta-box { padding: 26px 20px !important; }
-      header .btn { padding: 9px 14px; font-size: 0.82rem; }
-    }
 
-  
-    /* Archetype D: Swiss Architectural Grid */
-    header { border-radius:14px !important; }
-    .menu-card, .card, .proof-card, .soc-card, .panel, .faq-item { border-radius:8px !important; border-width:1.5px !important; transition:transform 0.22s ease, box-shadow 0.22s ease !important; }
-    .menu-card:hover, .card:hover, .proof-card:hover, .soc-card:hover { transform:translate(-3px, -3px) !important; box-shadow:6px 6px 0 rgba(28,27,25,0.85) !important; }
-    .btn { border-radius:8px !important; }
-    .gal-item { border-radius:8px !important; }
-    
-    /* === FIXED BULLETPROOF iOS & ANDROID HAMBURGER MENU + DRAWER === */
-    html { -webkit-text-size-adjust: 100%; overflow-x: clip; }
-    body { overflow-x: clip; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
-    .hero { min-height: 92svh; min-height: 92dvh; }
-    input, select, textarea { font-size: 16px !important; }
-    .btn, .tab, .faq-q, .soc-btn { min-height: 44px; }
+    .hb-btn { display:none; flex-direction:column; justify-content:center; align-items:center; gap:5px; width:44px; height:44px; border-radius:12px; border:1px solid var(--bdr); background:transparent; color:var(--ink); cursor:pointer; flex-shrink:0; }
+    .hdr-steel .hb-btn { color:#fff; border-color:rgba(255,255,255,0.28); }
+    .hb-btn span { display:block; width:20px; height:2px; background:currentColor; border-radius:2px; }
+    .hb-bg { position:fixed; inset:0; z-index:140; background:rgba(8,10,15,0.62); backdrop-filter:blur(6px); opacity:0; pointer-events:none; transition:opacity 0.25s; }
+    .hb-bg.open { opacity:1; pointer-events:auto; }
+    .hb-drawer { position:fixed; top:0; right:0; bottom:0; z-index:150; width:min(320px,84vw); background:#12141B; color:#F5F6FA; padding:calc(20px + env(safe-area-inset-top,0px)) 20px calc(24px + env(safe-area-inset-bottom,0px)); display:flex; flex-direction:column; justify-content:space-between; transform:translateX(104%); transition:transform 0.3s cubic-bezier(.22,1,.36,1); box-shadow:-20px 0 60px rgba(0,0,0,0.5); }
+    .hb-drawer.open { transform:translateX(0); }
+    .hb-top { display:flex; justify-content:space-between; align-items:center; padding-bottom:14px; border-bottom:1px solid rgba(255,255,255,0.12); }
+    .hb-close { width:40px; height:40px; border-radius:10px; border:1px solid rgba(255,255,255,0.2); background:rgba(255,255,255,0.08); color:#fff; font-size:1.3rem; cursor:pointer; }
+    .hb-links { display:flex; flex-direction:column; gap:6px; margin-top:14px; }
+    .hb-links a { color:#E5E7EB; text-decoration:none; padding:13px 14px; border-radius:12px; font-weight:600; min-height:46px; display:flex; justify-content:space-between; align-items:center; }
+    .hb-links a:hover { background:rgba(255,255,255,0.1); }
+    .hb-cta { display:flex; align-items:center; justify-content:center; min-height:48px; border-radius:12px; background:#25D366; color:#0B1F12; font-weight:700; text-decoration:none; }
 
-    .hb-btn {
-      display: none;
-      align-items: center;
-      justify-content: center;
-      width: 44px;
-      height: 44px;
-      border-radius: 12px;
-      border: 1px solid rgba(150,150,150,0.35);
-      background: rgba(150,150,150,0.1);
-      color: inherit;
-      cursor: pointer;
-      flex-shrink: 0;
-      padding: 0;
-      transition: background 0.2s ease, transform 0.2s ease;
-    }
-    .hb-btn:active { transform: scale(0.94); }
-    .hb-lines { display: flex; flex-direction: column; gap: 5px; width: 20px; }
-    .hb-lines span { display: block; height: 2px; width: 100%; background: currentColor; border-radius: 2px; transition: transform 0.25s ease, opacity 0.2s ease; }
+    footer { padding:40px 0 30px; border-top:1px solid var(--bdr); color:var(--muted); font-size:0.86rem; }
 
-    .hb-backdrop {
-      position: fixed; inset: 0; z-index: 140;
-      background: rgba(8, 10, 15, 0.62);
-      backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
-      opacity: 0; pointer-events: none; transition: opacity 0.28s ease;
+    @media(max-width:920px) {
+      .d-nav, .cta-pill, .hdr-loc { display:none !important; }
+      .hb-btn { display:inline-flex !important; }
+      .hdr-pill { top:max(10px,env(safe-area-inset-top,10px)); width:94%; }
+      .hero-split, .bocado-meta, .dim-stage, .booking-bar, .bot-grid, .mag-grid, .clay-card, .steel-grid, .menu-cols, .gal-split, .contact-grid { grid-template-columns:1fr !important; }
+      .split-left { padding:40px 5% !important; order:2; }
+      .split-right { order:1; max-height:46vh; }
+      .clay-card { padding:24px; border-radius:26px; }
+      .clay-photo { height:260px; }
+      .mag-frame { padding:20px; }
+      .contact-info, .contact-form { padding:24px; }
+      .wa-float { display:none !important; }
+      .mob-bar { display:flex !important; }
+      body { padding-bottom:calc(68px + env(safe-area-inset-bottom,0px)); }
+      .map-box iframe { height:260px; }
     }
-    .hb-backdrop.open { opacity: 1; pointer-events: auto; }
-
-    .hb-drawer {
-      position: fixed; top: 0; right: 0; bottom: 0; z-index: 150;
-      width: min(320px, 84vw);
-      background: #12141B;
-      color: #F5F6FA;
-      border-left: 1px solid rgba(255,255,255,0.12);
-      padding: calc(20px + env(safe-area-inset-top, 0px)) 20px calc(24px + env(safe-area-inset-bottom, 0px));
-      display: flex; flex-direction: column; justify-content: space-between; gap: 20px;
-      transform: translateX(104%);
-      transition: transform 0.32s cubic-bezier(.22,1,.36,1);
-      box-shadow: -20px 0 60px rgba(0,0,0,0.5);
-      overflow-y: auto;
-      -webkit-overflow-scrolling: touch;
-    }
-    .hb-drawer.open { transform: translateX(0); }
-    .hb-head { display: flex; align-items: center; justify-content: space-between; padding-bottom: 14px; border-bottom: 1px solid rgba(255,255,255,0.1); }
-    .hb-title { font-weight: 700; font-size: 1.05rem; color: #FFFFFF; }
-    .hb-close { width: 40px; height: 40px; border-radius: 10px; border: 1px solid rgba(255,255,255,0.2); background: rgba(255,255,255,0.08); color: #FFFFFF; font-size: 1.35rem; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; }
-    .hb-links { display: flex; flex-direction: column; gap: 6px; margin-top: 12px; }
-    .hb-links a { color: #E5E7EB; text-decoration: none; font-size: 1rem; font-weight: 600; padding: 13px 14px; border-radius: 12px; min-height: 46px; display: flex; align-items: center; justify-content: space-between; transition: background 0.18s; }
-    .hb-links a:hover, .hb-links a:active { background: rgba(255,255,255,0.1); color: #FFFFFF; }
-    .hb-cta { display: flex; flex-direction: column; gap: 10px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,0.1); }
-    .hb-cta a { display: flex; align-items: center; justify-content: center; min-height: 46px; border-radius: 12px; font-weight: 700; font-size: 0.94rem; text-decoration: none; background: #25D366; color: #0B1F12; }
-    .hb-cta a.sec { background: rgba(255,255,255,0.1); color: #FFFFFF; }
-
-    /* Hide any legacy duplicate mob-menu-btn/mob-drawer */
-    .mob-menu-btn, .mob-drawer { display: none !important; }
-
-    @media (max-width: 900px) {
-      header {
-        top: max(10px, env(safe-area-inset-top, 10px)) !important;
-        width: 94% !important;
-        padding: 8px 10px 8px 16px !important;
-      }
-      header .nav { flex-wrap: nowrap !important; gap: 10px !important; }
-      header .brand { font-size: 1.12rem !important; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 68vw; }
-      header .nav-links,
-      header .btn,
-      header .live-badge { display: none !important; }
-      .hb-btn { display: inline-flex !important; }
-      .hero { padding-top: calc(108px + env(safe-area-inset-top, 0px)) !important; padding-bottom: 52px !important; }
-      .hero h1 { font-size: clamp(2rem, 8.2vw, 3rem) !important; }
-      .mob-bar { display: flex !important; padding-bottom: max(10px, env(safe-area-inset-bottom, 10px)) !important; }
-      .wa-float { display: none !important; }
-      body { padding-bottom: calc(68px + env(safe-area-inset-bottom, 0px)) !important; }
-      .map-wrap iframe { height: 270px !important; }
-    }
-
-  
-    /* === PINTEREST-REDESIGN-START === */
-    /* Design Direction: Pin #89 We Protect Nature Pills (we_protect_pills) */
-    :root { --p-bg:#F6F7F4; --p-surf:#FFFFFF; --p-ink:#132A20; --p-acc:#1E563B; --p-acc-t:#FFFFFF; }
-    
-    /* ENGINE 3: We Protect Nature Swiss Clean + Rounded Photo Pills (Pinterest #89, #43, #14) */
-    body { background: var(--p-bg) !important; }
-    header { border-radius: 16px !important; }
-    .hero {
-      min-height: auto !important;
-      padding: 120px 0 72px !important;
-      background: var(--p-bg) !important;
-      color: var(--p-ink) !important;
-    }
-    .hero-bg {
-      position: relative !important;
-      width: min(1160px, 92%) !important;
-      height: clamp(300px, 48vh, 480px) !important;
-      margin: 28px auto 0 !important;
-      display: block !important;
-      border-radius: 999px !important;
-      object-fit: cover !important;
-      filter: none !important;
-      animation: none !important;
-      box-shadow: 0 24px 60px rgba(15,30,20,0.12) !important;
-    }
-    .hero-scrim { display: none !important; }
-    .hero-inner, .hero-grid { color: var(--p-ink) !important; }
-    .hero h1 { color: var(--p-ink) !important; font-size: clamp(2.6rem, 5.2vw, 4.4rem) !important; letter-spacing: -0.035em !important; }
-    .hero h1 em { color: var(--p-acc) !important; }
-    .hero p { color: #525B55 !important; }
-    .hero .eyebrow { color: var(--p-acc) !important; background: color-mix(in srgb, var(--p-acc) 12%, transparent); padding: 6px 14px; border-radius: 999px; }
-    .hero .btn-glass { background: #fff !important; border: 1.5px solid var(--p-ink) !important; color: var(--p-ink) !important; }
-    .float-card, .floating-card { background: #fff !important; border: 1.5px solid rgba(20,30,24,0.12) !important; color: var(--p-ink) !important; }
-    .float-card strong, .floating-card strong { color: var(--p-ink) !important; }
-    .float-card small, .floating-card small { color: var(--p-acc) !important; }
-    .menu-card, .card, .proof-card, .soc-card, .faq-item {
-      border-radius: 14px !important;
-      border: 1.5px solid rgba(20,30,24,0.12) !important;
-      transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease !important;
-    }
-    .menu-card:hover, .card:hover, .proof-card:hover, .soc-card:hover {
-      border-color: var(--p-acc) !important;
-      transform: translateY(-4px) !important;
-      box-shadow: 0 18px 36px rgba(20,30,24,0.08) !important;
-    }
-    @media (max-width: 768px) { .hero-bg { border-radius: 36px !important; } }
-    
-    /* === PINTEREST-REDESIGN-END === */
-
   </style>
 </head>
 <body>
-  <div class="progress-bar" id="progressBar"></div>
-  <header>
-    <div class="container nav">
-      <a href="#" class="brand">Ska Kopi</a>
-      <ul class="nav-links">
-        <li><a href="#experience">Coffee Bar</a></li>
-        <li><a href="#faq">FAQ</a></li>
-        <li><a href="#visit">Find Us</a></li>
-      </ul>
-      <a href="https://www.instagram.com/ska.kopi/" target="_blank" rel="noopener noreferrer" class="btn btn-green">Follow @ska.kopi</a>
-    </div>
-  </header>
-
-  <section class="hero">
-    <div class="container hero-grid">
-      <div>
-        <span class="eyebrow">Pasar Besar TTDI · Kuala Lumpur</span>
-        <h1>Neighborhood coffee, <em>freshly pulled</em> at TTDI market.</h1>
-        <p>Tucked within the iconic Pasar Besar TTDI along Jalan Wan Kadir, Ska Kopi blends Kuala Lumpur's cherished market energy with carefully crafted specialty espresso.</p>
-        <div style="display:flex; flex-wrap:wrap; gap:12px;">
-          <a href="https://www.instagram.com/ska.kopi/" target="_blank" rel="noopener noreferrer" class="btn btn-green">Check @ska.kopi on Instagram</a>
-          <a href="https://www.google.com/maps/search/?api=1&query=Pasar+Besar+TTDI,+Jalan+Wan+Kadir,+Taman+Tun+Dr+Ismail,+60000+Kuala+Lumpur" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Open Google Maps</a>
-        </div>
-      </div>
-      <div class="hero-photo">
-        <img src="./hero.jpg" alt="Ska Kopi sunlit neighborhood specialty coffee bar in Pasar Besar TTDI Kuala Lumpur" />
-        <div class="photo-badge">Jalan Wan Kadir · Taman Tun Dr Ismail, KL</div>
-      </div>
-    </div>
-  </section>
-
-  <div class="marquee" aria-hidden="true">
-    <div class="marquee-track">
-      <span>Pasar Besar TTDI</span><span>•</span><span>Freshly Pulled Espresso</span><span>•</span><span>Iced Specialty Lattes</span><span>•</span><span>Taman Tun Dr Ismail</span><span>•</span><span>@ska.kopi</span><span>•</span>
-      <span>Pasar Besar TTDI</span><span>•</span><span>Freshly Pulled Espresso</span><span>•</span><span>Iced Specialty Lattes</span><span>•</span><span>Taman Tun Dr Ismail</span><span>•</span><span>@ska.kopi</span><span>•</span>
-    </div>
-  </div>
-  <div class="press-strip">
-    <div class="container press-inner">
-      <span class="press-label">Featured &amp; Verified On</span>
-      <span class="press-badge">Eat Drink KL</span><span class="press-badge">JomYumCha</span><span class="press-badge">TTDI Community</span>
-    </div>
-  </div>
-
-  <section id="experience" class="pad">
-    <div class="container reveal">
-      <span class="eyebrow">The TTDI Coffee Stop</span>
-      <h2 style="font-size:clamp(2rem,3.6vw,2.9rem); color:var(--green);">Rooted in the rhythm of Taman Tun Dr Ismail.</h2>
-      <div class="grid-3">
-        <div class="card"><h3>Right Inside Pasar Besar TTDI</h3><p>Conveniently located within one of Kuala Lumpur's favorite community markets — pair your morning errands or breakfast with a fresh cup of coffee.</p></div>
-        <div class="card"><h3>Specialty Pours, Zero Pretension</h3><p>Balanced espresso, chilled iced lattes, and approachable neighborhood hospitality crafted for daily regulars and weekend visitors.</p></div>
-        <div class="card"><h3>Real-Time Updates on Instagram</h3><p>Follow @ska.kopi for daily opening times, seasonal menu drops, and market-day announcements.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="faq" class="pad" style="background:var(--bg-2); border-top:1px solid var(--border); border-bottom:1px solid var(--border);">
-    <div class="container reveal">
-      <span class="eyebrow">Frequently Asked Questions</span>
-      <h2 style="font-size:clamp(2rem,3.4vw,2.8rem); color:var(--green);">Visiting Ska Kopi at Pasar Besar TTDI</h2>
-      <div class="faq-list">
-        <div class="faq-item open">
-          <button class="faq-q" type="button">Where exactly is Ska Kopi located? <span class="faq-icon">+</span></button>
-          <div class="faq-a" style="max-height:200px;"><p>You'll find us inside the Pasar Besar TTDI area along Jalan Wan Kadir, Taman Tun Dr Ismail, 60000 Kuala Lumpur.</p></div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" type="button">What are your daily operating hours? <span class="faq-icon">+</span></button>
-          <div class="faq-a"><p>As a neighborhood market-adjacent coffee spot, our hours align with morning-to-afternoon market traffic. Check our Instagram @ska.kopi before heading over for exact daily hours.</p></div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" type="button">How can I contact Ska Kopi or see the latest menu? <span class="faq-icon">+</span></button>
-          <div class="faq-a"><p>Send us a direct message or view our pinned highlights on Instagram at @ska.kopi for the latest drink lineup and updates.</p></div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" type="button">Is parking available nearby? <span class="faq-icon">+</span></button>
-          <div class="faq-a"><p>Yes, public parking is available around Pasar Besar TTDI and along Jalan Wan Kadir. Arriving earlier in the morning makes parking easiest on weekends.</p></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="visit" class="pad">
-    <div class="container reveal">
-      <div class="visit-box">
-        <div>
-          <span class="eyebrow" style="color:var(--gold);">Visit Us</span>
-          <h2 style="font-size:2.3rem; margin-bottom:10px;">Pasar Besar TTDI, Kuala Lumpur</h2>
-          <p style="color:#D5E3DC;">Jalan Wan Kadir, Taman Tun Dr Ismail, 60000 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur.<br/>Instagram: <strong>@ska.kopi</strong></p>
-        </div>
-        <div style="display:flex; flex-wrap:wrap; gap:12px;">
-          <a href="https://www.instagram.com/ska.kopi/" target="_blank" rel="noopener noreferrer" class="btn" style="background:var(--bg); color:var(--green);">Message @ska.kopi</a>
-          <a href="https://www.google.com/maps/search/?api=1&query=Pasar+Besar+TTDI,+Jalan+Wan+Kadir,+Taman+Tun+Dr+Ismail,+60000+Kuala+Lumpur" target="_blank" rel="noopener noreferrer" class="btn" style="border:1px solid rgba(244,240,230,0.45); color:var(--bg);">Google Maps</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-
-  <section id="gallery" class="enh-sec enh-alt">
-    <div class="container reveal">
-      <span class="enh-eyebrow">Visual Showcase</span>
-      <h2 class="enh-title">Step Inside Ska Kopi</h2>
-      <p class="enh-sub">Click any visual to inspect full-screen in the lightbox gallery.</p>
-      <div class="gal-grid">
-        <div class="gal-item" onclick="openLightbox('./hero.jpg', 'Ska Kopi — Sunlit Neighborhood Specialty Coffee Bar at Pasar Besar TTDI, Kuala Lumpur')">
-          <img src="./hero.jpg" alt="Ska Kopi — Sunlit Neighborhood Specialty Coffee Bar at Pasar Besar TTDI, Kuala Lumpur" />
-          <div class="gal-cap"><span>Ska Kopi — Sunlit Neighborhood Specialty Coffee Bar at Pasar Besar TTDI, Kuala Lumpur</span><strong>Zoom +</strong></div>
-        </div>
-        <div class="proof-card" style="justify-content:space-between;">
-          <div>
-            <span class="enh-eyebrow">Real Press &amp; Local Highlights</span>
-            <h3 style="font-size:1.35rem; margin-bottom:10px;">Why Locals Recommend Us</h3>
-            <p>Highlighted as a fresh neighborhood coffee stop tucked right inside the Pasar Besar TTDI community in Taman Tun Dr Ismail.</p>
+  <div class="progress" id="prog"></div>
+  <header class="hdr hdr-swiss"><div class="wrap hdr-inner">
+          <a href="#" class="brand">Ska Kopi</a>
+          <div class="hdr-right"><nav class="d-nav"><a href="#offerings">Index</a><a href="#gallery">Gallery</a><a href="#faq">FAQ</a><a href="#contact">Visit</a></nav><a class="cta-pill" href="https://www.instagram.com/ska.kopi/" target="_blank" rel="noopener noreferrer">Follow @ska.kopi</a><button class="hb-btn" type="button" aria-label="Open menu"><span></span><span></span><span></span></button></div>
+        </div></header>
+  <section class="hero hero-qclay"><div class="wrap">
+          <div class="qclay-top">
+            <span class="eyebrow">Pasar Besar TTDI, Kuala Lumpur</span>
+            <h1>Ska Kopi <span class="inline-pill"><img src="./hero.jpg" alt="Ska Kopi" /></span> Neighborhood Coffee Bar</h1>
+            <p>Tucked within the iconic Pasar Besar TTDI along Jalan Wan Kadir, Ska Kopi blends Kuala Lumpur's cherished market energy with carefully crafted specialty espresso.</p>
+            <div class="btn-row"><a class="btn-solid" href="#offerings">Browse Index</a><a class="btn-line" href="https://www.google.com/maps/search/?api=1&query=Pasar+Besar+TTDI%2C+Jalan+Wan+Kadir%2C+Taman+Tun+Dr+Ismail%2C+60000+Kuala+Lumpur%2C+Malaysia" target="_blank" rel="noopener noreferrer">Open Google Maps</a></div>
           </div>
-          <a class="soc-btn" href="https://www.google.com/maps/search/?api=1&query=Pasar+Besar+TTDI%2C+Jalan+Wan+Kadir%2C+Taman+Tun+Dr+Ismail%2C+60000+Kuala+Lumpur%2C+Malaysia" target="_blank" rel="noopener noreferrer">View on Google Maps &rarr;</a>
+          <div class="qclay-banner"><img src="./hero.jpg" alt="Ska Kopi — Neighborhood Coffee Bar (Pasar Besar TTDI, Kuala Lumpur)" /></div>
+        </div></section>
+  <div class="marquee" aria-hidden="true"><div class="mq-track"><span>Pasar Besar TTDI</span><span>✦</span><span>Freshly Pulled Espresso</span><span>✦</span><span>Iced Specialty Lattes</span><span>✦</span><span>Taman Tun Dr Ismail</span><span>✦</span><span>@ska.kopi</span><span>✦</span><span>Pasar Besar TTDI</span><span>✦</span><span>Freshly Pulled Espresso</span><span>✦</span><span>Iced Specialty Lattes</span><span>✦</span><span>Taman Tun Dr Ismail</span><span>✦</span><span>@ska.kopi</span><span>✦</span></div></div>
+  <div class="press-bar"><div class="wrap press-row"><span class="press-lbl">Featured &amp; Verified On</span><span class="p-tag">Eat Drink KL</span><span class="p-tag">JomYumCha</span><span class="p-tag">TTDI Community</span></div></div>
+  <section id="offerings" class="sec"><div class="wrap reveal">
+      <div class="sec-top"><span class="eyebrow">Neighborhood Coffee Bar</span><h2>Curated Highlights &amp; Services</h2></div>
+      <div class="row-list"><a class="row-item" href="#contact">
+              <span class="row-idx">01</span>
+              <div class="row-main"><span class="row-pill">Signature</span><h3>Right Inside Pasar Besar TTDI</h3><p>Conveniently located within one of Kuala Lumpur's favorite community markets — pair your morning errands or breakfast with a fresh cup of coffee.</p></div>
+              <span class="row-arrow">&rarr;</span>
+            </a><a class="row-item" href="#contact">
+              <span class="row-idx">02</span>
+              <div class="row-main"><span class="row-pill">Signature</span><h3>Specialty Pours, Zero Pretension</h3><p>Balanced espresso, chilled iced lattes, and approachable neighborhood hospitality crafted for daily regulars and weekend visitors.</p></div>
+              <span class="row-arrow">&rarr;</span>
+            </a><a class="row-item" href="#contact">
+              <span class="row-idx">03</span>
+              <div class="row-main"><span class="row-pill">Signature</span><h3>Real-Time Updates on Instagram</h3><p>Follow @ska.kopi for daily opening times, seasonal menu drops, and market-day announcements.</p></div>
+              <span class="row-arrow">&rarr;</span>
+            </a></div>
+    </div></section><section id="gallery" class="sec alt"><div class="wrap reveal">
+      <div class="sec-top"><span class="eyebrow">Visual Showcase</span><h2>Inside Ska Kopi</h2></div>
+      <div class="gal-split">
+        <div class="gal-frame" onclick="openLB('./hero.jpg','Ska Kopi — Neighborhood Coffee Bar (Pasar Besar TTDI, Kuala Lumpur)')">
+          <img src="./hero.jpg" alt="Ska Kopi — Neighborhood Coffee Bar (Pasar Besar TTDI, Kuala Lumpur)" />
+          <div class="gal-bar"><span>Ska Kopi — Neighborhood Coffee Bar (Pasar Besar TTDI, Kuala Lumpur)</span><strong>Zoom +</strong></div>
         </div>
+        <div class="gal-side"><article class="proof-box"><span class="p-num">01</span><h3>Eat Drink KL Feature</h3><p>Highlighted as a fresh neighborhood coffee stop tucked right inside the Pasar Besar TTDI community in Taman Tun Dr Ismail.</p></article><article class="proof-box"><span class="p-num">02</span><h3>Authentic Local Vibe</h3><p>Merges beloved Kuala Lumpur wet-market mornings with modern specialty espresso pours.</p></article><article class="proof-box"><span class="p-num">03</span><h3>Active on Instagram</h3><p>Follow @ska.kopi for real-time daily opening hours, new pours, and neighborhood announcements.</p></article></div>
       </div>
-    </div>
-  </section>
-
-  <section id="reviews" class="enh-sec">
-    <div class="container reveal">
-      <span class="enh-eyebrow">Verified Press &amp; Local Recognition</span>
-      <h2 class="enh-title">Featured &amp; Recognized Locally</h2>
-      <p class="enh-sub">Real local spotlights and verified highlights — share your own experience on Google Maps after visiting.</p>
-      <div class="proof-grid"><article class="proof-card"><h3>Eat Drink KL Feature</h3><p>Highlighted as a fresh neighborhood coffee stop tucked right inside the Pasar Besar TTDI community in Taman Tun Dr Ismail.</p></article><article class="proof-card"><h3>Authentic Local Vibe</h3><p>Merges beloved Kuala Lumpur wet-market mornings with modern specialty espresso pours.</p></article><article class="proof-card"><h3>Active on Instagram</h3><p>Follow @ska.kopi for real-time daily opening hours, new pours, and neighborhood announcements.</p></article></div>
-    </div>
-  </section>
-
-  <section id="socials" class="enh-sec enh-alt">
-    <div class="container reveal">
-      <span class="enh-eyebrow">Connect &amp; Follow</span>
-      <h2 class="enh-title">Official Social Channels &amp; Map</h2>
-      <p class="enh-sub">Stay updated with our latest photos, announcements, and direct messaging channels, or explore our exact location below.</p>
-      <div class="soc-grid"><article class="soc-card">
-          <div><span class="soc-handle">Instagram Official</span><h3>@ska.kopi</h3><p>View daily coffee pours, stories, opening updates, and send direct DMs.</p></div>
-          <a class="soc-btn" href="https://www.instagram.com/ska.kopi/" target="_blank" rel="noopener noreferrer">Follow @ska.kopi &rarr;</a>
-        </article><article class="soc-card">
-          <div><span class="soc-handle">Google Maps</span><h3>Pasar Besar TTDI, KL</h3><p>Get directions to Jalan Wan Kadir, Taman Tun Dr Ismail.</p></div>
-          <a class="soc-btn" href="https://www.google.com/maps/search/?api=1&query=Pasar+Besar+TTDI,+Jalan+Wan+Kadir,+Taman+Tun+Dr+Ismail,+60000+Kuala+Lumpur" target="_blank" rel="noopener noreferrer">Open Google Maps &rarr;</a>
+    </div></section><section id="faq" class="sec alt"><div class="wrap reveal">
+      <div class="sec-top"><span class="eyebrow">Questions &amp; Answers</span><h2>Good to know before visiting</h2></div>
+      <div class="faq-wrap"><div class="faq-row open">
+          <button class="faq-btn" type="button"><span>Where exactly is Ska Kopi located?</span><span class="faq-plus">+</span></button>
+          <div class="faq-body" style="max-height:220px;"><p>You'll find us inside the Pasar Besar TTDI area along Jalan Wan Kadir, Taman Tun Dr Ismail, 60000 Kuala Lumpur.</p></div>
+        </div><div class="faq-row">
+          <button class="faq-btn" type="button"><span>What are your daily operating hours?</span><span class="faq-plus">+</span></button>
+          <div class="faq-body"><p>As a neighborhood market-adjacent coffee spot, our hours align with morning-to-afternoon market traffic. Check our Instagram @ska.kopi before heading over for exact daily hours.</p></div>
+        </div><div class="faq-row">
+          <button class="faq-btn" type="button"><span>How can I contact Ska Kopi or see the latest menu?</span><span class="faq-plus">+</span></button>
+          <div class="faq-body"><p>Send us a direct message or view our pinned highlights on Instagram at @ska.kopi for the latest drink lineup and updates.</p></div>
+        </div><div class="faq-row">
+          <button class="faq-btn" type="button"><span>Is parking available nearby?</span><span class="faq-plus">+</span></button>
+          <div class="faq-body"><p>Yes, public parking is available around Pasar Besar TTDI and along Jalan Wan Kadir. Arriving earlier in the morning makes parking easiest on weekends.</p></div>
+        </div></div>
+    </div></section><section id="socials" class="sec"><div class="wrap reveal">
+      <div class="sec-top"><span class="eyebrow">Connect &amp; Navigate</span><h2>Official Channels &amp; Location</h2></div>
+      <div class="soc-grid"><article class="soc-box">
+          <div><span class="soc-plat">Instagram Official</span><h3>@ska.kopi</h3><p>View daily coffee pours, stories, opening updates, and send direct DMs.</p></div>
+          <a class="soc-cta" href="https://www.instagram.com/ska.kopi/" target="_blank" rel="noopener noreferrer">Follow @ska.kopi &rarr;</a>
+        </article><article class="soc-box">
+          <div><span class="soc-plat">Google Maps</span><h3>Pasar Besar TTDI, KL</h3><p>Get directions to Jalan Wan Kadir, Taman Tun Dr Ismail.</p></div>
+          <a class="soc-cta" href="https://www.google.com/maps/search/?api=1&query=Pasar+Besar+TTDI,+Jalan+Wan+Kadir,+Taman+Tun+Dr+Ismail,+60000+Kuala+Lumpur" target="_blank" rel="noopener noreferrer">Open Google Maps &rarr;</a>
         </article></div>
-      <div class="map-wrap">
-        <iframe title="Ska Kopi Google Map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Pasar+Besar+TTDI%2C+Jalan+Wan+Kadir%2C+Taman+Tun+Dr+Ismail%2C+60000+Kuala+Lumpur%2C+Malaysia&t=&z=16&ie=UTF8&iwloc=&output=embed"></iframe>
+      <div class="map-box"><iframe title="Ska Kopi Map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Pasar+Besar+TTDI%2C+Jalan+Wan+Kadir%2C+Taman+Tun+Dr+Ismail%2C+60000+Kuala+Lumpur%2C+Malaysia&t=&z=16&ie=UTF8&iwloc=&output=embed"></iframe></div>
+    </div></section><section id="contact" class="sec"><div class="wrap reveal">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <span class="eyebrow">Pasar Besar TTDI, Kuala Lumpur</span>
+          <h2>Visit or Message Ska Kopi</h2>
+          <p class="c-addr">Pasar Besar TTDI, Jalan Wan Kadir, Taman Tun Dr Ismail, 60000 Kuala Lumpur, Malaysia</p>
+          <p class="c-meta">Message ahead to confirm daily hours<br/>Contact: <strong>@ska.kopi</strong></p>
+          <div class="btn-row"><a class="btn-solid" href="https://www.instagram.com/ska.kopi/" target="_blank" rel="noopener noreferrer">Follow @ska.kopi</a><a class="btn-line" href="https://www.google.com/maps/search/?api=1&query=Pasar+Besar+TTDI%2C+Jalan+Wan+Kadir%2C+Taman+Tun+Dr+Ismail%2C+60000+Kuala+Lumpur%2C+Malaysia" target="_blank" rel="noopener noreferrer">Google Maps</a></div>
+        </div>
+        <form class="contact-form" id="inqForm">
+          <h3>Quick Direct Inquiry</h3>
+          <div><label for="fName">Your Name</label><input id="fName" type="text" placeholder="Your name" required /></div>
+          <div><label for="fTopic">Topic</label><select id="fTopic"><option>General Inquiry &amp; Availability</option><option>Booking / Reservation Request</option><option>Packages &amp; Services</option></select></div>
+          <div><label for="fNotes">Preferred Date / Notes</label><textarea id="fNotes" rows="2" placeholder="Optional details..."></textarea></div>
+          <button type="submit" class="btn-solid" style="width:100%;">Send Message &rarr;</button>
+        </form>
       </div>
+    </div></section>
+  <div class="lb" id="lb" onclick="if(event.target===this) closeLB()"><div class="lb-box"><button class="lb-x" type="button" onclick="closeLB()">Close &times;</button><img id="lbI" src="" alt="" /><p class="lb-cap" id="lbC"></p></div></div>
+  <div class="hb-bg" id="hbBg"></div>
+  <aside class="hb-drawer" id="hbDrawer" aria-label="Mobile navigation">
+    <div>
+      <div class="hb-top"><strong>Ska Kopi</strong><button class="hb-close" id="hbClose" type="button" aria-label="Close menu">&times;</button></div>
+      <nav class="hb-links">
+        <a href="#offerings"><span>Offerings</span><span>&rarr;</span></a>
+        <a href="#gallery"><span>Gallery</span><span>&rarr;</span></a>
+        <a href="#socials"><span>Socials &amp; Map</span><span>&rarr;</span></a>
+        <a href="#faq"><span>FAQ</span><span>&rarr;</span></a>
+        <a href="#contact"><span>Visit &amp; Inquire</span><span>&rarr;</span></a>
+      </nav>
     </div>
-  </section>
-
-  <div class="lb-modal" id="lbModal" onclick="if(event.target===this) closeLightbox()">
-    <div class="lb-inner">
-      <button class="lb-close" type="button" onclick="closeLightbox()">Close &times;</button>
-      <img id="lbImg" src="" alt="" />
-      <p class="lb-caption" id="lbCap"></p>
-    </div>
-  </div>
-
-  <a href="https://www.instagram.com/ska.kopi/" target="_blank" rel="noopener noreferrer" class="wa-float" style="background:#15382B; color:#F4F0E6;">Follow @ska.kopi</a>
-  <div class="mob-bar"><a href="https://www.instagram.com/ska.kopi/" target="_blank" rel="noopener noreferrer" class="primary" style="background:#15382B; color:#F4F0E6;">Instagram</a><a href="https://www.google.com/maps/search/?api=1&query=Pasar+Besar+TTDI%2C+Jalan+Wan+Kadir%2C+Taman+Tun+Dr+Ismail%2C+60000+Kuala+Lumpur%2C+Malaysia" target="_blank" rel="noopener noreferrer">Directions</a></div>
-
-  <footer>
-    <div class="container" style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px;">
-      <span>&copy; Ska Kopi · Pasar Besar TTDI, Taman Tun Dr Ismail, Kuala Lumpur.</span>
-      <a href="https://www.instagram.com/ska.kopi/" target="_blank" rel="noopener noreferrer" style="color:var(--green); text-decoration:none; font-weight:600;">@ska.kopi</a>
-    </div>
-  </footer>
-
+    <a class="hb-cta" href="https://www.instagram.com/ska.kopi/" target="_blank" rel="noopener noreferrer">Follow @ska.kopi</a>
+  </aside>
+  <a class="wa-float" href="https://www.instagram.com/ska.kopi/" target="_blank" rel="noopener noreferrer">Follow @ska.kopi</a>
+  <div class="mob-bar"><a href="https://www.instagram.com/ska.kopi/" target="_blank" rel="noopener noreferrer" class="primary">Follow @ska.kopi</a><a href="https://www.google.com/maps/search/?api=1&query=Pasar+Besar+TTDI%2C+Jalan+Wan+Kadir%2C+Taman+Tun+Dr+Ismail%2C+60000+Kuala+Lumpur%2C+Malaysia" target="_blank" rel="noopener noreferrer">Directions</a></div>
+  <footer><div class="wrap" style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px;"><span>&copy; Ska Kopi · Pasar Besar TTDI, Kuala Lumpur. All rights reserved.</span><span>@ska.kopi</span></div></footer>
   <script>
-    window.addEventListener('scroll', () => { const h = document.documentElement; document.getElementById('progressBar').style.width = ((h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100) + '%'; });
-    document.querySelectorAll('.faq-q').forEach(btn => btn.addEventListener('click', () => {
-      const item = btn.parentElement, ans = item.querySelector('.faq-a'), open = item.classList.contains('open');
-      document.querySelectorAll('.faq-item').forEach(i => { i.classList.remove('open'); i.querySelector('.faq-a').style.maxHeight = null; });
-      if (!open) { item.classList.add('open'); ans.style.maxHeight = ans.scrollHeight + 'px'; }
+    window.addEventListener('scroll', () => { const h = document.documentElement; document.getElementById('prog').style.width = ((h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100) + '%'; });
+    document.querySelectorAll('.faq-btn').forEach(btn => btn.addEventListener('click', () => {
+      const r = btn.parentElement, bd = r.querySelector('.faq-body'), open = r.classList.contains('open');
+      document.querySelectorAll('.faq-row').forEach(x => { x.classList.remove('open'); x.querySelector('.faq-body').style.maxHeight = null; });
+      if (!open) { r.classList.add('open'); bd.style.maxHeight = bd.scrollHeight + 'px'; }
     }));
-    const obs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); }), { threshold: 0.1 });
+    const obs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); }), { threshold: 0.08 });
     document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
-
-    function openLightbox(src, cap) {
-      document.getElementById('lbImg').src = src;
-      document.getElementById('lbCap').textContent = cap;
-      document.getElementById('lbModal').classList.add('open');
-    }
-    function closeLightbox() {
-      document.getElementById('lbModal').classList.remove('open');
-    }
-    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
-    
-
-  
-    (function(){
-      const nav = document.querySelector('header .nav');
-      const links = Array.from(document.querySelectorAll('header .nav-links a'));
-      if (nav && links.length && !document.getElementById('mobDrawer')) {
-        const btn = document.createElement('button');
-        btn.type = 'button';
-        btn.className = 'mob-menu-btn';
-        btn.setAttribute('aria-label', 'Toggle navigation menu');
-        btn.innerHTML = '&#9776;';
-        const drawer = document.createElement('nav');
-        drawer.id = 'mobDrawer';
-        drawer.className = 'mob-drawer';
-        drawer.setAttribute('aria-label', 'Mobile navigation');
-        links.forEach(a => {
-          const clone = a.cloneNode(true);
-          clone.addEventListener('click', () => drawer.classList.remove('open'));
-          drawer.appendChild(clone);
-        });
-        btn.addEventListener('click', () => drawer.classList.toggle('open'));
-        document.addEventListener('click', e => { if (!drawer.contains(e.target) && !btn.contains(e.target)) drawer.classList.remove('open'); });
-        nav.appendChild(btn);
-        document.body.appendChild(drawer);
-      }
-    })();
-
-  
-    /* === FIXED BULLETPROOF iOS & ANDROID HAMBURGER DRAWER === */
-    (function(){
-      if (document.getElementById('hbDrawer')) return;
-      const header = document.querySelector('header');
-      const nav = document.querySelector('header .nav');
-      if (!header || !nav) return;
-
-      const brandEl = nav.querySelector('.brand');
-      const brandText = brandEl ? brandEl.textContent.trim() : document.title.split('—')[0].trim();
-      const navLinks = Array.from(nav.querySelectorAll('.nav-links a'));
-      const fallbackSections = [
-        { href: '#menu', text: 'Menu' },
-        { href: '#offerings', text: 'Offerings' },
-        { href: '#gallery', text: 'Gallery' },
-        { href: '#reviews', text: 'Highlights' },
-        { href: '#socials', text: 'Socials & Map' },
-        { href: '#faq', text: 'FAQ' },
-        { href: '#visit', text: 'Visit Us' },
-        { href: '#inquire', text: 'Inquire' },
-        { href: '#book', text: 'Book Now' }
-      ].filter(s => document.querySelector(s.href));
-
-      const items = navLinks.length
-        ? navLinks.map(a => ({ href: a.getAttribute('href'), text: a.textContent.trim() }))
-        : fallbackSections;
-
-      // Ensure Gallery & Socials are always reachable in mobile drawer
-      if (document.querySelector('#gallery') && !items.some(i => i.href === '#gallery')) items.push({ href: '#gallery', text: 'Gallery' });
-      if (document.querySelector('#socials') && !items.some(i => i.href === '#socials')) items.push({ href: '#socials', text: 'Socials & Map' });
-      if (document.querySelector('#faq') && !items.some(i => i.href === '#faq')) items.push({ href: '#faq', text: 'FAQ' });
-
-      // Hamburger button
-      const btn = document.createElement('button');
-      btn.type = 'button';
-      btn.className = 'hb-btn';
-      btn.setAttribute('aria-label', 'Open menu');
-      btn.setAttribute('aria-expanded', 'false');
-      btn.style.color = brandEl ? getComputedStyle(brandEl).color : 'inherit';
-      btn.innerHTML = '<span class="hb-lines"><span></span><span></span><span></span></span>';
-      nav.appendChild(btn);
-
-      // Backdrop + Slide-In Drawer
-      const backdrop = document.createElement('div');
-      backdrop.className = 'hb-backdrop';
-
-      const drawer = document.createElement('aside');
-      drawer.id = 'hbDrawer';
-      drawer.className = 'hb-drawer';
-      drawer.setAttribute('aria-label', 'Mobile menu');
-
-      const waEl = document.querySelector('.wa-float') || nav.querySelector('a.btn');
-      const waHref = waEl ? waEl.getAttribute('href') : '#';
-      const waLabel = waEl ? waEl.textContent.trim() : 'Contact Us';
-
-      const linksMarkup = items.map(i => `<a href="${i.href}"><span>${i.text}</span><span style="opacity:0.45;">&rarr;</span></a>`).join('');
-      drawer.innerHTML = `
-        <div>
-          <div class="hb-head">
-            <span class="hb-title">${brandText}</span>
-            <button type="button" class="hb-close" aria-label="Close menu">&times;</button>
-          </div>
-          <nav class="hb-links">${linksMarkup}</nav>
-        </div>
-        <div class="hb-cta">
-          <a href="${waHref}" target="_blank" rel="noopener noreferrer">${waLabel}</a>
-        </div>
-      `;
-
-      document.body.appendChild(backdrop);
-      document.body.appendChild(drawer);
-
-      function openMenu() {
-        backdrop.classList.add('open');
-        drawer.classList.add('open');
-        btn.setAttribute('aria-expanded', 'true');
-        document.body.style.overflow = 'hidden';
-      }
-      function closeMenu() {
-        backdrop.classList.remove('open');
-        drawer.classList.remove('open');
-        btn.setAttribute('aria-expanded', 'false');
-        document.body.style.overflow = '';
-      }
-
-      btn.addEventListener('click', (e) => { e.stopPropagation(); drawer.classList.contains('open') ? closeMenu() : openMenu(); });
-      backdrop.addEventListener('click', closeMenu);
-      drawer.querySelector('.hb-close').addEventListener('click', closeMenu);
-      drawer.querySelectorAll('.hb-links a').forEach(a => a.addEventListener('click', closeMenu));
-      document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
-    })();
-
+    function openLB(s, c) { document.getElementById('lbI').src = s; document.getElementById('lbC').textContent = c; document.getElementById('lb').classList.add('open'); }
+    function closeLB() { document.getElementById('lb').classList.remove('open'); }
+    const hbBtn = document.querySelector('.hb-btn'), hbBg = document.getElementById('hbBg'), hbD = document.getElementById('hbDrawer'), hbC = document.getElementById('hbClose');
+    function openM() { hbBg.classList.add('open'); hbD.classList.add('open'); document.body.style.overflow='hidden'; }
+    function closeM() { hbBg.classList.remove('open'); hbD.classList.remove('open'); document.body.style.overflow=''; }
+    if (hbBtn) hbBtn.addEventListener('click', openM);
+    hbBg.addEventListener('click', closeM); hbC.addEventListener('click', closeM);
+    hbD.querySelectorAll('a').forEach(a => a.addEventListener('click', closeM));
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') { closeLB(); closeM(); } });
+    document.getElementById('inqForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const name = document.getElementById('fName').value.trim(), topic = document.getElementById('fTopic').value, notes = document.getElementById('fNotes').value.trim();
+      window.open('https://www.instagram.com/ska.kopi/', '_blank');
+    });
   </script>
 </body>
 </html>

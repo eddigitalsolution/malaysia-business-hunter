@@ -3,645 +3,410 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#121318" />
+  <meta name="theme-color" content="#0A0814" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="template-id" content="T016" />
+  <meta name="pinterest-engine" content="dimension_bold_poster (Pin #100 Dimension Studio 3D)" />
   <title>Sotplugs Studio — Themed Concept & Cosplay Photo Studio | Puchong, Selangor</title>
-  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
   <style>
-    :root { --bg:#08070F; --surface:#121020; --card:#19162D; --ink:#F7F6FC; --muted:#A5A0BE; --violet:#8B5CF6; --cyan:#22D3EE; --border:#272242; }
+    :root { --bg:#0A0814; --surf:#151129; --alt:#100D1F; --ink:#F7F6FC; --muted:#A6A0C2; --acc:#8B5CF6; --acc-t:#FFFFFF; --bdr:#2B254A; }
     * { box-sizing:border-box; margin:0; padding:0; }
-    html { scroll-behavior:smooth; }
-    body { font-family:'Inter',sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; overflow-x:hidden; }
-    h1,h2,h3,.brand { font-family:'Syne',sans-serif; }
-    .container { width:min(1180px,92%); margin:0 auto; }
-    .progress-bar { position:fixed; top:0; left:0; height:3px; width:0; background:linear-gradient(90deg,var(--violet),var(--cyan)); z-index:100; }
+    html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; overflow-x:clip; }
+    body { font-family:'Inter',sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; overflow-x:clip; -webkit-tap-highlight-color:transparent; touch-action:manipulation; }
+    h1,h2,h3,.brand { font-family:'Syne',Georgia,serif; letter-spacing:-0.02em; }
+    .wrap { width:min(1180px,92%); margin:0 auto; }
+    .progress { position:fixed; top:0; left:0; height:3px; width:0; background:var(--acc); z-index:120; }
 
-    header { position:fixed; top:16px; left:50%; transform:translateX(-50%); width:min(1140px,92%); z-index:60; background:rgba(8,7,15,0.82); backdrop-filter:blur(16px); border:1px solid rgba(139,92,246,0.32); border-radius:999px; padding:10px 14px 10px 24px; }
-    .nav { display:flex; justify-content:space-between; align-items:center; gap:18px; }
-    .brand { font-size:1.25rem; font-weight:800; color:#fff; text-decoration:none; letter-spacing:0.04em; }
-    .brand span { color:var(--cyan); }
-    .nav-links { display:flex; gap:24px; list-style:none; }
-    .nav-links a { color:var(--muted); text-decoration:none; font-size:0.9rem; font-weight:500; }
-    .nav-links a:hover { color:var(--cyan); }
-    .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:12px 24px; border-radius:999px; font-weight:600; font-size:0.9rem; text-decoration:none; transition:0.25s; cursor:pointer; border:none; }
-    .btn:hover { transform:translateY(-2px); }
-    .btn-neon { background:linear-gradient(135deg,var(--violet),#6D28D9); color:#fff; box-shadow:0 10px 28px rgba(139,92,246,0.42); }
-    .btn-glass { background:rgba(255,255,255,0.08); border:1px solid rgba(34,211,238,0.4); color:var(--cyan); backdrop-filter:blur(8px); }
+    /* Headers */
+    .hdr { position:sticky; top:0; z-index:70; background:rgba(10,12,16,0.88); backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px); border-bottom:1px solid var(--bdr); }
+    .hdr-pill { position:fixed; top:14px; left:50%; transform:translateX(-50%); width:min(1140px,92%); border-radius:999px; border:1px solid var(--bdr); box-shadow:0 12px 32px rgba(0,0,0,0.09); }
+    .hdr-brutal { border-bottom:2px solid var(--ink); }
+    .hdr-steel { background:#0E1525; color:#fff; border-bottom:1px solid rgba(255,255,255,0.12); }
+    .hdr-steel .brand, .hdr-steel .d-nav a { color:#fff; }
+    .hdr-inner { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:14px 0; }
+    .hdr-pill .hdr-inner { padding:10px 16px; }
+    .brand { font-size:1.35rem; font-weight:700; color:var(--ink); text-decoration:none; white-space:nowrap; }
+    .hdr-loc { font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.14em; color:var(--muted); }
+    .hdr-right { display:flex; align-items:center; gap:20px; }
+    .d-nav { display:flex; gap:22px; }
+    .d-nav a { text-decoration:none; color:var(--ink); opacity:0.8; font-size:0.9rem; font-weight:600; }
+    .d-nav a:hover { opacity:1; color:var(--acc); }
+    .cta-pill { display:inline-flex; align-items:center; justify-content:center; padding:10px 20px; border-radius:999px; background:var(--acc); color:var(--acc-t); font-weight:700; font-size:0.86rem; text-decoration:none; min-height:42px; }
 
-    .hero { position:relative; min-height:95vh; display:flex; align-items:flex-end; padding:140px 0 76px; overflow:hidden; }
-    .hero-bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; animation:kb 22s ease-in-out infinite alternate; filter:brightness(0.74) contrast(1.06); }
-    @keyframes kb { from { transform:scale(1); } to { transform:scale(1.08); } }
-    .hero-scrim { position:absolute; inset:0; background:linear-gradient(180deg, rgba(8,7,15,0.25) 0%, rgba(8,7,15,0.52) 45%, #08070F 100%); }
-    .hero-grid { position:relative; z-index:2; display:grid; grid-template-columns:1.25fr 0.75fr; gap:40px; align-items:end; }
-    .eyebrow { color:var(--cyan); font-size:0.78rem; font-weight:700; text-transform:uppercase; letter-spacing:0.18em; display:inline-block; margin-bottom:14px; }
-    .hero h1 { font-size:clamp(2.6rem,5.5vw,4.6rem); line-height:1.03; margin-bottom:18px; }
-    .hero p { color:#D3CEE8; max-width:560px; font-size:1.05rem; margin-bottom:28px; }
-    .glass-card { background:rgba(18,16,32,0.74); backdrop-filter:blur(18px); border:1px solid rgba(139,92,246,0.35); border-radius:22px; padding:26px; display:grid; gap:14px; }
-    .glass-card small { display:block; font-size:0.72rem; text-transform:uppercase; letter-spacing:0.14em; color:var(--cyan); }
+    /* Buttons */
+    .btn-row { display:flex; flex-wrap:wrap; gap:12px; margin-top:24px; }
+    .btn-solid, .btn-line, .btn-ghost { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:13px 26px; border-radius:999px; font-weight:700; font-size:0.9rem; text-decoration:none; min-height:46px; cursor:pointer; border:none; transition:transform 0.22s, opacity 0.2s; }
+    .btn-solid { background:var(--acc); color:var(--acc-t); }
+    .btn-solid:hover { transform:translateY(-2px); opacity:0.94; }
+    .btn-line { background:transparent; border:1.5px solid var(--ink); color:var(--ink); }
+    .btn-ghost { background:rgba(255,255,255,0.14); border:1px solid rgba(255,255,255,0.38); color:#fff; backdrop-filter:blur(8px); }
+    .eyebrow { display:inline-block; font-size:0.76rem; font-weight:700; text-transform:uppercase; letter-spacing:0.18em; color:var(--acc); margin-bottom:12px; }
 
-    .marquee { background:var(--surface); border-top:1px solid var(--border); border-bottom:1px solid var(--border); overflow:hidden; padding:15px 0; }
-    .marquee-track { display:flex; gap:44px; white-space:nowrap; animation:scrollX 24s linear infinite; font-family:'Syne',sans-serif; font-size:0.95rem; text-transform:uppercase; letter-spacing:0.12em; color:var(--cyan); }
-    @keyframes scrollX { from { transform:translateX(0); } to { transform:translateX(-50%); } }
+    /* 10 Distinct Hero Engines */
+    .hero-bocado { padding:42px 0 68px; }
+    .bocado-top { text-align:center; margin-bottom:-28px; position:relative; z-index:2; }
+    .bocado-wordmark { font-size:clamp(3.2rem,9.5vw,7.4rem); line-height:0.92; letter-spacing:-0.04em; color:var(--ink); }
+    .bocado-photo-wrap { position:relative; border-radius:32px; overflow:hidden; height:clamp(300px,54vh,520px); cursor:zoom-in; box-shadow:0 30px 70px rgba(24,18,12,0.16); }
+    .bocado-photo-wrap img { width:100%; height:100%; object-fit:cover; }
+    .bocado-caption { position:absolute; bottom:18px; left:18px; right:18px; background:rgba(16,14,12,0.75); backdrop-filter:blur(10px); color:#fff; padding:12px 18px; border-radius:14px; display:flex; justify-content:space-between; font-size:0.86rem; }
+    .bocado-meta { display:grid; grid-template-columns:1.2fr 0.8fr; gap:28px; align-items:center; margin-top:32px; }
+    .bocado-meta p { font-size:1.08rem; color:var(--muted); }
+    .bocado-actions { display:flex; gap:12px; flex-wrap:wrap; justify-content:flex-end; }
 
-    section.pad { padding:92px 0; }
-    .reveal { opacity:0; transform:translateY(24px); transition:all 0.7s ease; }
+    .hero-split { display:grid; grid-template-columns:1fr 1fr; min-height:90dvh; }
+    .split-left { padding:72px 7% 64px 8%; display:flex; flex-direction:column; justify-content:center; }
+    .split-left h1 { font-size:clamp(2.5rem,4.6vw,4.1rem); line-height:1.05; margin-bottom:18px; }
+    .split-left p { color:var(--muted); font-size:1.04rem; margin-bottom:26px; }
+    .split-facts { display:grid; gap:12px; padding:20px 0; border-top:1px solid var(--bdr); border-bottom:1px solid var(--bdr); }
+    .split-facts small { display:block; font-size:0.72rem; text-transform:uppercase; letter-spacing:0.14em; color:var(--acc); }
+    .split-right img { width:100%; height:100%; object-fit:cover; display:block; min-height:420px; }
+
+    .hero-glace { position:relative; min-height:92dvh; display:flex; align-items:flex-end; padding:110px 0 56px; color:#fff; overflow:hidden; }
+    .hero-full-img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; filter:brightness(0.65); }
+    .hero-glow-scrim { position:absolute; inset:0; background:radial-gradient(circle at 78% 22%, color-mix(in srgb, var(--acc) 30%, transparent), transparent 46%), linear-gradient(180deg,rgba(8,9,13,0.25),rgba(8,9,13,0.94)); }
+    .glace-content { position:relative; z-index:2; }
+    .glace-content h1 { font-size:clamp(2.8rem,6vw,5rem); line-height:1.01; max-width:780px; margin-bottom:16px; }
+    .glace-content p { color:rgba(255,255,255,0.84); max-width:560px; font-size:1.05rem; }
+    .glace-strip { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:14px; margin-top:38px; padding-top:24px; border-top:1px solid rgba(255,255,255,0.16); }
+    .g-strip-item { background:rgba(255,255,255,0.08); backdrop-filter:blur(12px); border:1px solid rgba(255,255,255,0.14); border-radius:14px; padding:14px 16px; }
+    .g-strip-item span { display:block; font-size:0.72rem; color:var(--acc); font-weight:700; margin-bottom:4px; }
+
+    .hero-dimension { padding:56px 0 76px; }
+    .dim-title { font-size:clamp(2.8rem,7vw,5.8rem); line-height:0.94; text-transform:uppercase; letter-spacing:-0.03em; margin-bottom:32px; }
+    .dim-stage { display:grid; grid-template-columns:1.35fr 0.65fr; gap:22px; align-items:stretch; }
+    .dim-photo { border-radius:16px; overflow:hidden; border:2px solid var(--ink); min-height:380px; }
+    .dim-photo img { width:100%; height:100%; object-fit:cover; display:block; }
+    .dim-cards { display:grid; gap:14px; }
+    .dim-card { background:var(--surf); border:2px solid var(--ink); border-radius:14px; padding:20px; box-shadow:6px 6px 0 var(--acc); }
+    .dim-card span { display:block; font-size:0.72rem; font-weight:800; letter-spacing:0.14em; color:var(--acc); margin-bottom:4px; }
+
+    .hero-qclay { padding:64px 0 72px; }
+    .qclay-top h1 { font-size:clamp(2.4rem,5.4vw,4.5rem); line-height:1.06; margin-bottom:18px; }
+    .inline-pill { display:inline-block; width:clamp(80px,11vw,140px); height:clamp(38px,5.2vw,62px); border-radius:999px; overflow:hidden; vertical-align:middle; margin:0 6px; border:2px solid var(--acc); }
+    .inline-pill img { width:100%; height:100%; object-fit:cover; }
+    .qclay-top p { color:var(--muted); max-width:600px; font-size:1.05rem; }
+    .qclay-banner { margin-top:38px; border-radius:40px; overflow:hidden; height:clamp(280px,48vh,460px); }
+    .qclay-banner img { width:100%; height:100%; object-fit:cover; }
+
+    .hero-kamui { position:relative; min-height:92dvh; display:flex; align-items:center; text-align:center; padding:110px 0 72px; color:#fff; overflow:hidden; }
+    .kamui-scrim { position:absolute; inset:0; background:linear-gradient(180deg,rgba(12,16,22,0.48),rgba(12,16,22,0.88)); }
+    .kamui-center { position:relative; z-index:2; max-width:860px; }
+    .kamui-center h1 { font-size:clamp(2.6rem,5.4vw,4.5rem); line-height:1.08; letter-spacing:0.03em; margin-bottom:18px; }
+    .kamui-center p { color:rgba(255,255,255,0.86); max-width:620px; margin:0 auto 32px; font-size:1.05rem; }
+    .booking-bar { background:rgba(255,255,255,0.12); backdrop-filter:blur(18px); border:1px solid rgba(255,255,255,0.28); border-radius:20px; padding:18px 22px; display:grid; grid-template-columns:1fr 1fr auto; gap:18px; align-items:center; text-align:left; }
+    .booking-bar small { display:block; font-size:0.7rem; text-transform:uppercase; letter-spacing:0.14em; color:#F2D29B; }
+
+    .hero-botanical { padding:72px 0 84px; background:radial-gradient(circle at 80% 20%, color-mix(in srgb, var(--acc) 22%, transparent), transparent 48%), var(--bg); }
+    .bot-grid { display:grid; grid-template-columns:1.1fr 0.9fr; gap:44px; align-items:center; }
+    .bot-grid h1 { font-size:clamp(2.6rem,5.2vw,4.4rem); line-height:1.04; margin-bottom:18px; }
+    .bot-grid p { color:var(--muted); font-size:1.05rem; }
+    .bot-card { background:var(--surf); border:1px solid var(--bdr); border-radius:28px; overflow:hidden; box-shadow:0 28px 60px rgba(0,0,0,0.4); }
+    .bot-card img { width:100%; height:360px; object-fit:cover; display:block; }
+    .bot-info { padding:22px; display:grid; gap:4px; }
+    .bot-info span { font-size:0.88rem; color:var(--muted); }
+
+    .hero-mag { padding:44px 0 72px; }
+    .mag-frame { border:2px solid var(--ink); padding:32px; background:var(--surf); }
+    .mag-meta { display:flex; justify-content:space-between; font-size:0.78rem; font-weight:700; text-transform:uppercase; letter-spacing:0.14em; color:var(--acc); padding-bottom:14px; border-bottom:1px solid var(--bdr); margin-bottom:22px; }
+    .mag-frame h1 { font-size:clamp(2.5rem,5.4vw,4.4rem); line-height:1.02; margin-bottom:26px; }
+    .mag-grid { display:grid; grid-template-columns:1.35fr 0.65fr; gap:28px; align-items:stretch; }
+    .mag-photo img { width:100%; height:100%; min-height:340px; object-fit:cover; display:block; }
+    .mag-side { display:flex; flex-direction:column; justify-content:space-between; gap:18px; }
+    .mag-box { padding:16px; background:var(--alt); border-left:3px solid var(--acc); }
+    .mag-box small { display:block; font-size:0.72rem; text-transform:uppercase; letter-spacing:0.12em; color:var(--acc); }
+
+    .hero-clay { padding:110px 0 64px; }
+    .clay-card { background:var(--surf); border-radius:36px; padding:40px; display:grid; grid-template-columns:1.05fr 0.95fr; gap:36px; align-items:center; box-shadow:0 26px 60px rgba(30,20,16,0.08), inset 0 2px 0 rgba(255,255,255,0.9); border:1px solid var(--bdr); }
+    .clay-pill { display:inline-block; background:var(--alt); color:var(--acc); padding:7px 16px; border-radius:999px; font-size:0.78rem; font-weight:700; margin-bottom:16px; }
+    .clay-copy h1 { font-size:clamp(2.5rem,4.8vw,4rem); line-height:1.04; margin-bottom:16px; }
+    .clay-copy p { color:var(--muted); font-size:1.04rem; }
+    .clay-photo { border-radius:28px; overflow:hidden; height:400px; }
+    .clay-photo img { width:100%; height:100%; object-fit:cover; }
+
+    .hero-steel { background:#0E1525; color:#fff; padding:78px 0; }
+    .steel-grid { display:grid; grid-template-columns:1.05fr 0.95fr; gap:44px; align-items:center; }
+    .steel-grid h1 { font-size:clamp(2.5rem,4.8vw,4.1rem); line-height:1.06; margin-bottom:18px; }
+    .steel-grid p { color:#C7D0E0; font-size:1.04rem; }
+    .steel-photo { border:1px solid rgba(255,255,255,0.2); overflow:hidden; height:400px; }
+    .steel-photo img { width:100%; height:100%; object-fit:cover; }
+
+    /* Marquee & Press */
+    .marquee { background:var(--ink); color:var(--bg); overflow:hidden; padding:14px 0; }
+    .mq-track { display:flex; gap:36px; white-space:nowrap; animation:mq 26s linear infinite; font-family:'Syne',serif; font-size:1.05rem; }
+    @keyframes mq { from{transform:translateX(0);} to{transform:translateX(-50%);} }
+    .press-bar { background:var(--alt); border-bottom:1px solid var(--bdr); padding:18px 0; }
+    .press-row { display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:10px 28px; }
+    .press-lbl { font-size:0.72rem; font-weight:700; text-transform:uppercase; letter-spacing:0.16em; color:var(--muted); }
+    .p-tag { font-weight:700; font-size:0.92rem; }
+
+    /* Sections & Offering Variants */
+    .sec { padding:86px 0; }
+    .sec.alt { background:var(--alt); border-top:1px solid var(--bdr); border-bottom:1px solid var(--bdr); }
+    .sec-top { margin-bottom:36px; }
+    .sec-top h2 { font-size:clamp(2rem,3.6vw,2.9rem); line-height:1.08; }
+    .reveal { opacity:0; transform:translateY(22px); transition:all 0.7s ease; }
     .reveal.visible { opacity:1; transform:none; }
-    .sec-head { display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:18px; margin-bottom:36px; }
-    .tabs { display:flex; gap:8px; flex-wrap:wrap; }
-    .tab { padding:9px 18px; border-radius:999px; border:1px solid var(--border); background:var(--surface); color:var(--muted); font-weight:600; font-size:0.86rem; cursor:pointer; transition:0.2s; }
-    .tab.active,.tab:hover { background:var(--violet); color:#fff; border-color:var(--violet); }
 
-    .grid-4 { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; }
-    .card { background:var(--surface); border:1px solid var(--border); border-radius:20px; padding:28px; transition:border-color 0.25s, transform 0.25s; }
-    .card:hover { border-color:var(--cyan); transform:translateY(-4px); }
-    .tag { display:inline-block; font-size:0.72rem; font-weight:700; text-transform:uppercase; letter-spacing:0.1em; color:var(--cyan); margin-bottom:10px; }
-    .card h3 { font-size:1.3rem; margin-bottom:8px; }
-    .card p { color:var(--muted); font-size:0.93rem; }
+    .card-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(270px,1fr)); gap:22px; }
+    .o-card { background:var(--surf); border:1px solid var(--bdr); border-radius:20px; padding:28px; transition:transform 0.25s, border-color 0.25s; }
+    .o-card:hover { transform:translateY(-4px); border-color:var(--acc); }
+    .o-pill { font-size:0.72rem; font-weight:700; text-transform:uppercase; letter-spacing:0.12em; color:var(--acc); display:block; margin-bottom:8px; }
+    .o-card h3 { font-size:1.38rem; margin-bottom:8px; }
+    .o-card p { color:var(--muted); font-size:0.94rem; }
 
-    .faq-list { display:grid; gap:14px; max-width:860px; margin-top:28px; }
-    .faq-item { background:var(--surface); border:1px solid var(--border); border-radius:18px; overflow:hidden; }
-    .faq-item.open { border-color:var(--cyan); }
-    .faq-q { width:100%; background:none; border:none; padding:22px 26px; text-align:left; display:flex; justify-content:space-between; align-items:center; gap:16px; cursor:pointer; font-family:'Syne',sans-serif; font-size:1.08rem; font-weight:700; color:#fff; }
-    .faq-icon { width:28px; height:28px; border-radius:50%; background:var(--card); display:inline-flex; align-items:center; justify-content:center; color:var(--cyan); flex-shrink:0; transition:transform 0.3s; }
-    .faq-item.open .faq-icon { transform:rotate(45deg); background:var(--cyan); color:#08070F; }
-    .faq-a { max-height:0; overflow:hidden; transition:max-height 0.35s ease; }
-    .faq-a p { padding:0 26px 22px; color:var(--muted); font-size:0.94rem; }
+    .row-list { display:grid; border-top:1px solid var(--bdr); }
+    .row-item { display:grid; grid-template-columns:56px 1fr 40px; gap:18px; align-items:center; padding:24px 12px; border-bottom:1px solid var(--bdr); text-decoration:none; color:inherit; transition:background 0.2s, padding-left 0.2s; }
+    .row-item:hover { background:var(--surf); padding-left:20px; }
+    .row-idx { font-weight:800; color:var(--acc); font-size:0.9rem; }
+    .row-pill { font-size:0.72rem; font-weight:700; text-transform:uppercase; letter-spacing:0.12em; color:var(--acc); }
+    .row-main h3 { font-size:1.35rem; margin:2px 0 4px; }
+    .row-main p { color:var(--muted); font-size:0.93rem; }
+    .row-arrow { font-size:1.3rem; color:var(--acc); }
 
-    .book-grid { display:grid; grid-template-columns:1fr 1fr; gap:28px; }
-    .panel { background:var(--surface); border:1px solid var(--border); border-radius:24px; padding:40px; }
-    label { display:block; font-size:0.8rem; font-weight:600; color:var(--muted); margin-bottom:6px; }
-    input, select, textarea { width:100%; padding:13px 16px; border-radius:12px; border:1px solid var(--border); background:var(--bg); color:#fff; font-family:inherit; font-size:0.94rem; outline:none; }
-    input:focus, select:focus, textarea:focus { border-color:var(--cyan); }
-    footer { padding:40px 0 28px; border-top:1px solid var(--border); color:var(--muted); font-size:0.85rem; }
-    @media(max-width:860px){ .hero-grid,.book-grid{ grid-template-columns:1fr; } .nav-links{ display:none; } }
-  
-    /* Agency Upgrades: Press Strip, Live Status, Lightbox, Embedded Maps, Social Hub & Floating CTAs */
-    .press-strip { background:#161328; border-bottom:1px solid #272242; padding:22px 0; }
-    .press-inner { display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:14px 36px; }
-    .press-label { font-size:0.72rem; font-weight:700; text-transform:uppercase; letter-spacing:0.16em; color:#A5A0BE; }
-    .press-badge { font-weight:700; font-size:0.95rem; color:#F7F6FC; opacity:0.86; letter-spacing:0.02em; }
+    .menu-cols { display:grid; grid-template-columns:1fr 1fr; gap:24px 44px; }
+    .menu-row { padding-bottom:20px; border-bottom:1px dashed var(--bdr); }
+    .menu-row-top { display:flex; justify-content:space-between; align-items:baseline; gap:12px; margin-bottom:6px; }
+    .menu-row h3 { font-size:1.35rem; }
+    .menu-tag { font-size:0.72rem; font-weight:700; text-transform:uppercase; letter-spacing:0.1em; color:var(--acc); white-space:nowrap; }
+    .menu-row p { color:var(--muted); font-size:0.94rem; }
 
-    .live-badge { display:inline-flex; align-items:center; gap:7px; padding:5px 12px; border-radius:999px; font-size:0.75rem; font-weight:700; background:rgba(34,197,94,0.16); color:#22C55E; border:1px solid rgba(34,197,94,0.35); margin-left:10px; vertical-align:middle; }
-    .live-badge.closed { background:rgba(239,68,68,0.14); color:#F87171; border-color:rgba(239,68,68,0.3); }
-    .live-dot { width:7px; height:7px; border-radius:50%; background:currentColor; animation:blink 1.8s infinite; }
-    @keyframes blink { 0%,100% { opacity:1; } 50% { opacity:0.35; } }
+    .arch-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); border-top:1.5px solid var(--ink); border-left:1.5px solid var(--ink); }
+    .arch-cell { background:var(--surf); padding:30px; border-right:1.5px solid var(--ink); border-bottom:1.5px solid var(--ink); }
+    .arch-num { font-size:2rem; font-family:'Syne',serif; color:var(--acc); display:block; margin-bottom:10px; }
+    .arch-cat { font-size:0.72rem; font-weight:700; text-transform:uppercase; letter-spacing:0.14em; color:var(--muted); display:block; margin-bottom:6px; }
+    .arch-cell h3 { font-size:1.32rem; margin-bottom:8px; }
+    .arch-cell p { color:var(--muted); font-size:0.93rem; }
 
-    .enh-sec { padding:84px 0; }
-    .enh-alt { background:#161328; border-top:1px solid #272242; border-bottom:1px solid #272242; }
-    .enh-eyebrow { color:#8B5CF6; font-size:0.76rem; font-weight:700; text-transform:uppercase; letter-spacing:0.18em; display:block; margin-bottom:10px; }
-    .enh-title { font-size:clamp(1.9rem,3.4vw,2.75rem); line-height:1.1; margin-bottom:12px; color:#F7F6FC; }
-    .enh-sub { color:#A5A0BE; max-width:620px; font-size:0.96rem; margin-bottom:32px; }
+    /* Gallery, Socials, Map, FAQ, Contact */
+    .gal-split { display:grid; grid-template-columns:1.25fr 0.75fr; gap:24px; align-items:stretch; }
+    .gal-frame { position:relative; border-radius:24px; overflow:hidden; cursor:zoom-in; border:1px solid var(--bdr); min-height:360px; }
+    .arch-frame { border-radius:200px 200px 24px 24px; }
+    .gal-frame img { width:100%; height:100%; object-fit:cover; display:block; }
+    .gal-bar { position:absolute; bottom:14px; left:14px; right:14px; background:rgba(12,12,16,0.8); backdrop-filter:blur(10px); color:#fff; padding:10px 14px; border-radius:12px; font-size:0.82rem; display:flex; justify-content:space-between; }
+    .gal-side { display:grid; gap:16px; }
+    .proof-box { background:var(--surf); border:1px solid var(--bdr); border-radius:18px; padding:22px; }
+    .p-num { font-size:0.74rem; font-weight:800; color:var(--acc); letter-spacing:0.12em; display:block; margin-bottom:4px; }
+    .proof-box h3 { font-size:1.15rem; margin-bottom:4px; }
+    .proof-box p { color:var(--muted); font-size:0.9rem; }
 
-    .proof-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:20px; }
-    .proof-card { background:#121020; border:1px solid #272242; border-radius:20px; padding:26px; display:flex; flex-direction:column; gap:10px; transition:transform 0.25s; }
-    .proof-card:hover { transform:translateY(-4px); border-color:#8B5CF6; }
-    .proof-card h3 { font-size:1.18rem; color:#F7F6FC; }
-    .proof-card p { color:#A5A0BE; font-size:0.93rem; }
+    .soc-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:20px; }
+    .soc-box { background:var(--surf); border:1px solid var(--bdr); border-radius:20px; padding:26px; display:flex; flex-direction:column; justify-content:space-between; gap:14px; }
+    .soc-plat { font-size:0.74rem; font-weight:700; text-transform:uppercase; letter-spacing:0.12em; color:var(--acc); }
+    .soc-box h3 { font-size:1.25rem; margin:4px 0; }
+    .soc-box p { color:var(--muted); font-size:0.92rem; }
+    .soc-cta { display:inline-flex; padding:10px 18px; border-radius:999px; background:var(--acc); color:var(--acc-t); font-weight:700; font-size:0.85rem; text-decoration:none; width:fit-content; }
+    .map-box { margin-top:26px; border-radius:22px; overflow:hidden; border:1px solid var(--bdr); }
+    .map-box iframe { width:100%; height:340px; border:0; display:block; }
 
-    .gal-grid { display:grid; grid-template-columns:1.35fr 0.65fr; gap:20px; align-items:stretch; }
-    .gal-item { position:relative; border-radius:22px; overflow:hidden; cursor:zoom-in; border:1px solid #272242; min-height:290px; }
-    .gal-item img { width:100%; height:100%; object-fit:cover; transition:transform 0.55s ease; display:block; }
-    .gal-item:hover img { transform:scale(1.05); }
-    .gal-cap { position:absolute; bottom:14px; left:14px; right:14px; background:rgba(12,12,16,0.78); backdrop-filter:blur(10px); color:#fff; padding:10px 14px; border-radius:12px; font-size:0.82rem; display:flex; justify-content:space-between; align-items:center; gap:10px; }
+    .faq-wrap { display:grid; gap:12px; max-width:860px; }
+    .faq-row { background:var(--surf); border:1px solid var(--bdr); border-radius:16px; overflow:hidden; }
+    .faq-row.open { border-color:var(--acc); }
+    .faq-btn { width:100%; background:none; border:none; padding:20px 24px; text-align:left; display:flex; justify-content:space-between; align-items:center; gap:14px; cursor:pointer; font-family:'Syne',serif; font-size:1.15rem; font-weight:600; color:var(--ink); min-height:48px; }
+    .faq-plus { width:28px; height:28px; border-radius:50%; background:var(--alt); color:var(--acc); display:inline-flex; align-items:center; justify-content:center; flex-shrink:0; transition:transform 0.28s; font-family:'Inter',sans-serif; }
+    .faq-row.open .faq-plus { transform:rotate(45deg); background:var(--acc); color:var(--acc-t); }
+    .faq-body { max-height:0; overflow:hidden; transition:max-height 0.35s ease; }
+    .faq-body p { padding:0 24px 20px; color:var(--muted); font-size:0.94rem; }
 
-    .soc-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; }
-    .soc-card { background:#121020; border:1px solid #272242; border-radius:20px; padding:26px; display:flex; flex-direction:column; justify-content:space-between; gap:16px; transition:transform 0.25s, border-color 0.25s; }
-    .soc-card:hover { transform:translateY(-4px); border-color:#8B5CF6; }
-    .soc-handle { font-size:0.78rem; font-weight:700; text-transform:uppercase; letter-spacing:0.12em; color:#8B5CF6; }
-    .soc-card h3 { font-size:1.25rem; color:#F7F6FC; margin:4px 0 6px; }
-    .soc-card p { color:#A5A0BE; font-size:0.92rem; }
-    .soc-btn { display:inline-flex; align-items:center; justify-content:center; padding:10px 18px; border-radius:999px; background:#8B5CF6; color:#FFFFFF; font-weight:700; font-size:0.86rem; text-decoration:none; width:fit-content; transition:opacity 0.2s; }
-    .soc-btn:hover { opacity:0.9; }
+    .contact-grid { display:grid; grid-template-columns:1fr 1fr; gap:30px; align-items:stretch; }
+    .contact-info, .contact-form { background:var(--surf); border:1px solid var(--bdr); border-radius:24px; padding:38px; }
+    .contact-info h2 { font-size:2rem; margin-bottom:12px; }
+    .c-addr { font-size:1.02rem; font-weight:600; margin-bottom:8px; }
+    .c-meta { color:var(--muted); font-size:0.94rem; }
+    .contact-form { display:grid; gap:14px; }
+    .contact-form h3 { font-size:1.55rem; margin-bottom:4px; }
+    label { display:block; font-size:0.82rem; font-weight:600; color:var(--muted); margin-bottom:5px; }
+    input, select, textarea { width:100%; padding:13px 15px; border-radius:12px; border:1px solid var(--bdr); background:var(--bg); color:var(--ink); font-family:inherit; font-size:16px; outline:none; }
+    input:focus, select:focus, textarea:focus { border-color:var(--acc); }
 
-    .map-wrap { border-radius:24px; overflow:hidden; border:1px solid #272242; margin-top:28px; box-shadow:0 18px 40px rgba(0,0,0,0.12); background:#121020; }
-    .map-wrap iframe { width:100%; height:360px; border:0; display:block; }
+    /* Lightbox + Floating WhatsApp + Mobile Hamburger Drawer */
+    .lb { position:fixed; inset:0; background:rgba(8,8,12,0.92); backdrop-filter:blur(10px); z-index:200; display:none; align-items:center; justify-content:center; padding:24px; }
+    .lb.open { display:flex; }
+    .lb-box { max-width:1000px; width:100%; position:relative; }
+    .lb-box img { width:100%; max-height:78vh; object-fit:contain; border-radius:16px; display:block; }
+    .lb-cap { color:#E5E7EB; text-align:center; margin-top:10px; font-size:0.9rem; }
+    .lb-x { position:absolute; top:-42px; right:0; background:rgba(255,255,255,0.16); border:1px solid rgba(255,255,255,0.3); color:#fff; padding:6px 14px; border-radius:999px; cursor:pointer; font-weight:700; }
 
-    /* Lightbox Modal */
-    .lb-modal { position:fixed; inset:0; background:rgba(8,8,12,0.92); backdrop-filter:blur(10px); z-index:200; display:none; align-items:center; justify-content:center; padding:24px; }
-    .lb-modal.open { display:flex; }
-    .lb-inner { max-width:1020px; width:100%; position:relative; }
-    .lb-inner img { width:100%; max-height:78vh; object-fit:contain; border-radius:18px; display:block; }
-    .lb-caption { color:#E5E7EB; text-align:center; margin-top:12px; font-size:0.92rem; }
-    .lb-close { position:absolute; top:-44px; right:0; background:rgba(255,255,255,0.15); border:1px solid rgba(255,255,255,0.3); color:#fff; padding:6px 14px; border-radius:999px; cursor:pointer; font-weight:700; font-size:0.85rem; }
-
-    /* Floating WhatsApp + Mobile Bottom Bar */
-    .wa-float { position:fixed; bottom:24px; right:24px; z-index:90; background:#25D366; color:#fff; text-decoration:none; padding:13px 20px; border-radius:999px; font-weight:700; font-size:0.9rem; display:inline-flex; align-items:center; gap:8px; box-shadow:0 12px 30px rgba(37,211,102,0.38); transition:transform 0.25s; }
-    .wa-float:hover { transform:translateY(-3px) scale(1.03); }
-    .mob-bar { display:none; position:fixed; bottom:0; left:0; right:0; z-index:95; background:rgba(15,15,20,0.95); backdrop-filter:blur(14px); border-top:1px solid rgba(255,255,255,0.12); padding:10px 12px; gap:8px; }
-    .mob-bar a { flex:1; text-align:center; padding:10px 8px; border-radius:10px; font-size:0.82rem; font-weight:700; text-decoration:none; color:#fff; background:rgba(255,255,255,0.1); }
+    .wa-float { position:fixed; bottom:24px; right:24px; z-index:90; background:#25D366; color:#fff; text-decoration:none; padding:13px 20px; border-radius:999px; font-weight:700; font-size:0.9rem; box-shadow:0 12px 30px rgba(37,211,102,0.38); }
+    .mob-bar { display:none; position:fixed; bottom:0; left:0; right:0; z-index:95; background:rgba(14,15,20,0.96); backdrop-filter:blur(14px); border-top:1px solid rgba(255,255,255,0.12); padding:10px 12px max(10px,env(safe-area-inset-bottom,10px)); gap:8px; }
+    .mob-bar a { flex:1; text-align:center; padding:11px 8px; border-radius:10px; font-size:0.84rem; font-weight:700; text-decoration:none; color:#fff; background:rgba(255,255,255,0.1); min-height:44px; display:flex; align-items:center; justify-content:center; }
     .mob-bar a.primary { background:#25D366; color:#0B1F12; }
-    @media(max-width:768px) {
-      .gal-grid { grid-template-columns:1fr; }
-      .wa-float { display:none; }
-      .mob-bar { display:flex; }
-      body { padding-bottom:66px; }
-    }
-    
-  
-    /* Bulletproof iOS Safari + Android Chrome + Desktop Responsive Polish */
-    html { -webkit-text-size-adjust: 100%; overflow-x: clip; }
-    body { overflow-x: clip; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
-    .hero { min-height: 92svh; min-height: 92dvh; }
-    input, select, textarea { font-size: 16px !important; } /* Prevents iOS Safari auto-zoom on focus */
-    .btn, .tab, .faq-q, .soc-btn { min-height: 44px; } /* Apple HIG & Android Material touch target */
-    .mob-menu-btn { display: none; align-items: center; justify-content: center; width: 42px; height: 42px; border-radius: 999px; border: 1px solid rgba(150,150,150,0.35); background: transparent; color: inherit; cursor: pointer; font-size: 1.15rem; font-weight: 700; flex-shrink: 0; }
-    .mob-drawer { display: none; position: fixed; top: calc(74px + env(safe-area-inset-top, 0px)); left: 4%; right: 4%; z-index: 80; background: rgba(16,16,22,0.96); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid rgba(255,255,255,0.14); border-radius: 20px; padding: 16px; flex-direction: column; gap: 6px; box-shadow: 0 24px 48px rgba(0,0,0,0.42); }
-    .mob-drawer.open { display: flex; }
-    .mob-drawer a { color: #F5F6F8; text-decoration: none; padding: 12px 16px; border-radius: 12px; font-weight: 600; font-size: 0.96rem; min-height: 44px; display: flex; align-items: center; }
-    .mob-drawer a:hover, .mob-drawer a:active { background: rgba(255,255,255,0.1); }
-    @media (max-width: 900px) {
-      header { top: max(10px, env(safe-area-inset-top, 10px)); width: 94%; padding: 8px 10px 8px 16px; }
-      .mob-menu-btn { display: inline-flex; }
-      .hero { padding-top: calc(112px + env(safe-area-inset-top, 0px)); padding-bottom: 52px; }
-      .hero h1 { font-size: clamp(2.1rem, 8.5vw, 3.1rem); }
-      .mob-bar { padding-bottom: max(10px, env(safe-area-inset-bottom, 10px)); }
-      body { padding-bottom: calc(68px + env(safe-area-inset-bottom, 0px)); }
-      .map-wrap iframe { height: 280px; }
-    }
-    @media (max-width: 430px) {
-      .container { width: 93%; }
-      .panel, .form-card, .visit-info, .visit-dark, .visit-card, .visit-box, .cta-panel, .cta-bar, .cta-box { padding: 26px 20px !important; }
-      header .btn { padding: 9px 14px; font-size: 0.82rem; }
-    }
 
-  
-    /* Archetype B: Cinema Dark Luxury */
-    .hero-scrim { background:radial-gradient(circle at 20% 20%, rgba(224,142,59,0.16), transparent 45%), linear-gradient(180deg, rgba(8,9,13,0.35) 0%, rgba(8,9,13,0.58) 50%, rgba(8,9,13,0.96) 100%) !important; }
-    .menu-card, .tile, .card, .proof-card, .soc-card, .panel { border-radius:16px !important; position:relative; overflow:hidden; transition:transform 0.3s cubic-bezier(.22,1,.36,1), box-shadow 0.3s ease, border-color 0.3s ease !important; }
-    .menu-card:hover, .tile:hover, .card:hover, .proof-card:hover, .soc-card:hover { box-shadow:0 20px 50px rgba(0,0,0,0.38), 0 0 0 1px rgba(224,142,59,0.35) !important; }
-    .float-card, .glass-panel, .glass-card { border-left:3px solid #E08E3B !important; border-radius:16px !important; }
-    
-    /* === FIXED BULLETPROOF iOS & ANDROID HAMBURGER MENU + DRAWER === */
-    html { -webkit-text-size-adjust: 100%; overflow-x: clip; }
-    body { overflow-x: clip; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
-    .hero { min-height: 92svh; min-height: 92dvh; }
-    input, select, textarea { font-size: 16px !important; }
-    .btn, .tab, .faq-q, .soc-btn { min-height: 44px; }
+    .hb-btn { display:none; flex-direction:column; justify-content:center; align-items:center; gap:5px; width:44px; height:44px; border-radius:12px; border:1px solid var(--bdr); background:transparent; color:var(--ink); cursor:pointer; flex-shrink:0; }
+    .hdr-steel .hb-btn { color:#fff; border-color:rgba(255,255,255,0.28); }
+    .hb-btn span { display:block; width:20px; height:2px; background:currentColor; border-radius:2px; }
+    .hb-bg { position:fixed; inset:0; z-index:140; background:rgba(8,10,15,0.62); backdrop-filter:blur(6px); opacity:0; pointer-events:none; transition:opacity 0.25s; }
+    .hb-bg.open { opacity:1; pointer-events:auto; }
+    .hb-drawer { position:fixed; top:0; right:0; bottom:0; z-index:150; width:min(320px,84vw); background:#12141B; color:#F5F6FA; padding:calc(20px + env(safe-area-inset-top,0px)) 20px calc(24px + env(safe-area-inset-bottom,0px)); display:flex; flex-direction:column; justify-content:space-between; transform:translateX(104%); transition:transform 0.3s cubic-bezier(.22,1,.36,1); box-shadow:-20px 0 60px rgba(0,0,0,0.5); }
+    .hb-drawer.open { transform:translateX(0); }
+    .hb-top { display:flex; justify-content:space-between; align-items:center; padding-bottom:14px; border-bottom:1px solid rgba(255,255,255,0.12); }
+    .hb-close { width:40px; height:40px; border-radius:10px; border:1px solid rgba(255,255,255,0.2); background:rgba(255,255,255,0.08); color:#fff; font-size:1.3rem; cursor:pointer; }
+    .hb-links { display:flex; flex-direction:column; gap:6px; margin-top:14px; }
+    .hb-links a { color:#E5E7EB; text-decoration:none; padding:13px 14px; border-radius:12px; font-weight:600; min-height:46px; display:flex; justify-content:space-between; align-items:center; }
+    .hb-links a:hover { background:rgba(255,255,255,0.1); }
+    .hb-cta { display:flex; align-items:center; justify-content:center; min-height:48px; border-radius:12px; background:#25D366; color:#0B1F12; font-weight:700; text-decoration:none; }
 
-    .hb-btn {
-      display: none;
-      align-items: center;
-      justify-content: center;
-      width: 44px;
-      height: 44px;
-      border-radius: 12px;
-      border: 1px solid rgba(150,150,150,0.35);
-      background: rgba(150,150,150,0.1);
-      color: inherit;
-      cursor: pointer;
-      flex-shrink: 0;
-      padding: 0;
-      transition: background 0.2s ease, transform 0.2s ease;
-    }
-    .hb-btn:active { transform: scale(0.94); }
-    .hb-lines { display: flex; flex-direction: column; gap: 5px; width: 20px; }
-    .hb-lines span { display: block; height: 2px; width: 100%; background: currentColor; border-radius: 2px; transition: transform 0.25s ease, opacity 0.2s ease; }
+    footer { padding:40px 0 30px; border-top:1px solid var(--bdr); color:var(--muted); font-size:0.86rem; }
 
-    .hb-backdrop {
-      position: fixed; inset: 0; z-index: 140;
-      background: rgba(8, 10, 15, 0.62);
-      backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
-      opacity: 0; pointer-events: none; transition: opacity 0.28s ease;
+    @media(max-width:920px) {
+      .d-nav, .cta-pill, .hdr-loc { display:none !important; }
+      .hb-btn { display:inline-flex !important; }
+      .hdr-pill { top:max(10px,env(safe-area-inset-top,10px)); width:94%; }
+      .hero-split, .bocado-meta, .dim-stage, .booking-bar, .bot-grid, .mag-grid, .clay-card, .steel-grid, .menu-cols, .gal-split, .contact-grid { grid-template-columns:1fr !important; }
+      .split-left { padding:40px 5% !important; order:2; }
+      .split-right { order:1; max-height:46vh; }
+      .clay-card { padding:24px; border-radius:26px; }
+      .clay-photo { height:260px; }
+      .mag-frame { padding:20px; }
+      .contact-info, .contact-form { padding:24px; }
+      .wa-float { display:none !important; }
+      .mob-bar { display:flex !important; }
+      body { padding-bottom:calc(68px + env(safe-area-inset-bottom,0px)); }
+      .map-box iframe { height:260px; }
     }
-    .hb-backdrop.open { opacity: 1; pointer-events: auto; }
-
-    .hb-drawer {
-      position: fixed; top: 0; right: 0; bottom: 0; z-index: 150;
-      width: min(320px, 84vw);
-      background: #12141B;
-      color: #F5F6FA;
-      border-left: 1px solid rgba(255,255,255,0.12);
-      padding: calc(20px + env(safe-area-inset-top, 0px)) 20px calc(24px + env(safe-area-inset-bottom, 0px));
-      display: flex; flex-direction: column; justify-content: space-between; gap: 20px;
-      transform: translateX(104%);
-      transition: transform 0.32s cubic-bezier(.22,1,.36,1);
-      box-shadow: -20px 0 60px rgba(0,0,0,0.5);
-      overflow-y: auto;
-      -webkit-overflow-scrolling: touch;
-    }
-    .hb-drawer.open { transform: translateX(0); }
-    .hb-head { display: flex; align-items: center; justify-content: space-between; padding-bottom: 14px; border-bottom: 1px solid rgba(255,255,255,0.1); }
-    .hb-title { font-weight: 700; font-size: 1.05rem; color: #FFFFFF; }
-    .hb-close { width: 40px; height: 40px; border-radius: 10px; border: 1px solid rgba(255,255,255,0.2); background: rgba(255,255,255,0.08); color: #FFFFFF; font-size: 1.35rem; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; }
-    .hb-links { display: flex; flex-direction: column; gap: 6px; margin-top: 12px; }
-    .hb-links a { color: #E5E7EB; text-decoration: none; font-size: 1rem; font-weight: 600; padding: 13px 14px; border-radius: 12px; min-height: 46px; display: flex; align-items: center; justify-content: space-between; transition: background 0.18s; }
-    .hb-links a:hover, .hb-links a:active { background: rgba(255,255,255,0.1); color: #FFFFFF; }
-    .hb-cta { display: flex; flex-direction: column; gap: 10px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,0.1); }
-    .hb-cta a { display: flex; align-items: center; justify-content: center; min-height: 46px; border-radius: 12px; font-weight: 700; font-size: 0.94rem; text-decoration: none; background: #25D366; color: #0B1F12; }
-    .hb-cta a.sec { background: rgba(255,255,255,0.1); color: #FFFFFF; }
-
-    /* Hide any legacy duplicate mob-menu-btn/mob-drawer */
-    .mob-menu-btn, .mob-drawer { display: none !important; }
-
-    @media (max-width: 900px) {
-      header {
-        top: max(10px, env(safe-area-inset-top, 10px)) !important;
-        width: 94% !important;
-        padding: 8px 10px 8px 16px !important;
-      }
-      header .nav { flex-wrap: nowrap !important; gap: 10px !important; }
-      header .brand { font-size: 1.12rem !important; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 68vw; }
-      header .nav-links,
-      header .btn,
-      header .live-badge { display: none !important; }
-      .hb-btn { display: inline-flex !important; }
-      .hero { padding-top: calc(108px + env(safe-area-inset-top, 0px)) !important; padding-bottom: 52px !important; }
-      .hero h1 { font-size: clamp(2rem, 8.2vw, 3rem) !important; }
-      .mob-bar { display: flex !important; padding-bottom: max(10px, env(safe-area-inset-bottom, 10px)) !important; }
-      .wa-float { display: none !important; }
-      body { padding-bottom: calc(68px + env(safe-area-inset-bottom, 0px)) !important; }
-      .map-wrap iframe { height: 270px !important; }
-    }
-
-  
-    /* === PINTEREST-REDESIGN-START === */
-    /* Design Direction: Pin #100 Dimension Studio & #35 Purple (dimension_bold_studio) */
-    :root { --p-bg:#090812; --p-surf:#141126; --p-ink:#F7F6FC; --p-acc:#8B5CF6; --p-acc-t:#FFFFFF; }
-    
-    /* ENGINE 5: Dimension Studio Bold Edge-to-Edge + Brutalist Offset Cards (Pinterest #100, #5, #29) */
-    header { border-radius: 12px !important; border-width: 2px !important; }
-    .hero { min-height: 94dvh !important; }
-    .hero-scrim {
-      background: linear-gradient(135deg, color-mix(in srgb, var(--p-acc) 36%, rgba(8,8,14,0.85)) 0%, rgba(8,8,14,0.88) 70%) !important;
-    }
-    .hero h1 { font-size: clamp(2.9rem, 6.4vw, 5.4rem) !important; text-transform: uppercase; letter-spacing: -0.03em !important; line-height: 0.95 !important; }
-    .menu-card, .card, .proof-card, .soc-card, .panel, .faq-item {
-      border-radius: 10px !important;
-      border: 2px solid color-mix(in srgb, var(--p-acc) 45%, currentColor) !important;
-      transition: transform 0.2s cubic-bezier(.22,1,.36,1), box-shadow 0.2s ease !important;
-    }
-    .menu-card:hover, .card:hover, .proof-card:hover, .soc-card:hover {
-      transform: translate(-4px, -4px) !important;
-      box-shadow: 7px 7px 0 var(--p-acc) !important;
-    }
-    .btn { border-radius: 10px !important; text-transform: uppercase; letter-spacing: 0.06em; font-size: 0.84rem !important; }
-    .gal-item { border-radius: 12px !important; border: 2px solid var(--p-acc) !important; }
-    
-    /* === PINTEREST-REDESIGN-END === */
-
   </style>
 </head>
 <body>
-  <div class="progress-bar" id="progressBar"></div>
-  <header>
-    <div class="nav">
-      <a href="#" class="brand">SOTPLUGS<span>.</span>STUDIO</a>
-      <ul class="nav-links">
-        <li><a href="#rooms">Themed Rooms</a></li>
-        <li><a href="#faq">FAQ</a></li>
-        <li><a href="#book">Book Slot</a></li>
-      </ul>
-      <a href="https://wa.me/60162952477?text=Hi%20Sotplugs%20Studio%2C%20I%27d%20like%20to%20book%20a%20themed%20room%20slot!" target="_blank" rel="noopener noreferrer" class="btn btn-neon">Book Now</a>
-    </div>
-  </header>
-
-  <section class="hero">
-    <img src="./hero.jpg" alt="Sotplugs Studio futuristic LED stage photography room in Puchong Selangor" class="hero-bg" />
-    <div class="hero-scrim"></div>
-    <div class="container hero-grid">
-      <div>
-        <span class="eyebrow">Bandar Puteri, Puchong · Selangor</span>
-        <h1>10+ rotating themed sets built for epic shoots.</h1>
-        <p>From neon Idol Stages and Matrix rooms to tranquil Zen Gardens, LED-lit Chapels, and clean portrait backdrops — Sotplugs Studio transforms every concept and cosplay vision into reality.</p>
-        <div style="display:flex; flex-wrap:wrap; gap:12px;">
-          <a href="#rooms" class="btn btn-neon">Browse Themed Rooms</a>
-          <a href="https://www.facebook.com/sotplugs/" target="_blank" rel="noopener noreferrer" class="btn btn-glass">Facebook Gallery</a>
-        </div>
-      </div>
-      <div class="glass-card">
-        <div><small>Studio Address</small><strong>41-1, Jalan Puteri 1/6, Bandar Puteri, 47100 Puchong, Selangor</strong></div>
-        <div><small>Hours (Appointment Recommended)</small><strong>Mon–Fri 10 AM – 5 PM · Sat–Sun 9 AM – 8 PM</strong></div>
-        <div><small>Booking WhatsApp</small><strong>+60 16-295 2477</strong></div>
-      </div>
-    </div>
-  </section>
-
-  <div class="marquee" aria-hidden="true">
-    <div class="marquee-track">
-      <span>10+ Rotating Themes</span><span>•</span><span>Matrix Room</span><span>•</span><span>Idol Stage</span><span>•</span><span>Zen Garden</span><span>•</span><span>LED Chapel</span><span>•</span><span>Bandar Puteri Puchong</span><span>•</span>
-      <span>10+ Rotating Themes</span><span>•</span><span>Matrix Room</span><span>•</span><span>Idol Stage</span><span>•</span><span>Zen Garden</span><span>•</span><span>LED Chapel</span><span>•</span><span>Bandar Puteri Puchong</span><span>•</span>
-    </div>
-  </div>
-  <div class="press-strip">
-    <div class="container press-inner">
-      <span class="press-label">Featured &amp; Verified On</span>
-      <span class="press-badge">TheSmartLocal Malaysia</span><span class="press-badge">BeautyInsider MY</span><span class="press-badge">Lemon8 Malaysia</span>
-    </div>
-  </div>
-
-  <section id="rooms" class="pad">
-    <div class="container reveal">
-      <div class="sec-head">
-        <div><span class="eyebrow">Studio Setups</span><h2 style="font-size:clamp(2rem,3.6vw,3rem);">Multiple worlds under one roof</h2></div>
-        <div class="tabs">
-          <button class="tab active" data-filter="all" type="button">All Sets</button>
-          <button class="tab" data-filter="themed" type="button">Themed Rooms</button>
-          <button class="tab" data-filter="portrait" type="button">Portraits</button>
-        </div>
-      </div>
-      <div class="grid-4">
-        <div class="card" data-category="themed"><span class="tag">Sci-Fi &amp; Editorial</span><h3>Matrix Room</h3><p>High-contrast cinematic styling with controlled studio lighting for dramatic cosplay and editorial fashion shoots.</p></div>
-        <div class="card" data-category="themed"><span class="tag">Performance Set</span><h3>Idol Stage</h3><p>Spotlight-ready stage ambiance with vibrant lighting designed for idol cosplays, group shoots, and video reels.</p></div>
-        <div class="card" data-category="themed"><span class="tag">Atmospheric Set</span><h3>Zen Garden</h3><p>Serene traditional-inspired textures and soft framing for tranquil character portraits and aesthetic concepts.</p></div>
-        <div class="card" data-category="themed"><span class="tag">Customizable LED</span><h3>The Chapel</h3><p>Dramatic architectural set equipped with customizable LED lighting so you can shift moods from ethereal to gothic.</p></div>
-        <div class="card" data-category="portrait"><span class="tag">Clean Studio</span><h3>Colored Backdrops</h3><p>Crisp seamless colored backdrop setups for classic portraits, graduation photos, and small group sessions.</p></div>
-        <div class="card" data-category="portrait"><span class="tag">Flexible Rental</span><h3>Cosplay &amp; Concept Bookings</h3><p>Over 10 rotating room themes updated regularly — check our Facebook page or WhatsApp us for the latest active sets.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="faq" class="pad" style="padding-top:10px;">
-    <div class="container reveal">
-      <span class="eyebrow">Frequently Asked Questions</span>
-      <h2 style="font-size:clamp(1.9rem,3.4vw,2.7rem);">Before you book your shoot</h2>
-      <div class="faq-list">
-        <div class="faq-item open">
-          <button class="faq-q" type="button">Do I need to book in advance before coming? <span class="faq-icon">+</span></button>
-          <div class="faq-a" style="max-height:200px;"><p>Yes — prior appointment is strongly recommended because operating hours and themed room availability depend on scheduled bookings. WhatsApp +60 16-295 2477 to lock in your slot.</p></div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" type="button">Where is Sotplugs Studio located? <span class="faq-icon">+</span></button>
-          <div class="faq-a"><p>We are at 41-1, Jalan Puteri 1/6, Bandar Puteri, 47100 Puchong, Selangor.</p></div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" type="button">What are your studio operating hours? <span class="faq-icon">+</span></button>
-          <div class="faq-a"><p>Monday to Friday: 10:00 AM – 5:00 PM (extended hours available by booking), Saturday &amp; Sunday: 9:00 AM – 8:00 PM.</p></div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" type="button">Where can I view your latest rotating room themes? <span class="faq-icon">+</span></button>
-          <div class="faq-a"><p>We regularly post our newest themed room updates and lighting showcases on our official Facebook Page (facebook.com/sotplugs).</p></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="book" class="pad" style="padding-top:10px;">
-    <div class="container reveal">
-      <div class="book-grid">
-        <div class="panel" style="display:flex; flex-direction:column; justify-content:space-between; gap:24px;">
-          <div>
-            <span class="eyebrow">Bandar Puteri, Puchong</span>
-            <h2 style="font-size:2rem; margin-bottom:12px;">Visit Sotplugs Studio</h2>
-            <p style="color:var(--muted);">41-1, Jalan Puteri 1/6, Bandar Puteri, 47100 Puchong, Selangor<br/>Mon–Fri: 10:00 AM – 5:00 PM · Sat–Sun: 9:00 AM – 8:00 PM<br/>WhatsApp / Phone: +60 16-295 2477</p>
+  <div class="progress" id="prog"></div>
+  <header class="hdr hdr-brutal"><div class="wrap hdr-inner">
+          <a href="#" class="brand">Sotplugs Studio</a>
+          <div class="hdr-right"><nav class="d-nav"><a href="#offerings">Sets</a><a href="#gallery">Gallery</a><a href="#faq">FAQ</a><a href="#contact">Book</a></nav><a class="cta-pill" href="https://wa.me/60162952477?text=Hi%20Sotplugs%20Studio%2C%20I%27d%20like%20to%20inquire%21" target="_blank" rel="noopener noreferrer">WhatsApp Us</a><button class="hb-btn" type="button" aria-label="Open menu"><span></span><span></span><span></span></button></div>
+        </div></header>
+  <section class="hero hero-dimension"><div class="wrap">
+          <span class="eyebrow">Puchong, Selangor · Themed Concept & Cosplay Photo Studio</span>
+          <h1 class="dim-title">10+ rotating themed sets built for epic shoots.</h1>
+          <div class="dim-stage">
+            <div class="dim-photo"><img src="./hero.jpg" alt="Sotplugs Studio — Themed Concept & Cosplay Photo Studio (Puchong, Selangor)" /></div>
+            <div class="dim-cards">
+              <div class="dim-card"><span>LOCATION</span><strong>41-1, Jalan Puteri 1/6, Bandar Puteri, 47100 Puchong, Selangor, Malaysia</strong></div>
+              <div class="dim-card"><span>HOURS</span><strong>Mon–Fri 10 AM – 5 PM · Sat–Sun 9 AM – 8 PM</strong></div>
+              <div class="dim-card"><span>DIRECT LINE</span><strong>+60 16-295 2477</strong><a class="btn-solid" style="margin-top:12px; width:100%;" href="https://wa.me/60162952477?text=Hi%20Sotplugs%20Studio%2C%20I%27d%20like%20to%20inquire%21" target="_blank" rel="noopener noreferrer">WhatsApp Us &rarr;</a></div>
+            </div>
           </div>
-          <div style="display:flex; flex-wrap:wrap; gap:12px;">
-            <a href="https://www.google.com/maps/search/?api=1&query=41-1,+Jalan+Puteri+1%2F6,+Bandar+Puteri,+47100+Puchong,+Selangor" target="_blank" rel="noopener noreferrer" class="btn btn-neon">Open Google Maps</a>
-            <a href="https://www.facebook.com/sotplugs/" target="_blank" rel="noopener noreferrer" class="btn btn-glass">Facebook Page</a>
-          </div>
-        </div>
-        <div class="panel">
-          <span class="eyebrow">Instant Booking Inquiry</span>
-          <h3 style="font-size:1.6rem; margin-bottom:14px;">Reserve via WhatsApp</h3>
-          <form id="waForm" style="display:grid; gap:14px;">
-            <div><label for="name">Your Name</label><input id="name" type="text" placeholder="Your name" required /></div>
-            <div><label for="room">Preferred Theme / Shoot</label><select id="room"><option value="Matrix Room">Matrix Room</option><option value="Idol Stage">Idol Stage</option><option value="Zen Garden">Zen Garden</option><option value="LED Chapel">LED Chapel</option><option value="Portrait & Colored Backdrops">Portrait &amp; Colored Backdrops</option></select></div>
-            <div><label for="notes">Preferred Date, Time &amp; Pax</label><textarea id="notes" rows="2" placeholder="e.g. Saturday 2 PM, 3 pax..."></textarea></div>
-            <button type="submit" class="btn btn-neon" style="width:100%;">Request Slot on WhatsApp &rarr;</button>
-          </form>
-        </div>
-      </div>
-    </div>
-  </section>
-
-
-  <section id="gallery" class="enh-sec enh-alt">
-    <div class="container reveal">
-      <span class="enh-eyebrow">Visual Showcase</span>
-      <h2 class="enh-title">Step Inside Sotplugs Studio</h2>
-      <p class="enh-sub">Click any visual to inspect full-screen in the lightbox gallery.</p>
-      <div class="gal-grid">
-        <div class="gal-item" onclick="openLightbox('./hero.jpg', 'Sotplugs Studio — Futuristic LED Stage & Rotating Concept Rooms in Bandar Puteri, Puchong')">
-          <img src="./hero.jpg" alt="Sotplugs Studio — Futuristic LED Stage & Rotating Concept Rooms in Bandar Puteri, Puchong" />
-          <div class="gal-cap"><span>Sotplugs Studio — Futuristic LED Stage & Rotating Concept Rooms in Bandar Puteri, Puchong</span><strong>Zoom +</strong></div>
-        </div>
-        <div class="proof-card" style="justify-content:space-between;">
-          <div>
-            <span class="enh-eyebrow">Real Press &amp; Local Highlights</span>
-            <h3 style="font-size:1.35rem; margin-bottom:10px;">Why Locals Recommend Us</h3>
-            <p>Highlighted as one of Klang Valley's standout concept & cosplay photo studios with 10+ elaborate rotating room themes including Matrix, Idol Stage, Zen Garden, and LED Chapel.</p>
-          </div>
-          <a class="soc-btn" href="https://www.google.com/maps/search/?api=1&query=41-1%2C+Jalan+Puteri+1%2F6%2C+Bandar+Puteri%2C+47100+Puchong%2C+Selangor%2C+Malaysia" target="_blank" rel="noopener noreferrer">View on Google Maps &rarr;</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="reviews" class="enh-sec">
-    <div class="container reveal">
-      <span class="enh-eyebrow">Verified Press &amp; Local Recognition</span>
-      <h2 class="enh-title">Featured &amp; Recognized Locally</h2>
-      <p class="enh-sub">Real local spotlights and verified highlights — share your own experience on Google Maps after visiting.</p>
-      <div class="proof-grid"><article class="proof-card"><h3>TheSmartLocal Malaysia Feature</h3><p>Highlighted as one of Klang Valley's standout concept & cosplay photo studios with 10+ elaborate rotating room themes including Matrix, Idol Stage, Zen Garden, and LED Chapel.</p></article><article class="proof-card"><h3>Creator-Friendly Flexibility</h3><p>Supports both full themed concept shoots and clean solid-color backdrop portraiture in Bandar Puteri, Puchong.</p></article><article class="proof-card"><h3>Direct Slot Booking</h3><p>Fast appointment scheduling via WhatsApp (+60 16-295 2477) and latest room previews on Facebook.</p></article></div>
-    </div>
-  </section>
-
-  <section id="socials" class="enh-sec enh-alt">
-    <div class="container reveal">
-      <span class="enh-eyebrow">Connect &amp; Follow</span>
-      <h2 class="enh-title">Official Social Channels &amp; Map</h2>
-      <p class="enh-sub">Stay updated with our latest photos, announcements, and direct messaging channels, or explore our exact location below.</p>
-      <div class="soc-grid"><article class="soc-card">
-          <div><span class="soc-handle">Facebook Official</span><h3>facebook.com/sotplugs</h3><p>Browse full albums of our 10+ rotating themed sets and studio lighting previews.</p></div>
-          <a class="soc-btn" href="https://www.facebook.com/sotplugs/" target="_blank" rel="noopener noreferrer">View Facebook Gallery &rarr;</a>
-        </article><article class="soc-card">
-          <div><span class="soc-handle">WhatsApp Booking</span><h3>+60 16-295 2477</h3><p>Check active room availability and book your shoot slot in Puchong.</p></div>
-          <a class="soc-btn" href="https://wa.me/60162952477" target="_blank" rel="noopener noreferrer">Book via WhatsApp &rarr;</a>
+        </div></section>
+  <div class="marquee" aria-hidden="true"><div class="mq-track"><span>10+ Rotating Themes</span><span>✦</span><span>Matrix Room</span><span>✦</span><span>Idol Stage</span><span>✦</span><span>Zen Garden</span><span>✦</span><span>LED Chapel</span><span>✦</span><span>Bandar Puteri Puchong</span><span>✦</span><span>10+ Rotating Themes</span><span>✦</span><span>Matrix Room</span><span>✦</span><span>Idol Stage</span><span>✦</span><span>Zen Garden</span><span>✦</span><span>LED Chapel</span><span>✦</span><span>Bandar Puteri Puchong</span><span>✦</span></div></div>
+  <div class="press-bar"><div class="wrap press-row"><span class="press-lbl">Featured &amp; Verified On</span><span class="p-tag">TheSmartLocal Malaysia</span><span class="p-tag">BeautyInsider MY</span><span class="p-tag">Lemon8 Malaysia</span></div></div>
+  <section id="offerings" class="sec"><div class="wrap reveal">
+      <div class="sec-top"><span class="eyebrow">Themed Concept & Cosplay Photo Studio</span><h2>Curated Highlights &amp; Services</h2></div>
+      <div class="card-grid"><article class="o-card span-2">
+              <span class="o-pill">Sci-Fi & Editorial</span>
+              <h3>Matrix Room</h3>
+              <p>High-contrast cinematic styling with controlled studio lighting for dramatic cosplay and editorial fashion shoots.</p>
+            </article><article class="o-card">
+              <span class="o-pill">Performance Set</span>
+              <h3>Idol Stage</h3>
+              <p>Spotlight-ready stage ambiance with vibrant lighting designed for idol cosplays, group shoots, and video reels.</p>
+            </article><article class="o-card">
+              <span class="o-pill">Atmospheric Set</span>
+              <h3>Zen Garden</h3>
+              <p>Serene traditional-inspired textures and soft framing for tranquil character portraits and aesthetic concepts.</p>
+            </article><article class="o-card">
+              <span class="o-pill">Customizable LED</span>
+              <h3>The Chapel</h3>
+              <p>Dramatic architectural set equipped with customizable LED lighting so you can shift moods from ethereal to gothic.</p>
+            </article><article class="o-card">
+              <span class="o-pill">Clean Studio</span>
+              <h3>Colored Backdrops</h3>
+              <p>Crisp seamless colored backdrop setups for classic portraits, graduation photos, and small group sessions.</p>
+            </article><article class="o-card">
+              <span class="o-pill">Flexible Rental</span>
+              <h3>Cosplay & Concept Bookings</h3>
+              <p>Over 10 rotating room themes updated regularly — check our Facebook page or WhatsApp us for the latest active sets.</p>
+            </article></div>
+    </div></section><section id="socials" class="sec"><div class="wrap reveal">
+      <div class="sec-top"><span class="eyebrow">Connect &amp; Navigate</span><h2>Official Channels &amp; Location</h2></div>
+      <div class="soc-grid"><article class="soc-box">
+          <div><span class="soc-plat">Facebook Official</span><h3>facebook.com/sotplugs</h3><p>Browse full albums of our 10+ rotating themed sets and studio lighting previews.</p></div>
+          <a class="soc-cta" href="https://www.facebook.com/sotplugs/" target="_blank" rel="noopener noreferrer">View Facebook Gallery &rarr;</a>
+        </article><article class="soc-box">
+          <div><span class="soc-plat">WhatsApp Booking</span><h3>+60 16-295 2477</h3><p>Check active room availability and book your shoot slot in Puchong.</p></div>
+          <a class="soc-cta" href="https://wa.me/60162952477" target="_blank" rel="noopener noreferrer">Book via WhatsApp &rarr;</a>
         </article></div>
-      <div class="map-wrap">
-        <iframe title="Sotplugs Studio Google Map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=41-1%2C+Jalan+Puteri+1%2F6%2C+Bandar+Puteri%2C+47100+Puchong%2C+Selangor%2C+Malaysia&t=&z=16&ie=UTF8&iwloc=&output=embed"></iframe>
+      <div class="map-box"><iframe title="Sotplugs Studio Map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=41-1%2C+Jalan+Puteri+1%2F6%2C+Bandar+Puteri%2C+47100+Puchong%2C+Selangor%2C+Malaysia&t=&z=16&ie=UTF8&iwloc=&output=embed"></iframe></div>
+    </div></section><section id="gallery" class="sec alt"><div class="wrap reveal">
+      <div class="sec-top"><span class="eyebrow">Visual Showcase</span><h2>Inside Sotplugs Studio</h2></div>
+      <div class="gal-split">
+        <div class="gal-frame" onclick="openLB('./hero.jpg','Sotplugs Studio — Themed Concept & Cosplay Photo Studio (Puchong, Selangor)')">
+          <img src="./hero.jpg" alt="Sotplugs Studio — Themed Concept & Cosplay Photo Studio (Puchong, Selangor)" />
+          <div class="gal-bar"><span>Sotplugs Studio — Themed Concept & Cosplay Photo Studio (Puchong, Selangor)</span><strong>Zoom +</strong></div>
+        </div>
+        <div class="gal-side"><article class="proof-box"><span class="p-num">01</span><h3>TheSmartLocal Malaysia Feature</h3><p>Highlighted as one of Klang Valley's standout concept & cosplay photo studios with 10+ elaborate rotating room themes including Matrix, Idol Stage, Zen Garden, and LED Chapel.</p></article><article class="proof-box"><span class="p-num">02</span><h3>Creator-Friendly Flexibility</h3><p>Supports both full themed concept shoots and clean solid-color backdrop portraiture in Bandar Puteri, Puchong.</p></article><article class="proof-box"><span class="p-num">03</span><h3>Direct Slot Booking</h3><p>Fast appointment scheduling via WhatsApp (+60 16-295 2477) and latest room previews on Facebook.</p></article></div>
       </div>
+    </div></section><section id="faq" class="sec alt"><div class="wrap reveal">
+      <div class="sec-top"><span class="eyebrow">Questions &amp; Answers</span><h2>Good to know before visiting</h2></div>
+      <div class="faq-wrap"><div class="faq-row open">
+          <button class="faq-btn" type="button"><span>Do I need to book in advance before coming?</span><span class="faq-plus">+</span></button>
+          <div class="faq-body" style="max-height:220px;"><p>Yes — prior appointment is strongly recommended because operating hours and themed room availability depend on scheduled bookings. WhatsApp +60 16-295 2477 to lock in your slot.</p></div>
+        </div><div class="faq-row">
+          <button class="faq-btn" type="button"><span>Where is Sotplugs Studio located?</span><span class="faq-plus">+</span></button>
+          <div class="faq-body"><p>We are at 41-1, Jalan Puteri 1/6, Bandar Puteri, 47100 Puchong, Selangor.</p></div>
+        </div><div class="faq-row">
+          <button class="faq-btn" type="button"><span>What are your studio operating hours?</span><span class="faq-plus">+</span></button>
+          <div class="faq-body"><p>Monday to Friday: 10:00 AM – 5:00 PM (extended hours available by booking), Saturday & Sunday: 9:00 AM – 8:00 PM.</p></div>
+        </div><div class="faq-row">
+          <button class="faq-btn" type="button"><span>Where can I view your latest rotating room themes?</span><span class="faq-plus">+</span></button>
+          <div class="faq-body"><p>We regularly post our newest themed room updates and lighting showcases on our official Facebook Page (facebook.com/sotplugs).</p></div>
+        </div></div>
+    </div></section><section id="contact" class="sec"><div class="wrap reveal">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <span class="eyebrow">Puchong, Selangor</span>
+          <h2>Visit or Message Sotplugs Studio</h2>
+          <p class="c-addr">41-1, Jalan Puteri 1/6, Bandar Puteri, 47100 Puchong, Selangor, Malaysia</p>
+          <p class="c-meta">Mon–Fri 10 AM – 5 PM · Sat–Sun 9 AM – 8 PM<br/>Contact: <strong>+60 16-295 2477</strong></p>
+          <div class="btn-row"><a class="btn-solid" href="https://wa.me/60162952477?text=Hi%20Sotplugs%20Studio%2C%20I%27d%20like%20to%20inquire%21" target="_blank" rel="noopener noreferrer">WhatsApp Us</a><a class="btn-line" href="https://www.google.com/maps/search/?api=1&query=41-1%2C+Jalan+Puteri+1%2F6%2C+Bandar+Puteri%2C+47100+Puchong%2C+Selangor%2C+Malaysia" target="_blank" rel="noopener noreferrer">Google Maps</a></div>
+        </div>
+        <form class="contact-form" id="inqForm">
+          <h3>Quick Direct Inquiry</h3>
+          <div><label for="fName">Your Name</label><input id="fName" type="text" placeholder="Your name" required /></div>
+          <div><label for="fTopic">Topic</label><select id="fTopic"><option>General Inquiry &amp; Availability</option><option>Booking / Reservation Request</option><option>Packages &amp; Services</option></select></div>
+          <div><label for="fNotes">Preferred Date / Notes</label><textarea id="fNotes" rows="2" placeholder="Optional details..."></textarea></div>
+          <button type="submit" class="btn-solid" style="width:100%;">Send Message &rarr;</button>
+        </form>
+      </div>
+    </div></section>
+  <div class="lb" id="lb" onclick="if(event.target===this) closeLB()"><div class="lb-box"><button class="lb-x" type="button" onclick="closeLB()">Close &times;</button><img id="lbI" src="" alt="" /><p class="lb-cap" id="lbC"></p></div></div>
+  <div class="hb-bg" id="hbBg"></div>
+  <aside class="hb-drawer" id="hbDrawer" aria-label="Mobile navigation">
+    <div>
+      <div class="hb-top"><strong>Sotplugs Studio</strong><button class="hb-close" id="hbClose" type="button" aria-label="Close menu">&times;</button></div>
+      <nav class="hb-links">
+        <a href="#offerings"><span>Offerings</span><span>&rarr;</span></a>
+        <a href="#gallery"><span>Gallery</span><span>&rarr;</span></a>
+        <a href="#socials"><span>Socials &amp; Map</span><span>&rarr;</span></a>
+        <a href="#faq"><span>FAQ</span><span>&rarr;</span></a>
+        <a href="#contact"><span>Visit &amp; Inquire</span><span>&rarr;</span></a>
+      </nav>
     </div>
-  </section>
-
-  <div class="lb-modal" id="lbModal" onclick="if(event.target===this) closeLightbox()">
-    <div class="lb-inner">
-      <button class="lb-close" type="button" onclick="closeLightbox()">Close &times;</button>
-      <img id="lbImg" src="" alt="" />
-      <p class="lb-caption" id="lbCap"></p>
-    </div>
-  </div>
-
-  <a href="https://wa.me/60162952477?text=Hi%20Sotplugs%20Studio%2C%20I%20found%20your%20website%20and%20would%20like%20to%20inquire%21" target="_blank" rel="noopener noreferrer" class="wa-float" aria-label="Chat on WhatsApp">WhatsApp Sotplugs Studio</a>
-  <div class="mob-bar"><a href="tel:+6016-2952477">Call</a><a href="https://wa.me/60162952477?text=Hi%20Sotplugs%20Studio%2C%20I%20found%20your%20website%20and%20would%20like%20to%20inquire%21" target="_blank" rel="noopener noreferrer" class="primary">WhatsApp</a><a href="https://www.google.com/maps/search/?api=1&query=41-1%2C+Jalan+Puteri+1%2F6%2C+Bandar+Puteri%2C+47100+Puchong%2C+Selangor%2C+Malaysia" target="_blank" rel="noopener noreferrer">Directions</a></div>
-
-  <footer>
-    <div class="container" style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px;">
-      <span>&copy; Sotplugs Studio · Bandar Puteri, Puchong, Selangor.</span>
-      <a href="https://www.facebook.com/sotplugs/" target="_blank" rel="noopener noreferrer" style="color:var(--cyan); text-decoration:none; font-weight:600;">Facebook /sotplugs</a>
-    </div>
-  </footer>
-
+    <a class="hb-cta" href="https://wa.me/60162952477?text=Hi%20Sotplugs%20Studio%2C%20I%27d%20like%20to%20inquire%21" target="_blank" rel="noopener noreferrer">WhatsApp Us</a>
+  </aside>
+  <a class="wa-float" href="https://wa.me/60162952477?text=Hi%20Sotplugs%20Studio%2C%20I%27d%20like%20to%20inquire%21" target="_blank" rel="noopener noreferrer">WhatsApp Us</a>
+  <div class="mob-bar"><a href="tel:+6016-2952477">Call</a><a href="https://wa.me/60162952477?text=Hi%20Sotplugs%20Studio%2C%20I%27d%20like%20to%20inquire%21" target="_blank" rel="noopener noreferrer" class="primary">WhatsApp</a><a href="https://www.google.com/maps/search/?api=1&query=41-1%2C+Jalan+Puteri+1%2F6%2C+Bandar+Puteri%2C+47100+Puchong%2C+Selangor%2C+Malaysia" target="_blank" rel="noopener noreferrer">Directions</a></div>
+  <footer><div class="wrap" style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px;"><span>&copy; Sotplugs Studio · Puchong, Selangor. All rights reserved.</span><span>+60 16-295 2477</span></div></footer>
   <script>
-    window.addEventListener('scroll', () => { const h = document.documentElement; document.getElementById('progressBar').style.width = ((h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100) + '%'; });
-    document.querySelectorAll('.tab').forEach(t => t.addEventListener('click', () => {
-      document.querySelectorAll('.tab').forEach(x => x.classList.remove('active')); t.classList.add('active');
-      const f = t.dataset.filter;
-      document.querySelectorAll('.card').forEach(c => c.style.display = (f === 'all' || c.dataset.category === f) ? 'block' : 'none');
+    window.addEventListener('scroll', () => { const h = document.documentElement; document.getElementById('prog').style.width = ((h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100) + '%'; });
+    document.querySelectorAll('.faq-btn').forEach(btn => btn.addEventListener('click', () => {
+      const r = btn.parentElement, bd = r.querySelector('.faq-body'), open = r.classList.contains('open');
+      document.querySelectorAll('.faq-row').forEach(x => { x.classList.remove('open'); x.querySelector('.faq-body').style.maxHeight = null; });
+      if (!open) { r.classList.add('open'); bd.style.maxHeight = bd.scrollHeight + 'px'; }
     }));
-    document.querySelectorAll('.faq-q').forEach(btn => btn.addEventListener('click', () => {
-      const item = btn.parentElement, ans = item.querySelector('.faq-a'), open = item.classList.contains('open');
-      document.querySelectorAll('.faq-item').forEach(i => { i.classList.remove('open'); i.querySelector('.faq-a').style.maxHeight = null; });
-      if (!open) { item.classList.add('open'); ans.style.maxHeight = ans.scrollHeight + 'px'; }
-    }));
-    const obs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); }), { threshold: 0.1 });
+    const obs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); }), { threshold: 0.08 });
     document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
-    document.getElementById('waForm').addEventListener('submit', e => {
+    function openLB(s, c) { document.getElementById('lbI').src = s; document.getElementById('lbC').textContent = c; document.getElementById('lb').classList.add('open'); }
+    function closeLB() { document.getElementById('lb').classList.remove('open'); }
+    const hbBtn = document.querySelector('.hb-btn'), hbBg = document.getElementById('hbBg'), hbD = document.getElementById('hbDrawer'), hbC = document.getElementById('hbClose');
+    function openM() { hbBg.classList.add('open'); hbD.classList.add('open'); document.body.style.overflow='hidden'; }
+    function closeM() { hbBg.classList.remove('open'); hbD.classList.remove('open'); document.body.style.overflow=''; }
+    if (hbBtn) hbBtn.addEventListener('click', openM);
+    hbBg.addEventListener('click', closeM); hbC.addEventListener('click', closeM);
+    hbD.querySelectorAll('a').forEach(a => a.addEventListener('click', closeM));
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') { closeLB(); closeM(); } });
+    document.getElementById('inqForm').addEventListener('submit', e => {
       e.preventDefault();
-      const msg = `Hi Sotplugs Studio, I'm ${document.getElementById('name').value.trim()}. I'd like to inquire about booking: ${document.getElementById('room').value}.${document.getElementById('notes').value.trim() ? ' Details: ' + document.getElementById('notes').value.trim() : ''}`;
-      window.open('https://wa.me/60162952477?text=' + encodeURIComponent(msg), '_blank');
+      const name = document.getElementById('fName').value.trim(), topic = document.getElementById('fTopic').value, notes = document.getElementById('fNotes').value.trim();
+      const msg = `Hi Sotplugs Studio, I'm ${name}. Inquiry: ${topic}.${notes ? ' Details: ' + notes : ''}`; window.open('https://wa.me/60162952477?text=' + encodeURIComponent(msg), '_blank');
     });
-
-    function openLightbox(src, cap) {
-      document.getElementById('lbImg').src = src;
-      document.getElementById('lbCap').textContent = cap;
-      document.getElementById('lbModal').classList.add('open');
-    }
-    function closeLightbox() {
-      document.getElementById('lbModal').classList.remove('open');
-    }
-    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
-    
-    (function(){
-      try {
-        const now = new Date();
-        const klParts = new Intl.DateTimeFormat('en-US', { timeZone:'Asia/Kuala_Lumpur', weekday:'short', hour:'numeric', minute:'numeric', hour12:false }).formatToParts(now);
-        const dayMap = { Sun:0, Mon:1, Tue:2, Wed:3, Thu:4, Fri:5, Sat:6 };
-        const wd = dayMap[klParts.find(p=>p.type==='weekday').value];
-        const hr = parseInt(klParts.find(p=>p.type==='hour').value, 10) + parseInt(klParts.find(p=>p.type==='minute').value, 10)/60;
-        const openDays = [0, 1, 2, 3, 4, 5, 6];
-        const isOpen = openDays.includes(wd) && hr >= 10 && hr < 17;
-        const brand = document.querySelector('header .brand');
-        if (brand && !document.getElementById('liveStatusBadge')) {
-          const badge = document.createElement('span');
-          badge.id = 'liveStatusBadge';
-          badge.className = 'live-badge' + (isOpen ? '' : ' closed');
-          badge.title = 'Mon–Fri 10 AM – 5 PM · Sat–Sun 9 AM – 8 PM (Malaysia Time)';
-          badge.innerHTML = '<span class="live-dot"></span>' + (isOpen ? 'Open Now' : 'Closed Now');
-          brand.insertAdjacentElement('afterend', badge);
-        }
-      } catch(e){}
-    })();
-
-
-  
-    (function(){
-      const nav = document.querySelector('header .nav');
-      const links = Array.from(document.querySelectorAll('header .nav-links a'));
-      if (nav && links.length && !document.getElementById('mobDrawer')) {
-        const btn = document.createElement('button');
-        btn.type = 'button';
-        btn.className = 'mob-menu-btn';
-        btn.setAttribute('aria-label', 'Toggle navigation menu');
-        btn.innerHTML = '&#9776;';
-        const drawer = document.createElement('nav');
-        drawer.id = 'mobDrawer';
-        drawer.className = 'mob-drawer';
-        drawer.setAttribute('aria-label', 'Mobile navigation');
-        links.forEach(a => {
-          const clone = a.cloneNode(true);
-          clone.addEventListener('click', () => drawer.classList.remove('open'));
-          drawer.appendChild(clone);
-        });
-        btn.addEventListener('click', () => drawer.classList.toggle('open'));
-        document.addEventListener('click', e => { if (!drawer.contains(e.target) && !btn.contains(e.target)) drawer.classList.remove('open'); });
-        nav.appendChild(btn);
-        document.body.appendChild(drawer);
-      }
-    })();
-
-  
-    /* === FIXED BULLETPROOF iOS & ANDROID HAMBURGER DRAWER === */
-    (function(){
-      if (document.getElementById('hbDrawer')) return;
-      const header = document.querySelector('header');
-      const nav = document.querySelector('header .nav');
-      if (!header || !nav) return;
-
-      const brandEl = nav.querySelector('.brand');
-      const brandText = brandEl ? brandEl.textContent.trim() : document.title.split('—')[0].trim();
-      const navLinks = Array.from(nav.querySelectorAll('.nav-links a'));
-      const fallbackSections = [
-        { href: '#menu', text: 'Menu' },
-        { href: '#offerings', text: 'Offerings' },
-        { href: '#gallery', text: 'Gallery' },
-        { href: '#reviews', text: 'Highlights' },
-        { href: '#socials', text: 'Socials & Map' },
-        { href: '#faq', text: 'FAQ' },
-        { href: '#visit', text: 'Visit Us' },
-        { href: '#inquire', text: 'Inquire' },
-        { href: '#book', text: 'Book Now' }
-      ].filter(s => document.querySelector(s.href));
-
-      const items = navLinks.length
-        ? navLinks.map(a => ({ href: a.getAttribute('href'), text: a.textContent.trim() }))
-        : fallbackSections;
-
-      // Ensure Gallery & Socials are always reachable in mobile drawer
-      if (document.querySelector('#gallery') && !items.some(i => i.href === '#gallery')) items.push({ href: '#gallery', text: 'Gallery' });
-      if (document.querySelector('#socials') && !items.some(i => i.href === '#socials')) items.push({ href: '#socials', text: 'Socials & Map' });
-      if (document.querySelector('#faq') && !items.some(i => i.href === '#faq')) items.push({ href: '#faq', text: 'FAQ' });
-
-      // Hamburger button
-      const btn = document.createElement('button');
-      btn.type = 'button';
-      btn.className = 'hb-btn';
-      btn.setAttribute('aria-label', 'Open menu');
-      btn.setAttribute('aria-expanded', 'false');
-      btn.style.color = brandEl ? getComputedStyle(brandEl).color : 'inherit';
-      btn.innerHTML = '<span class="hb-lines"><span></span><span></span><span></span></span>';
-      nav.appendChild(btn);
-
-      // Backdrop + Slide-In Drawer
-      const backdrop = document.createElement('div');
-      backdrop.className = 'hb-backdrop';
-
-      const drawer = document.createElement('aside');
-      drawer.id = 'hbDrawer';
-      drawer.className = 'hb-drawer';
-      drawer.setAttribute('aria-label', 'Mobile menu');
-
-      const waEl = document.querySelector('.wa-float') || nav.querySelector('a.btn');
-      const waHref = waEl ? waEl.getAttribute('href') : '#';
-      const waLabel = waEl ? waEl.textContent.trim() : 'Contact Us';
-
-      const linksMarkup = items.map(i => `<a href="${i.href}"><span>${i.text}</span><span style="opacity:0.45;">&rarr;</span></a>`).join('');
-      drawer.innerHTML = `
-        <div>
-          <div class="hb-head">
-            <span class="hb-title">${brandText}</span>
-            <button type="button" class="hb-close" aria-label="Close menu">&times;</button>
-          </div>
-          <nav class="hb-links">${linksMarkup}</nav>
-        </div>
-        <div class="hb-cta">
-          <a href="${waHref}" target="_blank" rel="noopener noreferrer">${waLabel}</a>
-        </div>
-      `;
-
-      document.body.appendChild(backdrop);
-      document.body.appendChild(drawer);
-
-      function openMenu() {
-        backdrop.classList.add('open');
-        drawer.classList.add('open');
-        btn.setAttribute('aria-expanded', 'true');
-        document.body.style.overflow = 'hidden';
-      }
-      function closeMenu() {
-        backdrop.classList.remove('open');
-        drawer.classList.remove('open');
-        btn.setAttribute('aria-expanded', 'false');
-        document.body.style.overflow = '';
-      }
-
-      btn.addEventListener('click', (e) => { e.stopPropagation(); drawer.classList.contains('open') ? closeMenu() : openMenu(); });
-      backdrop.addEventListener('click', closeMenu);
-      drawer.querySelector('.hb-close').addEventListener('click', closeMenu);
-      drawer.querySelectorAll('.hb-links a').forEach(a => a.addEventListener('click', closeMenu));
-      document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
-    })();
-
   </script>
 </body>
 </html>
