@@ -1,0 +1,2106 @@
+{
+  "version": "1.0",
+  "total_templates": 100,
+  "templates": [
+    {
+      "id": "T001",
+      "name": "Kinfolk Warm Editorial \u2014 Editorial Magazine",
+      "niche": "cafe_bakery",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "asymmetric-bento",
+      "nav_style": "glass-floating",
+      "motion_style": "ken-burns-slow",
+      "typography": {
+        "heading": "Fraunces",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#FAF6F0",
+        "ink": "#1C140F",
+        "accent": "#B86D35"
+      },
+      "card_radius": "24px",
+      "mood": "glass-pill",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T002",
+      "name": "Tokyo Espresso Industrial \u2014 Editorial Magazine",
+      "niche": "cafe_bakery",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "asymmetric-bento",
+      "nav_style": "glass-floating",
+      "motion_style": "ken-burns-slow",
+      "typography": {
+        "heading": "Space Grotesk",
+        "body": "Inter"
+      },
+      "palette": {
+        "background": "#0B0C0F",
+        "ink": "#F5F6F8",
+        "accent": "#E08E3B"
+      },
+      "card_radius": "18px",
+      "mood": "dark-minimal",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T003",
+      "name": "Heritage Kopitiam Revival \u2014 Editorial Magazine",
+      "niche": "cafe_bakery",
+      "hero_layout": "split-editorial",
+      "grid_style": "asymmetric-bento",
+      "nav_style": "glass-floating",
+      "motion_style": "ken-burns-slow",
+      "typography": {
+        "heading": "Newsreader",
+        "body": "DM Sans"
+      },
+      "palette": {
+        "background": "#F4F0E6",
+        "ink": "#15382B",
+        "accent": "#8A5A2B"
+      },
+      "card_radius": "22px",
+      "mood": "classic-border",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T004",
+      "name": "Penang Boho Rattan \u2014 Editorial Magazine",
+      "niche": "cafe_bakery",
+      "hero_layout": "arch-hero",
+      "grid_style": "asymmetric-bento",
+      "nav_style": "glass-floating",
+      "motion_style": "ken-burns-slow",
+      "typography": {
+        "heading": "Cormorant Garamond",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#F9F3EB",
+        "ink": "#2A201B",
+        "accent": "#BF724E"
+      },
+      "card_radius": "26px",
+      "mood": "soft-organic",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T005",
+      "name": "Cyber Neon Studio \u2014 Editorial Magazine",
+      "niche": "creative_studio",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "asymmetric-bento",
+      "nav_style": "glass-floating",
+      "motion_style": "ken-burns-slow",
+      "typography": {
+        "heading": "Syne",
+        "body": "Inter"
+      },
+      "palette": {
+        "background": "#08070F",
+        "ink": "#F7F6FC",
+        "accent": "#8B5CF6"
+      },
+      "card_radius": "20px",
+      "mood": "neon-glow",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T006",
+      "name": "Seoul Daylight Minimalist \u2014 Editorial Magazine",
+      "niche": "creative_studio",
+      "hero_layout": "split-editorial",
+      "grid_style": "asymmetric-bento",
+      "nav_style": "glass-floating",
+      "motion_style": "ken-burns-slow",
+      "typography": {
+        "heading": "Plus Jakarta Sans",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#FFFDF9",
+        "ink": "#141414",
+        "accent": "#F5C842"
+      },
+      "card_radius": "24px",
+      "mood": "crisp-editorial",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T007",
+      "name": "Wabi-Sabi Earthy Clay \u2014 Editorial Magazine",
+      "niche": "creative_studio",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "asymmetric-bento",
+      "nav_style": "glass-floating",
+      "motion_style": "ken-burns-slow",
+      "typography": {
+        "heading": "Lora",
+        "body": "Inter"
+      },
+      "palette": {
+        "background": "#F6F1E9",
+        "ink": "#231F1C",
+        "accent": "#8C583A"
+      },
+      "card_radius": "20px",
+      "mood": "tactile-linen",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T008",
+      "name": "Royal Emerald & Gold \u2014 Editorial Magazine",
+      "niche": "wedding_venue",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "asymmetric-bento",
+      "nav_style": "glass-floating",
+      "motion_style": "ken-burns-slow",
+      "typography": {
+        "heading": "Playfair Display",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#FAF8F3",
+        "ink": "#0F2E24",
+        "accent": "#CFA44D"
+      },
+      "card_radius": "22px",
+      "mood": "regal-frame",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T009",
+      "name": "Five-Star Palace Navy \u2014 Editorial Magazine",
+      "niche": "wedding_venue",
+      "hero_layout": "centered-grand",
+      "grid_style": "asymmetric-bento",
+      "nav_style": "glass-floating",
+      "motion_style": "ken-burns-slow",
+      "typography": {
+        "heading": "Cinzel",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#F8F9FC",
+        "ink": "#0D172B",
+        "accent": "#D1AF6C"
+      },
+      "card_radius": "16px",
+      "mood": "luxury-serif",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T010",
+      "name": "Romantic Blush Garden \u2014 Editorial Magazine",
+      "niche": "wedding_venue",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "asymmetric-bento",
+      "nav_style": "glass-floating",
+      "motion_style": "ken-burns-slow",
+      "typography": {
+        "heading": "Cormorant Garamond",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#FDF9F7",
+        "ink": "#291D1F",
+        "accent": "#9C545E"
+      },
+      "card_radius": "24px",
+      "mood": "botanical-soft",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T011",
+      "name": "Noir Barber & Brass \u2014 Editorial Magazine",
+      "niche": "local_service",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "asymmetric-bento",
+      "nav_style": "glass-floating",
+      "motion_style": "ken-burns-slow",
+      "typography": {
+        "heading": "Oswald",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#0D0D0F",
+        "ink": "#F6F5F2",
+        "accent": "#C89B54"
+      },
+      "card_radius": "16px",
+      "mood": "sharp-masculine",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T012",
+      "name": "Kiln Terracotta Bakehouse \u2014 Editorial Magazine",
+      "niche": "cafe_bakery",
+      "hero_layout": "split-editorial",
+      "grid_style": "asymmetric-bento",
+      "nav_style": "glass-floating",
+      "motion_style": "ken-burns-slow",
+      "typography": {
+        "heading": "Fraunces",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#FAF5EE",
+        "ink": "#241914",
+        "accent": "#C25934"
+      },
+      "card_radius": "22px",
+      "mood": "artisan-warm",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T013",
+      "name": "Morning Olive Bakery \u2014 Editorial Magazine",
+      "niche": "cafe_bakery",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "asymmetric-bento",
+      "nav_style": "glass-floating",
+      "motion_style": "ken-burns-slow",
+      "typography": {
+        "heading": "Newsreader",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#F7F4ED",
+        "ink": "#20241C",
+        "accent": "#4F6444"
+      },
+      "card_radius": "20px",
+      "mood": "botanical-clean",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T014",
+      "name": "Colonial Tropical Courtyard \u2014 Editorial Magazine",
+      "niche": "cafe_bakery",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "asymmetric-bento",
+      "nav_style": "glass-floating",
+      "motion_style": "ken-burns-slow",
+      "typography": {
+        "heading": "Cormorant Garamond",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#F7F4EE",
+        "ink": "#1C2923",
+        "accent": "#2C5E48"
+      },
+      "card_radius": "24px",
+      "mood": "heritage-breezy",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T015",
+      "name": "Travertine Daylight Loft \u2014 Editorial Magazine",
+      "niche": "creative_studio",
+      "hero_layout": "split-editorial",
+      "grid_style": "asymmetric-bento",
+      "nav_style": "glass-floating",
+      "motion_style": "ken-burns-slow",
+      "typography": {
+        "heading": "Cormorant Garamond",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#FAF8F4",
+        "ink": "#201E1B",
+        "accent": "#8D735B"
+      },
+      "card_radius": "22px",
+      "mood": "pinterest-loft",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T016",
+      "name": "Playful Craft Atelier \u2014 Editorial Magazine",
+      "niche": "creative_studio",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "asymmetric-bento",
+      "nav_style": "glass-floating",
+      "motion_style": "ken-burns-slow",
+      "typography": {
+        "heading": "Fraunces",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#FFFBF4",
+        "ink": "#211B18",
+        "accent": "#D95D39"
+      },
+      "card_radius": "26px",
+      "mood": "tactile-playful",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T017",
+      "name": "Architectural Fluted Walnut \u2014 Editorial Magazine",
+      "niche": "creative_studio",
+      "hero_layout": "editorial-grid",
+      "grid_style": "asymmetric-bento",
+      "nav_style": "glass-floating",
+      "motion_style": "ken-burns-slow",
+      "typography": {
+        "heading": "Cormorant Garamond",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#F5F3EF",
+        "ink": "#1C1B19",
+        "accent": "#3C3832"
+      },
+      "card_radius": "12px",
+      "mood": "swiss-architect",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T018",
+      "name": "Crystal & Flora Ballroom \u2014 Editorial Magazine",
+      "niche": "wedding_venue",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "asymmetric-bento",
+      "nav_style": "glass-floating",
+      "motion_style": "ken-burns-slow",
+      "typography": {
+        "heading": "Playfair Display",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#FCF9F6",
+        "ink": "#25201E",
+        "accent": "#9E7858"
+      },
+      "card_radius": "22px",
+      "mood": "champagne-air",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T019",
+      "name": "Burgundy Astana Regal \u2014 Editorial Magazine",
+      "niche": "wedding_venue",
+      "hero_layout": "centered-grand",
+      "grid_style": "asymmetric-bento",
+      "nav_style": "glass-floating",
+      "motion_style": "ken-burns-slow",
+      "typography": {
+        "heading": "Cinzel",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#FAF7F2",
+        "ink": "#23191B",
+        "accent": "#7A1F33"
+      },
+      "card_radius": "18px",
+      "mood": "imperial-gold",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T020",
+      "name": "Obsidian Champagne Banquet \u2014 Editorial Magazine",
+      "niche": "wedding_venue",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "asymmetric-bento",
+      "nav_style": "glass-floating",
+      "motion_style": "ken-burns-slow",
+      "typography": {
+        "heading": "Playfair Display",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#111318",
+        "ink": "#F6F5F0",
+        "accent": "#D4AE6A"
+      },
+      "card_radius": "20px",
+      "mood": "midnight-luxe",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T021",
+      "name": "Kinfolk Warm Editorial \u2014 Swiss Typographic",
+      "niche": "cafe_bakery",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "clean-grid-12",
+      "nav_style": "sharp-sticky",
+      "motion_style": "slide-up-stagger",
+      "typography": {
+        "heading": "Fraunces",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#FAF6F0",
+        "ink": "#1C140F",
+        "accent": "#B86D35"
+      },
+      "card_radius": "24px",
+      "mood": "glass-pill",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T022",
+      "name": "Tokyo Espresso Industrial \u2014 Swiss Typographic",
+      "niche": "cafe_bakery",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "clean-grid-12",
+      "nav_style": "sharp-sticky",
+      "motion_style": "slide-up-stagger",
+      "typography": {
+        "heading": "Space Grotesk",
+        "body": "Inter"
+      },
+      "palette": {
+        "background": "#0B0C0F",
+        "ink": "#F5F6F8",
+        "accent": "#E08E3B"
+      },
+      "card_radius": "18px",
+      "mood": "dark-minimal",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T023",
+      "name": "Heritage Kopitiam Revival \u2014 Swiss Typographic",
+      "niche": "cafe_bakery",
+      "hero_layout": "split-editorial",
+      "grid_style": "clean-grid-12",
+      "nav_style": "sharp-sticky",
+      "motion_style": "slide-up-stagger",
+      "typography": {
+        "heading": "Newsreader",
+        "body": "DM Sans"
+      },
+      "palette": {
+        "background": "#F4F0E6",
+        "ink": "#15382B",
+        "accent": "#8A5A2B"
+      },
+      "card_radius": "22px",
+      "mood": "classic-border",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T024",
+      "name": "Penang Boho Rattan \u2014 Swiss Typographic",
+      "niche": "cafe_bakery",
+      "hero_layout": "arch-hero",
+      "grid_style": "clean-grid-12",
+      "nav_style": "sharp-sticky",
+      "motion_style": "slide-up-stagger",
+      "typography": {
+        "heading": "Cormorant Garamond",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#F9F3EB",
+        "ink": "#2A201B",
+        "accent": "#BF724E"
+      },
+      "card_radius": "26px",
+      "mood": "soft-organic",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T025",
+      "name": "Cyber Neon Studio \u2014 Swiss Typographic",
+      "niche": "creative_studio",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "clean-grid-12",
+      "nav_style": "sharp-sticky",
+      "motion_style": "slide-up-stagger",
+      "typography": {
+        "heading": "Syne",
+        "body": "Inter"
+      },
+      "palette": {
+        "background": "#08070F",
+        "ink": "#F7F6FC",
+        "accent": "#8B5CF6"
+      },
+      "card_radius": "20px",
+      "mood": "neon-glow",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T026",
+      "name": "Seoul Daylight Minimalist \u2014 Swiss Typographic",
+      "niche": "creative_studio",
+      "hero_layout": "split-editorial",
+      "grid_style": "clean-grid-12",
+      "nav_style": "sharp-sticky",
+      "motion_style": "slide-up-stagger",
+      "typography": {
+        "heading": "Plus Jakarta Sans",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#FFFDF9",
+        "ink": "#141414",
+        "accent": "#F5C842"
+      },
+      "card_radius": "24px",
+      "mood": "crisp-editorial",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T027",
+      "name": "Wabi-Sabi Earthy Clay \u2014 Swiss Typographic",
+      "niche": "creative_studio",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "clean-grid-12",
+      "nav_style": "sharp-sticky",
+      "motion_style": "slide-up-stagger",
+      "typography": {
+        "heading": "Lora",
+        "body": "Inter"
+      },
+      "palette": {
+        "background": "#F6F1E9",
+        "ink": "#231F1C",
+        "accent": "#8C583A"
+      },
+      "card_radius": "20px",
+      "mood": "tactile-linen",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T028",
+      "name": "Royal Emerald & Gold \u2014 Swiss Typographic",
+      "niche": "wedding_venue",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "clean-grid-12",
+      "nav_style": "sharp-sticky",
+      "motion_style": "slide-up-stagger",
+      "typography": {
+        "heading": "Playfair Display",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#FAF8F3",
+        "ink": "#0F2E24",
+        "accent": "#CFA44D"
+      },
+      "card_radius": "22px",
+      "mood": "regal-frame",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T029",
+      "name": "Five-Star Palace Navy \u2014 Swiss Typographic",
+      "niche": "wedding_venue",
+      "hero_layout": "centered-grand",
+      "grid_style": "clean-grid-12",
+      "nav_style": "sharp-sticky",
+      "motion_style": "slide-up-stagger",
+      "typography": {
+        "heading": "Cinzel",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#F8F9FC",
+        "ink": "#0D172B",
+        "accent": "#D1AF6C"
+      },
+      "card_radius": "16px",
+      "mood": "luxury-serif",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T030",
+      "name": "Romantic Blush Garden \u2014 Swiss Typographic",
+      "niche": "wedding_venue",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "clean-grid-12",
+      "nav_style": "sharp-sticky",
+      "motion_style": "slide-up-stagger",
+      "typography": {
+        "heading": "Cormorant Garamond",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#FDF9F7",
+        "ink": "#291D1F",
+        "accent": "#9C545E"
+      },
+      "card_radius": "24px",
+      "mood": "botanical-soft",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T031",
+      "name": "Noir Barber & Brass \u2014 Swiss Typographic",
+      "niche": "local_service",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "clean-grid-12",
+      "nav_style": "sharp-sticky",
+      "motion_style": "slide-up-stagger",
+      "typography": {
+        "heading": "Oswald",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#0D0D0F",
+        "ink": "#F6F5F2",
+        "accent": "#C89B54"
+      },
+      "card_radius": "16px",
+      "mood": "sharp-masculine",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T032",
+      "name": "Kiln Terracotta Bakehouse \u2014 Swiss Typographic",
+      "niche": "cafe_bakery",
+      "hero_layout": "split-editorial",
+      "grid_style": "clean-grid-12",
+      "nav_style": "sharp-sticky",
+      "motion_style": "slide-up-stagger",
+      "typography": {
+        "heading": "Fraunces",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#FAF5EE",
+        "ink": "#241914",
+        "accent": "#C25934"
+      },
+      "card_radius": "22px",
+      "mood": "artisan-warm",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T033",
+      "name": "Morning Olive Bakery \u2014 Swiss Typographic",
+      "niche": "cafe_bakery",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "clean-grid-12",
+      "nav_style": "sharp-sticky",
+      "motion_style": "slide-up-stagger",
+      "typography": {
+        "heading": "Newsreader",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#F7F4ED",
+        "ink": "#20241C",
+        "accent": "#4F6444"
+      },
+      "card_radius": "20px",
+      "mood": "botanical-clean",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T034",
+      "name": "Colonial Tropical Courtyard \u2014 Swiss Typographic",
+      "niche": "cafe_bakery",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "clean-grid-12",
+      "nav_style": "sharp-sticky",
+      "motion_style": "slide-up-stagger",
+      "typography": {
+        "heading": "Cormorant Garamond",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#F7F4EE",
+        "ink": "#1C2923",
+        "accent": "#2C5E48"
+      },
+      "card_radius": "24px",
+      "mood": "heritage-breezy",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T035",
+      "name": "Travertine Daylight Loft \u2014 Swiss Typographic",
+      "niche": "creative_studio",
+      "hero_layout": "split-editorial",
+      "grid_style": "clean-grid-12",
+      "nav_style": "sharp-sticky",
+      "motion_style": "slide-up-stagger",
+      "typography": {
+        "heading": "Cormorant Garamond",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#FAF8F4",
+        "ink": "#201E1B",
+        "accent": "#8D735B"
+      },
+      "card_radius": "22px",
+      "mood": "pinterest-loft",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T036",
+      "name": "Playful Craft Atelier \u2014 Swiss Typographic",
+      "niche": "creative_studio",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "clean-grid-12",
+      "nav_style": "sharp-sticky",
+      "motion_style": "slide-up-stagger",
+      "typography": {
+        "heading": "Fraunces",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#FFFBF4",
+        "ink": "#211B18",
+        "accent": "#D95D39"
+      },
+      "card_radius": "26px",
+      "mood": "tactile-playful",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T037",
+      "name": "Architectural Fluted Walnut \u2014 Swiss Typographic",
+      "niche": "creative_studio",
+      "hero_layout": "editorial-grid",
+      "grid_style": "clean-grid-12",
+      "nav_style": "sharp-sticky",
+      "motion_style": "slide-up-stagger",
+      "typography": {
+        "heading": "Cormorant Garamond",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#F5F3EF",
+        "ink": "#1C1B19",
+        "accent": "#3C3832"
+      },
+      "card_radius": "12px",
+      "mood": "swiss-architect",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T038",
+      "name": "Crystal & Flora Ballroom \u2014 Swiss Typographic",
+      "niche": "wedding_venue",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "clean-grid-12",
+      "nav_style": "sharp-sticky",
+      "motion_style": "slide-up-stagger",
+      "typography": {
+        "heading": "Playfair Display",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#FCF9F6",
+        "ink": "#25201E",
+        "accent": "#9E7858"
+      },
+      "card_radius": "22px",
+      "mood": "champagne-air",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T039",
+      "name": "Burgundy Astana Regal \u2014 Swiss Typographic",
+      "niche": "wedding_venue",
+      "hero_layout": "centered-grand",
+      "grid_style": "clean-grid-12",
+      "nav_style": "sharp-sticky",
+      "motion_style": "slide-up-stagger",
+      "typography": {
+        "heading": "Cinzel",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#FAF7F2",
+        "ink": "#23191B",
+        "accent": "#7A1F33"
+      },
+      "card_radius": "18px",
+      "mood": "imperial-gold",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T040",
+      "name": "Obsidian Champagne Banquet \u2014 Swiss Typographic",
+      "niche": "wedding_venue",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "clean-grid-12",
+      "nav_style": "sharp-sticky",
+      "motion_style": "slide-up-stagger",
+      "typography": {
+        "heading": "Playfair Display",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#111318",
+        "ink": "#F6F5F0",
+        "accent": "#D4AE6A"
+      },
+      "card_radius": "20px",
+      "mood": "midnight-luxe",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T041",
+      "name": "Kinfolk Warm Editorial \u2014 Soft Glassmorphism",
+      "niche": "cafe_bakery",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "layered-cards",
+      "nav_style": "frosted-pill",
+      "motion_style": "parallax-gentle",
+      "typography": {
+        "heading": "Fraunces",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#FAF6F0",
+        "ink": "#1C140F",
+        "accent": "#B86D35"
+      },
+      "card_radius": "24px",
+      "mood": "glass-pill",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T042",
+      "name": "Tokyo Espresso Industrial \u2014 Soft Glassmorphism",
+      "niche": "cafe_bakery",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "layered-cards",
+      "nav_style": "frosted-pill",
+      "motion_style": "parallax-gentle",
+      "typography": {
+        "heading": "Space Grotesk",
+        "body": "Inter"
+      },
+      "palette": {
+        "background": "#0B0C0F",
+        "ink": "#F5F6F8",
+        "accent": "#E08E3B"
+      },
+      "card_radius": "18px",
+      "mood": "dark-minimal",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T043",
+      "name": "Heritage Kopitiam Revival \u2014 Soft Glassmorphism",
+      "niche": "cafe_bakery",
+      "hero_layout": "split-editorial",
+      "grid_style": "layered-cards",
+      "nav_style": "frosted-pill",
+      "motion_style": "parallax-gentle",
+      "typography": {
+        "heading": "Newsreader",
+        "body": "DM Sans"
+      },
+      "palette": {
+        "background": "#F4F0E6",
+        "ink": "#15382B",
+        "accent": "#8A5A2B"
+      },
+      "card_radius": "22px",
+      "mood": "classic-border",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T044",
+      "name": "Penang Boho Rattan \u2014 Soft Glassmorphism",
+      "niche": "cafe_bakery",
+      "hero_layout": "arch-hero",
+      "grid_style": "layered-cards",
+      "nav_style": "frosted-pill",
+      "motion_style": "parallax-gentle",
+      "typography": {
+        "heading": "Cormorant Garamond",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#F9F3EB",
+        "ink": "#2A201B",
+        "accent": "#BF724E"
+      },
+      "card_radius": "26px",
+      "mood": "soft-organic",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T045",
+      "name": "Cyber Neon Studio \u2014 Soft Glassmorphism",
+      "niche": "creative_studio",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "layered-cards",
+      "nav_style": "frosted-pill",
+      "motion_style": "parallax-gentle",
+      "typography": {
+        "heading": "Syne",
+        "body": "Inter"
+      },
+      "palette": {
+        "background": "#08070F",
+        "ink": "#F7F6FC",
+        "accent": "#8B5CF6"
+      },
+      "card_radius": "20px",
+      "mood": "neon-glow",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T046",
+      "name": "Seoul Daylight Minimalist \u2014 Soft Glassmorphism",
+      "niche": "creative_studio",
+      "hero_layout": "split-editorial",
+      "grid_style": "layered-cards",
+      "nav_style": "frosted-pill",
+      "motion_style": "parallax-gentle",
+      "typography": {
+        "heading": "Plus Jakarta Sans",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#FFFDF9",
+        "ink": "#141414",
+        "accent": "#F5C842"
+      },
+      "card_radius": "24px",
+      "mood": "crisp-editorial",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T047",
+      "name": "Wabi-Sabi Earthy Clay \u2014 Soft Glassmorphism",
+      "niche": "creative_studio",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "layered-cards",
+      "nav_style": "frosted-pill",
+      "motion_style": "parallax-gentle",
+      "typography": {
+        "heading": "Lora",
+        "body": "Inter"
+      },
+      "palette": {
+        "background": "#F6F1E9",
+        "ink": "#231F1C",
+        "accent": "#8C583A"
+      },
+      "card_radius": "20px",
+      "mood": "tactile-linen",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T048",
+      "name": "Royal Emerald & Gold \u2014 Soft Glassmorphism",
+      "niche": "wedding_venue",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "layered-cards",
+      "nav_style": "frosted-pill",
+      "motion_style": "parallax-gentle",
+      "typography": {
+        "heading": "Playfair Display",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#FAF8F3",
+        "ink": "#0F2E24",
+        "accent": "#CFA44D"
+      },
+      "card_radius": "22px",
+      "mood": "regal-frame",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T049",
+      "name": "Five-Star Palace Navy \u2014 Soft Glassmorphism",
+      "niche": "wedding_venue",
+      "hero_layout": "centered-grand",
+      "grid_style": "layered-cards",
+      "nav_style": "frosted-pill",
+      "motion_style": "parallax-gentle",
+      "typography": {
+        "heading": "Cinzel",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#F8F9FC",
+        "ink": "#0D172B",
+        "accent": "#D1AF6C"
+      },
+      "card_radius": "16px",
+      "mood": "luxury-serif",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T050",
+      "name": "Romantic Blush Garden \u2014 Soft Glassmorphism",
+      "niche": "wedding_venue",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "layered-cards",
+      "nav_style": "frosted-pill",
+      "motion_style": "parallax-gentle",
+      "typography": {
+        "heading": "Cormorant Garamond",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#FDF9F7",
+        "ink": "#291D1F",
+        "accent": "#9C545E"
+      },
+      "card_radius": "24px",
+      "mood": "botanical-soft",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T051",
+      "name": "Noir Barber & Brass \u2014 Soft Glassmorphism",
+      "niche": "local_service",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "layered-cards",
+      "nav_style": "frosted-pill",
+      "motion_style": "parallax-gentle",
+      "typography": {
+        "heading": "Oswald",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#0D0D0F",
+        "ink": "#F6F5F2",
+        "accent": "#C89B54"
+      },
+      "card_radius": "16px",
+      "mood": "sharp-masculine",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T052",
+      "name": "Kiln Terracotta Bakehouse \u2014 Soft Glassmorphism",
+      "niche": "cafe_bakery",
+      "hero_layout": "split-editorial",
+      "grid_style": "layered-cards",
+      "nav_style": "frosted-pill",
+      "motion_style": "parallax-gentle",
+      "typography": {
+        "heading": "Fraunces",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#FAF5EE",
+        "ink": "#241914",
+        "accent": "#C25934"
+      },
+      "card_radius": "22px",
+      "mood": "artisan-warm",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T053",
+      "name": "Morning Olive Bakery \u2014 Soft Glassmorphism",
+      "niche": "cafe_bakery",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "layered-cards",
+      "nav_style": "frosted-pill",
+      "motion_style": "parallax-gentle",
+      "typography": {
+        "heading": "Newsreader",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#F7F4ED",
+        "ink": "#20241C",
+        "accent": "#4F6444"
+      },
+      "card_radius": "20px",
+      "mood": "botanical-clean",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T054",
+      "name": "Colonial Tropical Courtyard \u2014 Soft Glassmorphism",
+      "niche": "cafe_bakery",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "layered-cards",
+      "nav_style": "frosted-pill",
+      "motion_style": "parallax-gentle",
+      "typography": {
+        "heading": "Cormorant Garamond",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#F7F4EE",
+        "ink": "#1C2923",
+        "accent": "#2C5E48"
+      },
+      "card_radius": "24px",
+      "mood": "heritage-breezy",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T055",
+      "name": "Travertine Daylight Loft \u2014 Soft Glassmorphism",
+      "niche": "creative_studio",
+      "hero_layout": "split-editorial",
+      "grid_style": "layered-cards",
+      "nav_style": "frosted-pill",
+      "motion_style": "parallax-gentle",
+      "typography": {
+        "heading": "Cormorant Garamond",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#FAF8F4",
+        "ink": "#201E1B",
+        "accent": "#8D735B"
+      },
+      "card_radius": "22px",
+      "mood": "pinterest-loft",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T056",
+      "name": "Playful Craft Atelier \u2014 Soft Glassmorphism",
+      "niche": "creative_studio",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "layered-cards",
+      "nav_style": "frosted-pill",
+      "motion_style": "parallax-gentle",
+      "typography": {
+        "heading": "Fraunces",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#FFFBF4",
+        "ink": "#211B18",
+        "accent": "#D95D39"
+      },
+      "card_radius": "26px",
+      "mood": "tactile-playful",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T057",
+      "name": "Architectural Fluted Walnut \u2014 Soft Glassmorphism",
+      "niche": "creative_studio",
+      "hero_layout": "editorial-grid",
+      "grid_style": "layered-cards",
+      "nav_style": "frosted-pill",
+      "motion_style": "parallax-gentle",
+      "typography": {
+        "heading": "Cormorant Garamond",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#F5F3EF",
+        "ink": "#1C1B19",
+        "accent": "#3C3832"
+      },
+      "card_radius": "12px",
+      "mood": "swiss-architect",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T058",
+      "name": "Crystal & Flora Ballroom \u2014 Soft Glassmorphism",
+      "niche": "wedding_venue",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "layered-cards",
+      "nav_style": "frosted-pill",
+      "motion_style": "parallax-gentle",
+      "typography": {
+        "heading": "Playfair Display",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#FCF9F6",
+        "ink": "#25201E",
+        "accent": "#9E7858"
+      },
+      "card_radius": "22px",
+      "mood": "champagne-air",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T059",
+      "name": "Burgundy Astana Regal \u2014 Soft Glassmorphism",
+      "niche": "wedding_venue",
+      "hero_layout": "centered-grand",
+      "grid_style": "layered-cards",
+      "nav_style": "frosted-pill",
+      "motion_style": "parallax-gentle",
+      "typography": {
+        "heading": "Cinzel",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#FAF7F2",
+        "ink": "#23191B",
+        "accent": "#7A1F33"
+      },
+      "card_radius": "18px",
+      "mood": "imperial-gold",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T060",
+      "name": "Obsidian Champagne Banquet \u2014 Soft Glassmorphism",
+      "niche": "wedding_venue",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "layered-cards",
+      "nav_style": "frosted-pill",
+      "motion_style": "parallax-gentle",
+      "typography": {
+        "heading": "Playfair Display",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#111318",
+        "ink": "#F6F5F0",
+        "accent": "#D4AE6A"
+      },
+      "card_radius": "20px",
+      "mood": "midnight-luxe",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T061",
+      "name": "Kinfolk Warm Editorial \u2014 Modern Minimalist",
+      "niche": "cafe_bakery",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "whitespace-luxury",
+      "nav_style": "minimal-bar",
+      "motion_style": "fade-reveal",
+      "typography": {
+        "heading": "Fraunces",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#FAF6F0",
+        "ink": "#1C140F",
+        "accent": "#B86D35"
+      },
+      "card_radius": "24px",
+      "mood": "glass-pill",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T062",
+      "name": "Tokyo Espresso Industrial \u2014 Modern Minimalist",
+      "niche": "cafe_bakery",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "whitespace-luxury",
+      "nav_style": "minimal-bar",
+      "motion_style": "fade-reveal",
+      "typography": {
+        "heading": "Space Grotesk",
+        "body": "Inter"
+      },
+      "palette": {
+        "background": "#0B0C0F",
+        "ink": "#F5F6F8",
+        "accent": "#E08E3B"
+      },
+      "card_radius": "18px",
+      "mood": "dark-minimal",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T063",
+      "name": "Heritage Kopitiam Revival \u2014 Modern Minimalist",
+      "niche": "cafe_bakery",
+      "hero_layout": "split-editorial",
+      "grid_style": "whitespace-luxury",
+      "nav_style": "minimal-bar",
+      "motion_style": "fade-reveal",
+      "typography": {
+        "heading": "Newsreader",
+        "body": "DM Sans"
+      },
+      "palette": {
+        "background": "#F4F0E6",
+        "ink": "#15382B",
+        "accent": "#8A5A2B"
+      },
+      "card_radius": "22px",
+      "mood": "classic-border",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T064",
+      "name": "Penang Boho Rattan \u2014 Modern Minimalist",
+      "niche": "cafe_bakery",
+      "hero_layout": "arch-hero",
+      "grid_style": "whitespace-luxury",
+      "nav_style": "minimal-bar",
+      "motion_style": "fade-reveal",
+      "typography": {
+        "heading": "Cormorant Garamond",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#F9F3EB",
+        "ink": "#2A201B",
+        "accent": "#BF724E"
+      },
+      "card_radius": "26px",
+      "mood": "soft-organic",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T065",
+      "name": "Cyber Neon Studio \u2014 Modern Minimalist",
+      "niche": "creative_studio",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "whitespace-luxury",
+      "nav_style": "minimal-bar",
+      "motion_style": "fade-reveal",
+      "typography": {
+        "heading": "Syne",
+        "body": "Inter"
+      },
+      "palette": {
+        "background": "#08070F",
+        "ink": "#F7F6FC",
+        "accent": "#8B5CF6"
+      },
+      "card_radius": "20px",
+      "mood": "neon-glow",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T066",
+      "name": "Seoul Daylight Minimalist \u2014 Modern Minimalist",
+      "niche": "creative_studio",
+      "hero_layout": "split-editorial",
+      "grid_style": "whitespace-luxury",
+      "nav_style": "minimal-bar",
+      "motion_style": "fade-reveal",
+      "typography": {
+        "heading": "Plus Jakarta Sans",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#FFFDF9",
+        "ink": "#141414",
+        "accent": "#F5C842"
+      },
+      "card_radius": "24px",
+      "mood": "crisp-editorial",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T067",
+      "name": "Wabi-Sabi Earthy Clay \u2014 Modern Minimalist",
+      "niche": "creative_studio",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "whitespace-luxury",
+      "nav_style": "minimal-bar",
+      "motion_style": "fade-reveal",
+      "typography": {
+        "heading": "Lora",
+        "body": "Inter"
+      },
+      "palette": {
+        "background": "#F6F1E9",
+        "ink": "#231F1C",
+        "accent": "#8C583A"
+      },
+      "card_radius": "20px",
+      "mood": "tactile-linen",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T068",
+      "name": "Royal Emerald & Gold \u2014 Modern Minimalist",
+      "niche": "wedding_venue",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "whitespace-luxury",
+      "nav_style": "minimal-bar",
+      "motion_style": "fade-reveal",
+      "typography": {
+        "heading": "Playfair Display",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#FAF8F3",
+        "ink": "#0F2E24",
+        "accent": "#CFA44D"
+      },
+      "card_radius": "22px",
+      "mood": "regal-frame",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T069",
+      "name": "Five-Star Palace Navy \u2014 Modern Minimalist",
+      "niche": "wedding_venue",
+      "hero_layout": "centered-grand",
+      "grid_style": "whitespace-luxury",
+      "nav_style": "minimal-bar",
+      "motion_style": "fade-reveal",
+      "typography": {
+        "heading": "Cinzel",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#F8F9FC",
+        "ink": "#0D172B",
+        "accent": "#D1AF6C"
+      },
+      "card_radius": "16px",
+      "mood": "luxury-serif",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T070",
+      "name": "Romantic Blush Garden \u2014 Modern Minimalist",
+      "niche": "wedding_venue",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "whitespace-luxury",
+      "nav_style": "minimal-bar",
+      "motion_style": "fade-reveal",
+      "typography": {
+        "heading": "Cormorant Garamond",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#FDF9F7",
+        "ink": "#291D1F",
+        "accent": "#9C545E"
+      },
+      "card_radius": "24px",
+      "mood": "botanical-soft",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T071",
+      "name": "Noir Barber & Brass \u2014 Modern Minimalist",
+      "niche": "local_service",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "whitespace-luxury",
+      "nav_style": "minimal-bar",
+      "motion_style": "fade-reveal",
+      "typography": {
+        "heading": "Oswald",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#0D0D0F",
+        "ink": "#F6F5F2",
+        "accent": "#C89B54"
+      },
+      "card_radius": "16px",
+      "mood": "sharp-masculine",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T072",
+      "name": "Kiln Terracotta Bakehouse \u2014 Modern Minimalist",
+      "niche": "cafe_bakery",
+      "hero_layout": "split-editorial",
+      "grid_style": "whitespace-luxury",
+      "nav_style": "minimal-bar",
+      "motion_style": "fade-reveal",
+      "typography": {
+        "heading": "Fraunces",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#FAF5EE",
+        "ink": "#241914",
+        "accent": "#C25934"
+      },
+      "card_radius": "22px",
+      "mood": "artisan-warm",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T073",
+      "name": "Morning Olive Bakery \u2014 Modern Minimalist",
+      "niche": "cafe_bakery",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "whitespace-luxury",
+      "nav_style": "minimal-bar",
+      "motion_style": "fade-reveal",
+      "typography": {
+        "heading": "Newsreader",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#F7F4ED",
+        "ink": "#20241C",
+        "accent": "#4F6444"
+      },
+      "card_radius": "20px",
+      "mood": "botanical-clean",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T074",
+      "name": "Colonial Tropical Courtyard \u2014 Modern Minimalist",
+      "niche": "cafe_bakery",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "whitespace-luxury",
+      "nav_style": "minimal-bar",
+      "motion_style": "fade-reveal",
+      "typography": {
+        "heading": "Cormorant Garamond",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#F7F4EE",
+        "ink": "#1C2923",
+        "accent": "#2C5E48"
+      },
+      "card_radius": "24px",
+      "mood": "heritage-breezy",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T075",
+      "name": "Travertine Daylight Loft \u2014 Modern Minimalist",
+      "niche": "creative_studio",
+      "hero_layout": "split-editorial",
+      "grid_style": "whitespace-luxury",
+      "nav_style": "minimal-bar",
+      "motion_style": "fade-reveal",
+      "typography": {
+        "heading": "Cormorant Garamond",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#FAF8F4",
+        "ink": "#201E1B",
+        "accent": "#8D735B"
+      },
+      "card_radius": "22px",
+      "mood": "pinterest-loft",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T076",
+      "name": "Playful Craft Atelier \u2014 Modern Minimalist",
+      "niche": "creative_studio",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "whitespace-luxury",
+      "nav_style": "minimal-bar",
+      "motion_style": "fade-reveal",
+      "typography": {
+        "heading": "Fraunces",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#FFFBF4",
+        "ink": "#211B18",
+        "accent": "#D95D39"
+      },
+      "card_radius": "26px",
+      "mood": "tactile-playful",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T077",
+      "name": "Architectural Fluted Walnut \u2014 Modern Minimalist",
+      "niche": "creative_studio",
+      "hero_layout": "editorial-grid",
+      "grid_style": "whitespace-luxury",
+      "nav_style": "minimal-bar",
+      "motion_style": "fade-reveal",
+      "typography": {
+        "heading": "Cormorant Garamond",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#F5F3EF",
+        "ink": "#1C1B19",
+        "accent": "#3C3832"
+      },
+      "card_radius": "12px",
+      "mood": "swiss-architect",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T078",
+      "name": "Crystal & Flora Ballroom \u2014 Modern Minimalist",
+      "niche": "wedding_venue",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "whitespace-luxury",
+      "nav_style": "minimal-bar",
+      "motion_style": "fade-reveal",
+      "typography": {
+        "heading": "Playfair Display",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#FCF9F6",
+        "ink": "#25201E",
+        "accent": "#9E7858"
+      },
+      "card_radius": "22px",
+      "mood": "champagne-air",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T079",
+      "name": "Burgundy Astana Regal \u2014 Modern Minimalist",
+      "niche": "wedding_venue",
+      "hero_layout": "centered-grand",
+      "grid_style": "whitespace-luxury",
+      "nav_style": "minimal-bar",
+      "motion_style": "fade-reveal",
+      "typography": {
+        "heading": "Cinzel",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#FAF7F2",
+        "ink": "#23191B",
+        "accent": "#7A1F33"
+      },
+      "card_radius": "18px",
+      "mood": "imperial-gold",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T080",
+      "name": "Obsidian Champagne Banquet \u2014 Modern Minimalist",
+      "niche": "wedding_venue",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "whitespace-luxury",
+      "nav_style": "minimal-bar",
+      "motion_style": "fade-reveal",
+      "typography": {
+        "heading": "Playfair Display",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#111318",
+        "ink": "#F6F5F0",
+        "accent": "#D4AE6A"
+      },
+      "card_radius": "20px",
+      "mood": "midnight-luxe",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T081",
+      "name": "Kinfolk Warm Editorial \u2014 Boutique Storytelling",
+      "niche": "cafe_bakery",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "split-narrative",
+      "nav_style": "bordered-editorial",
+      "motion_style": "hover-scale-smooth",
+      "typography": {
+        "heading": "Fraunces",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#FAF6F0",
+        "ink": "#1C140F",
+        "accent": "#B86D35"
+      },
+      "card_radius": "24px",
+      "mood": "glass-pill",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T082",
+      "name": "Tokyo Espresso Industrial \u2014 Boutique Storytelling",
+      "niche": "cafe_bakery",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "split-narrative",
+      "nav_style": "bordered-editorial",
+      "motion_style": "hover-scale-smooth",
+      "typography": {
+        "heading": "Space Grotesk",
+        "body": "Inter"
+      },
+      "palette": {
+        "background": "#0B0C0F",
+        "ink": "#F5F6F8",
+        "accent": "#E08E3B"
+      },
+      "card_radius": "18px",
+      "mood": "dark-minimal",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T083",
+      "name": "Heritage Kopitiam Revival \u2014 Boutique Storytelling",
+      "niche": "cafe_bakery",
+      "hero_layout": "split-editorial",
+      "grid_style": "split-narrative",
+      "nav_style": "bordered-editorial",
+      "motion_style": "hover-scale-smooth",
+      "typography": {
+        "heading": "Newsreader",
+        "body": "DM Sans"
+      },
+      "palette": {
+        "background": "#F4F0E6",
+        "ink": "#15382B",
+        "accent": "#8A5A2B"
+      },
+      "card_radius": "22px",
+      "mood": "classic-border",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T084",
+      "name": "Penang Boho Rattan \u2014 Boutique Storytelling",
+      "niche": "cafe_bakery",
+      "hero_layout": "arch-hero",
+      "grid_style": "split-narrative",
+      "nav_style": "bordered-editorial",
+      "motion_style": "hover-scale-smooth",
+      "typography": {
+        "heading": "Cormorant Garamond",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#F9F3EB",
+        "ink": "#2A201B",
+        "accent": "#BF724E"
+      },
+      "card_radius": "26px",
+      "mood": "soft-organic",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T085",
+      "name": "Cyber Neon Studio \u2014 Boutique Storytelling",
+      "niche": "creative_studio",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "split-narrative",
+      "nav_style": "bordered-editorial",
+      "motion_style": "hover-scale-smooth",
+      "typography": {
+        "heading": "Syne",
+        "body": "Inter"
+      },
+      "palette": {
+        "background": "#08070F",
+        "ink": "#F7F6FC",
+        "accent": "#8B5CF6"
+      },
+      "card_radius": "20px",
+      "mood": "neon-glow",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T086",
+      "name": "Seoul Daylight Minimalist \u2014 Boutique Storytelling",
+      "niche": "creative_studio",
+      "hero_layout": "split-editorial",
+      "grid_style": "split-narrative",
+      "nav_style": "bordered-editorial",
+      "motion_style": "hover-scale-smooth",
+      "typography": {
+        "heading": "Plus Jakarta Sans",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#FFFDF9",
+        "ink": "#141414",
+        "accent": "#F5C842"
+      },
+      "card_radius": "24px",
+      "mood": "crisp-editorial",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T087",
+      "name": "Wabi-Sabi Earthy Clay \u2014 Boutique Storytelling",
+      "niche": "creative_studio",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "split-narrative",
+      "nav_style": "bordered-editorial",
+      "motion_style": "hover-scale-smooth",
+      "typography": {
+        "heading": "Lora",
+        "body": "Inter"
+      },
+      "palette": {
+        "background": "#F6F1E9",
+        "ink": "#231F1C",
+        "accent": "#8C583A"
+      },
+      "card_radius": "20px",
+      "mood": "tactile-linen",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T088",
+      "name": "Royal Emerald & Gold \u2014 Boutique Storytelling",
+      "niche": "wedding_venue",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "split-narrative",
+      "nav_style": "bordered-editorial",
+      "motion_style": "hover-scale-smooth",
+      "typography": {
+        "heading": "Playfair Display",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#FAF8F3",
+        "ink": "#0F2E24",
+        "accent": "#CFA44D"
+      },
+      "card_radius": "22px",
+      "mood": "regal-frame",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T089",
+      "name": "Five-Star Palace Navy \u2014 Boutique Storytelling",
+      "niche": "wedding_venue",
+      "hero_layout": "centered-grand",
+      "grid_style": "split-narrative",
+      "nav_style": "bordered-editorial",
+      "motion_style": "hover-scale-smooth",
+      "typography": {
+        "heading": "Cinzel",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#F8F9FC",
+        "ink": "#0D172B",
+        "accent": "#D1AF6C"
+      },
+      "card_radius": "16px",
+      "mood": "luxury-serif",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T090",
+      "name": "Romantic Blush Garden \u2014 Boutique Storytelling",
+      "niche": "wedding_venue",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "split-narrative",
+      "nav_style": "bordered-editorial",
+      "motion_style": "hover-scale-smooth",
+      "typography": {
+        "heading": "Cormorant Garamond",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#FDF9F7",
+        "ink": "#291D1F",
+        "accent": "#9C545E"
+      },
+      "card_radius": "24px",
+      "mood": "botanical-soft",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T091",
+      "name": "Noir Barber & Brass \u2014 Boutique Storytelling",
+      "niche": "local_service",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "split-narrative",
+      "nav_style": "bordered-editorial",
+      "motion_style": "hover-scale-smooth",
+      "typography": {
+        "heading": "Oswald",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#0D0D0F",
+        "ink": "#F6F5F2",
+        "accent": "#C89B54"
+      },
+      "card_radius": "16px",
+      "mood": "sharp-masculine",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T092",
+      "name": "Kiln Terracotta Bakehouse \u2014 Boutique Storytelling",
+      "niche": "cafe_bakery",
+      "hero_layout": "split-editorial",
+      "grid_style": "split-narrative",
+      "nav_style": "bordered-editorial",
+      "motion_style": "hover-scale-smooth",
+      "typography": {
+        "heading": "Fraunces",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#FAF5EE",
+        "ink": "#241914",
+        "accent": "#C25934"
+      },
+      "card_radius": "22px",
+      "mood": "artisan-warm",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T093",
+      "name": "Morning Olive Bakery \u2014 Boutique Storytelling",
+      "niche": "cafe_bakery",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "split-narrative",
+      "nav_style": "bordered-editorial",
+      "motion_style": "hover-scale-smooth",
+      "typography": {
+        "heading": "Newsreader",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#F7F4ED",
+        "ink": "#20241C",
+        "accent": "#4F6444"
+      },
+      "card_radius": "20px",
+      "mood": "botanical-clean",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T094",
+      "name": "Colonial Tropical Courtyard \u2014 Boutique Storytelling",
+      "niche": "cafe_bakery",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "split-narrative",
+      "nav_style": "bordered-editorial",
+      "motion_style": "hover-scale-smooth",
+      "typography": {
+        "heading": "Cormorant Garamond",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#F7F4EE",
+        "ink": "#1C2923",
+        "accent": "#2C5E48"
+      },
+      "card_radius": "24px",
+      "mood": "heritage-breezy",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T095",
+      "name": "Travertine Daylight Loft \u2014 Boutique Storytelling",
+      "niche": "creative_studio",
+      "hero_layout": "split-editorial",
+      "grid_style": "split-narrative",
+      "nav_style": "bordered-editorial",
+      "motion_style": "hover-scale-smooth",
+      "typography": {
+        "heading": "Cormorant Garamond",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#FAF8F4",
+        "ink": "#201E1B",
+        "accent": "#8D735B"
+      },
+      "card_radius": "22px",
+      "mood": "pinterest-loft",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T096",
+      "name": "Playful Craft Atelier \u2014 Boutique Storytelling",
+      "niche": "creative_studio",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "split-narrative",
+      "nav_style": "bordered-editorial",
+      "motion_style": "hover-scale-smooth",
+      "typography": {
+        "heading": "Fraunces",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#FFFBF4",
+        "ink": "#211B18",
+        "accent": "#D95D39"
+      },
+      "card_radius": "26px",
+      "mood": "tactile-playful",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T097",
+      "name": "Architectural Fluted Walnut \u2014 Boutique Storytelling",
+      "niche": "creative_studio",
+      "hero_layout": "editorial-grid",
+      "grid_style": "split-narrative",
+      "nav_style": "bordered-editorial",
+      "motion_style": "hover-scale-smooth",
+      "typography": {
+        "heading": "Cormorant Garamond",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#F5F3EF",
+        "ink": "#1C1B19",
+        "accent": "#3C3832"
+      },
+      "card_radius": "12px",
+      "mood": "swiss-architect",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T098",
+      "name": "Crystal & Flora Ballroom \u2014 Boutique Storytelling",
+      "niche": "wedding_venue",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "split-narrative",
+      "nav_style": "bordered-editorial",
+      "motion_style": "hover-scale-smooth",
+      "typography": {
+        "heading": "Playfair Display",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#FCF9F6",
+        "ink": "#25201E",
+        "accent": "#9E7858"
+      },
+      "card_radius": "22px",
+      "mood": "champagne-air",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T099",
+      "name": "Burgundy Astana Regal \u2014 Boutique Storytelling",
+      "niche": "wedding_venue",
+      "hero_layout": "centered-grand",
+      "grid_style": "split-narrative",
+      "nav_style": "bordered-editorial",
+      "motion_style": "hover-scale-smooth",
+      "typography": {
+        "heading": "Cinzel",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#FAF7F2",
+        "ink": "#23191B",
+        "accent": "#7A1F33"
+      },
+      "card_radius": "18px",
+      "mood": "imperial-gold",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    },
+    {
+      "id": "T100",
+      "name": "Obsidian Champagne Banquet \u2014 Boutique Storytelling",
+      "niche": "wedding_venue",
+      "hero_layout": "full-bleed-bottom",
+      "grid_style": "split-narrative",
+      "nav_style": "bordered-editorial",
+      "motion_style": "hover-scale-smooth",
+      "typography": {
+        "heading": "Playfair Display",
+        "body": "Plus Jakarta Sans"
+      },
+      "palette": {
+        "background": "#111318",
+        "ink": "#F6F5F0",
+        "accent": "#D4AE6A"
+      },
+      "card_radius": "20px",
+      "mood": "midnight-luxe",
+      "responsive_spec": "iOS Safari (viewport-fit=cover, safe-area-inset, 100dvh, 16px inputs) + Android Chrome (theme-color, 44px touch targets) + Desktop (1440px grid)"
+    }
+  ]
+}

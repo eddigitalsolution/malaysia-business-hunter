@@ -2,7 +2,10 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#121318" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="template-id" content="T011" />
   <title>Scrappy Dough — Asian-Inspired Sourdough Bagel & Focaccia Bakehouse | Chow Kit & Sungai Besi · Kuala Lumpur</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -135,6 +138,33 @@
       .mob-bar { display:flex; }
       body { padding-bottom:66px; }
     }
+  
+    /* Bulletproof iOS Safari + Android Chrome + Desktop Responsive Polish */
+    html { -webkit-text-size-adjust: 100%; overflow-x: clip; }
+    body { overflow-x: clip; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+    .hero { min-height: 92svh; min-height: 92dvh; }
+    input, select, textarea { font-size: 16px !important; } /* Prevents iOS Safari auto-zoom on focus */
+    .btn, .tab, .faq-q, .soc-btn { min-height: 44px; } /* Apple HIG & Android Material touch target */
+    .mob-menu-btn { display: none; align-items: center; justify-content: center; width: 42px; height: 42px; border-radius: 999px; border: 1px solid rgba(150,150,150,0.35); background: transparent; color: inherit; cursor: pointer; font-size: 1.15rem; font-weight: 700; flex-shrink: 0; }
+    .mob-drawer { display: none; position: fixed; top: calc(74px + env(safe-area-inset-top, 0px)); left: 4%; right: 4%; z-index: 80; background: rgba(16,16,22,0.96); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid rgba(255,255,255,0.14); border-radius: 20px; padding: 16px; flex-direction: column; gap: 6px; box-shadow: 0 24px 48px rgba(0,0,0,0.42); }
+    .mob-drawer.open { display: flex; }
+    .mob-drawer a { color: #F5F6F8; text-decoration: none; padding: 12px 16px; border-radius: 12px; font-weight: 600; font-size: 0.96rem; min-height: 44px; display: flex; align-items: center; }
+    .mob-drawer a:hover, .mob-drawer a:active { background: rgba(255,255,255,0.1); }
+    @media (max-width: 900px) {
+      header { top: max(10px, env(safe-area-inset-top, 10px)); width: 94%; padding: 8px 10px 8px 16px; }
+      .mob-menu-btn { display: inline-flex; }
+      .hero { padding-top: calc(112px + env(safe-area-inset-top, 0px)); padding-bottom: 52px; }
+      .hero h1 { font-size: clamp(2.1rem, 8.5vw, 3.1rem); }
+      .mob-bar { padding-bottom: max(10px, env(safe-area-inset-bottom, 10px)); }
+      body { padding-bottom: calc(68px + env(safe-area-inset-bottom, 0px)); }
+      .map-wrap iframe { height: 280px; }
+    }
+    @media (max-width: 430px) {
+      .container { width: 93%; }
+      .panel, .form-card, .visit-info, .visit-dark, .visit-card, .visit-box, .cta-panel, .cta-bar, .cta-box { padding: 26px 20px !important; }
+      header .btn { padding: 9px 14px; font-size: 0.82rem; }
+    }
+
   </style>
 </head>
 <body>
@@ -368,6 +398,32 @@
           brand.insertAdjacentElement('afterend', b);
         }
       } catch(e){}
+    })();
+
+  
+    (function(){
+      const nav = document.querySelector('header .nav');
+      const links = Array.from(document.querySelectorAll('header .nav-links a'));
+      if (nav && links.length && !document.getElementById('mobDrawer')) {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'mob-menu-btn';
+        btn.setAttribute('aria-label', 'Toggle navigation menu');
+        btn.innerHTML = '&#9776;';
+        const drawer = document.createElement('nav');
+        drawer.id = 'mobDrawer';
+        drawer.className = 'mob-drawer';
+        drawer.setAttribute('aria-label', 'Mobile navigation');
+        links.forEach(a => {
+          const clone = a.cloneNode(true);
+          clone.addEventListener('click', () => drawer.classList.remove('open'));
+          drawer.appendChild(clone);
+        });
+        btn.addEventListener('click', () => drawer.classList.toggle('open'));
+        document.addEventListener('click', e => { if (!drawer.contains(e.target) && !btn.contains(e.target)) drawer.classList.remove('open'); });
+        nav.appendChild(btn);
+        document.body.appendChild(drawer);
+      }
     })();
 
   </script>
