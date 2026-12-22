@@ -1,0 +1,142 @@
+[
+  {
+    "name": "Shoko Cafe",
+    "category": "Local Business (Cafe & Bakery)",
+    "state": "Selangor",
+    "city": "Shah Alam",
+    "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "Swift Coffee",
+    "category": "Local Business (Coffee Roaster)",
+    "state": "Selangor",
+    "city": "Subang Jaya",
+    "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "Ska Kopi",
+    "category": "Local Business (Neighborhood Cafe)",
+    "state": "Kuala Lumpur",
+    "city": "Taman Tun Dr Ismail",
+    "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "Utoo Boho Cafe & Patisserie",
+    "category": "Local Business (Cafe & Patisserie)",
+    "state": "Penang",
+    "city": "George Town",
+    "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "Sotplugs Studio",
+    "category": "Creative Studio (Themed Photo Studio)",
+    "state": "Selangor",
+    "city": "Puchong",
+    "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "Photopia (Photopia Self Photo Studio)",
+    "category": "Creative Studio (Self-Photo Studio)",
+    "state": "Kuala Lumpur",
+    "city": "Mont Kiara",
+    "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "Seramitha Studio",
+    "category": "Creative Studio (Pottery Studio)",
+    "state": "Penang",
+    "city": "Balik Pulau",
+    "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "Biznaz Amza Hall Kajang",
+    "category": "Wedding Hall / Event Venue",
+    "state": "Selangor",
+    "city": "Kajang",
+    "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "Sekamat Grand Palace Event Hall",
+    "category": "Wedding Hall / Event Venue",
+    "state": "Selangor",
+    "city": "Kajang",
+    "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "AyFa Wedding & Event Hall",
+    "category": "Wedding Hall / Event Venue",
+    "state": "Penang",
+    "city": "Bukit Mertajam",
+    "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "MD Barber Shop",
+    "category": "Local Business (Barbershop & Men's Grooming)",
+    "state": "Selangor",
+    "city": "Subang Jaya",
+    "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "Scrappy Dough",
+    "category": "Local Business (Sourdough Bagel & Focaccia Bakehouse)",
+    "state": "Kuala Lumpur",
+    "city": "Chow Kit / Sungai Besi",
+    "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "Ophelia Bakery",
+    "category": "Local Business (Sourdough Ciabatta Bakery-Cafe)",
+    "state": "Kuala Lumpur",
+    "city": "Taman Tun Dr Ismail",
+    "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "Platta Cafe",
+    "category": "Local Business (Pet-Friendly Heritage Cafe & Dine)",
+    "state": "Penang",
+    "city": "George Town",
+    "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "Wake & Shoot Studio",
+    "category": "Creative Studio (Self-Service Photo & Event Studio)",
+    "state": "Selangor",
+    "city": "Shah Alam",
+    "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "Tufting Society",
+    "category": "Creative Studio (Rug Tufting Workshop & Craft Cafe)",
+    "state": "Kuala Lumpur",
+    "city": "Cheras",
+    "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "Platz Studio (Platz Studio Sdn Bhd)",
+    "category": "Creative Studio (Interior Design & Build Studio)",
+    "state": "Kuala Lumpur",
+    "city": "Pantai Hillpark",
+    "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "Azue Event Hall",
+    "category": "Wedding Hall / Event Venue",
+    "state": "Selangor",
+    "city": "Bandar Baru Bangi",
+    "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "Royal Astana Event Hall",
+    "category": "Wedding Hall / Event Venue",
+    "state": "Selangor",
+    "city": "Bandar Baru Bangi",
+    "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "MZ Banquet Hall",
+    "category": "Wedding Hall / Event Venue",
+    "state": "Penang",
+    "city": "Kepala Batas",
+    "dateAdded": "2026-12-22"
+  }
+]

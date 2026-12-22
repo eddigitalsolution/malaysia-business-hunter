@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seramitha Studio — Artisanal Pottery Workshops | Balik Pulau, Penang</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root { --linen:#F6F1E9; --linen-2:#EBE2D4; --clay:#8C583A; --clay-d:#6B4028; --olive:#2C3D2B; --ink:#231F1C; --muted:#635A53; --border:#DED4C6; --white:#FFFFFF; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    html { scroll-behavior:smooth; }
+    body { font-family:'Inter',sans-serif; background:var(--linen); color:var(--ink); line-height:1.65; overflow-x:hidden; }
+    h1,h2,h3,.serif { font-family:'Lora',Georgia,serif; }
+    .container { width:min(1160px,92%); margin:0 auto; }
+    .progress-bar { position:fixed; top:0; left:0; height:3px; width:0; background:linear-gradient(90deg,var(--clay),var(--olive)); z-index:100; }
+
+    header { position:fixed; top:16px; left:50%; transform:translateX(-50%); width:min(1120px,92%); z-index:60; background:rgba(246,241,233,0.88); backdrop-filter:blur(16px); border:1px solid var(--border); border-radius:999px; padding:10px 14px 10px 24px; }
+    .nav { display:flex; justify-content:space-between; align-items:center; gap:18px; }
+    .brand { font-family:'Lora',serif; font-size:1.4rem; font-weight:700; color:var(--clay-d); text-decoration:none; }
+    .nav-links { display:flex; gap:24px; list-style:none; }
+    .nav-links a { text-decoration:none; color:var(--ink); font-size:0.9rem; font-weight:500; }
+    .nav-links a:hover { color:var(--clay); }
+    .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:12px 24px; border-radius:999px; font-weight:600; font-size:0.9rem; text-decoration:none; transition:0.25s; cursor:pointer; border:none; }
+    .btn:hover { transform:translateY(-2px); }
+    .btn-clay { background:var(--clay); color:#fff; }
+    .btn-clay:hover { background:var(--clay-d); }
+    .btn-glass { background:rgba(255,255,255,0.16); border:1px solid rgba(255,255,255,0.42); color:#fff; backdrop-filter:blur(8px); }
+
+    .hero { position:relative; min-height:95vh; display:flex; align-items:flex-end; padding:140px 0 76px; overflow:hidden; }
+    .hero-bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; animation:kb 22s ease-in-out infinite alternate; filter:brightness(0.72); }
+    @keyframes kb { from { transform:scale(1); } to { transform:scale(1.08); } }
+    .hero-scrim { position:absolute; inset:0; background:linear-gradient(180deg, rgba(35,31,28,0.2) 0%, rgba(35,31,28,0.48) 45%, rgba(35,31,28,0.9) 100%); }
+    .hero-grid { position:relative; z-index:2; display:grid; grid-template-columns:1.25fr 0.75fr; gap:40px; align-items:end; color:var(--linen); }
+    .eyebrow { color:#DFC4A6; font-size:0.78rem; font-weight:600; text-transform:uppercase; letter-spacing:0.16em; display:block; margin-bottom:14px; }
+    .hero h1 { font-size:clamp(2.6rem,5.2vw,4.4rem); line-height:1.06; margin-bottom:18px; }
+    .hero h1 em { font-style:italic; color:#DFC4A6; }
+    .hero p { color:rgba(246,241,233,0.9); font-size:1.05rem; max-width:540px; margin-bottom:26px; }
+    .float-box { background:rgba(44,61,43,0.74); backdrop-filter:blur(16px); border:1px solid rgba(246,241,233,0.22); border-radius:22px; padding:26px; display:grid; gap:14px; }
+    .float-box small { display:block; text-transform:uppercase; letter-spacing:0.14em; font-size:0.72rem; color:#DFC4A6; }
+
+    .marquee { background:var(--olive); color:#DFC4A6; overflow:hidden; padding:15px 0; }
+    .marquee-track { display:flex; gap:44px; white-space:nowrap; animation:scrollX 24s linear infinite; font-family:'Lora',serif; font-size:1.08rem; }
+    @keyframes scrollX { from { transform:translateX(0); } to { transform:translateX(-50%); } }
+
+    section.pad { padding:90px 0; }
+    .reveal { opacity:0; transform:translateY(24px); transition:all 0.7s ease; }
+    .reveal.visible { opacity:1; transform:none; }
+    .grid-3 { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:22px; margin-top:34px; }
+    .card { background:var(--white); border:1px solid var(--border); border-radius:22px; padding:30px; transition:transform 0.25s; }
+    .card:hover { transform:translateY(-4px); }
+    .card h3 { color:var(--clay-d); font-size:1.4rem; margin-bottom:8px; }
+    .card p { color:var(--muted); font-size:0.94rem; }
+
+    .faq-list { display:grid; gap:14px; max-width:860px; margin-top:28px; }
+    .faq-item { background:var(--white); border:1px solid var(--border); border-radius:18px; overflow:hidden; }
+    .faq-item.open { border-color:var(--clay); }
+    .faq-q { width:100%; background:none; border:none; padding:22px 26px; text-align:left; display:flex; justify-content:space-between; align-items:center; gap:16px; cursor:pointer; font-family:'Lora',serif; font-size:1.15rem; font-weight:600; color:var(--ink); }
+    .faq-icon { width:28px; height:28px; border-radius:50%; background:var(--linen-2); display:inline-flex; align-items:center; justify-content:center; color:var(--clay); flex-shrink:0; transition:transform 0.3s; }
+    .faq-item.open .faq-icon { transform:rotate(45deg); background:var(--clay); color:#fff; }
+    .faq-a { max-height:0; overflow:hidden; transition:max-height 0.35s ease; }
+    .faq-a p { padding:0 26px 22px; color:var(--muted); font-size:0.94rem; }
+
+    .book-grid { display:grid; grid-template-columns:1fr 1fr; gap:28px; }
+    .visit-box { background:var(--olive); color:var(--linen); border-radius:28px; padding:42px; display:flex; flex-direction:column; justify-content:space-between; gap:24px; }
+    .form-card { background:var(--white); border:1px solid var(--border); border-radius:28px; padding:42px; }
+    label { display:block; font-size:0.82rem; font-weight:600; margin-bottom:6px; }
+    input, select, textarea { width:100%; padding:13px 16px; border-radius:14px; border:1px solid var(--border); background:var(--linen); font-family:inherit; font-size:0.94rem; outline:none; }
+    input:focus, select:focus, textarea:focus { border-color:var(--clay); background:#fff; }
+    footer { padding:40px 0 28px; border-top:1px solid var(--border); color:var(--muted); font-size:0.86rem; }
+    @media(max-width:860px){ .hero-grid,.book-grid{ grid-template-columns:1fr; } .nav-links{ display:none; } }
+  
+    /* Agency Upgrades: Press Strip, Live Status, Lightbox, Embedded Maps, Social Hub & Floating CTAs */
+    .press-strip { background:#EBE2D4; border-bottom:1px solid #DED4C6; padding:22px 0; }
+    .press-inner { display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:14px 36px; }
+    .press-label { font-size:0.72rem; font-weight:700; text-transform:uppercase; letter-spacing:0.16em; color:#635A53; }
+    .press-badge { font-weight:700; font-size:0.95rem; color:#231F1C; opacity:0.86; letter-spacing:0.02em; }
+
+    .live-badge { display:inline-flex; align-items:center; gap:7px; padding:5px 12px; border-radius:999px; font-size:0.75rem; font-weight:700; background:rgba(34,197,94,0.16); color:#22C55E; border:1px solid rgba(34,197,94,0.35); margin-left:10px; vertical-align:middle; }
+    .live-badge.closed { background:rgba(239,68,68,0.14); color:#F87171; border-color:rgba(239,68,68,0.3); }
+    .live-dot { width:7px; height:7px; border-radius:50%; background:currentColor; animation:blink 1.8s infinite; }
+    @keyframes blink { 0%,100% { opacity:1; } 50% { opacity:0.35; } }
+
+    .enh-sec { padding:84px 0; }
+    .enh-alt { background:#EBE2D4; border-top:1px solid #DED4C6; border-bottom:1px solid #DED4C6; }
+    .enh-eyebrow { color:#8C583A; font-size:0.76rem; font-weight:700; text-transform:uppercase; letter-spacing:0.18em; display:block; margin-bottom:10px; }
+    .enh-title { font-size:clamp(1.9rem,3.4vw,2.75rem); line-height:1.1; margin-bottom:12px; color:#231F1C; }
+    .enh-sub { color:#635A53; max-width:620px; font-size:0.96rem; margin-bottom:32px; }
+
+    .proof-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:20px; }
+    .proof-card { background:#FFFFFF; border:1px solid #DED4C6; border-radius:20px; padding:26px; display:flex; flex-direction:column; gap:10px; transition:transform 0.25s; }
+    .proof-card:hover { transform:translateY(-4px); border-color:#8C583A; }
+    .proof-card h3 { font-size:1.18rem; color:#231F1C; }
+    .proof-card p { color:#635A53; font-size:0.93rem; }
+
+    .gal-grid { display:grid; grid-template-columns:1.35fr 0.65fr; gap:20px; align-items:stretch; }
+    .gal-item { position:relative; border-radius:22px; overflow:hidden; cursor:zoom-in; border:1px solid #DED4C6; min-height:290px; }
+    .gal-item img { width:100%; height:100%; object-fit:cover; transition:transform 0.55s ease; display:block; }
+    .gal-item:hover img { transform:scale(1.05); }
+    .gal-cap { position:absolute; bottom:14px; left:14px; right:14px; background:rgba(12,12,16,0.78); backdrop-filter:blur(10px); color:#fff; padding:10px 14px; border-radius:12px; font-size:0.82rem; display:flex; justify-content:space-between; align-items:center; gap:10px; }
+
+    .soc-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; }
+    .soc-card { background:#FFFFFF; border:1px solid #DED4C6; border-radius:20px; padding:26px; display:flex; flex-direction:column; justify-content:space-between; gap:16px; transition:transform 0.25s, border-color 0.25s; }
+    .soc-card:hover { transform:translateY(-4px); border-color:#8C583A; }
+    .soc-handle { font-size:0.78rem; font-weight:700; text-transform:uppercase; letter-spacing:0.12em; color:#8C583A; }
+    .soc-card h3 { font-size:1.25rem; color:#231F1C; margin:4px 0 6px; }
+    .soc-card p { color:#635A53; font-size:0.92rem; }
+    .soc-btn { display:inline-flex; align-items:center; justify-content:center; padding:10px 18px; border-radius:999px; background:#8C583A; color:#FFFFFF; font-weight:700; font-size:0.86rem; text-decoration:none; width:fit-content; transition:opacity 0.2s; }
+    .soc-btn:hover { opacity:0.9; }
+
+    .map-wrap { border-radius:24px; overflow:hidden; border:1px solid #DED4C6; margin-top:28px; box-shadow:0 18px 40px rgba(0,0,0,0.12); background:#FFFFFF; }
+    .map-wrap iframe { width:100%; height:360px; border:0; display:block; }
+
+    /* Lightbox Modal */
+    .lb-modal { position:fixed; inset:0; background:rgba(8,8,12,0.92); backdrop-filter:blur(10px); z-index:200; display:none; align-items:center; justify-content:center; padding:24px; }
+    .lb-modal.open { display:flex; }
+    .lb-inner { max-width:1020px; width:100%; position:relative; }
+    .lb-inner img { width:100%; max-height:78vh; object-fit:contain; border-radius:18px; display:block; }
+    .lb-caption { color:#E5E7EB; text-align:center; margin-top:12px; font-size:0.92rem; }
+    .lb-close { position:absolute; top:-44px; right:0; background:rgba(255,255,255,0.15); border:1px solid rgba(255,255,255,0.3); color:#fff; padding:6px 14px; border-radius:999px; cursor:pointer; font-weight:700; font-size:0.85rem; }
+
+    /* Floating WhatsApp + Mobile Bottom Bar */
+    .wa-float { position:fixed; bottom:24px; right:24px; z-index:90; background:#25D366; color:#fff; text-decoration:none; padding:13px 20px; border-radius:999px; font-weight:700; font-size:0.9rem; display:inline-flex; align-items:center; gap:8px; box-shadow:0 12px 30px rgba(37,211,102,0.38); transition:transform 0.25s; }
+    .wa-float:hover { transform:translateY(-3px) scale(1.03); }
+    .mob-bar { display:none; position:fixed; bottom:0; left:0; right:0; z-index:95; background:rgba(15,15,20,0.95); backdrop-filter:blur(14px); border-top:1px solid rgba(255,255,255,0.12); padding:10px 12px; gap:8px; }
+    .mob-bar a { flex:1; text-align:center; padding:10px 8px; border-radius:10px; font-size:0.82rem; font-weight:700; text-decoration:none; color:#fff; background:rgba(255,255,255,0.1); }
+    .mob-bar a.primary { background:#25D366; color:#0B1F12; }
+    @media(max-width:768px) {
+      .gal-grid { grid-template-columns:1fr; }
+      .wa-float { display:none; }
+      .mob-bar { display:flex; }
+      body { padding-bottom:66px; }
+    }
+    
+  </style>
+</head>
+<body>
+  <div class="progress-bar" id="progressBar"></div>
+  <header>
+    <div class="nav">
+      <a href="#" class="brand">Seramitha Studio</a>
+      <ul class="nav-links">
+        <li><a href="#workshops">Workshops</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#book">Book Session</a></li>
+      </ul>
+      <a href="https://wa.me/60162454946?text=Hi%20Seramitha%20Studio%2C%20I%27d%20like%20to%20book%20a%20pottery%20workshop%20in%20Balik%20Pulau!" target="_blank" rel="noopener noreferrer" class="btn btn-clay">Book Workshop</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <img src="./hero.jpg" alt="Seramitha Studio hands shaping stoneware pottery on a wheel in sunlit Balik Pulau Penang" class="hero-bg" />
+    <div class="hero-scrim"></div>
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">Balik Pulau · Penang, Malaysia</span>
+        <h1>Shape raw stoneware <em>by hand</em> in Penang's countryside.</h1>
+        <p>Founded by ceramic artist Thanesh Kumar at Pusat Inkubator Kraf Balik Pulau (Kraftangan Malaysia), Seramitha Studio offers peaceful, hands-on wheel-thrown stoneware pottery workshops.</p>
+        <div style="display:flex; flex-wrap:wrap; gap:12px;">
+          <a href="#book" class="btn btn-clay">Book a Wheel Session</a>
+          <a href="https://www.instagram.com/seramithastudio_/" target="_blank" rel="noopener noreferrer" class="btn btn-glass">@seramithastudio_</a>
+        </div>
+      </div>
+      <div class="float-box">
+        <div><small>Craft Incubator Address</small><strong>Pusat Inkubator Kraf Balik Pulau (Kraftangan Malaysia), Kampung Sungai Rusa, 11000 Balik Pulau, Penang</strong></div>
+        <div><small>Hours (Advance Booking Recommended)</small><strong>Monday – Saturday · 9:00 AM – 5:00 PM</strong></div>
+        <div><small>Direct Contact</small><strong>+60 16-245 4946 · linktr.ee/seramithastudio</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Wheel-Thrown Stoneware</span><span>•</span><span>Handmade Mugs, Bowls &amp; Plates</span><span>•</span><span>Pusat Inkubator Kraf Balik Pulau</span><span>•</span><span>Guided by Thanesh Kumar</span><span>•</span>
+      <span>Wheel-Thrown Stoneware</span><span>•</span><span>Handmade Mugs, Bowls &amp; Plates</span><span>•</span><span>Pusat Inkubator Kraf Balik Pulau</span><span>•</span><span>Guided by Thanesh Kumar</span><span>•</span>
+    </div>
+  </div>
+  <div class="press-strip">
+    <div class="container press-inner">
+      <span class="press-label">Featured &amp; Verified On</span>
+      <span class="press-badge">MyPenang Official</span><span class="press-badge">National Art Gallery MY</span><span class="press-badge">Kraftangan Malaysia</span><span class="press-badge">Klook</span>
+    </div>
+  </div>
+
+  <section id="workshops" class="pad">
+    <div class="container reveal">
+      <span class="eyebrow" style="color:var(--clay);">Tactile Craft Workshops</span>
+      <h2 style="font-size:clamp(2rem,3.6vw,2.9rem);">Slow down, spin clay, craft something lasting</h2>
+      <div class="grid-3">
+        <div class="card"><h3>Beginner Wheel-Throwing</h3><p>Learn centering, pulling walls, and shaping your own stoneware mug, bowl, or plate from raw clay with patient hands-on guidance.</p></div>
+        <div class="card"><h3>Led by Thanesh Kumar</h3><p>Guided directly by founder and ceramic artist Thanesh Kumar (@thaneshkichi) — welcoming solo travelers, couples, families, and small groups.</p></div>
+        <div class="card"><h3>Tranquil Balik Pulau Setting</h3><p>Located at Kraftangan Malaysia's Kampung Sungai Rusa craft incubator surrounded by lush Penang greenery.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="pad" style="background:var(--linen-2); border-top:1px solid var(--border); border-bottom:1px solid var(--border);">
+    <div class="container reveal">
+      <span class="eyebrow" style="color:var(--clay);">Frequently Asked Questions</span>
+      <h2 style="font-size:clamp(2rem,3.4vw,2.8rem);">Before your pottery workshop</h2>
+      <div class="faq-list">
+        <div class="faq-item open">
+          <button class="faq-q" type="button">Is Seramitha Studio suitable for complete beginners? <span class="faq-icon">+</span></button>
+          <div class="faq-a" style="max-height:200px;"><p>Yes! No prior pottery experience is needed. Every step of wheel-throwing stoneware is guided hands-on at a relaxed pace.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">Where is the studio located in Balik Pulau? <span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>We are inside Pusat Inkubator Kraf Balik Pulau (Kraftangan Malaysia), Kampung Sungai Rusa, 11000 Balik Pulau, Penang.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">Do I need to book ahead of time? <span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Yes — studio hours are Monday to Saturday, 9:00 AM – 5:00 PM, and booking ahead via WhatsApp (+60 16-245 4946) or our Linktree ensures your wheel and clay are ready.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">What items can I make during a workshop? <span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Workshop participants typically create functional stoneware pieces such as mugs, bowls, or plates.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="book" class="pad">
+    <div class="container reveal">
+      <div class="book-grid">
+        <div class="visit-box">
+          <div>
+            <span class="eyebrow">Balik Pulau, Penang</span>
+            <h2 style="font-size:2.1rem; margin-bottom:12px;">Visit Seramitha Studio</h2>
+            <p style="color:#D8E2D7;">Pusat Inkubator Kraf Balik Pulau (Kraftangan Malaysia), Kampung Sungai Rusa, 11000 Balik Pulau, Penang<br/>Monday – Saturday · 9:00 AM – 5:00 PM<br/>WhatsApp: +60 16-245 4946</p>
+          </div>
+          <div style="display:flex; flex-wrap:wrap; gap:12px;">
+            <a href="https://linktr.ee/seramithastudio" target="_blank" rel="noopener noreferrer" class="btn btn-clay">Linktree &amp; Booking</a>
+            <a href="https://www.instagram.com/seramithastudio_/" target="_blank" rel="noopener noreferrer" class="btn btn-glass">@seramithastudio_</a>
+          </div>
+        </div>
+        <div class="form-card">
+          <span class="eyebrow" style="color:var(--clay);">Direct WhatsApp</span>
+          <h3 style="font-size:1.7rem; margin-bottom:14px;">Book Your Pottery Workshop</h3>
+          <form id="waForm" style="display:grid; gap:14px;">
+            <div><label for="name">Your Name</label><input id="name" type="text" placeholder="Your name" required /></div>
+            <div><label for="pax">Group Type</label><select id="pax"><option value="Solo / Couple Wheel-Throwing Workshop">Solo / Couple Workshop</option><option value="Family / Friends Group Workshop">Family / Friends Group</option><option value="Private Craft Experience">Private Craft Experience</option></select></div>
+            <div><label for="notes">Preferred Date &amp; Pax</label><textarea id="notes" rows="2" placeholder="e.g. Saturday 10 AM, 2 pax..."></textarea></div>
+            <button type="submit" class="btn btn-clay" style="width:100%;">Request Slot via WhatsApp &rarr;</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="gallery" class="enh-sec enh-alt">
+    <div class="container reveal">
+      <span class="enh-eyebrow">Visual Showcase</span>
+      <h2 class="enh-title">Step Inside Seramitha Studio</h2>
+      <p class="enh-sub">Click any visual to inspect full-screen in the lightbox gallery.</p>
+      <div class="gal-grid">
+        <div class="gal-item" onclick="openLightbox('./hero.jpg', 'Seramitha Studio — Wheel-Thrown Stoneware Pottery Workshop in Balik Pulau, Penang')">
+          <img src="./hero.jpg" alt="Seramitha Studio — Wheel-Thrown Stoneware Pottery Workshop in Balik Pulau, Penang" />
+          <div class="gal-cap"><span>Seramitha Studio — Wheel-Thrown Stoneware Pottery Workshop in Balik Pulau, Penang</span><strong>Zoom +</strong></div>
+        </div>
+        <div class="proof-card" style="justify-content:space-between;">
+          <div>
+            <span class="enh-eyebrow">Real Press &amp; Local Highlights</span>
+            <h3 style="font-size:1.35rem; margin-bottom:10px;">Why Locals Recommend Us</h3>
+            <p>Recognized by Penang's official tourism board and the National Art Gallery for preserving authentic, hands-on wheel-thrown stoneware pottery in Balik Pulau.</p>
+          </div>
+          <a class="soc-btn" href="https://www.google.com/maps/search/?api=1&query=Pusat+Inkubator+Kraf+Balik+Pulau%2C+Kampung+Sungai+Rusa%2C+11000+Balik+Pulau%2C+Penang%2C+Malaysia" target="_blank" rel="noopener noreferrer">View on Google Maps &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" class="enh-sec">
+    <div class="container reveal">
+      <span class="enh-eyebrow">Verified Press &amp; Local Recognition</span>
+      <h2 class="enh-title">Featured &amp; Recognized Locally</h2>
+      <p class="enh-sub">Real local spotlights and verified highlights — share your own experience on Google Maps after visiting.</p>
+      <div class="proof-grid"><article class="proof-card"><h3>MyPenang & National Art Gallery</h3><p>Recognized by Penang's official tourism board and the National Art Gallery for preserving authentic, hands-on wheel-thrown stoneware pottery in Balik Pulau.</p></article><article class="proof-card"><h3>Artist-Led Craftsmanship</h3><p>Founded and guided by ceramic artist Thanesh Kumar (@thaneshkichi) inside Kraftangan Malaysia's Balik Pulau craft incubator.</p></article><article class="proof-card"><h3>Multi-Platform Community</h3><p>Follow workshop reels and ceramic drops across Instagram, TikTok, Facebook, Threads, and Linktree.</p></article></div>
+    </div>
+  </section>
+
+  <section id="socials" class="enh-sec enh-alt">
+    <div class="container reveal">
+      <span class="enh-eyebrow">Connect &amp; Follow</span>
+      <h2 class="enh-title">Official Social Channels &amp; Map</h2>
+      <p class="enh-sub">Stay updated with our latest photos, announcements, and direct messaging channels, or explore our exact location below.</p>
+      <div class="soc-grid"><article class="soc-card">
+          <div><span class="soc-handle">Instagram Studio</span><h3>@seramithastudio_</h3><p>Explore wheel-throwing reels, glazed stoneware pieces, and workshop highlights.</p></div>
+          <a class="soc-btn" href="https://www.instagram.com/seramithastudio_/" target="_blank" rel="noopener noreferrer">Follow @seramithastudio_ &rarr;</a>
+        </article><article class="soc-card">
+          <div><span class="soc-handle">Official Linktree Hub</span><h3>linktr.ee/seramithastudio</h3><p>Access TikTok, Instagram, Facebook, Threads, and direct workshop booking links.</p></div>
+          <a class="soc-btn" href="https://linktr.ee/seramithastudio" target="_blank" rel="noopener noreferrer">Open Linktree Hub &rarr;</a>
+        </article><article class="soc-card">
+          <div><span class="soc-handle">WhatsApp Direct</span><h3>+60 16-245 4946</h3><p>Reserve your wheel-throwing slot in Balik Pulau.</p></div>
+          <a class="soc-btn" href="https://wa.me/60162454946" target="_blank" rel="noopener noreferrer">Book via WhatsApp &rarr;</a>
+        </article></div>
+      <div class="map-wrap">
+        <iframe title="Seramitha Studio Google Map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Pusat+Inkubator+Kraf+Balik+Pulau%2C+Kampung+Sungai+Rusa%2C+11000+Balik+Pulau%2C+Penang%2C+Malaysia&t=&z=16&ie=UTF8&iwloc=&output=embed"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <div class="lb-modal" id="lbModal" onclick="if(event.target===this) closeLightbox()">
+    <div class="lb-inner">
+      <button class="lb-close" type="button" onclick="closeLightbox()">Close &times;</button>
+      <img id="lbImg" src="" alt="" />
+      <p class="lb-caption" id="lbCap"></p>
+    </div>
+  </div>
+
+  <a href="https://wa.me/60162454946?text=Hi%20Seramitha%20Studio%2C%20I%20found%20your%20website%20and%20would%20like%20to%20inquire%21" target="_blank" rel="noopener noreferrer" class="wa-float" aria-label="Chat on WhatsApp">WhatsApp Seramitha Studio</a>
+  <div class="mob-bar"><a href="tel:+6016-2454946">Call</a><a href="https://wa.me/60162454946?text=Hi%20Seramitha%20Studio%2C%20I%20found%20your%20website%20and%20would%20like%20to%20inquire%21" target="_blank" rel="noopener noreferrer" class="primary">WhatsApp</a><a href="https://www.google.com/maps/search/?api=1&query=Pusat+Inkubator+Kraf+Balik+Pulau%2C+Kampung+Sungai+Rusa%2C+11000+Balik+Pulau%2C+Penang%2C+Malaysia" target="_blank" rel="noopener noreferrer">Directions</a></div>
+
+  <footer>
+    <div class="container" style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px;">
+      <span>&copy; Seramitha Studio · Kampung Sungai Rusa, Balik Pulau, Penang.</span>
+      <div style="display:flex; gap:18px;">
+        <a href="https://www.instagram.com/seramithastudio_/" target="_blank" rel="noopener noreferrer" style="color:var(--clay); text-decoration:none; font-weight:600;">Instagram</a>
+        <a href="https://linktr.ee/seramithastudio" target="_blank" rel="noopener noreferrer" style="color:var(--clay); text-decoration:none; font-weight:600;">Linktree</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    window.addEventListener('scroll', () => { const h = document.documentElement; document.getElementById('progressBar').style.width = ((h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100) + '%'; });
+    document.querySelectorAll('.faq-q').forEach(btn => btn.addEventListener('click', () => {
+      const item = btn.parentElement, ans = item.querySelector('.faq-a'), open = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => { i.classList.remove('open'); i.querySelector('.faq-a').style.maxHeight = null; });
+      if (!open) { item.classList.add('open'); ans.style.maxHeight = ans.scrollHeight + 'px'; }
+    }));
+    const obs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); }), { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+    document.getElementById('waForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const msg = `Hi Seramitha Studio, I'm ${document.getElementById('name').value.trim()}. I'd like to inquire about: ${document.getElementById('pax').value}.${document.getElementById('notes').value.trim() ? ' Details: ' + document.getElementById('notes').value.trim() : ''}`;
+      window.open('https://wa.me/60162454946?text=' + encodeURIComponent(msg), '_blank');
+    });
+
+    function openLightbox(src, cap) {
+      document.getElementById('lbImg').src = src;
+      document.getElementById('lbCap').textContent = cap;
+      document.getElementById('lbModal').classList.add('open');
+    }
+    function closeLightbox() {
+      document.getElementById('lbModal').classList.remove('open');
+    }
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
+    
+    (function(){
+      try {
+        const now = new Date();
+        const klParts = new Intl.DateTimeFormat('en-US', { timeZone:'Asia/Kuala_Lumpur', weekday:'short', hour:'numeric', minute:'numeric', hour12:false }).formatToParts(now);
+        const dayMap = { Sun:0, Mon:1, Tue:2, Wed:3, Thu:4, Fri:5, Sat:6 };
+        const wd = dayMap[klParts.find(p=>p.type==='weekday').value];
+        const hr = parseInt(klParts.find(p=>p.type==='hour').value, 10) + parseInt(klParts.find(p=>p.type==='minute').value, 10)/60;
+        const openDays = [1, 2, 3, 4, 5, 6];
+        const isOpen = openDays.includes(wd) && hr >= 9 && hr < 17;
+        const brand = document.querySelector('header .brand');
+        if (brand && !document.getElementById('liveStatusBadge')) {
+          const badge = document.createElement('span');
+          badge.id = 'liveStatusBadge';
+          badge.className = 'live-badge' + (isOpen ? '' : ' closed');
+          badge.title = 'Mon–Sat 9:00 AM – 5:00 PM (Malaysia Time)';
+          badge.innerHTML = '<span class="live-dot"></span>' + (isOpen ? 'Open Now' : 'Closed Now');
+          brand.insertAdjacentElement('afterend', badge);
+        }
+      } catch(e){}
+    })();
+
+
+  </script>
+</body>
+</html>

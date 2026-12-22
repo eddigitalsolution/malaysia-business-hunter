@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ska Kopi — Neighborhood Coffee Bar | Pasar Besar TTDI, Kuala Lumpur</title>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#F4F0E6; --bg-2:#E9E2D2; --green:#15382B; --green-2:#21503E; --ink:#17211C; --muted:#54625A; --border:#D8D0BE; --white:#FFFFFF; --gold:#D4A55B; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    html { scroll-behavior:smooth; }
+    body { font-family:'DM Sans',sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; overflow-x:hidden; }
+    h1,h2,h3,.serif { font-family:'Newsreader',Georgia,serif; }
+    .container { width:min(1160px,92%); margin:0 auto; }
+    .progress-bar { position:fixed; top:0; left:0; height:3px; width:0; background:linear-gradient(90deg,var(--green),var(--gold)); z-index:100; }
+
+    header { position:sticky; top:0; z-index:50; background:rgba(244,240,230,0.9); backdrop-filter:blur(14px); border-bottom:1px solid var(--border); }
+    .nav { display:flex; align-items:center; justify-content:space-between; padding:14px 0; }
+    .brand { font-family:'Newsreader',serif; font-size:1.65rem; font-weight:700; color:var(--green); text-decoration:none; }
+    .nav-links { display:flex; gap:26px; list-style:none; }
+    .nav-links a { color:var(--ink); text-decoration:none; font-weight:500; font-size:0.92rem; }
+    .nav-links a:hover { color:var(--green-2); }
+    .btn { display:inline-flex; align-items:center; gap:8px; padding:12px 24px; border-radius:999px; font-weight:600; font-size:0.9rem; text-decoration:none; transition:0.25s; }
+    .btn:hover { transform:translateY(-2px); }
+    .btn-green { background:var(--green); color:var(--bg); }
+    .btn-green:hover { background:var(--green-2); }
+    .btn-outline { border:1.5px solid var(--green); color:var(--green); }
+    .btn-outline:hover { background:var(--green); color:var(--bg); }
+
+    .hero { padding:56px 0 84px; }
+    .hero-grid { display:grid; grid-template-columns:1fr 1.08fr; gap:44px; align-items:center; }
+    .eyebrow { display:inline-block; color:var(--green-2); font-size:0.78rem; font-weight:700; text-transform:uppercase; letter-spacing:0.16em; margin-bottom:14px; }
+    .hero h1 { font-size:clamp(2.8rem,5.2vw,4.5rem); line-height:1.02; margin-bottom:20px; color:var(--green); }
+    .hero h1 em { font-style:italic; color:#8A5A2B; }
+    .hero p { color:var(--muted); font-size:1.06rem; margin-bottom:28px; max-width:480px; }
+    .hero-photo { position:relative; border-radius:28px; overflow:hidden; box-shadow:0 28px 60px rgba(21,56,43,0.18); aspect-ratio:16/11; }
+    .hero-photo img { width:100%; height:100%; object-fit:cover; transition:transform 0.6s ease; }
+    .hero-photo:hover img { transform:scale(1.04); }
+    .photo-badge { position:absolute; bottom:18px; left:18px; background:rgba(21,56,43,0.9); backdrop-filter:blur(10px); color:var(--bg); padding:10px 16px; border-radius:14px; font-size:0.84rem; font-weight:600; }
+
+    .marquee { background:var(--green); color:#F0D6A8; overflow:hidden; padding:15px 0; }
+    .marquee-track { display:flex; gap:44px; white-space:nowrap; animation:scrollX 24s linear infinite; font-family:'Newsreader',serif; font-size:1.1rem; }
+    @keyframes scrollX { from { transform:translateX(0); } to { transform:translateX(-50%); } }
+
+    section.pad { padding:88px 0; }
+    .reveal { opacity:0; transform:translateY(24px); transition:all 0.7s ease; }
+    .reveal.visible { opacity:1; transform:none; }
+    .grid-3 { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:22px; margin-top:34px; }
+    .card { background:var(--white); border:1px solid var(--border); border-radius:22px; padding:30px; transition:transform 0.25s, border-color 0.25s; }
+    .card:hover { transform:translateY(-4px); border-color:var(--green); }
+    .card h3 { font-size:1.45rem; color:var(--green); margin-bottom:8px; }
+    .card p { color:var(--muted); font-size:0.94rem; }
+
+    .faq-list { display:grid; gap:14px; max-width:860px; margin-top:30px; }
+    .faq-item { background:var(--white); border:1px solid var(--border); border-radius:18px; overflow:hidden; }
+    .faq-item.open { border-color:var(--green); }
+    .faq-q { width:100%; background:none; border:none; padding:22px 26px; text-align:left; display:flex; justify-content:space-between; align-items:center; gap:16px; cursor:pointer; font-family:'Newsreader',serif; font-size:1.22rem; font-weight:600; color:var(--green); }
+    .faq-icon { width:28px; height:28px; border-radius:50%; background:var(--bg-2); display:inline-flex; align-items:center; justify-content:center; color:var(--green); flex-shrink:0; transition:transform 0.3s; }
+    .faq-item.open .faq-icon { transform:rotate(45deg); background:var(--green); color:var(--bg); }
+    .faq-a { max-height:0; overflow:hidden; transition:max-height 0.35s ease; }
+    .faq-a p { padding:0 26px 22px; color:var(--muted); font-size:0.95rem; }
+
+    .visit-box { background:var(--green); color:var(--bg); border-radius:28px; padding:48px; display:grid; grid-template-columns:1.1fr 0.9fr; gap:32px; align-items:center; }
+    footer { padding:44px 0 30px; border-top:1px solid var(--border); color:var(--muted); font-size:0.86rem; }
+    @media(max-width:860px){ .hero-grid,.visit-box{ grid-template-columns:1fr; } .nav-links{ display:none; } }
+  
+    /* Agency Upgrades: Press Strip, Live Status, Lightbox, Embedded Maps, Social Hub & Floating CTAs */
+    .press-strip { background:#E9E2D2; border-bottom:1px solid #D8D0BE; padding:22px 0; }
+    .press-inner { display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:14px 36px; }
+    .press-label { font-size:0.72rem; font-weight:700; text-transform:uppercase; letter-spacing:0.16em; color:#54625A; }
+    .press-badge { font-weight:700; font-size:0.95rem; color:#17211C; opacity:0.86; letter-spacing:0.02em; }
+
+    .live-badge { display:inline-flex; align-items:center; gap:7px; padding:5px 12px; border-radius:999px; font-size:0.75rem; font-weight:700; background:rgba(34,197,94,0.16); color:#22C55E; border:1px solid rgba(34,197,94,0.35); margin-left:10px; vertical-align:middle; }
+    .live-badge.closed { background:rgba(239,68,68,0.14); color:#F87171; border-color:rgba(239,68,68,0.3); }
+    .live-dot { width:7px; height:7px; border-radius:50%; background:currentColor; animation:blink 1.8s infinite; }
+    @keyframes blink { 0%,100% { opacity:1; } 50% { opacity:0.35; } }
+
+    .enh-sec { padding:84px 0; }
+    .enh-alt { background:#E9E2D2; border-top:1px solid #D8D0BE; border-bottom:1px solid #D8D0BE; }
+    .enh-eyebrow { color:#15382B; font-size:0.76rem; font-weight:700; text-transform:uppercase; letter-spacing:0.18em; display:block; margin-bottom:10px; }
+    .enh-title { font-size:clamp(1.9rem,3.4vw,2.75rem); line-height:1.1; margin-bottom:12px; color:#17211C; }
+    .enh-sub { color:#54625A; max-width:620px; font-size:0.96rem; margin-bottom:32px; }
+
+    .proof-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:20px; }
+    .proof-card { background:#FFFFFF; border:1px solid #D8D0BE; border-radius:20px; padding:26px; display:flex; flex-direction:column; gap:10px; transition:transform 0.25s; }
+    .proof-card:hover { transform:translateY(-4px); border-color:#15382B; }
+    .proof-card h3 { font-size:1.18rem; color:#17211C; }
+    .proof-card p { color:#54625A; font-size:0.93rem; }
+
+    .gal-grid { display:grid; grid-template-columns:1.35fr 0.65fr; gap:20px; align-items:stretch; }
+    .gal-item { position:relative; border-radius:22px; overflow:hidden; cursor:zoom-in; border:1px solid #D8D0BE; min-height:290px; }
+    .gal-item img { width:100%; height:100%; object-fit:cover; transition:transform 0.55s ease; display:block; }
+    .gal-item:hover img { transform:scale(1.05); }
+    .gal-cap { position:absolute; bottom:14px; left:14px; right:14px; background:rgba(12,12,16,0.78); backdrop-filter:blur(10px); color:#fff; padding:10px 14px; border-radius:12px; font-size:0.82rem; display:flex; justify-content:space-between; align-items:center; gap:10px; }
+
+    .soc-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; }
+    .soc-card { background:#FFFFFF; border:1px solid #D8D0BE; border-radius:20px; padding:26px; display:flex; flex-direction:column; justify-content:space-between; gap:16px; transition:transform 0.25s, border-color 0.25s; }
+    .soc-card:hover { transform:translateY(-4px); border-color:#15382B; }
+    .soc-handle { font-size:0.78rem; font-weight:700; text-transform:uppercase; letter-spacing:0.12em; color:#15382B; }
+    .soc-card h3 { font-size:1.25rem; color:#17211C; margin:4px 0 6px; }
+    .soc-card p { color:#54625A; font-size:0.92rem; }
+    .soc-btn { display:inline-flex; align-items:center; justify-content:center; padding:10px 18px; border-radius:999px; background:#15382B; color:#F4F0E6; font-weight:700; font-size:0.86rem; text-decoration:none; width:fit-content; transition:opacity 0.2s; }
+    .soc-btn:hover { opacity:0.9; }
+
+    .map-wrap { border-radius:24px; overflow:hidden; border:1px solid #D8D0BE; margin-top:28px; box-shadow:0 18px 40px rgba(0,0,0,0.12); background:#FFFFFF; }
+    .map-wrap iframe { width:100%; height:360px; border:0; display:block; }
+
+    /* Lightbox Modal */
+    .lb-modal { position:fixed; inset:0; background:rgba(8,8,12,0.92); backdrop-filter:blur(10px); z-index:200; display:none; align-items:center; justify-content:center; padding:24px; }
+    .lb-modal.open { display:flex; }
+    .lb-inner { max-width:1020px; width:100%; position:relative; }
+    .lb-inner img { width:100%; max-height:78vh; object-fit:contain; border-radius:18px; display:block; }
+    .lb-caption { color:#E5E7EB; text-align:center; margin-top:12px; font-size:0.92rem; }
+    .lb-close { position:absolute; top:-44px; right:0; background:rgba(255,255,255,0.15); border:1px solid rgba(255,255,255,0.3); color:#fff; padding:6px 14px; border-radius:999px; cursor:pointer; font-weight:700; font-size:0.85rem; }
+
+    /* Floating WhatsApp + Mobile Bottom Bar */
+    .wa-float { position:fixed; bottom:24px; right:24px; z-index:90; background:#25D366; color:#fff; text-decoration:none; padding:13px 20px; border-radius:999px; font-weight:700; font-size:0.9rem; display:inline-flex; align-items:center; gap:8px; box-shadow:0 12px 30px rgba(37,211,102,0.38); transition:transform 0.25s; }
+    .wa-float:hover { transform:translateY(-3px) scale(1.03); }
+    .mob-bar { display:none; position:fixed; bottom:0; left:0; right:0; z-index:95; background:rgba(15,15,20,0.95); backdrop-filter:blur(14px); border-top:1px solid rgba(255,255,255,0.12); padding:10px 12px; gap:8px; }
+    .mob-bar a { flex:1; text-align:center; padding:10px 8px; border-radius:10px; font-size:0.82rem; font-weight:700; text-decoration:none; color:#fff; background:rgba(255,255,255,0.1); }
+    .mob-bar a.primary { background:#25D366; color:#0B1F12; }
+    @media(max-width:768px) {
+      .gal-grid { grid-template-columns:1fr; }
+      .wa-float { display:none; }
+      .mob-bar { display:flex; }
+      body { padding-bottom:66px; }
+    }
+    
+  </style>
+</head>
+<body>
+  <div class="progress-bar" id="progressBar"></div>
+  <header>
+    <div class="container nav">
+      <a href="#" class="brand">Ska Kopi</a>
+      <ul class="nav-links">
+        <li><a href="#experience">Coffee Bar</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#visit">Find Us</a></li>
+      </ul>
+      <a href="https://www.instagram.com/ska.kopi/" target="_blank" rel="noopener noreferrer" class="btn btn-green">Follow @ska.kopi</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">Pasar Besar TTDI · Kuala Lumpur</span>
+        <h1>Neighborhood coffee, <em>freshly pulled</em> at TTDI market.</h1>
+        <p>Tucked within the iconic Pasar Besar TTDI along Jalan Wan Kadir, Ska Kopi blends Kuala Lumpur's cherished market energy with carefully crafted specialty espresso.</p>
+        <div style="display:flex; flex-wrap:wrap; gap:12px;">
+          <a href="https://www.instagram.com/ska.kopi/" target="_blank" rel="noopener noreferrer" class="btn btn-green">Check @ska.kopi on Instagram</a>
+          <a href="https://www.google.com/maps/search/?api=1&query=Pasar+Besar+TTDI,+Jalan+Wan+Kadir,+Taman+Tun+Dr+Ismail,+60000+Kuala+Lumpur" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Open Google Maps</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <img src="./hero.jpg" alt="Ska Kopi sunlit neighborhood specialty coffee bar in Pasar Besar TTDI Kuala Lumpur" />
+        <div class="photo-badge">Jalan Wan Kadir · Taman Tun Dr Ismail, KL</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Pasar Besar TTDI</span><span>•</span><span>Freshly Pulled Espresso</span><span>•</span><span>Iced Specialty Lattes</span><span>•</span><span>Taman Tun Dr Ismail</span><span>•</span><span>@ska.kopi</span><span>•</span>
+      <span>Pasar Besar TTDI</span><span>•</span><span>Freshly Pulled Espresso</span><span>•</span><span>Iced Specialty Lattes</span><span>•</span><span>Taman Tun Dr Ismail</span><span>•</span><span>@ska.kopi</span><span>•</span>
+    </div>
+  </div>
+  <div class="press-strip">
+    <div class="container press-inner">
+      <span class="press-label">Featured &amp; Verified On</span>
+      <span class="press-badge">Eat Drink KL</span><span class="press-badge">JomYumCha</span><span class="press-badge">TTDI Community</span>
+    </div>
+  </div>
+
+  <section id="experience" class="pad">
+    <div class="container reveal">
+      <span class="eyebrow">The TTDI Coffee Stop</span>
+      <h2 style="font-size:clamp(2rem,3.6vw,2.9rem); color:var(--green);">Rooted in the rhythm of Taman Tun Dr Ismail.</h2>
+      <div class="grid-3">
+        <div class="card"><h3>Right Inside Pasar Besar TTDI</h3><p>Conveniently located within one of Kuala Lumpur's favorite community markets — pair your morning errands or breakfast with a fresh cup of coffee.</p></div>
+        <div class="card"><h3>Specialty Pours, Zero Pretension</h3><p>Balanced espresso, chilled iced lattes, and approachable neighborhood hospitality crafted for daily regulars and weekend visitors.</p></div>
+        <div class="card"><h3>Real-Time Updates on Instagram</h3><p>Follow @ska.kopi for daily opening times, seasonal menu drops, and market-day announcements.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="pad" style="background:var(--bg-2); border-top:1px solid var(--border); border-bottom:1px solid var(--border);">
+    <div class="container reveal">
+      <span class="eyebrow">Frequently Asked Questions</span>
+      <h2 style="font-size:clamp(2rem,3.4vw,2.8rem); color:var(--green);">Visiting Ska Kopi at Pasar Besar TTDI</h2>
+      <div class="faq-list">
+        <div class="faq-item open">
+          <button class="faq-q" type="button">Where exactly is Ska Kopi located? <span class="faq-icon">+</span></button>
+          <div class="faq-a" style="max-height:200px;"><p>You'll find us inside the Pasar Besar TTDI area along Jalan Wan Kadir, Taman Tun Dr Ismail, 60000 Kuala Lumpur.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">What are your daily operating hours? <span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>As a neighborhood market-adjacent coffee spot, our hours align with morning-to-afternoon market traffic. Check our Instagram @ska.kopi before heading over for exact daily hours.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">How can I contact Ska Kopi or see the latest menu? <span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Send us a direct message or view our pinned highlights on Instagram at @ska.kopi for the latest drink lineup and updates.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">Is parking available nearby? <span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Yes, public parking is available around Pasar Besar TTDI and along Jalan Wan Kadir. Arriving earlier in the morning makes parking easiest on weekends.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit" class="pad">
+    <div class="container reveal">
+      <div class="visit-box">
+        <div>
+          <span class="eyebrow" style="color:var(--gold);">Visit Us</span>
+          <h2 style="font-size:2.3rem; margin-bottom:10px;">Pasar Besar TTDI, Kuala Lumpur</h2>
+          <p style="color:#D5E3DC;">Jalan Wan Kadir, Taman Tun Dr Ismail, 60000 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur.<br/>Instagram: <strong>@ska.kopi</strong></p>
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:12px;">
+          <a href="https://www.instagram.com/ska.kopi/" target="_blank" rel="noopener noreferrer" class="btn" style="background:var(--bg); color:var(--green);">Message @ska.kopi</a>
+          <a href="https://www.google.com/maps/search/?api=1&query=Pasar+Besar+TTDI,+Jalan+Wan+Kadir,+Taman+Tun+Dr+Ismail,+60000+Kuala+Lumpur" target="_blank" rel="noopener noreferrer" class="btn" style="border:1px solid rgba(244,240,230,0.45); color:var(--bg);">Google Maps</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="gallery" class="enh-sec enh-alt">
+    <div class="container reveal">
+      <span class="enh-eyebrow">Visual Showcase</span>
+      <h2 class="enh-title">Step Inside Ska Kopi</h2>
+      <p class="enh-sub">Click any visual to inspect full-screen in the lightbox gallery.</p>
+      <div class="gal-grid">
+        <div class="gal-item" onclick="openLightbox('./hero.jpg', 'Ska Kopi — Sunlit Neighborhood Specialty Coffee Bar at Pasar Besar TTDI, Kuala Lumpur')">
+          <img src="./hero.jpg" alt="Ska Kopi — Sunlit Neighborhood Specialty Coffee Bar at Pasar Besar TTDI, Kuala Lumpur" />
+          <div class="gal-cap"><span>Ska Kopi — Sunlit Neighborhood Specialty Coffee Bar at Pasar Besar TTDI, Kuala Lumpur</span><strong>Zoom +</strong></div>
+        </div>
+        <div class="proof-card" style="justify-content:space-between;">
+          <div>
+            <span class="enh-eyebrow">Real Press &amp; Local Highlights</span>
+            <h3 style="font-size:1.35rem; margin-bottom:10px;">Why Locals Recommend Us</h3>
+            <p>Highlighted as a fresh neighborhood coffee stop tucked right inside the Pasar Besar TTDI community in Taman Tun Dr Ismail.</p>
+          </div>
+          <a class="soc-btn" href="https://www.google.com/maps/search/?api=1&query=Pasar+Besar+TTDI%2C+Jalan+Wan+Kadir%2C+Taman+Tun+Dr+Ismail%2C+60000+Kuala+Lumpur%2C+Malaysia" target="_blank" rel="noopener noreferrer">View on Google Maps &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" class="enh-sec">
+    <div class="container reveal">
+      <span class="enh-eyebrow">Verified Press &amp; Local Recognition</span>
+      <h2 class="enh-title">Featured &amp; Recognized Locally</h2>
+      <p class="enh-sub">Real local spotlights and verified highlights — share your own experience on Google Maps after visiting.</p>
+      <div class="proof-grid"><article class="proof-card"><h3>Eat Drink KL Feature</h3><p>Highlighted as a fresh neighborhood coffee stop tucked right inside the Pasar Besar TTDI community in Taman Tun Dr Ismail.</p></article><article class="proof-card"><h3>Authentic Local Vibe</h3><p>Merges beloved Kuala Lumpur wet-market mornings with modern specialty espresso pours.</p></article><article class="proof-card"><h3>Active on Instagram</h3><p>Follow @ska.kopi for real-time daily opening hours, new pours, and neighborhood announcements.</p></article></div>
+    </div>
+  </section>
+
+  <section id="socials" class="enh-sec enh-alt">
+    <div class="container reveal">
+      <span class="enh-eyebrow">Connect &amp; Follow</span>
+      <h2 class="enh-title">Official Social Channels &amp; Map</h2>
+      <p class="enh-sub">Stay updated with our latest photos, announcements, and direct messaging channels, or explore our exact location below.</p>
+      <div class="soc-grid"><article class="soc-card">
+          <div><span class="soc-handle">Instagram Official</span><h3>@ska.kopi</h3><p>View daily coffee pours, stories, opening updates, and send direct DMs.</p></div>
+          <a class="soc-btn" href="https://www.instagram.com/ska.kopi/" target="_blank" rel="noopener noreferrer">Follow @ska.kopi &rarr;</a>
+        </article><article class="soc-card">
+          <div><span class="soc-handle">Google Maps</span><h3>Pasar Besar TTDI, KL</h3><p>Get directions to Jalan Wan Kadir, Taman Tun Dr Ismail.</p></div>
+          <a class="soc-btn" href="https://www.google.com/maps/search/?api=1&query=Pasar+Besar+TTDI,+Jalan+Wan+Kadir,+Taman+Tun+Dr+Ismail,+60000+Kuala+Lumpur" target="_blank" rel="noopener noreferrer">Open Google Maps &rarr;</a>
+        </article></div>
+      <div class="map-wrap">
+        <iframe title="Ska Kopi Google Map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Pasar+Besar+TTDI%2C+Jalan+Wan+Kadir%2C+Taman+Tun+Dr+Ismail%2C+60000+Kuala+Lumpur%2C+Malaysia&t=&z=16&ie=UTF8&iwloc=&output=embed"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <div class="lb-modal" id="lbModal" onclick="if(event.target===this) closeLightbox()">
+    <div class="lb-inner">
+      <button class="lb-close" type="button" onclick="closeLightbox()">Close &times;</button>
+      <img id="lbImg" src="" alt="" />
+      <p class="lb-caption" id="lbCap"></p>
+    </div>
+  </div>
+
+  <a href="https://www.instagram.com/ska.kopi/" target="_blank" rel="noopener noreferrer" class="wa-float" style="background:#15382B; color:#F4F0E6;">Follow @ska.kopi</a>
+  <div class="mob-bar"><a href="https://www.instagram.com/ska.kopi/" target="_blank" rel="noopener noreferrer" class="primary" style="background:#15382B; color:#F4F0E6;">Instagram</a><a href="https://www.google.com/maps/search/?api=1&query=Pasar+Besar+TTDI%2C+Jalan+Wan+Kadir%2C+Taman+Tun+Dr+Ismail%2C+60000+Kuala+Lumpur%2C+Malaysia" target="_blank" rel="noopener noreferrer">Directions</a></div>
+
+  <footer>
+    <div class="container" style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px;">
+      <span>&copy; Ska Kopi · Pasar Besar TTDI, Taman Tun Dr Ismail, Kuala Lumpur.</span>
+      <a href="https://www.instagram.com/ska.kopi/" target="_blank" rel="noopener noreferrer" style="color:var(--green); text-decoration:none; font-weight:600;">@ska.kopi</a>
+    </div>
+  </footer>
+
+  <script>
+    window.addEventListener('scroll', () => { const h = document.documentElement; document.getElementById('progressBar').style.width = ((h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100) + '%'; });
+    document.querySelectorAll('.faq-q').forEach(btn => btn.addEventListener('click', () => {
+      const item = btn.parentElement, ans = item.querySelector('.faq-a'), open = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => { i.classList.remove('open'); i.querySelector('.faq-a').style.maxHeight = null; });
+      if (!open) { item.classList.add('open'); ans.style.maxHeight = ans.scrollHeight + 'px'; }
+    }));
+    const obs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); }), { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+
+    function openLightbox(src, cap) {
+      document.getElementById('lbImg').src = src;
+      document.getElementById('lbCap').textContent = cap;
+      document.getElementById('lbModal').classList.add('open');
+    }
+    function closeLightbox() {
+      document.getElementById('lbModal').classList.remove('open');
+    }
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
+    
+
+  </script>
+</body>
+</html>

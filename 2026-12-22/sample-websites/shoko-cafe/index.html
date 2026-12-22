@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shoko Cafe — House Bakes & Specialty Coffee | Seksyen 8, Shah Alam</title>
+  <meta name="description" content="Shoko Cafe in Seksyen 8, Shah Alam — artisanal Butter Tteok, Salted Maple Latte, Sea Salt Americano, Salted Brownie Chocolate, and comforting cafe plates." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --cream:#FAF6F0; --cream-2:#EFE5D6; --espresso:#1C140F; --roast:#493426; --caramel:#B86D35; --caramel-d:#8F5022; --muted:#6D5D52; --border:#E2D5C3; --white:#FFFFFF; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    html { scroll-behavior:smooth; }
+    body { font-family:'Plus Jakarta Sans',sans-serif; background:var(--cream); color:var(--espresso); line-height:1.65; overflow-x:hidden; }
+    h1,h2,h3,.serif { font-family:'Fraunces',Georgia,serif; letter-spacing:-0.025em; }
+    .container { width:min(1180px,92%); margin:0 auto; }
+
+    /* Scroll Progress */
+    .progress-bar { position:fixed; top:0; left:0; height:3px; width:0; background:linear-gradient(90deg,var(--caramel),#F0B982); z-index:100; transition:width 0.1s linear; }
+
+    /* Floating Nav */
+    header { position:fixed; top:16px; left:50%; transform:translateX(-50%); width:min(1140px,92%); z-index:60; background:rgba(250,246,240,0.84); backdrop-filter:blur(18px); border:1px solid rgba(226,213,195,0.95); border-radius:999px; padding:10px 14px 10px 24px; box-shadow:0 12px 34px rgba(28,20,15,0.08); }
+    .nav { display:flex; align-items:center; justify-content:space-between; gap:18px; }
+    .brand { font-family:'Fraunces',serif; font-size:1.35rem; font-weight:700; color:var(--espresso); text-decoration:none; display:flex; align-items:center; gap:10px; }
+    .brand-dot { width:10px; height:10px; border-radius:50%; background:var(--caramel); box-shadow:0 0 0 4px rgba(184,109,53,0.18); }
+    .nav-links { display:flex; gap:26px; list-style:none; }
+    .nav-links a { text-decoration:none; color:var(--roast); font-weight:500; font-size:0.9rem; transition:color 0.2s; }
+    .nav-links a:hover { color:var(--caramel); }
+    .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:12px 24px; border-radius:999px; font-weight:600; font-size:0.9rem; text-decoration:none; transition:all 0.28s cubic-bezier(.22,1,.36,1); cursor:pointer; border:1px solid transparent; }
+    .btn:hover { transform:translateY(-2px); }
+    .btn-dark { background:var(--espresso); color:var(--cream); box-shadow:0 10px 24px rgba(28,20,15,0.2); }
+    .btn-dark:hover { background:var(--roast); }
+    .btn-caramel { background:var(--caramel); color:#fff; box-shadow:0 10px 24px rgba(184,109,53,0.34); }
+    .btn-caramel:hover { background:var(--caramel-d); }
+    .btn-glass { background:rgba(255,255,255,0.14); backdrop-filter:blur(10px); border:1px solid rgba(255,255,255,0.36); color:#fff; }
+    .btn-glass:hover { background:rgba(255,255,255,0.24); }
+    .menu-toggle { display:none; background:none; border:1px solid var(--border); border-radius:999px; padding:8px 14px; font-weight:600; color:var(--espresso); cursor:pointer; }
+
+    /* Hero */
+    .hero { position:relative; min-height:96vh; display:flex; align-items:flex-end; padding:140px 0 76px; overflow:hidden; }
+    .hero-bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; animation:kenburns 22s ease-in-out infinite alternate; filter:brightness(0.72) contrast(1.04); }
+    @keyframes kenburns { from { transform:scale(1.0); } to { transform:scale(1.09); } }
+    .hero-scrim { position:absolute; inset:0; background:linear-gradient(180deg, rgba(20,14,10,0.3) 0%, rgba(20,14,10,0.45) 45%, rgba(20,14,10,0.9) 100%); }
+    .hero-inner { position:relative; z-index:2; display:grid; grid-template-columns:1.25fr 0.75fr; gap:44px; align-items:end; color:var(--cream); }
+    .eyebrow { display:inline-flex; align-items:center; gap:8px; font-size:0.78rem; font-weight:700; text-transform:uppercase; letter-spacing:0.18em; color:#F2C59B; margin-bottom:16px; }
+    .hero h1 { font-size:clamp(2.9rem,6vw,5rem); line-height:1.01; margin-bottom:20px; font-weight:600; }
+    .hero h1 em { font-style:italic; color:#F2C59B; font-weight:400; }
+    .hero p { font-size:1.08rem; color:rgba(250,246,240,0.88); max-width:540px; margin-bottom:30px; }
+    .hero-actions { display:flex; flex-wrap:wrap; gap:12px; }
+    .floating-card { background:rgba(250,246,240,0.12); backdrop-filter:blur(20px); border:1px solid rgba(250,246,240,0.24); border-radius:24px; padding:28px; display:grid; gap:16px; }
+    .floating-card small { display:block; font-size:0.72rem; text-transform:uppercase; letter-spacing:0.14em; color:#F2C59B; margin-bottom:4px; }
+    .floating-card strong { font-size:0.98rem; color:#fff; }
+
+    /* Marquee */
+    .marquee { background:var(--espresso); color:var(--cream); overflow:hidden; padding:16px 0; border-bottom:1px solid rgba(255,255,255,0.08); }
+    .marquee-track { display:flex; gap:48px; white-space:nowrap; animation:scrollX 26s linear infinite; font-family:'Fraunces',serif; font-size:1.08rem; letter-spacing:0.02em; color:#F2C59B; }
+    @keyframes scrollX { from { transform:translateX(0); } to { transform:translateX(-50%); } }
+
+    /* Sections */
+    section.pad { padding:96px 0; }
+    .reveal { opacity:0; transform:translateY(28px); transition:opacity 0.75s cubic-bezier(.22,1,.36,1), transform 0.75s cubic-bezier(.22,1,.36,1); }
+    .reveal.visible { opacity:1; transform:none; }
+    .sec-eyebrow { color:var(--caramel); font-size:0.78rem; font-weight:700; text-transform:uppercase; letter-spacing:0.18em; display:block; margin-bottom:10px; }
+    .sec-head { display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:20px; margin-bottom:44px; }
+    .sec-head h2 { font-size:clamp(2.1rem,3.8vw,3.1rem); line-height:1.08; }
+
+    /* Menu */
+    .tabs { display:flex; gap:8px; flex-wrap:wrap; }
+    .tab { padding:10px 20px; border-radius:999px; border:1px solid var(--border); background:var(--white); color:var(--roast); font-weight:600; font-size:0.86rem; cursor:pointer; transition:all 0.22s; }
+    .tab.active,.tab:hover { background:var(--espresso); color:var(--cream); border-color:var(--espresso); }
+    .bento { display:grid; grid-template-columns:repeat(12,1fr); gap:22px; }
+    .menu-card { grid-column:span 4; background:var(--white); border:1px solid var(--border); border-radius:24px; padding:30px; display:flex; flex-direction:column; justify-content:space-between; gap:16px; transition:transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease; }
+    .menu-card.featured { grid-column:span 8; background:linear-gradient(135deg,#241913,#473021); color:var(--cream); border-color:transparent; }
+    .menu-card.featured p { color:rgba(250,246,240,0.82); }
+    .menu-card:hover { transform:translateY(-5px); box-shadow:0 24px 48px rgba(28,20,15,0.1); border-color:var(--caramel); }
+    .pill { font-size:0.72rem; font-weight:700; text-transform:uppercase; letter-spacing:0.13em; color:var(--caramel); }
+    .menu-card.featured .pill { color:#F2C59B; }
+    .menu-card h3 { font-size:1.55rem; margin:4px 0 8px; }
+    .menu-card p { color:var(--muted); font-size:0.95rem; }
+    .card-meta { display:flex; justify-content:space-between; align-items:center; padding-top:14px; border-top:1px solid rgba(184,109,53,0.18); font-size:0.84rem; font-weight:600; }
+    .card-link { color:var(--caramel); text-decoration:none; }
+    .menu-card.featured .card-link { color:#F2C59B; }
+
+    /* Story & Highlights */
+    .story { background:var(--cream-2); border-top:1px solid var(--border); border-bottom:1px solid var(--border); }
+    .story-grid { display:grid; grid-template-columns:1fr 1fr; gap:52px; align-items:center; }
+    .story-img { border-radius:28px; overflow:hidden; box-shadow:0 26px 60px rgba(28,20,15,0.15); aspect-ratio:4/3; }
+    .story-img img { width:100%; height:100%; object-fit:cover; transition:transform 0.6s ease; }
+    .story-img:hover img { transform:scale(1.05); }
+    .pillars { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:26px; }
+    .pillar { background:var(--white); border:1px solid var(--border); border-radius:18px; padding:20px; }
+    .pillar strong { display:block; font-family:'Fraunces',serif; font-size:1.15rem; margin-bottom:4px; }
+    .pillar span { font-size:0.88rem; color:var(--muted); }
+
+    /* FAQ Accordion */
+    .faq-list { display:grid; gap:14px; max-width:860px; }
+    .faq-item { background:var(--white); border:1px solid var(--border); border-radius:20px; overflow:hidden; transition:border-color 0.25s; }
+    .faq-item.open { border-color:var(--caramel); }
+    .faq-q { width:100%; background:none; border:none; padding:22px 26px; text-align:left; display:flex; justify-content:space-between; align-items:center; gap:16px; cursor:pointer; font-family:'Fraunces',serif; font-size:1.2rem; font-weight:600; color:var(--espresso); }
+    .faq-icon { width:28px; height:28px; border-radius:50%; background:var(--cream-2); display:inline-flex; align-items:center; justify-content:center; font-family:'Plus Jakarta Sans',sans-serif; font-size:1.1rem; color:var(--caramel); flex-shrink:0; transition:transform 0.3s; }
+    .faq-item.open .faq-icon { transform:rotate(45deg); background:var(--caramel); color:#fff; }
+    .faq-a { max-height:0; overflow:hidden; transition:max-height 0.35s ease; }
+    .faq-a p { padding:0 26px 22px; color:var(--muted); font-size:0.95rem; }
+
+    /* Interactive WhatsApp Inquiry & Location */
+    .visit-grid { display:grid; grid-template-columns:1fr 1fr; gap:32px; align-items:stretch; }
+    .visit-info { background:var(--espresso); color:var(--cream); border-radius:28px; padding:42px; display:flex; flex-direction:column; justify-content:space-between; gap:26px; }
+    .info-rows { display:grid; gap:18px; }
+    .info-rows small { display:block; color:#F2C59B; text-transform:uppercase; letter-spacing:0.14em; font-size:0.74rem; margin-bottom:4px; }
+    .info-rows a { color:var(--cream); text-decoration:none; font-size:1.08rem; font-weight:600; }
+    .form-card { background:var(--white); border:1px solid var(--border); border-radius:28px; padding:42px; }
+    .form-grid { display:grid; gap:16px; margin-top:20px; }
+    label { display:block; font-size:0.82rem; font-weight:600; color:var(--roast); margin-bottom:6px; }
+    input, select, textarea { width:100%; padding:13px 16px; border-radius:14px; border:1px solid var(--border); background:var(--cream); font-family:inherit; font-size:0.94rem; color:var(--espresso); outline:none; transition:border-color 0.2s; }
+    input:focus, select:focus, textarea:focus { border-color:var(--caramel); background:#fff; }
+
+    footer { background:var(--espresso); color:rgba(250,246,240,0.75); padding:52px 0 36px; }
+    .footer-grid { display:grid; grid-template-columns:1.3fr 1fr 1fr; gap:32px; padding-bottom:32px; border-bottom:1px solid rgba(250,246,240,0.12); margin-bottom:24px; }
+    .footer-grid h4 { font-family:'Fraunces',serif; color:#fff; font-size:1.15rem; margin-bottom:12px; }
+    .footer-grid a { color:rgba(250,246,240,0.78); text-decoration:none; display:block; margin-bottom:8px; font-size:0.92rem; }
+    .footer-grid a:hover { color:#F2C59B; }
+
+    @media(max-width:920px){
+      .hero-inner,.story-grid,.visit-grid,.footer-grid,.pillars{ grid-template-columns:1fr; }
+      .menu-card,.menu-card.featured{ grid-column:span 12; }
+      .nav-links{ display:none; }
+      .menu-toggle{ display:inline-flex; }
+    }
+  
+    /* Agency Upgrades: Press Strip, Live Status, Lightbox, Embedded Maps, Social Hub & Floating CTAs */
+    .press-strip { background:#EFE5D6; border-bottom:1px solid #E2D5C3; padding:22px 0; }
+    .press-inner { display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:14px 36px; }
+    .press-label { font-size:0.72rem; font-weight:700; text-transform:uppercase; letter-spacing:0.16em; color:#6D5D52; }
+    .press-badge { font-weight:700; font-size:0.95rem; color:#1C140F; opacity:0.86; letter-spacing:0.02em; }
+
+    .live-badge { display:inline-flex; align-items:center; gap:7px; padding:5px 12px; border-radius:999px; font-size:0.75rem; font-weight:700; background:rgba(34,197,94,0.16); color:#22C55E; border:1px solid rgba(34,197,94,0.35); margin-left:10px; vertical-align:middle; }
+    .live-badge.closed { background:rgba(239,68,68,0.14); color:#F87171; border-color:rgba(239,68,68,0.3); }
+    .live-dot { width:7px; height:7px; border-radius:50%; background:currentColor; animation:blink 1.8s infinite; }
+    @keyframes blink { 0%,100% { opacity:1; } 50% { opacity:0.35; } }
+
+    .enh-sec { padding:84px 0; }
+    .enh-alt { background:#EFE5D6; border-top:1px solid #E2D5C3; border-bottom:1px solid #E2D5C3; }
+    .enh-eyebrow { color:#B86D35; font-size:0.76rem; font-weight:700; text-transform:uppercase; letter-spacing:0.18em; display:block; margin-bottom:10px; }
+    .enh-title { font-size:clamp(1.9rem,3.4vw,2.75rem); line-height:1.1; margin-bottom:12px; color:#1C140F; }
+    .enh-sub { color:#6D5D52; max-width:620px; font-size:0.96rem; margin-bottom:32px; }
+
+    .proof-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:20px; }
+    .proof-card { background:#FFFFFF; border:1px solid #E2D5C3; border-radius:20px; padding:26px; display:flex; flex-direction:column; gap:10px; transition:transform 0.25s; }
+    .proof-card:hover { transform:translateY(-4px); border-color:#B86D35; }
+    .proof-card h3 { font-size:1.18rem; color:#1C140F; }
+    .proof-card p { color:#6D5D52; font-size:0.93rem; }
+
+    .gal-grid { display:grid; grid-template-columns:1.35fr 0.65fr; gap:20px; align-items:stretch; }
+    .gal-item { position:relative; border-radius:22px; overflow:hidden; cursor:zoom-in; border:1px solid #E2D5C3; min-height:290px; }
+    .gal-item img { width:100%; height:100%; object-fit:cover; transition:transform 0.55s ease; display:block; }
+    .gal-item:hover img { transform:scale(1.05); }
+    .gal-cap { position:absolute; bottom:14px; left:14px; right:14px; background:rgba(12,12,16,0.78); backdrop-filter:blur(10px); color:#fff; padding:10px 14px; border-radius:12px; font-size:0.82rem; display:flex; justify-content:space-between; align-items:center; gap:10px; }
+
+    .soc-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; }
+    .soc-card { background:#FFFFFF; border:1px solid #E2D5C3; border-radius:20px; padding:26px; display:flex; flex-direction:column; justify-content:space-between; gap:16px; transition:transform 0.25s, border-color 0.25s; }
+    .soc-card:hover { transform:translateY(-4px); border-color:#B86D35; }
+    .soc-handle { font-size:0.78rem; font-weight:700; text-transform:uppercase; letter-spacing:0.12em; color:#B86D35; }
+    .soc-card h3 { font-size:1.25rem; color:#1C140F; margin:4px 0 6px; }
+    .soc-card p { color:#6D5D52; font-size:0.92rem; }
+    .soc-btn { display:inline-flex; align-items:center; justify-content:center; padding:10px 18px; border-radius:999px; background:#B86D35; color:#FFFFFF; font-weight:700; font-size:0.86rem; text-decoration:none; width:fit-content; transition:opacity 0.2s; }
+    .soc-btn:hover { opacity:0.9; }
+
+    .map-wrap { border-radius:24px; overflow:hidden; border:1px solid #E2D5C3; margin-top:28px; box-shadow:0 18px 40px rgba(0,0,0,0.12); background:#FFFFFF; }
+    .map-wrap iframe { width:100%; height:360px; border:0; display:block; }
+
+    /* Lightbox Modal */
+    .lb-modal { position:fixed; inset:0; background:rgba(8,8,12,0.92); backdrop-filter:blur(10px); z-index:200; display:none; align-items:center; justify-content:center; padding:24px; }
+    .lb-modal.open { display:flex; }
+    .lb-inner { max-width:1020px; width:100%; position:relative; }
+    .lb-inner img { width:100%; max-height:78vh; object-fit:contain; border-radius:18px; display:block; }
+    .lb-caption { color:#E5E7EB; text-align:center; margin-top:12px; font-size:0.92rem; }
+    .lb-close { position:absolute; top:-44px; right:0; background:rgba(255,255,255,0.15); border:1px solid rgba(255,255,255,0.3); color:#fff; padding:6px 14px; border-radius:999px; cursor:pointer; font-weight:700; font-size:0.85rem; }
+
+    /* Floating WhatsApp + Mobile Bottom Bar */
+    .wa-float { position:fixed; bottom:24px; right:24px; z-index:90; background:#25D366; color:#fff; text-decoration:none; padding:13px 20px; border-radius:999px; font-weight:700; font-size:0.9rem; display:inline-flex; align-items:center; gap:8px; box-shadow:0 12px 30px rgba(37,211,102,0.38); transition:transform 0.25s; }
+    .wa-float:hover { transform:translateY(-3px) scale(1.03); }
+    .mob-bar { display:none; position:fixed; bottom:0; left:0; right:0; z-index:95; background:rgba(15,15,20,0.95); backdrop-filter:blur(14px); border-top:1px solid rgba(255,255,255,0.12); padding:10px 12px; gap:8px; }
+    .mob-bar a { flex:1; text-align:center; padding:10px 8px; border-radius:10px; font-size:0.82rem; font-weight:700; text-decoration:none; color:#fff; background:rgba(255,255,255,0.1); }
+    .mob-bar a.primary { background:#25D366; color:#0B1F12; }
+    @media(max-width:768px) {
+      .gal-grid { grid-template-columns:1fr; }
+      .wa-float { display:none; }
+      .mob-bar { display:flex; }
+      body { padding-bottom:66px; }
+    }
+    
+  </style>
+</head>
+<body>
+  <div class="progress-bar" id="progressBar"></div>
+
+  <header>
+    <div class="nav">
+      <a href="#" class="brand"><span class="brand-dot"></span> Shoko Cafe</a>
+      <ul class="nav-links">
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#craft">Our Space</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#visit">Visit &amp; Inquire</a></li>
+      </ul>
+      <div style="display:flex; gap:8px; align-items:center;">
+        <a href="https://wa.me/60102226270?text=Hi%20Shoko%20Cafe%2C%20I%27d%20like%20to%20check%20today%27s%20opening%20hours%20and%20Butter%20Tteok%20availability!" target="_blank" rel="noopener noreferrer" class="btn btn-dark">WhatsApp Us</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <img src="./hero.jpg" alt="Shoko Cafe signature Butter Tteok and specialty iced lattes in warm morning sunlight" class="hero-bg" />
+    <div class="hero-scrim"></div>
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">Seksyen 8 · Shah Alam, Selangor</span>
+        <h1>Caramelized bakes &amp; <em>slow-crafted</em> coffee.</h1>
+        <p>A warm neighborhood cafe in Seksyen 8 serving freshly baked Butter Tteok, salted maple espresso pours, sea-salt cold foam coffee, and comforting plates along Jalan Liku A 8/A.</p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn btn-caramel">Explore Full Menu</a>
+          <a href="#visit" class="btn btn-glass">Plan Your Visit</a>
+        </div>
+      </div>
+      <div class="floating-card">
+        <div><small>Address</small><strong>2, Jalan Liku A 8/A, Seksyen 8, 40000 Shah Alam, Selangor</strong></div>
+        <div><small>Direct Phone / WhatsApp</small><strong>+60 10-222 6270</strong></div>
+        <div><small>House Specialties</small><strong>Butter Tteok · Salted Maple Latte · Sea Salt Americano</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Butter Tteok</span><span>•</span><span>Salted Maple Latte</span><span>•</span><span>Sea Salt Americano</span><span>•</span><span>Salted Brownie Chocolate</span><span>•</span><span>Hawaiian-Inspired Loco Moco</span><span>•</span><span>Seksyen 8 Shah Alam</span><span>•</span>
+      <span>Butter Tteok</span><span>•</span><span>Salted Maple Latte</span><span>•</span><span>Sea Salt Americano</span><span>•</span><span>Salted Brownie Chocolate</span><span>•</span><span>Hawaiian-Inspired Loco Moco</span><span>•</span><span>Seksyen 8 Shah Alam</span><span>•</span>
+    </div>
+  </div>
+  <div class="press-strip">
+    <div class="container press-inner">
+      <span class="press-label">Featured &amp; Verified On</span>
+      <span class="press-badge">Eat Drink KL</span><span class="press-badge">Shah Alam Food Guide</span><span class="press-badge">Local Directory Verified</span>
+    </div>
+  </div>
+
+  <section id="menu" class="pad">
+    <div class="container reveal">
+      <div class="sec-head">
+        <div>
+          <span class="sec-eyebrow">Curated Cafe Menu</span>
+          <h2>Crafted house bakes &amp; signature drinks</h2>
+        </div>
+        <div class="tabs">
+          <button class="tab active" data-filter="all" type="button">All Items</button>
+          <button class="tab" data-filter="bakes" type="button">House Bakes</button>
+          <button class="tab" data-filter="drinks" type="button">Coffee &amp; Drinks</button>
+          <button class="tab" data-filter="mains" type="button">Comfort Mains</button>
+        </div>
+      </div>
+      <div class="bento">
+        <article class="menu-card featured" data-category="bakes">
+          <div>
+            <span class="pill">Signature House Bake</span>
+            <h3>Caramelized Butter Tteok</h3>
+            <p>Our most talked-about house bake in Shah Alam — baked until the exterior turns deeply golden and caramelized while keeping a warm, supple, chewy rice-cake center inside. Best enjoyed fresh with iced espresso.</p>
+          </div>
+          <div class="card-meta">
+            <span>Fresh Daily Batches</span>
+            <a class="card-link" href="https://wa.me/60102226270?text=Hi%20Shoko%20Cafe%2C%20is%20Butter%20Tteok%20available%20today%3F" target="_blank" rel="noopener noreferrer">Check Availability &rarr;</a>
+          </div>
+        </article>
+        <article class="menu-card" data-category="drinks">
+          <div>
+            <span class="pill">Signature Espresso</span>
+            <h3>Salted Maple Latte</h3>
+            <p>Smooth, balanced espresso layered with velvety milk, warm maple sweetness, and a delicate pinch of sea salt.</p>
+          </div>
+          <div class="card-meta">
+            <span>Hot or Iced</span>
+            <a class="card-link" href="#visit">Order In-Store</a>
+          </div>
+        </article>
+        <article class="menu-card" data-category="drinks">
+          <div>
+            <span class="pill">Cold Foam Specialty</span>
+            <h3>Sea Salt Americano</h3>
+            <p>Bright, crisp iced black coffee topped with an aromatically savory, cloud-soft sea-salt cold foam.</p>
+          </div>
+          <div class="card-meta">
+            <span>House Favorite</span>
+            <a class="card-link" href="#visit">Order In-Store</a>
+          </div>
+        </article>
+        <article class="menu-card" data-category="drinks">
+          <div>
+            <span class="pill">Non-Coffee</span>
+            <h3>Salted Brownie Chocolate</h3>
+            <p>Rich, indulgent dark chocolate drink evoking a decadent brownie à la mode finish with a subtle savory lift.</p>
+          </div>
+          <div class="card-meta">
+            <span>Caffeine-Free Option</span>
+            <a class="card-link" href="#visit">Order In-Store</a>
+          </div>
+        </article>
+        <article class="menu-card" data-category="mains">
+          <div>
+            <span class="pill">Comfort Plate</span>
+            <h3>Hawaiian-Inspired Loco Moco</h3>
+            <p>Hearty, playful cafe comfort main crafted to turn a casual coffee stop into a satisfying lunch or early dinner.</p>
+          </div>
+          <div class="card-meta">
+            <span>Kitchen Selection</span>
+            <a class="card-link" href="https://wa.me/60102226270?text=Hi%20Shoko%20Cafe%2C%20are%20hot%20mains%20available%20today%3F" target="_blank" rel="noopener noreferrer">Ask Kitchen &rarr;</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="craft" class="pad story">
+    <div class="container story-grid reveal">
+      <div class="story-img">
+        <img src="./hero.jpg" alt="Shoko Cafe sunlit minimalist table spread in Seksyen 8 Shah Alam" />
+      </div>
+      <div>
+        <span class="sec-eyebrow">The Seksyen 8 Atmosphere</span>
+        <h2 style="font-size:clamp(2rem,3.4vw,2.8rem); line-height:1.1; margin-bottom:16px;">A calm neighborhood cafe built for unhurried moments.</h2>
+        <p style="color:var(--muted);">Tucked along Jalan Liku A 8/A in Seksyen 8, Shoko Cafe combines clean minimalist design with warm hospitality — making it an effortless spot for morning coffee runs, pastry cravings, and relaxed catch-ups with friends.</p>
+        <div class="pillars">
+          <div class="pillar"><strong>Small-Batch Bakes</strong><span>Caramelized Butter Tteok baked fresh for optimal texture.</span></div>
+          <div class="pillar"><strong>Sweet-Savory Balance</strong><span>Signature sea-salt and maple profiles that never feel cloying.</span></div>
+          <div class="pillar"><strong>Natural Daylight</strong><span>Clean aesthetic interior ideal for reading, working, or cafe hopping.</span></div>
+          <div class="pillar"><strong>Direct WhatsApp Line</strong><span>Quickly confirm hours or bake batches at +60 10-222 6270.</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="pad">
+    <div class="container reveal">
+      <div class="sec-head">
+        <div>
+          <span class="sec-eyebrow">Frequently Asked Questions</span>
+          <h2>Good to know before you drop by</h2>
+        </div>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item open">
+          <button class="faq-q" type="button">Where exactly is Shoko Cafe located? <span class="faq-icon">+</span></button>
+          <div class="faq-a" style="max-height:200px;"><p>We are located at 2, Jalan Liku A 8/A, Seksyen 8, 40000 Shah Alam, Selangor. You can tap the "Open in Google Maps" button below for turn-by-turn navigation.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">What is Shoko Cafe's must-try signature item? <span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Our signature house-baked Butter Tteok (caramelized exterior, chewy center) paired with either the Salted Maple Latte or Sea Salt Americano is the most popular combination.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">Do you have non-coffee drinks and hot food? <span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Yes! Non-coffee drinkers love our Salted Brownie Chocolate, and we also offer comfort kitchen dishes such as Hawaiian-inspired Loco Moco.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">How can I check today's opening hours or reserve Butter Tteok? <span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Because fresh bake batches and neighborhood hours can vary on holidays, simply WhatsApp or call us directly at +60 10-222 6270 before heading over.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">Can I inquire about takeaway or small group visits? <span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Absolutely — use the quick WhatsApp inquiry form below to let us know your group size, preferred time, or takeaway order.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit" class="pad" style="padding-top:20px;">
+    <div class="container reveal">
+      <div class="visit-grid">
+        <div class="visit-info">
+          <div>
+            <span class="eyebrow">Visit Seksyen 8, Shah Alam</span>
+            <h2 style="font-size:2.3rem; line-height:1.1; margin-bottom:14px;">Drop by for fresh bakes &amp; coffee.</h2>
+            <p style="color:rgba(250,246,240,0.78);">We're tucked in Seksyen 8 — call or WhatsApp ahead for today's opening hours and bake availability.</p>
+          </div>
+          <div class="info-rows">
+            <div><small>Street Address</small><p>2, Jalan Liku A 8/A, Seksyen 8, 40000 Shah Alam, Selangor, Malaysia</p></div>
+            <div><small>Phone / WhatsApp</small><a href="tel:+60102226270">+60 10-222 6270</a></div>
+          </div>
+          <div class="hero-actions">
+            <a href="https://www.google.com/maps/search/?api=1&query=2,+Jalan+Liku+A+8%2FA,+Seksyen+8,+40000+Shah+Alam,+Selangor" target="_blank" rel="noopener noreferrer" class="btn btn-caramel">Open in Google Maps</a>
+            <a href="tel:+60102226270" class="btn btn-glass">Call Cafe</a>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <span class="sec-eyebrow">Quick WhatsApp Inquiry</span>
+          <h3 style="font-size:1.8rem;">Message Shoko Cafe</h3>
+          <p style="color:var(--muted); font-size:0.93rem; margin-top:4px;">Fill in your details to send a pre-filled WhatsApp message directly to +60 10-222 6270.</p>
+          <form class="form-grid" id="waForm">
+            <div><label for="name">Your Name</label><input id="name" type="text" placeholder="e.g. Aina" required /></div>
+            <div>
+              <label for="topic">Inquiry Type</label>
+              <select id="topic">
+                <option value="Check today's opening hours & Butter Tteok availability">Check hours &amp; Butter Tteok availability</option>
+                <option value="Takeaway / Pre-order inquiry">Takeaway / Pre-order inquiry</option>
+                <option value="Small group table inquiry">Small group table inquiry</option>
+              </select>
+            </div>
+            <div><label for="notes">Notes (optional)</label><textarea id="notes" rows="3" placeholder="Preferred visit time, number of guests, or items you're eyeing..."></textarea></div>
+            <button type="submit" class="btn btn-dark" style="width:100%;">Send via WhatsApp &rarr;</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="gallery" class="enh-sec enh-alt">
+    <div class="container reveal">
+      <span class="enh-eyebrow">Visual Showcase</span>
+      <h2 class="enh-title">Step Inside Shoko Cafe</h2>
+      <p class="enh-sub">Click any visual to inspect full-screen in the lightbox gallery.</p>
+      <div class="gal-grid">
+        <div class="gal-item" onclick="openLightbox('./hero.jpg', 'Shoko Cafe — Signature Butter Tteok, Salted Maple Latte & Sea Salt Americano in Seksyen 8, Shah Alam')">
+          <img src="./hero.jpg" alt="Shoko Cafe — Signature Butter Tteok, Salted Maple Latte & Sea Salt Americano in Seksyen 8, Shah Alam" />
+          <div class="gal-cap"><span>Shoko Cafe — Signature Butter Tteok, Salted Maple Latte & Sea Salt Americano in Seksyen 8, Shah Alam</span><strong>Zoom +</strong></div>
+        </div>
+        <div class="proof-card" style="justify-content:space-between;">
+          <div>
+            <span class="enh-eyebrow">Real Press &amp; Local Highlights</span>
+            <h3 style="font-size:1.35rem; margin-bottom:10px;">Why Locals Recommend Us</h3>
+            <p>Highlighted for its signature house-baked Butter Tteok with a caramelized exterior and supple, chewy center, alongside creative Salted Maple Latte and Sea Salt Americano.</p>
+          </div>
+          <a class="soc-btn" href="https://www.google.com/maps/search/?api=1&query=2%2C+Jalan+Liku+A+8%2FA%2C+Seksyen+8%2C+40000+Shah+Alam%2C+Selangor%2C+Malaysia" target="_blank" rel="noopener noreferrer">View on Google Maps &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" class="enh-sec">
+    <div class="container reveal">
+      <span class="enh-eyebrow">Verified Press &amp; Local Recognition</span>
+      <h2 class="enh-title">Featured &amp; Recognized Locally</h2>
+      <p class="enh-sub">Real local spotlights and verified highlights — share your own experience on Google Maps after visiting.</p>
+      <div class="proof-grid"><article class="proof-card"><h3>Eat Drink KL Feature</h3><p>Highlighted for its signature house-baked Butter Tteok with a caramelized exterior and supple, chewy center, alongside creative Salted Maple Latte and Sea Salt Americano.</p></article><article class="proof-card"><h3>Neighborhood Favorite</h3><p>A cozy Seksyen 8 cafe stop pairing sweet-savory specialty coffee with comforting plates like Hawaiian-inspired Loco Moco.</p></article><article class="proof-card"><h3>Direct Hospitality</h3><p>Call or WhatsApp +60 10-222 6270 ahead to confirm fresh daily bake batches and opening hours.</p></article></div>
+    </div>
+  </section>
+
+  <section id="socials" class="enh-sec enh-alt">
+    <div class="container reveal">
+      <span class="enh-eyebrow">Connect &amp; Follow</span>
+      <h2 class="enh-title">Official Social Channels &amp; Map</h2>
+      <p class="enh-sub">Stay updated with our latest photos, announcements, and direct messaging channels, or explore our exact location below.</p>
+      <div class="soc-grid"><article class="soc-card">
+          <div><span class="soc-handle">WhatsApp Direct</span><h3>+60 10-222 6270</h3><p>Check today's bake batches, opening hours & takeaway inquiries.</p></div>
+          <a class="soc-btn" href="https://wa.me/60102226270" target="_blank" rel="noopener noreferrer">Chat on WhatsApp &rarr;</a>
+        </article><article class="soc-card">
+          <div><span class="soc-handle">Google Maps</span><h3>Seksyen 8, Shah Alam</h3><p>View photos, check directions, and share your review after visiting.</p></div>
+          <a class="soc-btn" href="https://www.google.com/maps/search/?api=1&query=2,+Jalan+Liku+A+8%2FA,+Seksyen+8,+40000+Shah+Alam,+Selangor" target="_blank" rel="noopener noreferrer">Open Google Maps &rarr;</a>
+        </article></div>
+      <div class="map-wrap">
+        <iframe title="Shoko Cafe Google Map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=2%2C+Jalan+Liku+A+8%2FA%2C+Seksyen+8%2C+40000+Shah+Alam%2C+Selangor%2C+Malaysia&t=&z=16&ie=UTF8&iwloc=&output=embed"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <div class="lb-modal" id="lbModal" onclick="if(event.target===this) closeLightbox()">
+    <div class="lb-inner">
+      <button class="lb-close" type="button" onclick="closeLightbox()">Close &times;</button>
+      <img id="lbImg" src="" alt="" />
+      <p class="lb-caption" id="lbCap"></p>
+    </div>
+  </div>
+
+  <a href="https://wa.me/60102226270?text=Hi%20Shoko%20Cafe%2C%20I%20found%20your%20website%20and%20would%20like%20to%20inquire%21" target="_blank" rel="noopener noreferrer" class="wa-float" aria-label="Chat on WhatsApp">WhatsApp Shoko Cafe</a>
+  <div class="mob-bar"><a href="tel:+6010-2226270">Call</a><a href="https://wa.me/60102226270?text=Hi%20Shoko%20Cafe%2C%20I%20found%20your%20website%20and%20would%20like%20to%20inquire%21" target="_blank" rel="noopener noreferrer" class="primary">WhatsApp</a><a href="https://www.google.com/maps/search/?api=1&query=2%2C+Jalan+Liku+A+8%2FA%2C+Seksyen+8%2C+40000+Shah+Alam%2C+Selangor%2C+Malaysia" target="_blank" rel="noopener noreferrer">Directions</a></div>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Shoko Cafe</h4>
+          <p style="font-size:0.9rem; max-width:320px;">Neighborhood cafe in Seksyen 8, Shah Alam specializing in caramelized Butter Tteok, inventive specialty coffee, and comforting plates.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <a href="#menu">Menu Highlights</a>
+          <a href="#craft">Our Space</a>
+          <a href="#faq">FAQ</a>
+          <a href="#visit">Visit &amp; Inquiry</a>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <a href="tel:+60102226270">+60 10-222 6270</a>
+          <a href="https://www.google.com/maps/search/?api=1&query=2,+Jalan+Liku+A+8%2FA,+Seksyen+8,+40000+Shah+Alam,+Selangor" target="_blank" rel="noopener noreferrer">2, Jalan Liku A 8/A, Seksyen 8, 40000 Shah Alam</a>
+        </div>
+      </div>
+      <div style="font-size:0.84rem; color:rgba(250,246,240,0.55);">&copy; Shoko Cafe. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script>
+    window.addEventListener('scroll', () => {
+      const h = document.documentElement;
+      document.getElementById('progressBar').style.width = ((h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100) + '%';
+    });
+    const tabs = document.querySelectorAll('.tab');
+    const cards = document.querySelectorAll('.menu-card');
+    tabs.forEach(t => t.addEventListener('click', () => {
+      tabs.forEach(x => x.classList.remove('active'));
+      t.classList.add('active');
+      const f = t.dataset.filter;
+      cards.forEach(c => c.style.display = (f === 'all' || c.dataset.category === f) ? 'flex' : 'none');
+    }));
+    document.querySelectorAll('.faq-q').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = btn.parentElement;
+        const ans = item.querySelector('.faq-a');
+        const isOpen = item.classList.contains('open');
+        document.querySelectorAll('.faq-item').forEach(i => { i.classList.remove('open'); i.querySelector('.faq-a').style.maxHeight = null; });
+        if (!isOpen) { item.classList.add('open'); ans.style.maxHeight = ans.scrollHeight + 'px'; }
+      });
+    });
+    const obs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); }), { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+    document.getElementById('waForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const topic = document.getElementById('topic').value;
+      const notes = document.getElementById('notes').value.trim();
+      const msg = `Hi Shoko Cafe, I'm ${name}. ${topic}.${notes ? ' Notes: ' + notes : ''}`;
+      window.open('https://wa.me/60102226270?text=' + encodeURIComponent(msg), '_blank');
+    });
+
+    function openLightbox(src, cap) {
+      document.getElementById('lbImg').src = src;
+      document.getElementById('lbCap').textContent = cap;
+      document.getElementById('lbModal').classList.add('open');
+    }
+    function closeLightbox() {
+      document.getElementById('lbModal').classList.remove('open');
+    }
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
+    
+
+  </script>
+</body>
+</html>

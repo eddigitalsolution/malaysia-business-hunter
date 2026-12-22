@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Swift Coffee — Specialty Coffee-on-Tap & Roastery | SS 17 Subang Jaya</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#090A0D; --surface:#12141A; --card:#191C24; --ink:#F5F6F8; --muted:#9AA1B0; --amber:#E08E3B; --amber-d:#B96E24; --border:#262A35; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    html { scroll-behavior:smooth; }
+    body { font-family:'Inter',sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; overflow-x:hidden; }
+    h1,h2,h3,.brand { font-family:'Space Grotesk',sans-serif; letter-spacing:-0.03em; }
+    .container { width:min(1180px,92%); margin:0 auto; }
+    .progress-bar { position:fixed; top:0; left:0; height:3px; width:0; background:linear-gradient(90deg,var(--amber),#FFD099); z-index:100; }
+
+    header { position:fixed; top:16px; left:50%; transform:translateX(-50%); width:min(1140px,92%); z-index:60; background:rgba(9,10,13,0.82); backdrop-filter:blur(18px); border:1px solid rgba(255,255,255,0.1); border-radius:999px; padding:10px 14px 10px 24px; }
+    .nav { display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .brand { font-size:1.25rem; font-weight:700; color:#fff; text-decoration:none; display:flex; align-items:center; gap:10px; letter-spacing:0.04em; }
+    .pulse { width:9px; height:9px; border-radius:50%; background:var(--amber); box-shadow:0 0 14px var(--amber); }
+    .nav-links { display:flex; gap:26px; list-style:none; }
+    .nav-links a { color:var(--muted); text-decoration:none; font-size:0.9rem; font-weight:500; transition:color 0.2s; }
+    .nav-links a:hover { color:#fff; }
+    .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:12px 24px; border-radius:999px; font-weight:600; font-size:0.9rem; text-decoration:none; transition:all 0.25s; cursor:pointer; border:none; }
+    .btn:hover { transform:translateY(-2px); }
+    .btn-amber { background:var(--amber); color:#090A0D; box-shadow:0 10px 26px rgba(224,142,59,0.3); }
+    .btn-amber:hover { background:var(--amber-d); color:#fff; }
+    .btn-glass { background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.18); color:#fff; backdrop-filter:blur(8px); }
+    .btn-glass:hover { border-color:var(--amber); color:var(--amber); }
+
+    .hero { position:relative; min-height:95vh; display:flex; align-items:flex-end; padding:140px 0 76px; overflow:hidden; }
+    .hero-bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; animation:kb 22s ease-in-out infinite alternate; filter:brightness(0.68) contrast(1.08); }
+    @keyframes kb { from { transform:scale(1); } to { transform:scale(1.08); } }
+    .hero-scrim { position:absolute; inset:0; background:linear-gradient(180deg, rgba(9,10,13,0.3) 0%, rgba(9,10,13,0.55) 45%, #090A0D 100%); }
+    .hero-grid { position:relative; z-index:2; display:grid; grid-template-columns:1.25fr 0.75fr; gap:42px; align-items:end; }
+    .eyebrow { display:inline-block; color:var(--amber); font-size:0.78rem; font-weight:700; text-transform:uppercase; letter-spacing:0.18em; margin-bottom:14px; }
+    .hero h1 { font-size:clamp(2.8rem,5.8vw,4.9rem); line-height:1.02; margin-bottom:20px; }
+    .hero p { color:#C5CBD6; font-size:1.08rem; max-width:540px; margin-bottom:28px; }
+    .glass-panel { background:rgba(18,20,26,0.74); backdrop-filter:blur(18px); border:1px solid rgba(255,255,255,0.12); border-radius:22px; padding:28px; display:grid; gap:16px; }
+    .glass-panel small { display:block; font-size:0.72rem; text-transform:uppercase; letter-spacing:0.14em; color:var(--amber); margin-bottom:4px; }
+
+    .marquee { background:var(--surface); border-top:1px solid var(--border); border-bottom:1px solid var(--border); overflow:hidden; padding:16px 0; }
+    .marquee-track { display:flex; gap:44px; white-space:nowrap; animation:scrollX 24s linear infinite; font-family:'Space Grotesk',sans-serif; font-size:0.95rem; text-transform:uppercase; letter-spacing:0.14em; color:var(--amber); }
+    @keyframes scrollX { from { transform:translateX(0); } to { transform:translateX(-50%); } }
+
+    section.pad { padding:92px 0; }
+    .reveal { opacity:0; transform:translateY(26px); transition:all 0.75s cubic-bezier(.22,1,.36,1); }
+    .reveal.visible { opacity:1; transform:none; }
+    .sec-head { display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:18px; margin-bottom:38px; }
+    .sec-head h2 { font-size:clamp(2rem,3.6vw,3rem); line-height:1.08; }
+    .tabs { display:flex; gap:8px; flex-wrap:wrap; }
+    .tab { padding:9px 18px; border-radius:999px; border:1px solid var(--border); background:var(--surface); color:var(--muted); font-weight:600; font-size:0.86rem; cursor:pointer; transition:0.2s; }
+    .tab.active,.tab:hover { background:var(--amber); color:#090A0D; border-color:var(--amber); }
+
+    .bento { display:grid; grid-template-columns:repeat(12,1fr); gap:22px; }
+    .tile { grid-column:span 4; background:var(--surface); border:1px solid var(--border); border-radius:22px; padding:30px; display:flex; flex-direction:column; justify-content:space-between; gap:14px; transition:border-color 0.25s, transform 0.25s; }
+    .tile:hover { border-color:var(--amber); transform:translateY(-4px); }
+    .tile.wide { grid-column:span 8; display:grid; grid-template-columns:1fr 1fr; padding:0; overflow:hidden; }
+    .tile.wide .copy { padding:32px; display:flex; flex-direction:column; justify-content:center; }
+    .tile.wide img { width:100%; height:100%; object-fit:cover; min-height:260px; }
+    .num { font-family:'Space Grotesk',sans-serif; font-size:0.78rem; color:var(--amber); font-weight:700; letter-spacing:0.12em; display:block; margin-bottom:10px; }
+    .tile h3 { font-size:1.45rem; margin-bottom:8px; }
+    .tile p { color:var(--muted); font-size:0.94rem; }
+
+    /* FAQ */
+    .faq-list { display:grid; gap:14px; max-width:860px; }
+    .faq-item { background:var(--surface); border:1px solid var(--border); border-radius:18px; overflow:hidden; transition:border-color 0.25s; }
+    .faq-item.open { border-color:var(--amber); }
+    .faq-q { width:100%; background:none; border:none; padding:22px 26px; text-align:left; display:flex; justify-content:space-between; align-items:center; gap:16px; cursor:pointer; font-family:'Space Grotesk',sans-serif; font-size:1.12rem; font-weight:600; color:#fff; }
+    .faq-icon { width:28px; height:28px; border-radius:50%; background:var(--card); display:inline-flex; align-items:center; justify-content:center; color:var(--amber); flex-shrink:0; transition:transform 0.3s; }
+    .faq-item.open .faq-icon { transform:rotate(45deg); background:var(--amber); color:#090A0D; }
+    .faq-a { max-height:0; overflow:hidden; transition:max-height 0.35s ease; }
+    .faq-a p { padding:0 26px 22px; color:var(--muted); font-size:0.94rem; }
+
+    /* Visit & Form */
+    .visit-grid { display:grid; grid-template-columns:1fr 1fr; gap:30px; }
+    .panel { background:var(--surface); border:1px solid var(--border); border-radius:26px; padding:40px; }
+    label { display:block; font-size:0.8rem; font-weight:600; color:var(--muted); margin-bottom:6px; }
+    input, select, textarea { width:100%; padding:13px 16px; border-radius:12px; border:1px solid var(--border); background:var(--bg); color:#fff; font-family:inherit; font-size:0.94rem; outline:none; }
+    input:focus, select:focus, textarea:focus { border-color:var(--amber); }
+    footer { padding:48px 0 32px; border-top:1px solid var(--border); color:var(--muted); font-size:0.86rem; }
+    .f-grid { display:grid; grid-template-columns:1.3fr 1fr 1fr; gap:28px; padding-bottom:28px; border-bottom:1px solid var(--border); margin-bottom:20px; }
+    .f-grid h4 { color:#fff; font-family:'Space Grotesk',sans-serif; margin-bottom:10px; }
+    .f-grid a { color:var(--muted); text-decoration:none; display:block; margin-bottom:6px; }
+    .f-grid a:hover { color:var(--amber); }
+    @media(max-width:920px){ .hero-grid,.visit-grid,.tile.wide,.f-grid{ grid-template-columns:1fr; } .tile,.tile.wide{ grid-column:span 12; } .nav-links{ display:none; } }
+  
+    /* Agency Upgrades: Press Strip, Live Status, Lightbox, Embedded Maps, Social Hub & Floating CTAs */
+    .press-strip { background:#161922; border-bottom:1px solid #262A35; padding:22px 0; }
+    .press-inner { display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:14px 36px; }
+    .press-label { font-size:0.72rem; font-weight:700; text-transform:uppercase; letter-spacing:0.16em; color:#9AA1B0; }
+    .press-badge { font-weight:700; font-size:0.95rem; color:#F5F6F8; opacity:0.86; letter-spacing:0.02em; }
+
+    .live-badge { display:inline-flex; align-items:center; gap:7px; padding:5px 12px; border-radius:999px; font-size:0.75rem; font-weight:700; background:rgba(34,197,94,0.16); color:#22C55E; border:1px solid rgba(34,197,94,0.35); margin-left:10px; vertical-align:middle; }
+    .live-badge.closed { background:rgba(239,68,68,0.14); color:#F87171; border-color:rgba(239,68,68,0.3); }
+    .live-dot { width:7px; height:7px; border-radius:50%; background:currentColor; animation:blink 1.8s infinite; }
+    @keyframes blink { 0%,100% { opacity:1; } 50% { opacity:0.35; } }
+
+    .enh-sec { padding:84px 0; }
+    .enh-alt { background:#161922; border-top:1px solid #262A35; border-bottom:1px solid #262A35; }
+    .enh-eyebrow { color:#E08E3B; font-size:0.76rem; font-weight:700; text-transform:uppercase; letter-spacing:0.18em; display:block; margin-bottom:10px; }
+    .enh-title { font-size:clamp(1.9rem,3.4vw,2.75rem); line-height:1.1; margin-bottom:12px; color:#F5F6F8; }
+    .enh-sub { color:#9AA1B0; max-width:620px; font-size:0.96rem; margin-bottom:32px; }
+
+    .proof-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:20px; }
+    .proof-card { background:#12141A; border:1px solid #262A35; border-radius:20px; padding:26px; display:flex; flex-direction:column; gap:10px; transition:transform 0.25s; }
+    .proof-card:hover { transform:translateY(-4px); border-color:#E08E3B; }
+    .proof-card h3 { font-size:1.18rem; color:#F5F6F8; }
+    .proof-card p { color:#9AA1B0; font-size:0.93rem; }
+
+    .gal-grid { display:grid; grid-template-columns:1.35fr 0.65fr; gap:20px; align-items:stretch; }
+    .gal-item { position:relative; border-radius:22px; overflow:hidden; cursor:zoom-in; border:1px solid #262A35; min-height:290px; }
+    .gal-item img { width:100%; height:100%; object-fit:cover; transition:transform 0.55s ease; display:block; }
+    .gal-item:hover img { transform:scale(1.05); }
+    .gal-cap { position:absolute; bottom:14px; left:14px; right:14px; background:rgba(12,12,16,0.78); backdrop-filter:blur(10px); color:#fff; padding:10px 14px; border-radius:12px; font-size:0.82rem; display:flex; justify-content:space-between; align-items:center; gap:10px; }
+
+    .soc-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; }
+    .soc-card { background:#12141A; border:1px solid #262A35; border-radius:20px; padding:26px; display:flex; flex-direction:column; justify-content:space-between; gap:16px; transition:transform 0.25s, border-color 0.25s; }
+    .soc-card:hover { transform:translateY(-4px); border-color:#E08E3B; }
+    .soc-handle { font-size:0.78rem; font-weight:700; text-transform:uppercase; letter-spacing:0.12em; color:#E08E3B; }
+    .soc-card h3 { font-size:1.25rem; color:#F5F6F8; margin:4px 0 6px; }
+    .soc-card p { color:#9AA1B0; font-size:0.92rem; }
+    .soc-btn { display:inline-flex; align-items:center; justify-content:center; padding:10px 18px; border-radius:999px; background:#E08E3B; color:#090A0D; font-weight:700; font-size:0.86rem; text-decoration:none; width:fit-content; transition:opacity 0.2s; }
+    .soc-btn:hover { opacity:0.9; }
+
+    .map-wrap { border-radius:24px; overflow:hidden; border:1px solid #262A35; margin-top:28px; box-shadow:0 18px 40px rgba(0,0,0,0.12); background:#12141A; }
+    .map-wrap iframe { width:100%; height:360px; border:0; display:block; }
+
+    /* Lightbox Modal */
+    .lb-modal { position:fixed; inset:0; background:rgba(8,8,12,0.92); backdrop-filter:blur(10px); z-index:200; display:none; align-items:center; justify-content:center; padding:24px; }
+    .lb-modal.open { display:flex; }
+    .lb-inner { max-width:1020px; width:100%; position:relative; }
+    .lb-inner img { width:100%; max-height:78vh; object-fit:contain; border-radius:18px; display:block; }
+    .lb-caption { color:#E5E7EB; text-align:center; margin-top:12px; font-size:0.92rem; }
+    .lb-close { position:absolute; top:-44px; right:0; background:rgba(255,255,255,0.15); border:1px solid rgba(255,255,255,0.3); color:#fff; padding:6px 14px; border-radius:999px; cursor:pointer; font-weight:700; font-size:0.85rem; }
+
+    /* Floating WhatsApp + Mobile Bottom Bar */
+    .wa-float { position:fixed; bottom:24px; right:24px; z-index:90; background:#25D366; color:#fff; text-decoration:none; padding:13px 20px; border-radius:999px; font-weight:700; font-size:0.9rem; display:inline-flex; align-items:center; gap:8px; box-shadow:0 12px 30px rgba(37,211,102,0.38); transition:transform 0.25s; }
+    .wa-float:hover { transform:translateY(-3px) scale(1.03); }
+    .mob-bar { display:none; position:fixed; bottom:0; left:0; right:0; z-index:95; background:rgba(15,15,20,0.95); backdrop-filter:blur(14px); border-top:1px solid rgba(255,255,255,0.12); padding:10px 12px; gap:8px; }
+    .mob-bar a { flex:1; text-align:center; padding:10px 8px; border-radius:10px; font-size:0.82rem; font-weight:700; text-decoration:none; color:#fff; background:rgba(255,255,255,0.1); }
+    .mob-bar a.primary { background:#25D366; color:#0B1F12; }
+    @media(max-width:768px) {
+      .gal-grid { grid-template-columns:1fr; }
+      .wa-float { display:none; }
+      .mob-bar { display:flex; }
+      body { padding-bottom:66px; }
+    }
+    
+  </style>
+</head>
+<body>
+  <div class="progress-bar" id="progressBar"></div>
+  <header>
+    <div class="nav">
+      <a href="#" class="brand"><span class="pulse"></span> SWIFT COFFEE</a>
+      <ul class="nav-links">
+        <li><a href="#menu">On Tap</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#visit">Visit SS 17</a></li>
+      </ul>
+      <a href="https://wa.me/60139223429?text=Hi%20Swift%20Coffee%2C%20I%27d%20like%20to%20check%20what%27s%20on%20tap%20today!" target="_blank" rel="noopener noreferrer" class="btn btn-amber">WhatsApp Bar</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <img src="./hero.jpg" alt="Swift Coffee brushed steel coffee-on-tap bar pouring specialty nitro espresso" class="hero-bg" />
+    <div class="hero-scrim"></div>
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">SS 17 · Subang Jaya, Selangor</span>
+        <h1>Specialty coffee, engineered on tap.</h1>
+        <p>In-house roasted specialty coffee poured fresh from precision stainless steel taps along Jalan SS 17/1A — instant draft clarity with zero compromise on craft.</p>
+        <div style="display:flex; flex-wrap:wrap; gap:12px;">
+          <a href="#menu" class="btn btn-amber">Explore the Bar</a>
+          <a href="#visit" class="btn btn-glass">Location &amp; Hours</a>
+        </div>
+      </div>
+      <div class="glass-panel">
+        <div><small>Roastery &amp; Bar</small><strong>141, Jalan SS 17/1A, SS 17, 47500 Subang Jaya, Selangor</strong></div>
+        <div><small>Opening Hours</small><strong>Monday – Sunday · 10:00 AM – 5:00 PM</strong></div>
+        <div><small>Phone / WhatsApp</small><strong>+60 13-922 3429</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Coffee-on-Tap</span><span>•</span><span>In-House Roastery</span><span>•</span><span>SS 17 Subang Jaya</span><span>•</span><span>Open Daily 10 AM – 5 PM</span><span>•</span><span>Specialty Draft Brews</span><span>•</span>
+      <span>Coffee-on-Tap</span><span>•</span><span>In-House Roastery</span><span>•</span><span>SS 17 Subang Jaya</span><span>•</span><span>Open Daily 10 AM – 5 PM</span><span>•</span><span>Specialty Draft Brews</span><span>•</span>
+    </div>
+  </div>
+  <div class="press-strip">
+    <div class="container press-inner">
+      <span class="press-label">Featured &amp; Verified On</span>
+      <span class="press-badge">Eat Drink KL</span><span class="press-badge">Hiredly Malaysia</span><span class="press-badge">Subang Jaya Coffee Scene</span>
+    </div>
+  </div>
+
+  <section id="menu" class="pad">
+    <div class="container reveal">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">Craft &amp; Offerings</span>
+          <h2>Precision roasting meets instant draft pours</h2>
+        </div>
+        <div class="tabs">
+          <button class="tab active" data-filter="all" type="button">All</button>
+          <button class="tab" data-filter="tap" type="button">Coffee-on-Tap</button>
+          <button class="tab" data-filter="roast" type="button">Roastery</button>
+        </div>
+      </div>
+      <div class="bento">
+        <div class="tile wide" data-category="tap">
+          <img src="./hero.jpg" alt="Swift Coffee specialty coffee-on-tap pour in Subang Jaya" />
+          <div class="copy">
+            <span class="num">01 / SIGNATURE CONCEPT</span>
+            <h3>Coffee-on-Tap System</h3>
+            <p>Each batch is precision-brewed to exact extraction ratios and chilled to perfection, then dispensed straight from the tap for silky texture and zero wait time.</p>
+          </div>
+        </div>
+        <div class="tile" data-category="roast">
+          <div><span class="num">02 / IN-HOUSE ROASTERY</span><h3>Small-Batch Roasted Beans</h3><p>Roasted in-house to highlight clean sweetness, vibrant aromatics, and balanced body across rotating specialty profiles.</p></div>
+        </div>
+        <div class="tile" data-category="tap">
+          <div><span class="num">03 / SPECIALTY BREWS</span><h3>Chilled &amp; Smooth Draft Pours</h3><p>Designed for Malaysian weather — crisp, refreshing specialty pours served consistently from first cup to last.</p></div>
+        </div>
+        <div class="tile" data-category="roast">
+          <div><span class="num">04 / DAILY BAR</span><h3>Open 7 Days in SS 17</h3><p>Stop by 141, Jalan SS 17/1A daily from 10:00 AM to 5:00 PM for a quick tap pour or relaxed coffee break.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="pad" style="padding-top:20px;">
+    <div class="container reveal">
+      <div class="sec-head">
+        <div><span class="eyebrow">Frequently Asked Questions</span><h2>Everything about Swift Coffee</h2></div>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item open">
+          <button class="faq-q" type="button">What makes coffee-on-tap different from regular iced coffee? <span class="faq-icon">+</span></button>
+          <div class="faq-a" style="max-height:200px;"><p>Coffee-on-tap is brewed in controlled specialty batches and dispensed chilled straight through pressurized tap lines, giving you ultra-consistent flavor, smooth mouthfeel, and faster service.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">Where is Swift Coffee located in Subang Jaya? <span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>We are located at 141, Jalan SS 17/1A, SS 17, 47500 Subang Jaya, Selangor.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">What are your opening hours? <span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>We operate Monday through Sunday from 10:00 AM to 5:00 PM. You can WhatsApp +60 13-922 3429 to double-check public holiday hours.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">Do you roast your own beans? <span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Yes — Swift Coffee operates as an in-house coffee roaster and specialty cafe bar. Message us on WhatsApp to ask about current roast profiles or bean availability.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit" class="pad" style="padding-top:20px;">
+    <div class="container reveal">
+      <div class="visit-grid">
+        <div class="panel" style="display:flex; flex-direction:column; justify-content:space-between; gap:24px;">
+          <div>
+            <span class="eyebrow">SS 17 Subang Jaya</span>
+            <h2 style="font-size:2.1rem; margin-bottom:12px;">Visit the Coffee Bar</h2>
+            <p style="color:var(--muted);">141, Jalan SS 17/1A, SS 17, 47500 Subang Jaya, Selangor, Malaysia<br/>Monday – Sunday · 10:00 AM – 5:00 PM<br/>Phone / WhatsApp: +60 13-922 3429</p>
+          </div>
+          <div style="display:flex; flex-wrap:wrap; gap:12px;">
+            <a href="https://www.google.com/maps/search/?api=1&query=141,+Jalan+SS+17%2F1A,+SS+17,+47500+Subang+Jaya,+Selangor" target="_blank" rel="noopener noreferrer" class="btn btn-amber">Open Google Maps</a>
+            <a href="tel:+60139223429" class="btn btn-glass">Call +60 13-922 3429</a>
+          </div>
+        </div>
+        <div class="panel">
+          <span class="eyebrow">Direct WhatsApp</span>
+          <h3 style="font-size:1.65rem; margin-bottom:14px;">Ask What's Pouring Today</h3>
+          <form id="waForm" style="display:grid; gap:14px;">
+            <div><label for="name">Name</label><input id="name" type="text" placeholder="Your name" required /></div>
+            <div><label for="topic">Inquiry</label><select id="topic"><option value="Check today's coffee-on-tap lineup">Check today's tap lineup</option><option value="Inquire about roasted coffee beans">Inquire about roasted beans</option><option value="Group takeaway / office coffee order">Takeaway / office coffee order</option></select></div>
+            <div><label for="notes">Message</label><textarea id="notes" rows="2" placeholder="Optional details..."></textarea></div>
+            <button type="submit" class="btn btn-amber" style="width:100%;">Send via WhatsApp &rarr;</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="gallery" class="enh-sec enh-alt">
+    <div class="container reveal">
+      <span class="enh-eyebrow">Visual Showcase</span>
+      <h2 class="enh-title">Step Inside Swift Coffee</h2>
+      <p class="enh-sub">Click any visual to inspect full-screen in the lightbox gallery.</p>
+      <div class="gal-grid">
+        <div class="gal-item" onclick="openLightbox('./hero.jpg', 'Swift Coffee — Precision Coffee-on-Tap Bar & In-House Roastery in SS 17, Subang Jaya')">
+          <img src="./hero.jpg" alt="Swift Coffee — Precision Coffee-on-Tap Bar & In-House Roastery in SS 17, Subang Jaya" />
+          <div class="gal-cap"><span>Swift Coffee — Precision Coffee-on-Tap Bar & In-House Roastery in SS 17, Subang Jaya</span><strong>Zoom +</strong></div>
+        </div>
+        <div class="proof-card" style="justify-content:space-between;">
+          <div>
+            <span class="enh-eyebrow">Real Press &amp; Local Highlights</span>
+            <h3 style="font-size:1.35rem; margin-bottom:10px;">Why Locals Recommend Us</h3>
+            <p>Featured as a fresh Subang Jaya coffee roaster and cafe known for its distinctive coffee-on-tap system and specialty brews.</p>
+          </div>
+          <a class="soc-btn" href="https://www.google.com/maps/search/?api=1&query=141%2C+Jalan+SS+17%2F1A%2C+SS+17%2C+47500+Subang+Jaya%2C+Selangor%2C+Malaysia" target="_blank" rel="noopener noreferrer">View on Google Maps &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" class="enh-sec">
+    <div class="container reveal">
+      <span class="enh-eyebrow">Verified Press &amp; Local Recognition</span>
+      <h2 class="enh-title">Featured &amp; Recognized Locally</h2>
+      <p class="enh-sub">Real local spotlights and verified highlights — share your own experience on Google Maps after visiting.</p>
+      <div class="proof-grid"><article class="proof-card"><h3>Eat Drink KL Spotlight</h3><p>Featured as a fresh Subang Jaya coffee roaster and cafe known for its distinctive coffee-on-tap system and specialty brews.</p></article><article class="proof-card"><h3>In-House Roasting</h3><p>Small-batch specialty coffee roasted in-house and dispensed chilled on tap for clean clarity and fast service.</p></article><article class="proof-card"><h3>Open 7 Days a Week</h3><p>Consistent daily hours from 10:00 AM to 5:00 PM along Jalan SS 17/1A.</p></article></div>
+    </div>
+  </section>
+
+  <section id="socials" class="enh-sec enh-alt">
+    <div class="container reveal">
+      <span class="enh-eyebrow">Connect &amp; Follow</span>
+      <h2 class="enh-title">Official Social Channels &amp; Map</h2>
+      <p class="enh-sub">Stay updated with our latest photos, announcements, and direct messaging channels, or explore our exact location below.</p>
+      <div class="soc-grid"><article class="soc-card">
+          <div><span class="soc-handle">WhatsApp Bar Line</span><h3>+60 13-922 3429</h3><p>Ask what's pouring on tap today or inquire about freshly roasted beans.</p></div>
+          <a class="soc-btn" href="https://wa.me/60139223429" target="_blank" rel="noopener noreferrer">Message on WhatsApp &rarr;</a>
+        </article><article class="soc-card">
+          <div><span class="soc-handle">Google Maps</span><h3>SS 17, Subang Jaya</h3><p>Navigate straight to 141 Jalan SS 17/1A or leave a review after your visit.</p></div>
+          <a class="soc-btn" href="https://www.google.com/maps/search/?api=1&query=141,+Jalan+SS+17%2F1A,+SS+17,+47500+Subang+Jaya,+Selangor" target="_blank" rel="noopener noreferrer">Open Google Maps &rarr;</a>
+        </article></div>
+      <div class="map-wrap">
+        <iframe title="Swift Coffee Google Map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=141%2C+Jalan+SS+17%2F1A%2C+SS+17%2C+47500+Subang+Jaya%2C+Selangor%2C+Malaysia&t=&z=16&ie=UTF8&iwloc=&output=embed"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <div class="lb-modal" id="lbModal" onclick="if(event.target===this) closeLightbox()">
+    <div class="lb-inner">
+      <button class="lb-close" type="button" onclick="closeLightbox()">Close &times;</button>
+      <img id="lbImg" src="" alt="" />
+      <p class="lb-caption" id="lbCap"></p>
+    </div>
+  </div>
+
+  <a href="https://wa.me/60139223429?text=Hi%20Swift%20Coffee%2C%20I%20found%20your%20website%20and%20would%20like%20to%20inquire%21" target="_blank" rel="noopener noreferrer" class="wa-float" aria-label="Chat on WhatsApp">WhatsApp Swift Coffee</a>
+  <div class="mob-bar"><a href="tel:+6013-9223429">Call</a><a href="https://wa.me/60139223429?text=Hi%20Swift%20Coffee%2C%20I%20found%20your%20website%20and%20would%20like%20to%20inquire%21" target="_blank" rel="noopener noreferrer" class="primary">WhatsApp</a><a href="https://www.google.com/maps/search/?api=1&query=141%2C+Jalan+SS+17%2F1A%2C+SS+17%2C+47500+Subang+Jaya%2C+Selangor%2C+Malaysia" target="_blank" rel="noopener noreferrer">Directions</a></div>
+
+  <footer>
+    <div class="container">
+      <div class="f-grid">
+        <div><h4>SWIFT COFFEE</h4><p>Specialty coffee-on-tap bar &amp; in-house roastery in SS 17, Subang Jaya, Selangor.</p></div>
+        <div><h4>Navigation</h4><a href="#menu">On Tap</a><a href="#faq">FAQ</a><a href="#visit">Visit SS 17</a></div>
+        <div><h4>Contact</h4><a href="tel:+60139223429">+60 13-922 3429</a><a href="https://www.google.com/maps/search/?api=1&query=141,+Jalan+SS+17%2F1A,+SS+17,+47500+Subang+Jaya,+Selangor" target="_blank" rel="noopener noreferrer">141, Jalan SS 17/1A, Subang Jaya</a></div>
+      </div>
+      <div>&copy; Swift Coffee. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script>
+    window.addEventListener('scroll', () => { const h = document.documentElement; document.getElementById('progressBar').style.width = ((h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100) + '%'; });
+    document.querySelectorAll('.tab').forEach(t => t.addEventListener('click', () => {
+      document.querySelectorAll('.tab').forEach(x => x.classList.remove('active')); t.classList.add('active');
+      const f = t.dataset.filter;
+      document.querySelectorAll('.tile').forEach(c => c.style.display = (f === 'all' || c.dataset.category === f) ? (c.classList.contains('wide') ? 'grid' : 'flex') : 'none');
+    }));
+    document.querySelectorAll('.faq-q').forEach(btn => btn.addEventListener('click', () => {
+      const item = btn.parentElement, ans = item.querySelector('.faq-a'), open = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => { i.classList.remove('open'); i.querySelector('.faq-a').style.maxHeight = null; });
+      if (!open) { item.classList.add('open'); ans.style.maxHeight = ans.scrollHeight + 'px'; }
+    }));
+    const obs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); }), { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+    document.getElementById('waForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const msg = `Hi Swift Coffee, I'm ${document.getElementById('name').value.trim()}. ${document.getElementById('topic').value}.${document.getElementById('notes').value.trim() ? ' Notes: ' + document.getElementById('notes').value.trim() : ''}`;
+      window.open('https://wa.me/60139223429?text=' + encodeURIComponent(msg), '_blank');
+    });
+
+    function openLightbox(src, cap) {
+      document.getElementById('lbImg').src = src;
+      document.getElementById('lbCap').textContent = cap;
+      document.getElementById('lbModal').classList.add('open');
+    }
+    function closeLightbox() {
+      document.getElementById('lbModal').classList.remove('open');
+    }
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
+    
+    (function(){
+      try {
+        const now = new Date();
+        const klParts = new Intl.DateTimeFormat('en-US', { timeZone:'Asia/Kuala_Lumpur', weekday:'short', hour:'numeric', minute:'numeric', hour12:false }).formatToParts(now);
+        const dayMap = { Sun:0, Mon:1, Tue:2, Wed:3, Thu:4, Fri:5, Sat:6 };
+        const wd = dayMap[klParts.find(p=>p.type==='weekday').value];
+        const hr = parseInt(klParts.find(p=>p.type==='hour').value, 10) + parseInt(klParts.find(p=>p.type==='minute').value, 10)/60;
+        const openDays = [0, 1, 2, 3, 4, 5, 6];
+        const isOpen = openDays.includes(wd) && hr >= 10 && hr < 17;
+        const brand = document.querySelector('header .brand');
+        if (brand && !document.getElementById('liveStatusBadge')) {
+          const badge = document.createElement('span');
+          badge.id = 'liveStatusBadge';
+          badge.className = 'live-badge' + (isOpen ? '' : ' closed');
+          badge.title = 'Daily 10:00 AM – 5:00 PM (Malaysia Time)';
+          badge.innerHTML = '<span class="live-dot"></span>' + (isOpen ? 'Open Now' : 'Closed Now');
+          brand.insertAdjacentElement('afterend', badge);
+        }
+      } catch(e){}
+    })();
+
+
+  </script>
+</body>
+</html>

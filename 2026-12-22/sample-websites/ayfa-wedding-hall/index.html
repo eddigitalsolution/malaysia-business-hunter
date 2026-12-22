@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AyFa Wedding & Event Hall — Bukit Mertajam, Penang</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root { --ivory:#FDF9F7; --blush:#F5E8EA; --rose:#9C545E; --rose-d:#7A3C45; --gold:#C2985E; --ink:#291D1F; --muted:#6B595C; --border:#ECDCE0; --white:#FFFFFF; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    html { scroll-behavior:smooth; }
+    body { font-family:'Plus Jakarta Sans',sans-serif; background:var(--ivory); color:var(--ink); line-height:1.65; overflow-x:hidden; }
+    h1,h2,h3,.serif { font-family:'Cormorant Garamond',Georgia,serif; }
+    .container { width:min(1160px,92%); margin:0 auto; }
+    .progress-bar { position:fixed; top:0; left:0; height:3px; width:0; background:linear-gradient(90deg,var(--rose),var(--gold)); z-index:100; }
+
+    header { position:fixed; top:16px; left:50%; transform:translateX(-50%); width:min(1120px,92%); z-index:60; background:rgba(253,249,247,0.88); backdrop-filter:blur(16px); border:1px solid var(--border); border-radius:999px; padding:10px 14px 10px 24px; }
+    .nav { display:flex; justify-content:space-between; align-items:center; gap:18px; }
+    .brand { font-family:'Cormorant Garamond',serif; font-size:1.5rem; font-weight:700; color:var(--rose-d); text-decoration:none; }
+    .nav-links { display:flex; gap:24px; list-style:none; }
+    .nav-links a { text-decoration:none; color:var(--ink); font-size:0.9rem; font-weight:500; }
+    .nav-links a:hover { color:var(--rose); }
+    .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:12px 24px; border-radius:999px; font-weight:600; font-size:0.9rem; text-decoration:none; transition:0.25s; cursor:pointer; border:none; }
+    .btn:hover { transform:translateY(-2px); }
+    .btn-rose { background:var(--rose); color:#fff; box-shadow:0 10px 24px rgba(156,84,94,0.3); }
+    .btn-rose:hover { background:var(--rose-d); }
+    .btn-glass { background:rgba(255,255,255,0.16); border:1px solid rgba(255,255,255,0.42); color:#fff; backdrop-filter:blur(8px); }
+
+    .hero { position:relative; min-height:95vh; display:flex; align-items:flex-end; padding:140px 0 76px; overflow:hidden; }
+    .hero-bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; animation:kb 22s ease-in-out infinite alternate; filter:brightness(0.7); }
+    @keyframes kb { from { transform:scale(1); } to { transform:scale(1.08); } }
+    .hero-scrim { position:absolute; inset:0; background:linear-gradient(180deg, rgba(41,29,31,0.2) 0%, rgba(41,29,31,0.48) 45%, rgba(41,29,31,0.9) 100%); }
+    .hero-grid { position:relative; z-index:2; display:grid; grid-template-columns:1.25fr 0.75fr; gap:40px; align-items:end; color:var(--ivory); }
+    .eyebrow { color:#F1CEB0; font-size:0.78rem; font-weight:600; text-transform:uppercase; letter-spacing:0.18em; display:block; margin-bottom:12px; }
+    .hero h1 { font-size:clamp(2.8rem,5.6vw,4.7rem); line-height:1.02; margin-bottom:18px; }
+    .hero h1 em { font-style:italic; color:#F5D2D7; }
+    .hero p { color:rgba(253,249,247,0.9); font-size:1.05rem; max-width:540px; margin-bottom:26px; }
+    .float-card { background:rgba(41,29,31,0.68); backdrop-filter:blur(16px); border:1px solid rgba(245,210,215,0.28); border-radius:22px; padding:26px; display:grid; gap:14px; }
+    .float-card small { display:block; text-transform:uppercase; letter-spacing:0.14em; font-size:0.72rem; color:#F5D2D7; }
+
+    .marquee { background:var(--ink); color:#F5D2D7; overflow:hidden; padding:15px 0; }
+    .marquee-track { display:flex; gap:44px; white-space:nowrap; animation:scrollX 24s linear infinite; font-family:'Cormorant Garamond',serif; font-size:1.2rem; }
+    @keyframes scrollX { from { transform:translateX(0); } to { transform:translateX(-50%); } }
+
+    section.pad { padding:90px 0; }
+    .reveal { opacity:0; transform:translateY(24px); transition:all 0.7s ease; }
+    .reveal.visible { opacity:1; transform:none; }
+    .grid-3 { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:22px; margin-top:34px; }
+    .card { background:var(--white); border:1px solid var(--border); border-radius:22px; padding:30px; transition:transform 0.25s; }
+    .card:hover { transform:translateY(-4px); }
+    .card h3 { color:var(--rose-d); font-size:1.6rem; margin-bottom:8px; }
+    .card p { color:var(--muted); font-size:0.94rem; }
+
+    .faq-list { display:grid; gap:14px; max-width:860px; margin-top:28px; }
+    .faq-item { background:var(--white); border:1px solid var(--border); border-radius:18px; overflow:hidden; }
+    .faq-item.open { border-color:var(--rose); }
+    .faq-q { width:100%; background:none; border:none; padding:22px 26px; text-align:left; display:flex; justify-content:space-between; align-items:center; gap:16px; cursor:pointer; font-family:'Cormorant Garamond',serif; font-size:1.38rem; font-weight:700; color:var(--rose-d); }
+    .faq-icon { width:28px; height:28px; border-radius:50%; background:var(--blush); display:inline-flex; align-items:center; justify-content:center; color:var(--rose); flex-shrink:0; transition:transform 0.3s; font-family:'Plus Jakarta Sans',sans-serif; }
+    .faq-item.open .faq-icon { transform:rotate(45deg); background:var(--rose); color:#fff; }
+    .faq-a { max-height:0; overflow:hidden; transition:max-height 0.35s ease; }
+    .faq-a p { padding:0 26px 22px; color:var(--muted); font-size:0.94rem; }
+
+    .book-grid { display:grid; grid-template-columns:1fr 1fr; gap:28px; }
+    .cta-box { background:var(--ink); color:var(--ivory); border-radius:28px; padding:42px; display:flex; flex-direction:column; justify-content:space-between; gap:24px; }
+    .form-card { background:var(--white); border:1px solid var(--border); border-radius:28px; padding:42px; }
+    label { display:block; font-size:0.82rem; font-weight:600; margin-bottom:6px; }
+    input, select, textarea { width:100%; padding:13px 16px; border-radius:14px; border:1px solid var(--border); background:var(--ivory); font-family:inherit; font-size:0.94rem; outline:none; }
+    input:focus, select:focus, textarea:focus { border-color:var(--rose); background:#fff; }
+    footer { padding:40px 0 28px; border-top:1px solid var(--border); color:var(--muted); font-size:0.85rem; }
+    @media(max-width:860px){ .hero-grid,.book-grid{ grid-template-columns:1fr; } .nav-links{ display:none; } }
+  
+    /* Agency Upgrades: Press Strip, Live Status, Lightbox, Embedded Maps, Social Hub & Floating CTAs */
+    .press-strip { background:#F5E8EA; border-bottom:1px solid #ECDCE0; padding:22px 0; }
+    .press-inner { display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:14px 36px; }
+    .press-label { font-size:0.72rem; font-weight:700; text-transform:uppercase; letter-spacing:0.16em; color:#6B595C; }
+    .press-badge { font-weight:700; font-size:0.95rem; color:#291D1F; opacity:0.86; letter-spacing:0.02em; }
+
+    .live-badge { display:inline-flex; align-items:center; gap:7px; padding:5px 12px; border-radius:999px; font-size:0.75rem; font-weight:700; background:rgba(34,197,94,0.16); color:#22C55E; border:1px solid rgba(34,197,94,0.35); margin-left:10px; vertical-align:middle; }
+    .live-badge.closed { background:rgba(239,68,68,0.14); color:#F87171; border-color:rgba(239,68,68,0.3); }
+    .live-dot { width:7px; height:7px; border-radius:50%; background:currentColor; animation:blink 1.8s infinite; }
+    @keyframes blink { 0%,100% { opacity:1; } 50% { opacity:0.35; } }
+
+    .enh-sec { padding:84px 0; }
+    .enh-alt { background:#F5E8EA; border-top:1px solid #ECDCE0; border-bottom:1px solid #ECDCE0; }
+    .enh-eyebrow { color:#9C545E; font-size:0.76rem; font-weight:700; text-transform:uppercase; letter-spacing:0.18em; display:block; margin-bottom:10px; }
+    .enh-title { font-size:clamp(1.9rem,3.4vw,2.75rem); line-height:1.1; margin-bottom:12px; color:#291D1F; }
+    .enh-sub { color:#6B595C; max-width:620px; font-size:0.96rem; margin-bottom:32px; }
+
+    .proof-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:20px; }
+    .proof-card { background:#FFFFFF; border:1px solid #ECDCE0; border-radius:20px; padding:26px; display:flex; flex-direction:column; gap:10px; transition:transform 0.25s; }
+    .proof-card:hover { transform:translateY(-4px); border-color:#9C545E; }
+    .proof-card h3 { font-size:1.18rem; color:#291D1F; }
+    .proof-card p { color:#6B595C; font-size:0.93rem; }
+
+    .gal-grid { display:grid; grid-template-columns:1.35fr 0.65fr; gap:20px; align-items:stretch; }
+    .gal-item { position:relative; border-radius:22px; overflow:hidden; cursor:zoom-in; border:1px solid #ECDCE0; min-height:290px; }
+    .gal-item img { width:100%; height:100%; object-fit:cover; transition:transform 0.55s ease; display:block; }
+    .gal-item:hover img { transform:scale(1.05); }
+    .gal-cap { position:absolute; bottom:14px; left:14px; right:14px; background:rgba(12,12,16,0.78); backdrop-filter:blur(10px); color:#fff; padding:10px 14px; border-radius:12px; font-size:0.82rem; display:flex; justify-content:space-between; align-items:center; gap:10px; }
+
+    .soc-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; }
+    .soc-card { background:#FFFFFF; border:1px solid #ECDCE0; border-radius:20px; padding:26px; display:flex; flex-direction:column; justify-content:space-between; gap:16px; transition:transform 0.25s, border-color 0.25s; }
+    .soc-card:hover { transform:translateY(-4px); border-color:#9C545E; }
+    .soc-handle { font-size:0.78rem; font-weight:700; text-transform:uppercase; letter-spacing:0.12em; color:#9C545E; }
+    .soc-card h3 { font-size:1.25rem; color:#291D1F; margin:4px 0 6px; }
+    .soc-card p { color:#6B595C; font-size:0.92rem; }
+    .soc-btn { display:inline-flex; align-items:center; justify-content:center; padding:10px 18px; border-radius:999px; background:#9C545E; color:#FFFFFF; font-weight:700; font-size:0.86rem; text-decoration:none; width:fit-content; transition:opacity 0.2s; }
+    .soc-btn:hover { opacity:0.9; }
+
+    .map-wrap { border-radius:24px; overflow:hidden; border:1px solid #ECDCE0; margin-top:28px; box-shadow:0 18px 40px rgba(0,0,0,0.12); background:#FFFFFF; }
+    .map-wrap iframe { width:100%; height:360px; border:0; display:block; }
+
+    /* Lightbox Modal */
+    .lb-modal { position:fixed; inset:0; background:rgba(8,8,12,0.92); backdrop-filter:blur(10px); z-index:200; display:none; align-items:center; justify-content:center; padding:24px; }
+    .lb-modal.open { display:flex; }
+    .lb-inner { max-width:1020px; width:100%; position:relative; }
+    .lb-inner img { width:100%; max-height:78vh; object-fit:contain; border-radius:18px; display:block; }
+    .lb-caption { color:#E5E7EB; text-align:center; margin-top:12px; font-size:0.92rem; }
+    .lb-close { position:absolute; top:-44px; right:0; background:rgba(255,255,255,0.15); border:1px solid rgba(255,255,255,0.3); color:#fff; padding:6px 14px; border-radius:999px; cursor:pointer; font-weight:700; font-size:0.85rem; }
+
+    /* Floating WhatsApp + Mobile Bottom Bar */
+    .wa-float { position:fixed; bottom:24px; right:24px; z-index:90; background:#25D366; color:#fff; text-decoration:none; padding:13px 20px; border-radius:999px; font-weight:700; font-size:0.9rem; display:inline-flex; align-items:center; gap:8px; box-shadow:0 12px 30px rgba(37,211,102,0.38); transition:transform 0.25s; }
+    .wa-float:hover { transform:translateY(-3px) scale(1.03); }
+    .mob-bar { display:none; position:fixed; bottom:0; left:0; right:0; z-index:95; background:rgba(15,15,20,0.95); backdrop-filter:blur(14px); border-top:1px solid rgba(255,255,255,0.12); padding:10px 12px; gap:8px; }
+    .mob-bar a { flex:1; text-align:center; padding:10px 8px; border-radius:10px; font-size:0.82rem; font-weight:700; text-decoration:none; color:#fff; background:rgba(255,255,255,0.1); }
+    .mob-bar a.primary { background:#25D366; color:#0B1F12; }
+    @media(max-width:768px) {
+      .gal-grid { grid-template-columns:1fr; }
+      .wa-float { display:none; }
+      .mob-bar { display:flex; }
+      body { padding-bottom:66px; }
+    }
+    
+  </style>
+</head>
+<body>
+  <div class="progress-bar" id="progressBar"></div>
+  <header>
+    <div class="nav">
+      <a href="#" class="brand">AyFa Wedding &amp; Event Hall</a>
+      <ul class="nav-links">
+        <li><a href="#services">Venue &amp; Decor</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#inquire">Inquire</a></li>
+      </ul>
+      <a href="https://wa.me/60175530900?text=Hi%20AyFa%20Wedding%20%26%20Event%20Hall%2C%20I%27d%20like%20to%20inquire%20about%20hall%20dates%20and%20decor%20packages!" target="_blank" rel="noopener noreferrer" class="btn btn-rose">WhatsApp Inquiry</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <img src="./hero.jpg" alt="AyFa Wedding & Event Hall romantic blush floral pelamin arches and candlelit banquet hall in Bukit Mertajam Penang" class="hero-bg" />
+    <div class="hero-scrim"></div>
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">Taman Berjaya Setia · Bukit Mertajam, Penang</span>
+        <h1>Romantic wedding venue &amp; <em>bespoke</em> pelamin decor.</h1>
+        <p>AyFa Wedding &amp; Event Hall unites an intimate Bukit Mertajam celebration hall with signature floral pelamin styling — bringing warmth, elegance, and ease to your wedding day.</p>
+        <div style="display:flex; flex-wrap:wrap; gap:12px;">
+          <a href="#inquire" class="btn btn-rose">Check Dates &amp; Packages</a>
+          <a href="https://www.instagram.com/ayfa_wedding_decor/" target="_blank" rel="noopener noreferrer" class="btn btn-glass">@ayfa_wedding_decor</a>
+        </div>
+      </div>
+      <div class="float-card">
+        <div><small>Venue Address</small><strong>No. 25, Lorong Berjaya Setia 5, Taman Berjaya Setia, 14000 Bukit Mertajam, Penang</strong></div>
+        <div><small>Phone / WhatsApp</small><strong>+60 17-553 0900</strong></div>
+        <div><small>Socials &amp; Booking Hub</small><strong>@ayfa_wedding_decor · beacons.ai/ayfawedding</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Wedding &amp; Event Hall</span><span>•</span><span>Custom Pelamin Styling</span><span>•</span><span>Bukit Mertajam, Penang</span><span>•</span><span>Banquet &amp; Buffet Setups</span><span>•</span><span>@ayfa_wedding_decor</span><span>•</span>
+      <span>Wedding &amp; Event Hall</span><span>•</span><span>Custom Pelamin Styling</span><span>•</span><span>Bukit Mertajam, Penang</span><span>•</span><span>Banquet &amp; Buffet Setups</span><span>•</span><span>@ayfa_wedding_decor</span><span>•</span>
+    </div>
+  </div>
+  <div class="press-strip">
+    <div class="container press-inner">
+      <span class="press-label">Featured &amp; Verified On</span>
+      <span class="press-badge">Pengantin.my</span><span class="press-badge">Wedding Venue MY</span><span class="press-badge">Beacons Verified</span>
+    </div>
+  </div>
+
+  <section id="services" class="pad">
+    <div class="container reveal">
+      <span class="eyebrow" style="color:var(--rose);">Venue &amp; Styling</span>
+      <h2 style="font-size:clamp(2.1rem,3.6vw,3rem);">Everything for a graceful Bukit Mertajam reception</h2>
+      <div class="grid-3">
+        <div class="card"><h3>Flexible Hall Layouts</h3><p>Adaptable seating configurations for both formal sit-down banquets and buffet-style Malay wedding celebrations.</p></div>
+        <div class="card"><h3>Custom Pelamin &amp; Decor</h3><p>Lush floral arches, romantic drapery, and warm ambient lighting curated by the AyFa Wedding Decor team.</p></div>
+        <div class="card"><h3>Direct Penang Mainland Access</h3><p>Located in Taman Berjaya Setia, Bukit Mertajam — message +60 17-553 0900 directly to confirm capacity and weekend dates.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="pad" style="background:var(--blush); border-top:1px solid var(--border); border-bottom:1px solid var(--border);">
+    <div class="container reveal">
+      <span class="eyebrow" style="color:var(--rose);">Frequently Asked Questions</span>
+      <h2 style="font-size:clamp(2rem,3.4vw,2.8rem);">Planning your Bukit Mertajam wedding</h2>
+      <div class="faq-list">
+        <div class="faq-item open">
+          <button class="faq-q" type="button">Where is AyFa Wedding &amp; Event Hall located? <span class="faq-icon">+</span></button>
+          <div class="faq-a" style="max-height:200px;"><p>We are located at No. 25, Lorong Berjaya Setia 5, Taman Berjaya Setia, 14000 Bukit Mertajam, Penang.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">Do you provide both the hall and pelamin wedding decor? <span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Yes — we offer event hall bookings alongside bespoke wedding decor and pelamin styling. View our latest setups on Instagram @ayfa_wedding_decor.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">How do I check guest capacity and weekend date availability? <span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Capacity varies depending on sit-down banquet vs. buffet layout. Message us on WhatsApp at +60 17-553 0900 with your estimated guest count and target date.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">Where can I access all of AyFa Wedding's booking links? <span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>You can access our central booking hub at beacons.ai/ayfawedding or message us directly via the WhatsApp form below.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="inquire" class="pad">
+    <div class="container reveal">
+      <div class="book-grid">
+        <div class="cta-box">
+          <div>
+            <span class="eyebrow">Bukit Mertajam, Penang</span>
+            <h2 style="font-size:2.2rem; margin-bottom:12px;">Reserve Your Wedding Date</h2>
+            <p style="color:rgba(253,249,247,0.82);">No. 25, Lorong Berjaya Setia 5, Taman Berjaya Setia, 14000 Bukit Mertajam, Penang<br/>Phone / WhatsApp: +60 17-553 0900</p>
+          </div>
+          <div style="display:flex; flex-wrap:wrap; gap:12px;">
+            <a href="https://beacons.ai/ayfawedding" target="_blank" rel="noopener noreferrer" class="btn btn-rose">Beacons Hub</a>
+            <a href="https://www.instagram.com/ayfa_wedding_decor/" target="_blank" rel="noopener noreferrer" class="btn btn-glass">@ayfa_wedding_decor</a>
+          </div>
+        </div>
+        <div class="form-card">
+          <span class="eyebrow" style="color:var(--rose);">Direct WhatsApp Inquiry</span>
+          <h3 style="font-size:1.85rem; color:var(--rose-d); margin-bottom:14px;">Inquire Hall &amp; Decor Packages</h3>
+          <form id="waForm" style="display:grid; gap:14px;">
+            <div><label for="name">Your Name</label><input id="name" type="text" placeholder="Your name" required /></div>
+            <div><label for="setup">Preferred Setup</label><select id="setup"><option value="Wedding Hall + Custom Pelamin Decor">Wedding Hall + Custom Pelamin Decor</option><option value="Sit-Down Banquet Reception">Sit-Down Banquet Reception</option><option value="Buffet-Style Reception">Buffet-Style Reception</option></select></div>
+            <div><label for="notes">Target Date &amp; Estimated Guests</label><textarea id="notes" rows="2" placeholder="e.g. Saturday in October, ~300 guests..."></textarea></div>
+            <button type="submit" class="btn btn-rose" style="width:100%;">Send Inquiry via WhatsApp &rarr;</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="gallery" class="enh-sec enh-alt">
+    <div class="container reveal">
+      <span class="enh-eyebrow">Visual Showcase</span>
+      <h2 class="enh-title">Step Inside AyFa Wedding & Event Hall</h2>
+      <p class="enh-sub">Click any visual to inspect full-screen in the lightbox gallery.</p>
+      <div class="gal-grid">
+        <div class="gal-item" onclick="openLightbox('./hero.jpg', 'AyFa Wedding & Event Hall — Romantic Blush Floral Pelamin & Banquet Venue in Bukit Mertajam, Penang')">
+          <img src="./hero.jpg" alt="AyFa Wedding & Event Hall — Romantic Blush Floral Pelamin & Banquet Venue in Bukit Mertajam, Penang" />
+          <div class="gal-cap"><span>AyFa Wedding & Event Hall — Romantic Blush Floral Pelamin & Banquet Venue in Bukit Mertajam, Penang</span><strong>Zoom +</strong></div>
+        </div>
+        <div class="proof-card" style="justify-content:space-between;">
+          <div>
+            <span class="enh-eyebrow">Real Press &amp; Local Highlights</span>
+            <h3 style="font-size:1.35rem; margin-bottom:10px;">Why Locals Recommend Us</h3>
+            <p>Recognized Bukit Mertajam wedding venue combining dedicated hall rental with custom floral pelamin styling under one roof.</p>
+          </div>
+          <a class="soc-btn" href="https://www.google.com/maps/search/?api=1&query=No.+25%2C+Lorong+Berjaya+Setia+5%2C+Taman+Berjaya+Setia%2C+14000+Bukit+Mertajam%2C+Penang%2C+Malaysia" target="_blank" rel="noopener noreferrer">View on Google Maps &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" class="enh-sec">
+    <div class="container reveal">
+      <span class="enh-eyebrow">Verified Press &amp; Local Recognition</span>
+      <h2 class="enh-title">Featured &amp; Recognized Locally</h2>
+      <p class="enh-sub">Real local spotlights and verified highlights — share your own experience on Google Maps after visiting.</p>
+      <div class="proof-grid"><article class="proof-card"><h3>Listed on Pengantin.my & Wedding Venue MY</h3><p>Recognized Bukit Mertajam wedding venue combining dedicated hall rental with custom floral pelamin styling under one roof.</p></article><article class="proof-card"><h3>Custom Decor Craftsmanship</h3><p>Regularly showcases romantic blush, ivory, and floral pelamin transformations on @ayfa_wedding_decor.</p></article><article class="proof-card"><h3>Seamless Penang Mainland Booking</h3><p>Centralized booking hub via beacons.ai/ayfawedding and direct WhatsApp +60 17-553 0900.</p></article></div>
+    </div>
+  </section>
+
+  <section id="socials" class="enh-sec enh-alt">
+    <div class="container reveal">
+      <span class="enh-eyebrow">Connect &amp; Follow</span>
+      <h2 class="enh-title">Official Social Channels &amp; Map</h2>
+      <p class="enh-sub">Stay updated with our latest photos, announcements, and direct messaging channels, or explore our exact location below.</p>
+      <div class="soc-grid"><article class="soc-card">
+          <div><span class="soc-handle">Instagram Decor Showcase</span><h3>@ayfa_wedding_decor</h3><p>Browse real floral pelamin arches, banquet setups, and wedding styling reels.</p></div>
+          <a class="soc-btn" href="https://www.instagram.com/ayfa_wedding_decor/" target="_blank" rel="noopener noreferrer">Follow @ayfa_wedding_decor &rarr;</a>
+        </article><article class="soc-card">
+          <div><span class="soc-handle">Beacons Booking Hub</span><h3>beacons.ai/ayfawedding</h3><p>Access all official social profiles and WhatsApp booking channels in one place.</p></div>
+          <a class="soc-btn" href="https://beacons.ai/ayfawedding" target="_blank" rel="noopener noreferrer">Open Beacons Hub &rarr;</a>
+        </article><article class="soc-card">
+          <div><span class="soc-handle">WhatsApp Direct</span><h3>+60 17-553 0900</h3><p>Confirm hall capacity, weekend availability, and decor packages.</p></div>
+          <a class="soc-btn" href="https://wa.me/60175530900" target="_blank" rel="noopener noreferrer">Chat on WhatsApp &rarr;</a>
+        </article></div>
+      <div class="map-wrap">
+        <iframe title="AyFa Wedding & Event Hall Google Map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=No.+25%2C+Lorong+Berjaya+Setia+5%2C+Taman+Berjaya+Setia%2C+14000+Bukit+Mertajam%2C+Penang%2C+Malaysia&t=&z=16&ie=UTF8&iwloc=&output=embed"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <div class="lb-modal" id="lbModal" onclick="if(event.target===this) closeLightbox()">
+    <div class="lb-inner">
+      <button class="lb-close" type="button" onclick="closeLightbox()">Close &times;</button>
+      <img id="lbImg" src="" alt="" />
+      <p class="lb-caption" id="lbCap"></p>
+    </div>
+  </div>
+
+  <a href="https://wa.me/60175530900?text=Hi%20AyFa%20Wedding%20%26%20Event%20Hall%2C%20I%20found%20your%20website%20and%20would%20like%20to%20inquire%21" target="_blank" rel="noopener noreferrer" class="wa-float" aria-label="Chat on WhatsApp">WhatsApp AyFa Wedding & Event Hall</a>
+  <div class="mob-bar"><a href="tel:+6017-5530900">Call</a><a href="https://wa.me/60175530900?text=Hi%20AyFa%20Wedding%20%26%20Event%20Hall%2C%20I%20found%20your%20website%20and%20would%20like%20to%20inquire%21" target="_blank" rel="noopener noreferrer" class="primary">WhatsApp</a><a href="https://www.google.com/maps/search/?api=1&query=No.+25%2C+Lorong+Berjaya+Setia+5%2C+Taman+Berjaya+Setia%2C+14000+Bukit+Mertajam%2C+Penang%2C+Malaysia" target="_blank" rel="noopener noreferrer">Directions</a></div>
+
+  <footer>
+    <div class="container" style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px;">
+      <span>&copy; AyFa Wedding &amp; Event Hall · Bukit Mertajam, Penang.</span>
+      <div style="display:flex; gap:18px;">
+        <a href="https://www.instagram.com/ayfa_wedding_decor/" target="_blank" rel="noopener noreferrer" style="color:var(--rose); text-decoration:none; font-weight:600;">Instagram</a>
+        <a href="https://beacons.ai/ayfawedding" target="_blank" rel="noopener noreferrer" style="color:var(--rose); text-decoration:none; font-weight:600;">Beacons</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    window.addEventListener('scroll', () => { const h = document.documentElement; document.getElementById('progressBar').style.width = ((h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100) + '%'; });
+    document.querySelectorAll('.faq-q').forEach(btn => btn.addEventListener('click', () => {
+      const item = btn.parentElement, ans = item.querySelector('.faq-a'), open = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => { i.classList.remove('open'); i.querySelector('.faq-a').style.maxHeight = null; });
+      if (!open) { item.classList.add('open'); ans.style.maxHeight = ans.scrollHeight + 'px'; }
+    }));
+    const obs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); }), { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+    document.getElementById('waForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const msg = `Hi AyFa Wedding & Event Hall, I'm ${document.getElementById('name').value.trim()}. Inquiry: ${document.getElementById('setup').value}.${document.getElementById('notes').value.trim() ? ' Details: ' + document.getElementById('notes').value.trim() : ''}`;
+      window.open('https://wa.me/60175530900?text=' + encodeURIComponent(msg), '_blank');
+    });
+
+    function openLightbox(src, cap) {
+      document.getElementById('lbImg').src = src;
+      document.getElementById('lbCap').textContent = cap;
+      document.getElementById('lbModal').classList.add('open');
+    }
+    function closeLightbox() {
+      document.getElementById('lbModal').classList.remove('open');
+    }
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
+    
+
+  </script>
+</body>
+</html>
