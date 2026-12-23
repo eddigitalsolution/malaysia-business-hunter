@@ -3,520 +3,408 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#090A0D" />
+  <meta name="theme-color" content="#121211" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="pinterest-engine" content="glace_dark_bar (Pin #1 Glacé Dark Café)" />
-    <meta property="og:title" content="Swift Coffee — Specialty Coffee-on-Tap & Roastery | SS 17 Subang Jaya" />
-  <meta property="og:description" content="Swift Coffee — Specialty Coffee-on-Tap & Roastery | SS 17 Subang Jaya" />
+  <meta name="design-archetype" content="Neo-Retro Transit & Tactile Editorial" />
+  <meta property="og:title" content="Swift Coffee — Roast. Dial. Pour. | Subang Jaya, Selangor" />
+  <meta property="og:description" content="An independent specialty coffee roaster and neighborhood espresso bar in Subang Jaya focused on clean single-origin roasts, precision pours, and fast warm hospitality." />
   <meta property="og:image" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-22/sample-websites/swift-coffee/hero.jpg" />
   <meta property="og:url" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-22/sample-websites/swift-coffee/" />
   <meta property="og:type" content="website" />
-  <title>Swift Coffee — Specialty Coffee-on-Tap & Roastery | SS 17 Subang Jaya</title>
+  <title>Swift Coffee — Roast. Dial. Pour. | Subang Jaya, Selangor</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Gloria+Hallelujah&family=Inter:wght@400;500;600;700;800&family=VT323&display=swap" rel="stylesheet" />
   <style>
-    :root { --bg:#090A0D; --surf:#12141B; --alt:#0E1016; --ink:#F6F7FA; --muted:#9AA2B2; --acc:#E2903A; --acc-t:#090A0D; --bdr:#242834; }
+    :root {
+      --ink:#121211; --dark:#151513; --white:#f8f6ee; --cream:#ede8de;
+      --yellow:#ffca1b; --red:#fc4b36; --muted:#d8d6cf; --bdr:rgba(255,255,255,0.2);
+    }
     * { box-sizing:border-box; margin:0; padding:0; }
+    img { display:block; max-width:100%; }
     html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; overflow-x:clip; }
-    body { font-family:'DM Sans',sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; overflow-x:clip; -webkit-tap-highlight-color:transparent; touch-action:manipulation; }
-    h1,h2,h3,.brand { font-family:'Instrument Serif',Georgia,serif; letter-spacing:-0.02em; }
-    .wrap { width:min(1180px,92%); margin:0 auto; }
-    .progress { position:fixed; top:0; left:0; height:3px; width:0; background:var(--acc); z-index:120; }
+    body { font-family:'Inter',Arial,sans-serif; background:var(--ink); color:var(--white); line-height:1.45; overflow-x:clip; }
+    ::selection { background:var(--yellow); color:#000; }
+    .wrap { width:min(1220px,90%); margin:0 auto; }
+    .hand { font-family:'Gloria Hallelujah',cursive; line-height:1.25; }
 
-    /* Headers */
-    .hdr { position:sticky; top:0; z-index:70; background:rgba(10,12,16,0.88); backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px); border-bottom:1px solid var(--bdr); }
-    .hdr-pill { position:fixed; top:14px; left:50%; transform:translateX(-50%); width:min(1140px,92%); border-radius:999px; border:1px solid var(--bdr); box-shadow:0 12px 32px rgba(0,0,0,0.09); }
-    .hdr-brutal { border-bottom:2px solid var(--ink); }
-    .hdr-steel { background:#0E1525; color:#fff; border-bottom:1px solid rgba(255,255,255,0.12); }
-    .hdr-steel .brand, .hdr-steel .d-nav a { color:#fff; }
-    .hdr-inner { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:14px 0; }
-    .hdr-pill .hdr-inner { padding:10px 16px; }
-    .brand { font-size:1.35rem; font-weight:700; color:var(--ink); text-decoration:none; white-space:nowrap; }
-    .hdr-loc { font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.14em; color:var(--muted); }
-    .hdr-right { display:flex; align-items:center; gap:20px; }
-    .d-nav { display:flex; gap:22px; }
-    .d-nav a { text-decoration:none; color:var(--ink); opacity:0.8; font-size:0.9rem; font-weight:600; }
-    .d-nav a:hover { opacity:1; color:var(--acc); }
-    .cta-pill { display:inline-flex; align-items:center; justify-content:center; padding:10px 20px; border-radius:999px; background:var(--acc); color:var(--acc-t); font-weight:700; font-size:0.86rem; text-decoration:none; min-height:42px; }
+    /* Top LED Ticker */
+    .ticker { background:#10100f; border-bottom:1px solid #797360; height:38px; display:flex; align-items:center; overflow:hidden; }
+    .crawl { display:flex; gap:24px; white-space:nowrap; font-family:'VT323',monospace; font-size:1.3rem; letter-spacing:0.125em; color:var(--yellow); text-shadow:0 0 7px #ffaf1290; animation:crawl 42s linear infinite; }
+    .crawl:hover { animation-play-state:paused; }
+    .t-star { color:var(--white); }
+    @keyframes crawl { from { transform:translateX(0); } to { transform:translateX(-50%); } }
 
-    /* Buttons */
-    .btn-row { display:flex; flex-wrap:wrap; gap:12px; margin-top:24px; }
-    .btn-solid, .btn-line, .btn-ghost { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:13px 26px; border-radius:999px; font-weight:700; font-size:0.9rem; text-decoration:none; min-height:46px; cursor:pointer; border:none; transition:transform 0.22s, opacity 0.2s; }
-    .btn-solid { background:var(--acc); color:var(--acc-t); }
-    .btn-solid:hover { transform:translateY(-2px); opacity:0.94; }
-    .btn-line { background:transparent; border:1.5px solid var(--ink); color:var(--ink); }
-    .btn-ghost { background:rgba(255,255,255,0.14); border:1px solid rgba(255,255,255,0.38); color:#fff; backdrop-filter:blur(8px); }
-    .eyebrow { display:inline-block; font-size:0.76rem; font-weight:700; text-transform:uppercase; letter-spacing:0.18em; color:var(--acc); margin-bottom:12px; }
+    /* Scrolled Glass Pill Nav + Tilted Stamp Logo */
+    .nav { position:sticky; top:12px; z-index:90; width:min(1180px,92%); margin:12px auto 0; background:#111111e8; border:1px solid #ffffff38; backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px); border-radius:99px; padding:10px 18px; display:flex; align-items:center; justify-content:space-between; gap:14px; }
+    .stamp-logo { display:inline-block; background:var(--yellow); color:#111; font-weight:800; font-size:0.95rem; letter-spacing:-0.04em; padding:7px 14px; border-radius:6px; text-decoration:none; transform:rotate(-3.2deg); transition:transform 0.22s; border:2px solid #111; box-shadow:3px 3px 0 #111; white-space:nowrap; }
+    .stamp-logo:hover { transform:rotate(1.4deg) scale(1.04); }
+    .d-nav { display:flex; align-items:center; gap:8px; }
+    .d-nav a { color:var(--white); text-decoration:none; font-weight:600; font-size:0.88rem; padding:8px 14px; border-radius:99px; transition:background 0.2s, color 0.2s; }
+    .d-nav a:hover { background:var(--yellow); color:#111; }
+    .cta-pill { display:inline-flex; align-items:center; gap:8px; background:var(--yellow); color:#111; font-weight:700; font-size:0.86rem; padding:10px 18px; border-radius:99px; text-decoration:none; min-height:42px; transition:background 0.2s; }
+    .cta-pill:hover { background:var(--white); }
+    .hb-btn { display:none; width:44px; height:44px; border-radius:50%; background:#141413d9; border:1px solid #ffffff56; color:var(--white); align-items:center; justify-content:center; cursor:pointer; }
 
-    /* 10 Distinct Hero Engines */
-    .hero-bocado { padding:42px 0 68px; }
-    .bocado-top { text-align:center; margin-bottom:-28px; position:relative; z-index:2; }
-    .bocado-wordmark { font-size:clamp(3.2rem,9.5vw,7.4rem); line-height:0.92; letter-spacing:-0.04em; color:var(--ink); }
-    .bocado-photo-wrap { position:relative; border-radius:32px; overflow:hidden; height:clamp(300px,54vh,520px); cursor:zoom-in; box-shadow:0 30px 70px rgba(24,18,12,0.16); }
-    .bocado-photo-wrap img { width:100%; height:100%; object-fit:cover; }
-    .bocado-caption { position:absolute; bottom:18px; left:18px; right:18px; background:rgba(16,14,12,0.75); backdrop-filter:blur(10px); color:#fff; padding:12px 18px; border-radius:14px; display:flex; justify-content:space-between; font-size:0.86rem; }
-    .bocado-meta { display:grid; grid-template-columns:1.2fr 0.8fr; gap:28px; align-items:center; margin-top:32px; }
-    .bocado-meta p { font-size:1.08rem; color:var(--muted); }
-    .bocado-actions { display:flex; gap:12px; flex-wrap:wrap; justify-content:flex-end; }
+    /* Hero Station */
+    .hero { position:relative; min-height:min(92dvh,860px); display:flex; align-items:flex-end; padding:110px 0 60px; overflow:hidden; margin-top:-76px; }
+    .hero-bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; filter:brightness(0.55) contrast(1.08); }
+    .hero-vig { position:absolute; inset:0; background:linear-gradient(180deg, rgba(0,0,0,0.58), rgba(0,0,0,0.22) 28%, rgba(0,0,0,0.34) 60%, #121211d8 85%, #121211 100%); }
+    .hero-inner { position:relative; z-index:2; width:min(1220px,90%); margin:0 auto; }
+    .hero-top-row { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:18px; margin-bottom:18px; }
+    .hero-note { display:inline-block; color:var(--yellow); font-size:clamp(1rem,1.4vw,1.35rem); transform:rotate(-5deg); }
+    .mode-badge { width:96px; height:96px; border-radius:50%; background:var(--yellow); color:#111; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; font-weight:800; font-size:0.72rem; letter-spacing:0.04em; line-height:1.1; transform:rotate(11deg); transition:transform 0.35s cubic-bezier(.34,1.56,.64,1); border:2px solid #111; }
+    .mode-badge:hover { transform:rotate(-12deg) scale(1.08); }
+    .hero h1 { font-size:clamp(3.3rem,10.5vw,8.5rem); font-weight:800; line-height:0.89; letter-spacing:-0.068em; color:var(--white); margin-bottom:24px; }
+    .hero-foot { display:grid; grid-template-columns:1.1fr auto; gap:24px; align-items:end; padding-top:20px; border-top:1px solid rgba(255,255,255,0.22); }
+    .hero-lead { color:var(--muted); font-size:clamp(1.02rem,1.35vw,1.35rem); max-width:560px; letter-spacing:-0.02em; }
+    .dual-cta { display:inline-flex; align-items:center; gap:10px; }
+    .pill-cta { display:inline-flex; align-items:center; gap:8px; background:var(--yellow); color:#111; font-weight:700; padding:14px 26px; border-radius:99px; text-decoration:none; font-size:0.95rem; transition:background 0.2s; }
+    .pill-cta:hover { background:var(--white); }
+    .disc-cta { width:50px; height:50px; border-radius:50%; background:var(--white); color:#111; display:inline-flex; align-items:center; justify-content:center; text-decoration:none; transition:transform 0.25s; }
+    .disc-cta:hover { transform:rotate(12deg); background:var(--yellow); }
 
-    .hero-split { display:grid; grid-template-columns:1fr 1fr; min-height:90dvh; }
-    .split-left { padding:72px 7% 64px 8%; display:flex; flex-direction:column; justify-content:center; }
-    .split-left h1 { font-size:clamp(2.5rem,4.6vw,4.1rem); line-height:1.05; margin-bottom:18px; }
-    .split-left p { color:var(--muted); font-size:1.04rem; margin-bottom:26px; }
-    .split-facts { display:grid; gap:12px; padding:20px 0; border-top:1px solid var(--bdr); border-bottom:1px solid var(--bdr); }
-    .split-facts small { display:block; font-size:0.72rem; text-transform:uppercase; letter-spacing:0.14em; color:var(--acc); }
-    .split-right img { width:100%; height:100%; object-fit:cover; display:block; min-height:420px; }
+    /* Kicker with Yellow Number Disc + Tilted Underline */
+    .kicker { display:inline-flex; align-items:center; gap:12px; font-size:clamp(0.95rem,1.2vw,1.25rem); font-weight:700; letter-spacing:-0.02em; margin-bottom:16px; }
+    .k-num { width:32px; height:32px; border-radius:50%; background:var(--yellow); color:#111; display:inline-flex; align-items:center; justify-content:center; font-weight:800; font-size:0.9rem; }
+    .sec-h2 { font-size:clamp(2.6rem,6.4vw,6.2rem); font-weight:800; line-height:0.96; letter-spacing:-0.065em; margin-bottom:18px; }
+    .ul-yel { position:relative; display:inline-block; }
+    .ul-yel::after { content:''; position:absolute; left:-2%; right:-2%; bottom:-6px; height:8px; background:var(--yellow); border-radius:99px; transform:rotate(-2.2deg); z-index:-1; }
 
-    .hero-glace { position:relative; min-height:92dvh; display:flex; align-items:flex-end; padding:110px 0 56px; color:#fff; overflow:hidden; }
-    .hero-full-img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; filter:brightness(0.65); }
-    .hero-glow-scrim { position:absolute; inset:0; background:radial-gradient(circle at 78% 22%, color-mix(in srgb, var(--acc) 30%, transparent), transparent 46%), linear-gradient(180deg,rgba(8,9,13,0.25),rgba(8,9,13,0.94)); }
-    .glace-content { position:relative; z-index:2; }
-    .glace-content h1 { font-size:clamp(2.8rem,6vw,5rem); line-height:1.01; max-width:780px; margin-bottom:16px; }
-    .glace-content p { color:rgba(255,255,255,0.84); max-width:560px; font-size:1.05rem; }
-    .glace-strip { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:14px; margin-top:38px; padding-top:24px; border-top:1px solid rgba(255,255,255,0.16); }
-    .g-strip-item { background:rgba(255,255,255,0.08); backdrop-filter:blur(12px); border:1px solid rgba(255,255,255,0.14); border-radius:14px; padding:14px 16px; }
-    .g-strip-item span { display:block; font-size:0.72rem; color:var(--acc); font-weight:700; margin-bottom:4px; }
+    /* Section 1: #example — 3-Rail Subway Track + Horizontal Scroll-Snap Carousel */
+    .track-sec { position:relative; padding:92px 0 84px; overflow:hidden; }
+    .track-rail { position:relative; border-left:6px solid var(--yellow); border-top:6px solid var(--yellow); border-radius:42px 0 0 0; padding:44px 0 0 38px; box-shadow:inset 6px 6px 0 var(--ink), inset 12px 12px 0 #f5f1e5, inset 18px 18px 0 var(--ink), inset 24px 24px 0 #e54e32; }
+    .track-head { display:grid; grid-template-columns:1.15fr 0.85fr; gap:28px; align-items:end; margin-bottom:40px; padding-right:4%; }
+    .track-sub { color:var(--muted); font-size:clamp(1.02rem,1.35vw,1.4rem); letter-spacing:-0.02em; }
 
-    .hero-dimension { padding:56px 0 76px; }
-    .dim-title { font-size:clamp(2.8rem,7vw,5.8rem); line-height:0.94; text-transform:uppercase; letter-spacing:-0.03em; margin-bottom:32px; }
-    .dim-stage { display:grid; grid-template-columns:1.35fr 0.65fr; gap:22px; align-items:stretch; }
-    .dim-photo { border-radius:16px; overflow:hidden; border:2px solid var(--ink); min-height:380px; }
-    .dim-photo img { width:100%; height:100%; object-fit:cover; display:block; }
-    .dim-cards { display:grid; gap:14px; }
-    .dim-card { background:var(--surf); border:2px solid var(--ink); border-radius:14px; padding:20px; box-shadow:6px 6px 0 var(--acc); }
-    .dim-card span { display:block; font-size:0.72rem; font-weight:800; letter-spacing:0.14em; color:var(--acc); margin-bottom:4px; }
+    .gallery { display:flex; gap:24px; overflow-x:auto; scroll-snap-type:x mandatory; scrollbar-width:none; padding:6px 4% 18px 0; }
+    .gallery::-webkit-scrollbar { display:none; }
+    .g-fig { flex:0 0 min(360px,80vw); scroll-snap-align:start; container-type:inline-size; }
+    .creative { position:relative; aspect-ratio:4/5; border:6px solid var(--white); border-radius:8px; overflow:hidden; cursor:zoom-in; margin-bottom:16px; }
+    .poster img { width:100%; height:100%; object-fit:cover; filter:brightness(0.75); }
+    .c-tag-top { position:absolute; top:14px; right:14px; font-size:0.74rem; font-weight:700; text-transform:uppercase; letter-spacing:0.08em; background:rgba(0,0,0,0.65); padding:5px 10px; border-radius:4px; }
+    .c-poster-txt { position:absolute; bottom:16px; left:16px; right:16px; font-size:15cqw; font-weight:800; line-height:0.86; letter-spacing:-0.07em; color:var(--white); text-transform:uppercase; }
 
-    .hero-qclay { padding:64px 0 72px; }
-    .qclay-top h1 { font-size:clamp(2.4rem,5.4vw,4.5rem); line-height:1.06; margin-bottom:18px; }
-    .inline-pill { display:inline-flex; align-items:center; justify-content:center; width:clamp(80px,11vw,140px); height:clamp(38px,5.2vw,62px); border-radius:999px; overflow:hidden; vertical-align:middle; margin:0 6px; border:2px solid var(--acc); line-height:0; font-size:0; }
-    .inline-pill img { display:block; width:100%; height:100%; object-fit:cover; object-position:center; }
-    .qclay-top p { color:var(--muted); max-width:600px; font-size:1.05rem; }
-    .qclay-banner { margin-top:38px; border-radius:40px; overflow:hidden; height:clamp(280px,48vh,460px); }
-    .qclay-banner img { width:100%; height:100%; object-fit:cover; }
+    .booking { background:var(--cream); color:#1b1a18; padding:22px; display:flex; flex-direction:column; justify-content:space-between; }
+    .c-mini-kicker { font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.08em; opacity:0.75; }
+    .c-book-hd { font-size:15cqw; font-weight:800; line-height:0.92; letter-spacing:-0.06em; }
+    .c-pills-3 { display:flex; gap:8px; }
+    .c-pills-3 span { width:48px; height:48px; border-radius:50%; border:1.5px solid #111; display:inline-flex; align-items:center; justify-content:center; font-weight:700; font-size:0.8rem; }
+    .c-pills-3 .cp-red { background:var(--red); color:#fff; border-color:var(--red); }
+    .c-mini-photo { height:120px; border-radius:8px; overflow:hidden; }
+    .c-mini-photo img { width:100%; height:100%; object-fit:cover; }
+    .c-dark-btn { background:#121211; color:var(--white); text-align:center; padding:11px; border-radius:99px; font-weight:700; font-size:0.85rem; }
 
-    .hero-kamui { position:relative; min-height:92dvh; display:flex; align-items:center; text-align:center; padding:110px 0 72px; color:#fff; overflow:hidden; }
-    .kamui-scrim { position:absolute; inset:0; background:linear-gradient(180deg,rgba(12,16,22,0.48),rgba(12,16,22,0.88)); }
-    .kamui-center { position:relative; z-index:2; max-width:860px; }
-    .kamui-center h1 { font-size:clamp(2.6rem,5.4vw,4.5rem); line-height:1.08; letter-spacing:0.03em; margin-bottom:18px; }
-    .kamui-center p { color:rgba(255,255,255,0.86); max-width:620px; margin:0 auto 32px; font-size:1.05rem; }
-    .booking-bar { background:rgba(255,255,255,0.12); backdrop-filter:blur(18px); border:1px solid rgba(255,255,255,0.28); border-radius:20px; padding:18px 22px; display:grid; grid-template-columns:1fr 1fr auto; gap:18px; align-items:center; text-align:left; }
-    .booking-bar small { display:block; font-size:0.7rem; text-transform:uppercase; letter-spacing:0.14em; color:#F2D29B; }
+    .confirm { background:var(--red); padding:24px; display:flex; align-items:center; justify-content:center; }
+    .c-tilted-sheet { background:#f6f3ee; color:#151515; padding:18px; border-radius:8px; width:100%; transform:rotate(-4.5deg); box-shadow:0 18px 40px rgba(0,0,0,0.28); }
+    .c-tilted-sheet small { display:block; font-size:0.68rem; font-weight:700; letter-spacing:0.1em; color:#666; margin-bottom:4px; }
+    .c-tilted-sheet strong { display:block; font-size:1.35rem; letter-spacing:-0.04em; margin-bottom:10px; }
+    .c-sheet-img { height:150px; border-radius:6px; overflow:hidden; }
+    .c-sheet-img img { width:100%; height:100%; object-fit:cover; }
+    .c-seal { position:absolute; bottom:18px; right:18px; width:66px; height:66px; border-radius:50%; background:var(--yellow); color:#111; border:3px solid #111; display:flex; align-items:center; justify-content:center; font-size:1.7rem; font-weight:800; transform:rotate(10deg); }
 
-    .hero-botanical { padding:72px 0 84px; background:radial-gradient(circle at 80% 20%, color-mix(in srgb, var(--acc) 22%, transparent), transparent 48%), var(--bg); }
-    .bot-grid { display:grid; grid-template-columns:1.1fr 0.9fr; gap:44px; align-items:center; }
-    .bot-grid h1 { font-size:clamp(2.6rem,5.2vw,4.4rem); line-height:1.04; margin-bottom:18px; }
-    .bot-grid p { color:var(--muted); font-size:1.05rem; }
-    .bot-card { background:var(--surf); border:1px solid var(--bdr); border-radius:28px; overflow:hidden; box-shadow:0 28px 60px rgba(0,0,0,0.4); }
-    .bot-card img { width:100%; height:360px; object-fit:cover; display:block; }
-    .bot-info { padding:22px; display:grid; gap:4px; }
-    .bot-info span { font-size:0.88rem; color:var(--muted); }
+    .return-c { background:#151513; display:flex; align-items:flex-end; padding:22px; }
+    .c-bg-dim { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; opacity:0.48; filter:grayscale(35%); }
+    .c-ret-body { position:relative; z-index:2; width:100%; }
+    .c-ret-hd { font-size:13cqw; font-weight:800; line-height:0.95; letter-spacing:-0.055em; margin:8px 0 16px; }
+    .c-yel-btn { display:inline-block; background:var(--yellow); color:#111; padding:10px 18px; border-radius:99px; font-weight:800; font-size:0.84rem; }
 
-    .hero-mag { padding:44px 0 72px; }
-    .mag-frame { border:2px solid var(--ink); padding:32px; background:var(--surf); }
-    .mag-meta { display:flex; justify-content:space-between; font-size:0.78rem; font-weight:700; text-transform:uppercase; letter-spacing:0.14em; color:var(--acc); padding-bottom:14px; border-bottom:1px solid var(--bdr); margin-bottom:22px; }
-    .mag-frame h1 { font-size:clamp(2.5rem,5.4vw,4.4rem); line-height:1.02; margin-bottom:26px; }
-    .mag-grid { display:grid; grid-template-columns:1.35fr 0.65fr; gap:28px; align-items:stretch; }
-    .mag-photo img { width:100%; height:100%; min-height:340px; object-fit:cover; display:block; }
-    .mag-side { display:flex; flex-direction:column; justify-content:space-between; gap:18px; }
-    .mag-box { padding:16px; background:var(--alt); border-left:3px solid var(--acc); }
-    .mag-box small { display:block; font-size:0.72rem; text-transform:uppercase; letter-spacing:0.12em; color:var(--acc); }
+    .g-fig figcaption h3 { font-size:clamp(1.25rem,1.7vw,1.65rem); letter-spacing:-0.04em; margin-bottom:6px; }
+    .g-fig figcaption p { color:var(--muted); font-size:0.95rem; }
 
-    .hero-clay { padding:110px 0 64px; }
-    .clay-card { background:var(--surf); border-radius:36px; padding:40px; display:grid; grid-template-columns:1.05fr 0.95fr; gap:36px; align-items:center; box-shadow:0 26px 60px rgba(30,20,16,0.08), inset 0 2px 0 rgba(255,255,255,0.9); border:1px solid var(--bdr); }
-    .clay-pill { display:inline-block; background:var(--alt); color:var(--acc); padding:7px 16px; border-radius:999px; font-size:0.78rem; font-weight:700; margin-bottom:16px; }
-    .clay-copy h1 { font-size:clamp(2.5rem,4.8vw,4rem); line-height:1.04; margin-bottom:16px; }
-    .clay-copy p { color:var(--muted); font-size:1.04rem; }
-    .clay-photo { border-radius:28px; overflow:hidden; height:400px; }
-    .clay-photo img { width:100%; height:100%; object-fit:cover; }
+    .gallery-controls { display:flex; align-items:center; gap:18px; margin-top:26px; padding-right:4%; }
+    .g-prog { flex:1; height:4px; appearance:none; background:#ffffff38; border:none; border-radius:99px; overflow:hidden; }
+    .g-prog::-webkit-progress-bar { background:#ffffff38; }
+    .g-prog::-webkit-progress-value { background:var(--yellow); transition:width 0.25s; }
+    .disc-btn { width:54px; height:54px; border-radius:50%; border:none; font-size:1.3rem; font-weight:800; cursor:pointer; display:inline-flex; align-items:center; justify-content:center; transition:transform 0.2s, background 0.2s; }
+    .disc-prev { background:var(--white); color:#111; }
+    .disc-next { background:var(--yellow); color:#111; }
+    .disc-next:hover { background:var(--red); color:#fff; }
 
-    .hero-steel { background:#0E1525; color:#fff; padding:78px 0; }
-    .steel-grid { display:grid; grid-template-columns:1.05fr 0.95fr; gap:44px; align-items:center; }
-    .steel-grid h1 { font-size:clamp(2.5rem,4.8vw,4.1rem); line-height:1.06; margin-bottom:18px; }
-    .steel-grid p { color:#C7D0E0; font-size:1.04rem; }
-    .steel-photo { border:1px solid rgba(255,255,255,0.2); overflow:hidden; height:400px; }
-    .steel-photo img { width:100%; height:100%; object-fit:cover; }
+    /* Section 2: Tilted Airmail Postcard — Highlights & Facilities */
+    .postcard-sec { padding:72px 0; }
+    .postcard { background:repeating-linear-gradient(-58deg, var(--ink) 0 16px, #f4f1e8 16px 32px, var(--yellow) 32px 48px, #f4f1e8 48px 64px); padding:14px; border-radius:28px; transform:rotate(-0.8deg); }
+    .postcard-in { background:#f4f1e8; color:#151515; border-radius:18px; padding:44px; }
+    .postcard-in h2 { font-size:clamp(2.3rem,5vw,4.5rem); font-weight:800; letter-spacing:-0.06em; line-height:0.96; margin-bottom:26px; }
+    .pc-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; }
+    .pc-card { background:#121211; color:var(--white); border-radius:16px; padding:24px; }
+    .pc-dot { display:inline-flex; align-items:center; justify-content:center; width:36px; height:36px; border-radius:50%; background:var(--yellow); color:#111; font-weight:800; font-size:0.84rem; margin-bottom:14px; }
+    .pc-card h3 { font-size:1.18rem; letter-spacing:-0.03em; margin-bottom:8px; }
+    .pc-card p { color:var(--muted); font-size:0.9rem; }
 
-    /* Marquee & Press */
-    .marquee { background:var(--ink); color:var(--bg); overflow:hidden; padding:14px 0; }
-    .mq-track { display:flex; gap:36px; white-space:nowrap; animation:mq 26s linear infinite; font-family:'Instrument Serif',serif; font-size:1.05rem; }
-    @keyframes mq { from{transform:translateX(0);} to{transform:translateX(-50%);} }
-    .press-bar { background:var(--alt); border-bottom:1px solid var(--bdr); padding:18px 0; }
-    .press-row { display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:10px 28px; }
-    .press-lbl { font-size:0.72rem; font-weight:700; text-transform:uppercase; letter-spacing:0.16em; color:var(--muted); }
-    .p-tag { font-weight:700; font-size:0.92rem; }
+    /* Section 3: Vignelli Subway Mosaic + Menu & Space */
+    .mosaic-panel { background:var(--white); color:#151515; border-radius:28px; overflow:hidden; margin:40px auto; width:min(1220px,92%); }
+    .tiles { height:34px; background-image:repeating-linear-gradient(90deg, #111 0 18px, var(--white) 18px 36px, var(--yellow) 36px 54px, var(--white) 54px 72px); border-bottom:3px solid #111; }
+    .station-sign { background:#121211; color:var(--white); padding:28px 40px; border-top:4px solid var(--white); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px; }
+    .station-sign h2 { font-size:clamp(2rem,4.4vw,3.8rem); font-weight:800; letter-spacing:-0.055em; }
+    .m-body { padding:40px; }
+    .m-list { border-top:2px solid #111; }
+    .m-row { display:grid; grid-template-columns:64px 1fr auto; gap:18px; align-items:center; padding:22px 0; border-bottom:1px solid rgba(18,18,17,0.2); }
+    .m-num { font-weight:800; font-size:1.4rem; color:var(--red); letter-spacing:-0.04em; }
+    .m-info h3 { font-size:1.35rem; letter-spacing:-0.04em; margin-bottom:4px; }
+    .m-info p { color:#4c4a42; font-size:0.94rem; }
+    .m-tag { background:var(--yellow); color:#111; font-weight:700; font-size:0.74rem; text-transform:uppercase; padding:5px 12px; border-radius:99px; }
 
-    /* Sections & Offering Variants */
-    .sec { padding:86px 0; }
-    .sec.alt { background:var(--alt); border-top:1px solid var(--bdr); border-bottom:1px solid var(--bdr); }
-    .sec-top { margin-bottom:36px; }
-    .sec-top h2 { font-size:clamp(2rem,3.6vw,2.9rem); line-height:1.08; }
-    .reveal { opacity:0; transform:translateY(22px); transition:all 0.7s ease; }
-    .reveal.visible { opacity:1; transform:none; }
-
-    .card-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(270px,1fr)); gap:22px; }
-    .o-card { background:var(--surf); border:1px solid var(--bdr); border-radius:20px; padding:28px; transition:transform 0.25s, border-color 0.25s; }
-    .o-card:hover { transform:translateY(-4px); border-color:var(--acc); }
-    .o-pill { font-size:0.72rem; font-weight:700; text-transform:uppercase; letter-spacing:0.12em; color:var(--acc); display:block; margin-bottom:8px; }
-    .o-card h3 { font-size:1.38rem; margin-bottom:8px; }
-    .o-card p { color:var(--muted); font-size:0.94rem; }
-
-    .row-list { display:grid; border-top:1px solid var(--bdr); }
-    .row-item { display:grid; grid-template-columns:56px 1fr 40px; gap:18px; align-items:center; padding:24px 12px; border-bottom:1px solid var(--bdr); text-decoration:none; color:inherit; transition:background 0.2s, padding-left 0.2s; }
-    .row-item:hover { background:var(--surf); padding-left:20px; }
-    .row-idx { font-weight:800; color:var(--acc); font-size:0.9rem; }
-    .row-pill { font-size:0.72rem; font-weight:700; text-transform:uppercase; letter-spacing:0.12em; color:var(--acc); }
-    .row-main h3 { font-size:1.35rem; margin:2px 0 4px; }
-    .row-main p { color:var(--muted); font-size:0.93rem; }
-    .row-arrow { font-size:1.3rem; color:var(--acc); }
-
-    .menu-cols { display:grid; grid-template-columns:1fr 1fr; gap:24px 44px; }
-    .menu-row { padding-bottom:20px; border-bottom:1px dashed var(--bdr); }
-    .menu-row-top { display:flex; justify-content:space-between; align-items:baseline; gap:12px; margin-bottom:6px; }
-    .menu-row h3 { font-size:1.35rem; }
-    .menu-tag { font-size:0.72rem; font-weight:700; text-transform:uppercase; letter-spacing:0.1em; color:var(--acc); white-space:nowrap; }
-    .menu-row p { color:var(--muted); font-size:0.94rem; }
-
-    .arch-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); border-top:1.5px solid var(--ink); border-left:1.5px solid var(--ink); }
-    .arch-cell { background:var(--surf); padding:30px; border-right:1.5px solid var(--ink); border-bottom:1.5px solid var(--ink); }
-    .arch-num { font-size:2rem; font-family:'Space Grotesk',serif; color:var(--acc); display:block; margin-bottom:10px; }
-    .arch-cat { font-size:0.72rem; font-weight:700; text-transform:uppercase; letter-spacing:0.14em; color:var(--muted); display:block; margin-bottom:6px; }
-    .arch-cell h3 { font-size:1.32rem; margin-bottom:8px; }
-    .arch-cell p { color:var(--muted); font-size:0.93rem; }
-
-    /* Gallery, Socials, Map, FAQ, Contact */
-    .gal-split { display:grid; grid-template-columns:1.25fr 0.75fr; gap:24px; align-items:stretch; }
-    .gal-frame { position:relative; border-radius:24px; overflow:hidden; cursor:zoom-in; border:1px solid var(--bdr); min-height:360px; }
-    .arch-frame { border-radius:200px 200px 24px 24px; }
-    .gal-frame img { width:100%; height:100%; object-fit:cover; display:block; }
-    .gal-bar { position:absolute; bottom:14px; left:14px; right:14px; background:rgba(12,12,16,0.8); backdrop-filter:blur(10px); color:#fff; padding:10px 14px; border-radius:12px; font-size:0.82rem; display:flex; justify-content:space-between; }
-    .gal-side { display:grid; gap:16px; }
-    .proof-box { background:var(--surf); border:1px solid var(--bdr); border-radius:18px; padding:22px; }
-    .p-num { font-size:0.74rem; font-weight:800; color:var(--acc); letter-spacing:0.12em; display:block; margin-bottom:4px; }
-    .proof-box h3 { font-size:1.15rem; margin-bottom:4px; }
-    .proof-box p { color:var(--muted); font-size:0.9rem; }
-
-    .soc-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:20px; }
-    .soc-box { background:var(--surf); border:1px solid var(--bdr); border-radius:20px; padding:26px; display:flex; flex-direction:column; justify-content:space-between; gap:14px; }
-    .soc-plat { font-size:0.74rem; font-weight:700; text-transform:uppercase; letter-spacing:0.12em; color:var(--acc); }
-    .soc-box h3 { font-size:1.25rem; margin:4px 0; }
-    .soc-box p { color:var(--muted); font-size:0.92rem; }
-    .soc-cta { display:inline-flex; padding:10px 18px; border-radius:999px; background:var(--acc); color:var(--acc-t); font-weight:700; font-size:0.85rem; text-decoration:none; width:fit-content; }
-    .map-box { margin-top:26px; border-radius:22px; overflow:hidden; border:1px solid var(--bdr); }
-    .map-box iframe { width:100%; height:340px; border:0; display:block; }
-
-    .faq-wrap { display:grid; gap:12px; max-width:860px; }
-    .faq-row { background:var(--surf); border:1px solid var(--bdr); border-radius:16px; overflow:hidden; }
-    .faq-row.open { border-color:var(--acc); }
-    .faq-btn { width:100%; background:none; border:none; padding:20px 24px; text-align:left; display:flex; justify-content:space-between; align-items:center; gap:14px; cursor:pointer; font-family:'Instrument Serif',serif; font-size:1.15rem; font-weight:600; color:var(--ink); min-height:48px; }
-    .faq-plus { width:28px; height:28px; border-radius:50%; background:var(--alt); color:var(--acc); display:inline-flex; align-items:center; justify-content:center; flex-shrink:0; transition:transform 0.28s; font-family:'Inter',sans-serif; }
-    .faq-row.open .faq-plus { transform:rotate(45deg); background:var(--acc); color:var(--acc-t); }
-    .faq-body { max-height:0; overflow:hidden; transition:max-height 0.35s ease; }
-    .faq-body p { padding:0 24px 20px; color:var(--muted); font-size:0.94rem; }
-
-    .contact-grid { display:grid; grid-template-columns:1fr 1fr; gap:30px; align-items:stretch; }
-    .contact-info, .contact-form { background:var(--surf); border:1px solid var(--bdr); border-radius:24px; padding:38px; }
-    .contact-info h2 { font-size:2rem; margin-bottom:12px; }
-    .c-addr { font-size:1.02rem; font-weight:600; margin-bottom:8px; }
-    .c-meta { color:var(--muted); font-size:0.94rem; }
-    .contact-form { display:grid; gap:14px; }
-    .contact-form h3 { font-size:1.55rem; margin-bottom:4px; }
-    label { display:block; font-size:0.82rem; font-weight:600; color:var(--muted); margin-bottom:5px; }
-    input, select, textarea { width:100%; padding:13px 15px; border-radius:12px; border:1px solid var(--bdr); background:var(--bg); color:var(--ink); font-family:inherit; font-size:16px; outline:none; }
-    input:focus, select:focus, textarea:focus { border-color:var(--acc); }
-
-    /* Lightbox + Floating WhatsApp + Mobile Hamburger Drawer */
-    .lb { position:fixed; inset:0; background:rgba(8,8,12,0.92); backdrop-filter:blur(10px); z-index:200; display:none; align-items:center; justify-content:center; padding:24px; }
-    .lb.open { display:flex; }
-    .lb-box { max-width:1000px; width:100%; position:relative; }
-    .lb-box img { width:100%; max-height:78vh; object-fit:contain; border-radius:16px; display:block; }
-    .lb-cap { color:#E5E7EB; text-align:center; margin-top:10px; font-size:0.9rem; }
-    .lb-x { position:absolute; top:-42px; right:0; background:rgba(255,255,255,0.16); border:1px solid rgba(255,255,255,0.3); color:#fff; padding:6px 14px; border-radius:999px; cursor:pointer; font-weight:700; }
-
-    .wa-float { position:fixed; bottom:24px; right:24px; z-index:90; background:#25D366; color:#fff; text-decoration:none; padding:13px 20px; border-radius:999px; font-weight:700; font-size:0.9rem; box-shadow:0 12px 30px rgba(37,211,102,0.38); }
-
-
-.hb-btn { display:none; flex-direction:column; justify-content:center; align-items:center; gap:5px; width:44px; height:44px; border-radius:12px; border:1px solid var(--bdr); background:transparent; color:var(--ink); cursor:pointer; flex-shrink:0; }
-    .hdr-steel .hb-btn { color:#fff; border-color:rgba(255,255,255,0.28); }
-    .hb-btn span { display:block; width:20px; height:2px; background:currentColor; border-radius:2px; }
-    .hb-bg { position:fixed; inset:0; z-index:140; background:rgba(8,10,15,0.62); backdrop-filter:blur(6px); opacity:0; pointer-events:none; transition:opacity 0.25s; }
-    .hb-bg.open { opacity:1; pointer-events:auto; }
-    .hb-drawer { position:fixed; top:0; right:0; bottom:0; z-index:150; width:min(320px,84vw); background:#12141B; color:#F5F6FA; padding:calc(20px + env(safe-area-inset-top,0px)) 20px calc(24px + env(safe-area-inset-bottom,0px)); display:flex; flex-direction:column; justify-content:space-between; transform:translateX(104%); transition:transform 0.3s cubic-bezier(.22,1,.36,1); box-shadow:-20px 0 60px rgba(0,0,0,0.5); }
-    .hb-drawer.open { transform:translateX(0); }
-    .hb-top { display:flex; justify-content:space-between; align-items:center; padding-bottom:14px; border-bottom:1px solid rgba(255,255,255,0.12); }
-    .hb-close { width:40px; height:40px; border-radius:10px; border:1px solid rgba(255,255,255,0.2); background:rgba(255,255,255,0.08); color:#fff; font-size:1.3rem; cursor:pointer; }
-    .hb-links { display:flex; flex-direction:column; gap:6px; margin-top:14px; }
-    .hb-links a { color:#E5E7EB; text-decoration:none; padding:13px 14px; border-radius:12px; font-weight:600; min-height:46px; display:flex; justify-content:space-between; align-items:center; }
-    .hb-links a:hover { background:rgba(255,255,255,0.1); }
-    .hb-cta { display:flex; align-items:center; justify-content:center; min-height:48px; border-radius:12px; background:#25D366; color:#0B1F12; font-weight:700; text-decoration:none; }
-
-    footer { padding:40px 0 30px; border-top:1px solid var(--bdr); color:var(--muted); font-size:0.86rem; }
-
-    @media(max-width:920px) {
-      .d-nav, .cta-pill, .hdr-loc { display:none !important; }
-      .hb-btn { display:inline-flex !important; }
-      .hdr-pill { top:max(10px,env(safe-area-inset-top,10px)); width:94%; }
-      .hero-split, .bocado-meta, .dim-stage, .booking-bar, .bot-grid, .mag-grid, .clay-card, .steel-grid, .menu-cols, .gal-split, .contact-grid { grid-template-columns:1fr !important; }
-      .split-left { padding:40px 5% !important; order:2; }
-      .split-right { order:1; max-height:46vh; }
-      .clay-card { padding:24px; border-radius:26px; }
-      .clay-photo { height:260px; }
-      .mag-frame { padding:20px; }
-      .contact-info, .contact-form { padding:24px; }
-      .wa-float { display:none !important; }
-
-      .map-box iframe { height:260px; }
-    }
-  
-    /* === UNIQUE-COMPOSITION-AND-ICONS === */
-    /* Font Pairing: Instrument Serif + DM Sans | Order #1 | Comp #5 */
-    .faq-wrap { grid-template-columns:repeat(auto-fit,minmax(360px,1fr)); max-width:100%; align-items:start; }
-    
-    /* === PIXEL-ALIGNED SVG ICON SYSTEM === */
-    .ico { width: 17px; height: 17px; flex-shrink: 0; display: inline-block; vertical-align: middle; }
-    .btn-solid, .btn-line, .btn-ghost, .cta-pill, .soc-cta, .wa-float,
-
-.faq-plus { display: inline-flex !important; align-items: center !important; justify-content: center !important; }
-    .faq-row.open .faq-plus .chev { transform: rotate(180deg); }
-    .faq-row.open .faq-plus { transform: none !important; }
-    .faq-plus .chev { transition: transform 0.28s ease; }
-    .c-addr, .c-meta { display: flex; align-items: flex-start; gap: 10px; }
-    .c-addr .ico, .c-meta .ico { margin-top: 3px; color: var(--acc); }
-    .row-arrow { display: inline-flex; align-items: center; justify-content: center; }
-    .hb-links a .ico { opacity: 0.55; width: 16px; height: 16px; }
-
-  
-    /* Top 3 Social Posts & Verified Google Reviews */
-    .soc-rev-sec { padding:76px 0; border-top:1px solid var(--bdr); }
+    /* Section 4: Top 3 Social Posts + Verified Google Reviews */
+    .soc-rev-sec { padding:76px 0; }
     .soc-rev-head { display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:18px; margin-bottom:28px; }
-    .soc-feed-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; margin-bottom:44px; }
-    .soc-post { display:flex; flex-direction:column; background:var(--surf); border:1px solid var(--bdr); border-radius:20px; overflow:hidden; color:var(--ink); text-decoration:none; transition:transform 0.24s, border-color 0.24s; }
-    .soc-post:hover { transform:translateY(-5px); border-color:var(--acc); }
+    .soc-feed-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; margin-bottom:36px; }
+    .soc-post { display:flex; flex-direction:column; background:#181816; border:1px solid var(--bdr); border-radius:18px; overflow:hidden; color:var(--white); text-decoration:none; transition:transform 0.24s, border-color 0.24s; }
+    .soc-post:hover { transform:translateY(-5px); border-color:var(--yellow); }
     .soc-post-top { display:flex; align-items:center; justify-content:space-between; padding:12px 16px; font-size:0.78rem; font-weight:700; border-bottom:1px solid var(--bdr); }
-    .soc-post-handle { display:inline-flex; align-items:center; gap:7px; color:var(--ink); }
-    .soc-post-badge { font-size:0.68rem; text-transform:uppercase; letter-spacing:0.12em; color:var(--acc); }
-    .soc-post-media { position:relative; aspect-ratio:4/3; overflow:hidden; background:var(--alt); }
-    .soc-post-media img { width:100%; height:100%; object-fit:cover; display:block; transition:transform 0.4s; }
-    .soc-post:hover .soc-post-media img { transform:scale(1.05); }
+    .soc-post-handle { display:inline-flex; align-items:center; gap:7px; }
+    .soc-post-badge { font-size:0.68rem; text-transform:uppercase; letter-spacing:0.12em; color:var(--yellow); }
+    .soc-post-media { aspect-ratio:4/3; overflow:hidden; }
+    .soc-post-media img { width:100%; height:100%; object-fit:cover; }
     .soc-post-body { padding:16px 18px 18px; display:flex; flex-direction:column; gap:8px; flex:1; }
-    .soc-post-body strong { font-size:0.98rem; line-height:1.35; }
-    .soc-post-body p { font-size:0.86rem; color:var(--muted); line-height:1.5; }
-    .soc-post-cta { margin-top:auto; padding-top:8px; display:inline-flex; align-items:center; gap:6px; font-size:0.78rem; font-weight:700; color:var(--acc); }
-
-    .g-rev-card { display:grid; grid-template-columns:1.15fr 0.85fr; gap:28px; align-items:center; background:var(--surf); border:1px solid var(--bdr); border-radius:24px; padding:30px 32px; }
+    .soc-post-body p { font-size:0.88rem; color:var(--muted); }
+    .soc-post-cta { margin-top:auto; display:inline-flex; align-items:center; gap:6px; font-size:0.8rem; font-weight:700; color:var(--yellow); }
+    .g-rev-card { display:grid; grid-template-columns:1.15fr 0.85fr; gap:24px; align-items:center; background:#181816; border:1px solid var(--bdr); border-radius:22px; padding:28px 32px; }
     .g-rev-stars { display:inline-flex; align-items:center; gap:4px; margin-bottom:10px; }
-    .g-rev-badge { display:inline-flex; align-items:center; gap:8px; font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.14em; color:var(--acc); margin-left:10px; }
-    .g-rev-card h3 { font-size:clamp(1.35rem,2.4vw,1.9rem); margin-bottom:8px; line-height:1.2; }
-    .g-rev-card p { color:var(--muted); font-size:0.94rem; }
+    .g-rev-badge { font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.14em; color:var(--yellow); margin-left:10px; }
     .g-rev-actions { display:flex; flex-wrap:wrap; gap:12px; justify-content:flex-end; }
-    @media (max-width:920px) {
-      .soc-feed-grid, .g-rev-card { grid-template-columns:1fr; }
-      .g-rev-actions { justify-content:flex-start; }
-      .g-rev-card { padding:24px; }
-    }
 
-  
+    /* Section 5: Location & FAQ (NO FORM FOR CAFES) */
+    .loc-sec { padding:64px 0 80px; border-top:1px solid var(--bdr); }
+    .loc-grid { display:grid; grid-template-columns:1fr 1.1fr; gap:36px; align-items:stretch; }
+    .dir-table { border-top:1px solid var(--bdr); margin:20px 0 24px; }
+    .dir-row { display:flex; justify-content:space-between; gap:16px; padding:15px 0; border-bottom:1px solid var(--bdr); font-size:0.94rem; }
+    .dir-row span { font-size:0.74rem; text-transform:uppercase; letter-spacing:0.14em; color:var(--yellow); font-weight:700; }
+    .dir-row strong { text-align:right; max-width:68%; }
+    .map-box { border-radius:20px; overflow:hidden; border:2px solid var(--white); min-height:340px; }
+    .map-box iframe { width:100%; height:100%; min-height:340px; border:0; display:block; }
+    .faq-sec { padding:56px 0 72px; }
+    .qa { border-bottom:1px solid #ffffff38; padding:18px 0; }
+    .qa summary { font-weight:700; font-size:1.12rem; cursor:pointer; list-style:none; display:flex; justify-content:space-between; align-items:center; }
+    .qa summary::after { content:'+'; color:var(--yellow); font-size:1.4rem; }
+    .qa[open] summary::after { content:'−'; }
+    .qa p { color:var(--muted); margin-top:10px; max-width:740px; }
+
+    footer { padding:36px 0 44px; border-top:1px solid var(--bdr); color:#ddd; font-size:0.88rem; }
+    .foot-in { display:flex; flex-wrap:wrap; justify-content:space-between; gap:14px; }
+
+    /* Lightbox + Mobile Drawer */
+    #lbModal { position:fixed; inset:0; background:rgba(0,0,0,0.92); z-index:200; display:none; align-items:center; justify-content:center; padding:24px; flex-direction:column; gap:12px; }
+    #lbModal.open { display:flex; }
+    #lbModal img { max-height:80vh; border-radius:12px; border:4px solid var(--white); }
+    #lbClose { position:absolute; top:20px; right:20px; width:44px; height:44px; border-radius:50%; border:none; background:var(--yellow); color:#111; font-size:1.4rem; font-weight:800; cursor:pointer; }
+    #hbBackdrop { position:fixed; inset:0; background:rgba(0,0,0,0.65); z-index:140; display:none; }
+    #hbBackdrop.open { display:block; }
+    #hbDrawer { position:fixed; top:0; right:-100%; width:min(320px,86vw); height:100dvh; background:#121211; color:var(--white); z-index:150; padding:24px; transition:right 0.28s ease; display:flex; flex-direction:column; gap:16px; border-left:2px solid var(--yellow); }
+    #hbDrawer.open { right:0; }
+    #hbDrawer a { color:var(--white); text-decoration:none; font-size:1.1rem; font-weight:700; padding:10px 0; border-bottom:1px solid var(--bdr); }
+
     /* Final Mobile Header Guard (Zero Double CTA on Mobile) */
     @media (max-width:920px) {
       .d-nav, .cta-pill, .hdr-loc, .wa-float { display:none !important; }
       .hb-btn { display:inline-flex !important; }
+      .hero-foot, .track-head, .pc-grid, .soc-feed-grid, .g-rev-card, .loc-grid { grid-template-columns:1fr; }
+      .track-rail { padding:28px 0 0 18px; border-radius:26px 0 0 0; }
+      .postcard { transform:none; }
+      .postcard-in, .m-body, .station-sign { padding:24px; }
+      .m-row { grid-template-columns:44px 1fr; }
+      .m-tag { grid-column:2; justify-self:start; }
+      .g-rev-actions { justify-content:flex-start; }
     }
   </style>
 </head>
 <body>
-  <div class="progress" id="prog"></div>
-  <header class="hdr hdr-dark-min"><div class="wrap hdr-inner">
-          <nav class="d-nav"><a href="#offerings">Highlights</a><a href="#gallery">Space</a></nav>
-          <a href="#" class="brand">Swift Coffee</a>
-          <div class="hdr-right"><nav class="d-nav"><a href="#faq">FAQ</a><a href="#contact">Visit</a></nav><a class="cta-pill" href="https://wa.me/60139223429?text=Hi%20Swift%20Coffee%2C%20I%27d%20like%20to%20inquire%21" target="_blank" rel="noopener noreferrer">WhatsApp Us</a><button class="hb-btn" type="button" aria-label="Open menu"><span></span><span></span><span></span></button></div>
-        </div></header>
-  <section class="hero hero-glace">
-          <img src="./hero.jpg" alt="Swift Coffee — Specialty Coffee-on-Tap & Roastery (SS 17 Subang Jaya)" class="hero-full-img" />
-          <div class="hero-glow-scrim"></div>
-          <div class="wrap glace-content">
-            <span class="eyebrow">SS 17 Subang Jaya</span>
-            <h1>Specialty coffee, engineered on tap.</h1>
-            <p>In-house roasted specialty coffee poured fresh from precision stainless steel taps along Jalan SS 17/1A — instant draft clarity with zero compromise on craft.</p>
-            <div class="btn-row"><a class="btn-solid" href="#offerings">Explore Now</a><a class="btn-ghost" href="https://www.google.com/maps/search/?api=1&query=141%2C+Jalan+SS+17%2F1A%2C+SS+17%2C+47500+Subang+Jaya%2C+Selangor%2C+Malaysia" target="_blank" rel="noopener noreferrer">Get Directions</a></div>
-            <div class="glace-strip"><div class="g-strip-item"><span>01</span><strong>Coffee-on-Tap System</strong></div><div class="g-strip-item"><span>02</span><strong>Small-Batch Roasted Beans</strong></div><div class="g-strip-item"><span>03</span><strong>Chilled & Smooth Draft Pours</strong></div><div class="g-strip-item"><span>04</span><strong>Open 7 Days in SS 17</strong></div></div>
-          </div>
-        </section>
-  <div class="marquee" aria-hidden="true"><div class="mq-track"><span>Coffee-on-Tap</span><span>✦</span><span>In-House Roastery</span><span>✦</span><span>SS 17 Subang Jaya</span><span>✦</span><span>Open Daily 10 AM – 5 PM</span><span>✦</span><span>Specialty Draft Brews</span><span>✦</span><span>Coffee-on-Tap</span><span>✦</span><span>In-House Roastery</span><span>✦</span><span>SS 17 Subang Jaya</span><span>✦</span><span>Open Daily 10 AM – 5 PM</span><span>✦</span><span>Specialty Draft Brews</span><span>✦</span></div></div>
-  <div class="press-bar"><div class="wrap press-row"><span class="press-lbl">Featured &amp; Verified On</span><span class="p-tag">Eat Drink KL</span><span class="p-tag">Hiredly Malaysia</span><span class="p-tag">Subang Jaya Coffee Scene</span></div></div>
-  <section id="offerings" class="sec"><div class="wrap reveal">
-      <div class="sec-top"><span class="eyebrow">Specialty Coffee-on-Tap & Roastery</span><h2>Curated Highlights &amp; Services</h2></div>
-      <div class="card-grid"><article class="o-card span-2">
-              <span class="o-pill">01 / SIGNATURE CONCEPT</span>
-              <h3>Coffee-on-Tap System</h3>
-              <p>Each batch is precision-brewed to exact extraction ratios and chilled to perfection, then dispensed straight from the tap for silky texture and zero wait time.</p>
-            </article><article class="o-card">
-              <span class="o-pill">02 / IN-HOUSE ROASTERY</span>
-              <h3>Small-Batch Roasted Beans</h3>
-              <p>Roasted in-house to highlight clean sweetness, vibrant aromatics, and balanced body across rotating specialty profiles.</p>
-            </article><article class="o-card">
-              <span class="o-pill">03 / SPECIALTY BREWS</span>
-              <h3>Chilled & Smooth Draft Pours</h3>
-              <p>Designed for Malaysian weather — crisp, refreshing specialty pours served consistently from first cup to last.</p>
-            </article><article class="o-card">
-              <span class="o-pill">04 / DAILY BAR</span>
-              <h3>Open 7 Days in SS 17</h3>
-              <p>Stop by 141, Jalan SS 17/1A daily from 10:00 AM to 5:00 PM for a quick tap pour or relaxed coffee break.</p>
-            </article></div>
-    </div></section>
-  <section id="gallery" class="sec alt"><div class="wrap reveal">
-      <div class="sec-top"><span class="eyebrow">Visual Showcase</span><h2>Inside Swift Coffee</h2></div>
-      <div class="gal-split">
-        <div class="gal-frame" onclick="openLB('./hero.jpg','Swift Coffee — Specialty Coffee-on-Tap & Roastery (SS 17 Subang Jaya)')">
-          <img src="./gallery-1.jpg" loading="lazy" decoding="async" alt="Swift Coffee — Specialty Coffee-on-Tap & Roastery (SS 17 Subang Jaya)" />
-          <div class="gal-bar"><span>Swift Coffee — Specialty Coffee-on-Tap & Roastery (SS 17 Subang Jaya)</span><strong><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg> Zoom</strong></div>
-        </div>
-        <div class="gal-side"><article class="proof-box"><span class="p-num">01</span><h3>Eat Drink KL Spotlight</h3><p>Featured as a fresh Subang Jaya coffee roaster and cafe known for its distinctive coffee-on-tap system and specialty brews.</p></article><article class="proof-box"><span class="p-num">02</span><h3>In-House Roasting</h3><p>Small-batch specialty coffee roasted in-house and dispensed chilled on tap for clean clarity and fast service.</p></article><article class="proof-box"><span class="p-num">03</span><h3>Open 7 Days a Week</h3><p>Consistent daily hours from 10:00 AM to 5:00 PM along Jalan SS 17/1A.</p></article></div>
-      </div>
-    </div></section>
-  <section id="socials" class="sec"><div class="wrap reveal">
-      <div class="sec-top"><span class="eyebrow">Connect &amp; Navigate</span><h2>Official Channels &amp; Location</h2></div>
-      <div class="soc-grid"><article class="soc-box">
-          <div><span class="soc-plat">WhatsApp Bar Line</span><h3>+60 13-922 3429</h3><p>Ask what's pouring on tap today or inquire about freshly roasted beans.</p></div>
-          <a class="soc-cta" href="https://wa.me/60139223429" target="_blank" rel="noopener noreferrer">Message on WhatsApp <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
-        </article><article class="soc-box">
-          <div><span class="soc-plat">Google Maps</span><h3>SS 17, Subang Jaya</h3><p>Navigate straight to 141 Jalan SS 17/1A or leave a review after your visit.</p></div>
-          <a class="soc-cta" href="https://www.google.com/maps/search/?api=1&query=141,+Jalan+SS+17%2F1A,+SS+17,+47500+Subang+Jaya,+Selangor" target="_blank" rel="noopener noreferrer">Open Google Maps <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
-        </article></div>
-      <div class="map-box"><iframe title="Swift Coffee Map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=141%2C+Jalan+SS+17%2F1A%2C+SS+17%2C+47500+Subang+Jaya%2C+Selangor%2C+Malaysia&t=&z=16&ie=UTF8&iwloc=&output=embed"></iframe></div>
-    </div></section>
-  <section id="faq" class="sec alt"><div class="wrap reveal">
-      <div class="sec-top"><span class="eyebrow">Questions &amp; Answers</span><h2>Good to know before visiting</h2></div>
-      <div class="faq-wrap"><div class="faq-row open">
-          <button class="faq-btn" type="button"><span>What makes coffee-on-tap different from regular iced coffee?</span><span class="faq-plus"><svg class="ico chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></button>
-          <div class="faq-body" style="max-height:220px;"><p>Coffee-on-tap is brewed in controlled specialty batches and dispensed chilled straight through pressurized tap lines, giving you ultra-consistent flavor, smooth mouthfeel, and faster service.</p></div>
-        </div><div class="faq-row">
-          <button class="faq-btn" type="button"><span>Where is Swift Coffee located in Subang Jaya?</span><span class="faq-plus"><svg class="ico chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></button>
-          <div class="faq-body"><p>We are located at 141, Jalan SS 17/1A, SS 17, 47500 Subang Jaya, Selangor.</p></div>
-        </div><div class="faq-row">
-          <button class="faq-btn" type="button"><span>What are your opening hours?</span><span class="faq-plus"><svg class="ico chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></button>
-          <div class="faq-body"><p>We operate Monday through Sunday from 10:00 AM to 5:00 PM. You can WhatsApp +60 13-922 3429 to double-check public holiday hours.</p></div>
-        </div><div class="faq-row">
-          <button class="faq-btn" type="button"><span>Do you roast your own beans?</span><span class="faq-plus"><svg class="ico chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></button>
-          <div class="faq-body"><p>Yes — Swift Coffee operates as an in-house coffee roaster and specialty cafe bar. Message us on WhatsApp to ask about current roast profiles or bean availability.</p></div>
-        </div></div>
-    </div></section>
-  
-  <section id="highlights" class="sec" style="padding:68px 0;border-top:1px solid var(--bdr);">
-    <div class="wrap" style="display:grid;grid-template-columns:1.1fr 0.9fr;gap:28px;align-items:center;background:var(--surf);border:1px solid var(--bdr);border-radius:24px;padding:34px;">
-      <div>
-        <span class="eyebrow">Walk-In &amp; Atmosphere</span>
-        <h2 style="font-size:clamp(1.6rem,3vw,2.4rem);margin-bottom:10px;line-height:1.15;">Visit Swift Coffee Today</h2>
-        <p style="color:var(--muted);font-size:0.96rem;">Drop by for dine-in seating, freshly prepared favorites, and warm neighborhood hospitality — no form needed.</p>
-      </div>
-      <div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:flex-end;">
-        <a class="btn-solid" href="https://waze.com/ul?q=Swift+Coffee+Malaysia&navigate=yes" target="_blank" rel="noopener">Open in Waze</a>
-        <a class="btn-line" href="https://www.google.com/maps/search/?api=1&query=Swift+Coffee+Malaysia" target="_blank" rel="noopener">Google Maps</a>
-      </div>
+  <div class="ticker"><div class="crawl"><span>IN-HOUSE COFFEE ROASTER</span><span class="t-star">&#10022;</span><span>SINGLE-ORIGIN BEANS</span><span class="t-star">&#10022;</span><span>SUBANG JAYA SELANGOR</span><span class="t-star">&#10022;</span><span>PRECISION ESPRESSO</span><span class="t-star">&#10022;</span><span>FILTER & COLD BREW</span><span class="t-star">&#10022;</span><span>IN-HOUSE COFFEE ROASTER</span><span class="t-star">&#10022;</span><span>SINGLE-ORIGIN BEANS</span><span class="t-star">&#10022;</span><span>SUBANG JAYA SELANGOR</span><span class="t-star">&#10022;</span><span>PRECISION ESPRESSO</span><span class="t-star">&#10022;</span><span>FILTER & COLD BREW</span><span class="t-star">&#10022;</span><span>IN-HOUSE COFFEE ROASTER</span><span class="t-star">&#10022;</span><span>SINGLE-ORIGIN BEANS</span><span class="t-star">&#10022;</span><span>SUBANG JAYA SELANGOR</span><span class="t-star">&#10022;</span><span>PRECISION ESPRESSO</span><span class="t-star">&#10022;</span><span>FILTER & COLD BREW</span><span class="t-star">&#10022;</span><span>IN-HOUSE COFFEE ROASTER</span><span class="t-star">&#10022;</span><span>SINGLE-ORIGIN BEANS</span><span class="t-star">&#10022;</span><span>SUBANG JAYA SELANGOR</span><span class="t-star">&#10022;</span><span>PRECISION ESPRESSO</span><span class="t-star">&#10022;</span><span>FILTER & COLD BREW</span><span class="t-star">&#10022;</span></div></div>
+
+  <header class="nav">
+    <a class="stamp-logo" href="#">SWIFT</a>
+    <nav class="d-nav">
+      <a href="#example">In Action</a>
+      <a href="#highlights">Highlights</a>
+      <a href="#menu">Menu</a>
+      <a href="#social-highlights">Social</a>
+      <a href="#location">Visit</a>
+    </nav>
+    <a class="cta-pill" href="https://waze.com/ul?q=Swift+Coffee%2C+Subang+Jaya%2C+Selangor&navigate=yes" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg><span>Open Waze</span></a>
+    <button class="hb-btn" id="hbOpen" aria-label="Open menu">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="4" y1="9" x2="20" y2="9"/><line x1="4" y1="15" x2="20" y2="15"/></svg>
+    </button>
+  </header>
+
+  <div id="hbBackdrop"></div>
+  <aside id="hbDrawer">
+    <div style="display:flex;justify-content:space-between;align-items:center;">
+      <span class="stamp-logo">SWIFT</span>
+      <button id="hbClose" aria-label="Close menu" style="width:44px;height:44px;border-radius:50%;border:1px solid var(--bdr);background:#1c1c1a;color:#fff;font-size:1.3rem;cursor:pointer;">&times;</button>
     </div>
-  </section>
-  <div class="lb" id="lb" onclick="if(event.target===this) closeLB()"><div class="lb-box"><button class="lb-x" type="button" onclick="closeLB()">Close &times;</button><img id="lbI" src="" alt="" /><p class="lb-cap" id="lbC"></p></div></div>
-  <div class="hb-bg" id="hbBg"></div>
-  <aside class="hb-drawer" id="hbDrawer" aria-label="Mobile navigation">
-    <div>
-      <div class="hb-top"><strong>Swift Coffee</strong><button class="hb-close" id="hbClose" type="button" aria-label="Close menu">&times;</button></div>
-      <nav class="hb-links">
-        <a href="#offerings"><span>Offerings</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
-        <a href="#gallery"><span>Gallery</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
-        <a href="#socials"><span>Socials &amp; Map</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
-        <a href="#faq"><span>FAQ</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
-        <a href="#contact"><span>Visit &amp; Inquire</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
-      </nav>
-    </div>
-    <a class="hb-cta" href="https://wa.me/60139223429?text=Hi%20Swift%20Coffee%2C%20I%27d%20like%20to%20inquire%21" target="_blank" rel="noopener noreferrer">WhatsApp Us</a>
+    <a href="#example" class="hb-link">In Action</a>
+    <a href="#highlights" class="hb-link">Space Highlights</a>
+    <a href="#menu" class="hb-link">Menu</a>
+    <a href="#social-highlights" class="hb-link">Social &amp; Reviews</a>
+    <a href="#location" class="hb-link">Visit &amp; Waze</a>
+    <a class="pill-cta" style="margin-top:auto;justify-content:center;border:none;" href="https://waze.com/ul?q=Swift+Coffee%2C+Subang+Jaya%2C+Selangor&navigate=yes" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg><span>Open in Waze</span></a>
   </aside>
-  <a class="wa-float" href="https://wa.me/60139223429?text=Hi%20Swift%20Coffee%2C%20I%27d%20like%20to%20inquire%21" target="_blank" rel="noopener noreferrer"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>WhatsApp Us</a>
 
-  <section id="social-highlights" class="soc-rev-sec">
-    <div class="wrap">
-      <div class="soc-rev-head">
+  <main>
+    <section class="hero">
+      <img src="./hero.jpg" alt="Swift Coffee" class="hero-bg" />
+      <div class="hero-vig"></div>
+      <div class="hero-inner">
+        <div class="hero-top-row">
+          <span class="hand hero-note">Subang Jaya specialty coffee roasters</span>
+          <div class="mode-badge">FRESH<br />DAILY<br />SUBANG J</div>
+        </div>
+        <h1>Roast.<br />Dial.<br />Pour.</h1>
+        <div class="hero-foot">
+          <p class="hero-lead">An independent specialty coffee roaster and neighborhood espresso bar in Subang Jaya focused on clean single-origin roasts, precision pours, and fast warm hospitality.</p>
+          <div class="dual-cta">
+            <a class="pill-cta" href="#menu">Explore Menu</a>
+            <a class="disc-cta" href="https://waze.com/ul?q=Swift+Coffee%2C+Subang+Jaya%2C+Selangor&navigate=yes" target="_blank" rel="noopener" aria-label="Open in Waze"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="example" class="track-sec">
+      <div class="wrap">
+        <div class="track-rail">
+          <div class="track-head">
+            <div>
+              <div class="kicker"><span class="k-num">1</span><span>In action &middot; Subang Jaya, Selangor</span></div>
+              <h2 class="sec-h2">Inside <span class="ul-yel">SWIFT.</span></h2>
+            </div>
+            <p class="track-sub">An independent specialty coffee roaster and neighborhood espresso bar in Subang Jaya focused on clean single-origin roasts, precision pours, and fast warm hospitality.</p>
+          </div>
+          <div class="gallery" id="galTrack"><figure class="g-fig"><div class="creative poster gal-item" data-src="./hero.jpg" data-cap="Swift Coffee — The Roastery">
+          <img src="./hero.jpg" alt="Swift Coffee" />
+          <span class="c-tag-top">Swift Coffee</span>
+          <div class="c-poster-txt">FRESH ROAST. CLEAN CUP.</div>
+        </div><figcaption><h3>The Roastery</h3><p>Small-batch roasted single-origin beans dialed daily in Subang Jaya.</p></figcaption></figure><figure class="g-fig"><div class="creative booking gal-item" data-src="./gallery-1.jpg" data-cap="Swift Coffee — Brew Bar">
+          <span class="c-mini-kicker">Swift Coffee</span>
+          <div class="c-book-hd">Espresso & filter.</div>
+          <div class="c-pills-3"><span class="cp-red">Hot</span><span>Iced</span><span>Box</span></div>
+          <div class="c-mini-photo"><img src="./gallery-1.jpg" alt="Brew Bar" loading="lazy" decoding="async" /></div>
+          <div class="c-dark-btn">Explore Menu</div>
+        </div><figcaption><h3>Brew Bar</h3><p>Silky flat whites, hand-poured V60s, and crisp cold brews.</p></figcaption></figure><figure class="g-fig"><div class="creative confirm gal-item" data-src="./gallery-2.jpg" data-cap="Swift Coffee — Subang Regulars">
+          <div class="c-tilted-sheet">
+            <small>VISIT SWIFT COFFEE</small>
+            <strong>Fast & friendly.</strong>
+            <div class="c-sheet-img"><img src="./gallery-2.jpg" alt="Subang Regulars" loading="lazy" decoding="async" /></div>
+          </div>
+          <span class="c-seal">&#10003;</span>
+        </div><figcaption><h3>Subang Regulars</h3><p>Built for morning commuters and weekend coffee purists alike.</p></figcaption></figure><figure class="g-fig"><div class="creative return-c gal-item" data-src="./gallery-3.jpg" data-cap="Swift Coffee — Whole Beans">
+          <img src="./gallery-3.jpg" alt="Whole Beans" loading="lazy" decoding="async" class="c-bg-dim" />
+          <div class="c-ret-body">
+            <span class="c-mini-kicker" style="color:#ffca1b;">Swift Coffee</span>
+            <div class="c-ret-hd">Brew at home.</div>
+            <span class="c-yel-btn">Drop By Today</span>
+          </div>
+        </div><figcaption><h3>Whole Beans</h3><p>Take home freshly roasted bags ground to your brewing setup.</p></figcaption></figure></div>
+          <div class="gallery-controls">
+            <progress class="g-prog" id="galProg" value="1" max="4"></progress>
+            <button class="disc-btn disc-prev" id="galPrev" aria-label="Previous">&#8592;</button>
+            <button class="disc-btn disc-next" id="galNext" aria-label="Next">&#8594;</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="highlights" class="postcard-sec">
+      <div class="wrap">
+        <div class="postcard">
+          <div class="postcard-in">
+            <div class="kicker" style="color:#151515;"><span class="k-num">2</span><span>Our Space &amp; Highlights</span></div>
+            <h2>Why locals love Swift Coffee.</h2>
+            <div class="pc-grid"><div class="pc-card"><span class="pc-dot">01</span><h3>In-House Roasting</h3><p>Freshly roasted specialty beans dialed every morning.</p></div><div class="pc-card"><span class="pc-dot">02</span><h3>Quick Counter Service</h3><p>Smooth grab-and-go espresso or relaxed bar seating.</p></div><div class="pc-card"><span class="pc-dot">03</span><h3>Bean Grinding Available</h3><p>Whole beans ground to order for espresso, V60, or French press.</p></div><div class="pc-card"><span class="pc-dot">04</span><h3>Subang Jaya Location</h3><p>One-tap Waze & Google Maps directions.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="mosaic-panel">
+      <div class="tiles"></div>
+      <div class="station-sign">
+        <div class="kicker" style="margin:0;"><span class="k-num">3</span><span>Curated Menu</span></div>
+        <h2>Swift Coffee</h2>
+      </div>
+      <div class="m-body">
+        <div class="m-list"><div class="m-row"><span class="m-num">01</span><div class="m-info"><h3>House Espresso & White</h3><p>Balanced house blend pulled crisp for black or silky milk coffees.</p></div><span class="m-tag">Espresso</span></div><div class="m-row"><span class="m-num">02</span><div class="m-info"><h3>Single-Origin Filter</h3><p>Rotating seasonal origins highlighting bright, clean tasting notes.</p></div><span class="m-tag">Pour-Over</span></div><div class="m-row"><span class="m-num">03</span><div class="m-info"><h3>Cold Brew & Iced Lattes</h3><p>Smooth, refreshing chilled pours tailored for Malaysian afternoons.</p></div><span class="m-tag">Chilled</span></div><div class="m-row"><span class="m-num">04</span><div class="m-info"><h3>Fresh Roasted Beans</h3><p>Small-batch whole beans roasted for home espresso or filter.</p></div><span class="m-tag">Retail</span></div></div>
+      </div>
+    </section>
+
+    <section id="social-highlights" class="soc-rev-sec">
+      <div class="wrap">
+        <div class="soc-rev-head">
+          <div>
+            <div class="kicker"><span class="k-num">4</span><span>Top 3 Social Posts</span></div>
+            <h2 class="sec-h2">Featured &middot; @swiftcoffee.my</h2>
+          </div>
+          <a class="pill-cta" href="https://www.instagram.com/" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg><span>Follow @swiftcoffee.my</span></a>
+        </div>
+        <div class="soc-feed-grid"><a class="soc-post" href="https://www.instagram.com/" target="_blank" rel="noopener"><div class="soc-post-top"><span class="soc-post-handle"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg><span>@swiftcoffee.my</span></span><span class="soc-post-badge">Pinned</span></div><div class="soc-post-media"><img src="./gallery-3.jpg" alt="Swift Coffee" loading="lazy" decoding="async" /></div><div class="soc-post-body"><strong>Inside Swift Coffee</strong><p>Daily craft, pours, and atmosphere straight from our counter.</p><span class="soc-post-cta">View on Instagram <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></span></div></a><a class="soc-post" href="https://www.instagram.com/" target="_blank" rel="noopener"><div class="soc-post-top"><span class="soc-post-handle"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg><span>@swiftcoffee.my</span></span><span class="soc-post-badge">Favorite</span></div><div class="soc-post-media"><img src="./gallery-4.jpg" alt="Swift Coffee" loading="lazy" decoding="async" /></div><div class="soc-post-body"><strong>Fresh From The Bar</strong><p>Guest moments and signature flavors in Subang Jaya.</p><span class="soc-post-cta">View on Instagram <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></span></div></a><a class="soc-post" href="https://www.instagram.com/" target="_blank" rel="noopener"><div class="soc-post-top"><span class="soc-post-handle"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg><span>@swiftcoffee.my</span></span><span class="soc-post-badge">Update</span></div><div class="soc-post-media"><img src="./gallery-5.jpg" alt="Swift Coffee" loading="lazy" decoding="async" /></div><div class="soc-post-body"><strong>Seasonal Drops</strong><p>Follow @swiftcoffee.my for new releases and cafe updates.</p><span class="soc-post-cta">View on Instagram <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></span></div></a></div>
+        <div class="g-rev-card">
+          <div>
+            <div class="g-rev-stars"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" style="flex-shrink:0;color:#ffca1b"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" style="flex-shrink:0;color:#ffca1b"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" style="flex-shrink:0;color:#ffca1b"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" style="flex-shrink:0;color:#ffca1b"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" style="flex-shrink:0;color:#ffca1b"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><span class="g-rev-badge">Google Maps Reviews</span></div>
+            <h3 style="font-size:1.5rem;margin-bottom:6px;">Verified Guest Feedback for Swift Coffee</h3>
+            <p style="color:var(--muted);">Read real customer reviews, visitor photos, and directions directly on Google Maps.</p>
+          </div>
+          <div class="g-rev-actions">
+            <a class="pill-cta" href="https://www.google.com/maps/search/?api=1&query=Swift+Coffee%2C+Subang+Jaya%2C+Selangor" target="_blank" rel="noopener"><span>Read Google Reviews</span> <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="location" class="loc-sec">
+      <div class="wrap loc-grid">
         <div>
-          <span class="eyebrow">Top 3 From Instagram</span>
-          <h2 class="sec-title">Featured Posts · Official Page</h2>
+          <div class="kicker"><span class="k-num">5</span><span>Visit &amp; Directions</span></div>
+          <h2 class="sec-h2">Find us in Subang Jaya.</h2>
+          <div class="dir-table">
+            <div class="dir-row"><span>Address</span><strong>Subang Jaya, Selangor</strong></div>
+            <div class="dir-row"><span>Hours</span><strong>Daily Coffee Roaster Hours · Subang Jaya</strong></div>
+            <div class="dir-row"><span>Contact</span><strong>Not publicly listed</strong></div>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:12px;">
+            <a class="pill-cta" href="https://waze.com/ul?q=Swift+Coffee%2C+Subang+Jaya%2C+Selangor&navigate=yes" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg><span>Open in Waze</span></a>
+            <a class="pill-cta" style="background:var(--white);" href="https://www.google.com/maps/search/?api=1&query=Swift+Coffee%2C+Subang+Jaya%2C+Selangor" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Google Maps</span></a>
+          </div>
         </div>
-        <a class="btn-line" href="#location" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg><span>Follow Official Page</span></a>
+        <div class="map-box"><iframe title="Map for Swift Coffee" src="https://maps.google.com/maps?q=Swift+Coffee%2C+Subang+Jaya%2C+Selangor&output=embed" loading="lazy"></iframe></div>
       </div>
-      <div class="soc-feed-grid">
-      <a class="soc-post" href="#location" target="_blank" rel="noopener">
-        <div class="soc-post-top">
-          <span class="soc-post-handle"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg><span>Official Page</span></span>
-          <span class="soc-post-badge">Pinned Highlight</span>
-        </div>
-        <div class="soc-post-media"><img src="./gallery-3.jpg" loading="lazy" decoding="async" alt="Swift Coffee — Signature Experience at Swift Coffee" style="object-position:center 20%;" /></div>
-        <div class="soc-post-body">
-          <strong>Signature Experience at Swift Coffee</strong>
-          <p>Explore our most-loved highlights, atmosphere, and latest updates directly on Instagram.</p>
-          <span class="soc-post-cta">View on Instagram <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></span>
-        </div>
-      </a>
-      <a class="soc-post" href="#location" target="_blank" rel="noopener">
-        <div class="soc-post-top">
-          <span class="soc-post-handle"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg><span>Official Page</span></span>
-          <span class="soc-post-badge">Community Favorite</span>
-        </div>
-        <div class="soc-post-media"><img src="./gallery-4.jpg" loading="lazy" decoding="async" alt="Swift Coffee — Inside Swift Coffee" style="object-position:center 55%;" /></div>
-        <div class="soc-post-body">
-          <strong>Inside Swift Coffee</strong>
-          <p>See real guest moments, space details, and behind-the-scenes snapshots shared with our community.</p>
-          <span class="soc-post-cta">View on Instagram <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></span>
-        </div>
-      </a>
-      <a class="soc-post" href="#location" target="_blank" rel="noopener">
-        <div class="soc-post-top">
-          <span class="soc-post-handle"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg><span>Official Page</span></span>
-          <span class="soc-post-badge">Latest Update</span>
-        </div>
-        <div class="soc-post-media"><img src="./gallery-5.jpg" loading="lazy" decoding="async" alt="Swift Coffee — Seasonal Releases & Availability" style="object-position:center 85%;" /></div>
-        <div class="soc-post-body">
-          <strong>Seasonal Releases & Availability</strong>
-          <p>Follow Official Page on Instagram for fresh announcements, hours, and booking openings.</p>
-          <span class="soc-post-cta">View on Instagram <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></span>
-        </div>
-      </a>
-      </div>
+    </section>
 
-      <div class="g-rev-card">
-        <div>
-          <div class="g-rev-stars"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" style="flex-shrink:0;color:#F59E0B"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" style="flex-shrink:0;color:#F59E0B"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" style="flex-shrink:0;color:#F59E0B"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" style="flex-shrink:0;color:#F59E0B"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" style="flex-shrink:0;color:#F59E0B"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><span class="g-rev-badge">Google Maps Reviews</span></div>
-          <h3>Verified Guest Feedback for Swift Coffee</h3>
-          <p>Read real, up-to-date customer reviews, visitor photos, and directions directly on Swift Coffee&rsquo;s official Google Maps listing.</p>
-        </div>
-        <div class="g-rev-actions">
-          <a class="btn-solid" href="https://www.google.com/maps/search/?api=1&query=141%2C+Jalan+SS+17%2F1A%2C+SS+17%2C+47500+Subang+Jaya%2C+Selangor%2C+Malaysia" target="_blank" rel="noopener"><span>Read Google Reviews</span> <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-          <a class="btn-line" href="#location" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg><span>Visit Instagram</span></a>
-        </div>
+    <section id="faq" class="faq-sec">
+      <div class="wrap">
+        <div class="kicker"><span class="k-num">6</span><span>Quick Answers</span></div>
+        <h2 class="sec-h2" style="margin-bottom:24px;">FAQ</h2>
+        <details class="qa"><summary>Where is Swift Coffee located?</summary><p>Subang Jaya, Selangor — tap Open in Waze or Google Maps below.</p></details><details class="qa"><summary>Do you sell whole coffee beans?</summary><p>Yes! Ask our baristas for freshly roasted single-origin and blend bags.</p></details><details class="qa"><summary>Can I walk in without booking?</summary><p>Always — no form needed, just drop by for your daily cup.</p></details>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
-  <footer><div class="wrap" style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px;"><span>&copy; Swift Coffee · SS 17 Subang Jaya. All rights reserved.</span><span>+60 13-922 3429</span></div></footer>
+  <footer><div class="wrap foot-in"><strong>Swift Coffee</strong><span>Subang Jaya, Selangor</span></div></footer>
+
+  <div id="lbModal"><button id="lbClose" aria-label="Close">&times;</button><img id="lbImg" src="" alt="" /><div id="lbCap" style="color:#fff;"></div></div>
+
   <script>
-    window.addEventListener('scroll', () => { const h = document.documentElement; document.getElementById('prog').style.width = ((h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100) + '%'; });
-    document.querySelectorAll('.faq-btn').forEach(btn => btn.addEventListener('click', () => {
-      const r = btn.parentElement, bd = r.querySelector('.faq-body'), open = r.classList.contains('open');
-      document.querySelectorAll('.faq-row').forEach(x => { x.classList.remove('open'); x.querySelector('.faq-body').style.maxHeight = null; });
-      if (!open) { r.classList.add('open'); bd.style.maxHeight = bd.scrollHeight + 'px'; }
-    }));
-    const obs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); }), { threshold: 0.08 });
-    document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
-    function openLB(s, c) { document.getElementById('lbI').src = s; document.getElementById('lbC').textContent = c; document.getElementById('lb').classList.add('open'); }
-    function closeLB() { document.getElementById('lb').classList.remove('open'); }
-    const hbBtn = document.querySelector('.hb-btn'), hbBg = document.getElementById('hbBg'), hbD = document.getElementById('hbDrawer'), hbC = document.getElementById('hbClose');
-    function openM() { hbBg.classList.add('open'); hbD.classList.add('open'); document.body.style.overflow='hidden'; }
-    function closeM() { hbBg.classList.remove('open'); hbD.classList.remove('open'); document.body.style.overflow=''; }
-    if (hbBtn) hbBtn.addEventListener('click', openM);
-    hbBg.addEventListener('click', closeM); hbC.addEventListener('click', closeM);
-    hbD.querySelectorAll('a').forEach(a => a.addEventListener('click', closeM));
-    document.addEventListener('keydown', e => { if (e.key === 'Escape') { closeLB(); closeM(); } });
-    document.getElementById('inqForm').addEventListener('submit', e => {
-      e.preventDefault();
-      const name = document.getElementById('fName').value.trim(), topic = document.getElementById('fTopic').value, notes = document.getElementById('fNotes').value.trim();
-      const msg = `Hi Swift Coffee, I'm ${name}. Inquiry: ${topic}.${notes ? ' Details: ' + notes : ''}`; window.open('https://wa.me/60139223429?text=' + encodeURIComponent(msg), '_blank');
-    });
+    const trk = document.getElementById('galTrack'), prog = document.getElementById('galProg');
+    const stepW = () => (trk.querySelector('.g-fig')?.offsetWidth || 340) + 24;
+    document.getElementById('galNext').addEventListener('click', () => trk.scrollBy({ left: stepW(), behavior: 'smooth' }));
+    document.getElementById('galPrev').addEventListener('click', () => trk.scrollBy({ left: -stepW(), behavior: 'smooth' }));
+    trk.addEventListener('scroll', () => {
+      const maxS = trk.scrollWidth - trk.clientWidth;
+      prog.value = maxS > 0 ? 1 + (trk.scrollLeft / maxS) * 3 : 1;
+    }, { passive: true });
+
+    const lb = document.getElementById('lbModal'), lbImg = document.getElementById('lbImg'), lbCap = document.getElementById('lbCap');
+    document.querySelectorAll('.gal-item').forEach(el => el.addEventListener('click', () => { lbImg.src = el.dataset.src; lbCap.textContent = el.dataset.cap; lb.classList.add('open'); }));
+    const closeLb = () => lb.classList.remove('open');
+    document.getElementById('lbClose').addEventListener('click', closeLb);
+    lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
+
+    const drw = document.getElementById('hbDrawer'), bkd = document.getElementById('hbBackdrop');
+    const toggleHb = (o) => { drw.classList.toggle('open', o); bkd.classList.toggle('open', o); };
+    document.getElementById('hbOpen').addEventListener('click', () => toggleHb(true));
+    document.getElementById('hbClose').addEventListener('click', () => toggleHb(false));
+    bkd.addEventListener('click', () => toggleHb(false));
+    document.querySelectorAll('.hb-link').forEach(a => a.addEventListener('click', () => toggleHb(false)));
   </script>
 </body>
 </html>

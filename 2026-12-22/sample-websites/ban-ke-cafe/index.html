@@ -3,586 +3,408 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#F5F6F1" />
+  <meta name="theme-color" content="#121211" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="pinterest-design" content="P034 — Eco Modern Nature UI — Split Editorial" />
-  <meta property="og:title" content="Ban Ke Cafe | Petaling Jaya, Selangor" />
-  <meta property="og:description" content="Warm Neighborhood Coffee, Comfort Plates & Slow Afternoons at Happy Mansion" />
+  <meta name="design-archetype" content="Neo-Retro Transit & Tactile Editorial" />
+  <meta property="og:title" content="Ban Ke Cafe — Slow. Warm. Local. | Petaling Jaya, Selangor" />
+  <meta property="og:description" content="Nestled at ground floor Block B of Happy Mansion in Seksyen 17, Petaling Jaya — craft espresso, botanical teas, and unhurried neighborhood afternoons." />
   <meta property="og:image" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-22/sample-websites/ban-ke-cafe/hero.jpg" />
   <meta property="og:url" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-22/sample-websites/ban-ke-cafe/" />
   <meta property="og:type" content="website" />
-  <title>Ban Ke Cafe — Warm Neighborhood Coffee, Comfort Plates & Slow Afternoons at Happy Mansion | Petaling Jaya, Selangor</title>
+  <title>Ban Ke Cafe — Slow. Warm. Local. | Petaling Jaya, Selangor</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Gloria+Hallelujah&family=Inter:wght@400;500;600;700;800&family=VT323&display=swap" rel="stylesheet" />
   <style>
-    :root { --bg:#F5F6F1; --surf:#FFFFFF; --alt:#E9EFE3; --ink:#1C271E; --muted:#566358; --acc:#3A6B4C; --acc-t:#FFFFFF; --bdr:#D4DFCE; }
+    :root {
+      --ink:#121211; --dark:#151513; --white:#f8f6ee; --cream:#ede8de;
+      --yellow:#ffca1b; --red:#fc4b36; --muted:#d8d6cf; --bdr:rgba(255,255,255,0.2);
+    }
     * { box-sizing:border-box; margin:0; padding:0; }
     img { display:block; max-width:100%; }
     html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; overflow-x:clip; }
-    body { font-family:'Work Sans',sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; overflow-x:clip; -webkit-tap-highlight-color:transparent; touch-action:manipulation; padding-bottom:env(safe-area-inset-bottom); }
-    h1,h2,h3,.brand,blockquote { font-family:'Fraunces',Georgia,serif; letter-spacing:-0.02em; }
-    .wrap { width:min(1180px,92%); margin:0 auto; }
-    .progress { position:fixed; top:0; left:0; height:3px; width:0; background:var(--acc); z-index:130; }
+    body { font-family:'Inter',Arial,sans-serif; background:var(--ink); color:var(--white); line-height:1.45; overflow-x:clip; }
+    ::selection { background:var(--yellow); color:#000; }
+    .wrap { width:min(1220px,90%); margin:0 auto; }
+    .hand { font-family:'Gloria Hallelujah',cursive; line-height:1.25; }
 
-    .hdr { position:sticky; top:0; z-index:80; background:color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px); border-bottom:1px solid var(--bdr); }
-    .hdr-pill { position:fixed; top:14px; left:50%; transform:translateX(-50%); width:min(1140px,92%); border-radius:999px; border:1px solid var(--bdr); box-shadow:0 12px 32px rgba(0,0,0,0.12); }
-    .hdr-brutal { border-bottom:2px solid var(--ink); }
-    .hdr-steel { background:#0B101B; color:#fff; border-bottom:1px solid rgba(255,255,255,0.12); }
-    .hdr-steel .brand, .hdr-steel .d-nav a { color:#fff; }
-    .hdr-inner { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:14px 0; }
-    .hdr-pill .hdr-inner { padding:10px 18px; }
-    .brand { font-size:1.25rem; font-weight:700; color:var(--ink); text-decoration:none; white-space:nowrap; }
-    .hdr-right { display:flex; align-items:center; gap:18px; }
-    .d-nav { display:flex; gap:20px; }
-    .d-nav a { text-decoration:none; color:var(--ink); opacity:0.84; font-size:0.9rem; font-weight:600; }
-    .d-nav a:hover { opacity:1; color:var(--acc); }
-    .status-dot { width:7px; height:7px; border-radius:50%; background:#22C55E; }
-    .cta-pill { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:10px 18px; border-radius:999px; background:var(--acc); color:var(--acc-t); font-weight:700; font-size:0.85rem; text-decoration:none; min-height:42px; }
-    .hb-btn { display:none; width:44px; height:44px; border-radius:12px; border:1px solid var(--bdr); background:var(--surf); color:var(--ink); align-items:center; justify-content:center; cursor:pointer; }
+    /* Top LED Ticker */
+    .ticker { background:#10100f; border-bottom:1px solid #797360; height:38px; display:flex; align-items:center; overflow:hidden; }
+    .crawl { display:flex; gap:24px; white-space:nowrap; font-family:'VT323',monospace; font-size:1.3rem; letter-spacing:0.125em; color:var(--yellow); text-shadow:0 0 7px #ffaf1290; animation:crawl 42s linear infinite; }
+    .crawl:hover { animation-play-state:paused; }
+    .t-star { color:var(--white); }
+    @keyframes crawl { from { transform:translateX(0); } to { transform:translateX(-50%); } }
 
-    .btn-row { display:flex; flex-wrap:wrap; gap:12px; margin-top:24px; }
-    .btn-solid,.btn-line,.btn-ghost { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:12px 22px; border-radius:999px; font-weight:700; font-size:0.88rem; text-decoration:none; min-height:44px; cursor:pointer; border:none; transition:transform 0.2s, opacity 0.2s; }
-    .btn-solid { background:var(--acc); color:var(--acc-t); }
-    .btn-solid:hover { transform:translateY(-2px); opacity:0.94; }
-    .btn-line { background:transparent; border:1.5px solid var(--ink); color:var(--ink); }
-    .btn-ghost { background:rgba(255,255,255,0.14); border:1px solid rgba(255,255,255,0.34); color:#fff; backdrop-filter:blur(8px); }
-    .eyebrow { display:inline-block; font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.18em; color:var(--acc); margin-bottom:10px; }
+    /* Scrolled Glass Pill Nav + Tilted Stamp Logo */
+    .nav { position:sticky; top:12px; z-index:90; width:min(1180px,92%); margin:12px auto 0; background:#111111e8; border:1px solid #ffffff38; backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px); border-radius:99px; padding:10px 18px; display:flex; align-items:center; justify-content:space-between; gap:14px; }
+    .stamp-logo { display:inline-block; background:var(--yellow); color:#111; font-weight:800; font-size:0.95rem; letter-spacing:-0.04em; padding:7px 14px; border-radius:6px; text-decoration:none; transform:rotate(-3.2deg); transition:transform 0.22s; border:2px solid #111; box-shadow:3px 3px 0 #111; white-space:nowrap; }
+    .stamp-logo:hover { transform:rotate(1.4deg) scale(1.04); }
+    .d-nav { display:flex; align-items:center; gap:8px; }
+    .d-nav a { color:var(--white); text-decoration:none; font-weight:600; font-size:0.88rem; padding:8px 14px; border-radius:99px; transition:background 0.2s, color 0.2s; }
+    .d-nav a:hover { background:var(--yellow); color:#111; }
+    .cta-pill { display:inline-flex; align-items:center; gap:8px; background:var(--yellow); color:#111; font-weight:700; font-size:0.86rem; padding:10px 18px; border-radius:99px; text-decoration:none; min-height:42px; transition:background 0.2s; }
+    .cta-pill:hover { background:var(--white); }
+    .hb-btn { display:none; width:44px; height:44px; border-radius:50%; background:#141413d9; border:1px solid #ffffff56; color:var(--white); align-items:center; justify-content:center; cursor:pointer; }
 
-    /* Hero Engines */
-    .hero-glace { position:relative; min-height:92dvh; display:flex; align-items:flex-end; padding:110px 0 56px; color:#fff; overflow:hidden; }
-    .hero-full-img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; filter:brightness(0.62); }
-    .hero-glow-scrim { position:absolute; inset:0; background:linear-gradient(180deg,rgba(8,10,14,0.28),rgba(8,10,14,0.94)); }
-    .glace-content { position:relative; z-index:2; }
-    .glace-content h1 { font-size:clamp(2.8rem,6vw,5rem); line-height:1.02; margin-bottom:16px; }
-    .glace-content p { color:rgba(255,255,255,0.86); max-width:580px; font-size:1.05rem; }
-    .glace-strip { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:14px; margin-top:34px; padding-top:22px; border-top:1px solid rgba(255,255,255,0.16); }
-    .g-strip-item { background:rgba(255,255,255,0.08); backdrop-filter:blur(10px); border:1px solid rgba(255,255,255,0.15); border-radius:14px; padding:14px 16px; font-size:0.9rem; }
-    .g-strip-item span { display:block; font-size:0.7rem; color:var(--acc); font-weight:700; margin-bottom:4px; letter-spacing:0.12em; }
+    /* Hero Station */
+    .hero { position:relative; min-height:min(92dvh,860px); display:flex; align-items:flex-end; padding:110px 0 60px; overflow:hidden; margin-top:-76px; }
+    .hero-bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; filter:brightness(0.55) contrast(1.08); }
+    .hero-vig { position:absolute; inset:0; background:linear-gradient(180deg, rgba(0,0,0,0.58), rgba(0,0,0,0.22) 28%, rgba(0,0,0,0.34) 60%, #121211d8 85%, #121211 100%); }
+    .hero-inner { position:relative; z-index:2; width:min(1220px,90%); margin:0 auto; }
+    .hero-top-row { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:18px; margin-bottom:18px; }
+    .hero-note { display:inline-block; color:var(--yellow); font-size:clamp(1rem,1.4vw,1.35rem); transform:rotate(-5deg); }
+    .mode-badge { width:96px; height:96px; border-radius:50%; background:var(--yellow); color:#111; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; font-weight:800; font-size:0.72rem; letter-spacing:0.04em; line-height:1.1; transform:rotate(11deg); transition:transform 0.35s cubic-bezier(.34,1.56,.64,1); border:2px solid #111; }
+    .mode-badge:hover { transform:rotate(-12deg) scale(1.08); }
+    .hero h1 { font-size:clamp(3.3rem,10.5vw,8.5rem); font-weight:800; line-height:0.89; letter-spacing:-0.068em; color:var(--white); margin-bottom:24px; }
+    .hero-foot { display:grid; grid-template-columns:1.1fr auto; gap:24px; align-items:end; padding-top:20px; border-top:1px solid rgba(255,255,255,0.22); }
+    .hero-lead { color:var(--muted); font-size:clamp(1.02rem,1.35vw,1.35rem); max-width:560px; letter-spacing:-0.02em; }
+    .dual-cta { display:inline-flex; align-items:center; gap:10px; }
+    .pill-cta { display:inline-flex; align-items:center; gap:8px; background:var(--yellow); color:#111; font-weight:700; padding:14px 26px; border-radius:99px; text-decoration:none; font-size:0.95rem; transition:background 0.2s; }
+    .pill-cta:hover { background:var(--white); }
+    .disc-cta { width:50px; height:50px; border-radius:50%; background:var(--white); color:#111; display:inline-flex; align-items:center; justify-content:center; text-decoration:none; transition:transform 0.25s; }
+    .disc-cta:hover { transform:rotate(12deg); background:var(--yellow); }
 
-    .hero-split { display:grid; grid-template-columns:1fr 1fr; min-height:88dvh; }
-    .split-left { padding:72px 7% 64px 8%; display:flex; flex-direction:column; justify-content:center; }
-    .split-left h1 { font-size:clamp(2.5rem,4.6vw,4.1rem); line-height:1.05; margin-bottom:18px; }
-    .split-left p { color:var(--muted); font-size:1.04rem; margin-bottom:24px; }
-    .split-facts { display:grid; gap:12px; padding:18px 0; border-top:1px solid var(--bdr); border-bottom:1px solid var(--bdr); }
-    .split-facts small { display:block; font-size:0.72rem; text-transform:uppercase; letter-spacing:0.14em; color:var(--acc); }
-    .split-right img { width:100%; height:100%; object-fit:cover; min-height:420px; }
+    /* Kicker with Yellow Number Disc + Tilted Underline */
+    .kicker { display:inline-flex; align-items:center; gap:12px; font-size:clamp(0.95rem,1.2vw,1.25rem); font-weight:700; letter-spacing:-0.02em; margin-bottom:16px; }
+    .k-num { width:32px; height:32px; border-radius:50%; background:var(--yellow); color:#111; display:inline-flex; align-items:center; justify-content:center; font-weight:800; font-size:0.9rem; }
+    .sec-h2 { font-size:clamp(2.6rem,6.4vw,6.2rem); font-weight:800; line-height:0.96; letter-spacing:-0.065em; margin-bottom:18px; }
+    .ul-yel { position:relative; display:inline-block; }
+    .ul-yel::after { content:''; position:absolute; left:-2%; right:-2%; bottom:-6px; height:8px; background:var(--yellow); border-radius:99px; transform:rotate(-2.2deg); z-index:-1; }
 
-    .hero-dimension { padding:56px 0 76px; }
-    .dim-title { font-size:clamp(2.6rem,6.5vw,5.2rem); line-height:0.96; text-transform:uppercase; margin-bottom:28px; }
-    .dim-stage { display:grid; grid-template-columns:1.3fr 0.7fr; gap:22px; }
-    .dim-photo { border-radius:18px; overflow:hidden; border:2px solid var(--acc); min-height:380px; }
-    .dim-photo img { width:100%; height:100%; object-fit:cover; }
-    .dim-cards { display:grid; gap:14px; }
-    .dim-card { background:var(--surf); border:1px solid var(--bdr); border-radius:16px; padding:20px; }
-    .dim-card span { display:block; font-size:0.72rem; font-weight:800; letter-spacing:0.14em; color:var(--acc); margin-bottom:6px; }
+    /* Section 1: #example — 3-Rail Subway Track + Horizontal Scroll-Snap Carousel */
+    .track-sec { position:relative; padding:92px 0 84px; overflow:hidden; }
+    .track-rail { position:relative; border-left:6px solid var(--yellow); border-top:6px solid var(--yellow); border-radius:42px 0 0 0; padding:44px 0 0 38px; box-shadow:inset 6px 6px 0 var(--ink), inset 12px 12px 0 #f5f1e5, inset 18px 18px 0 var(--ink), inset 24px 24px 0 #e54e32; }
+    .track-head { display:grid; grid-template-columns:1.15fr 0.85fr; gap:28px; align-items:end; margin-bottom:40px; padding-right:4%; }
+    .track-sub { color:var(--muted); font-size:clamp(1.02rem,1.35vw,1.4rem); letter-spacing:-0.02em; }
 
-    .hero-qclay { padding:64px 0 72px; }
-    .qclay-top h1 { font-size:clamp(2.3rem,5.2vw,4.4rem); line-height:1.08; margin-bottom:18px; }
-    .inline-pill { display:inline-flex; align-items:center; justify-content:center; width:clamp(80px,11vw,140px); height:clamp(38px,5.2vw,62px); border-radius:999px; overflow:hidden; vertical-align:middle; margin:0 6px; border:2px solid var(--acc); line-height:0; font-size:0; }
-    .inline-pill img { display:block; width:100%; height:100%; object-fit:cover; object-position:center; }
-    .qclay-top p { color:var(--muted); max-width:600px; font-size:1.04rem; }
-    .qclay-banner { margin-top:34px; border-radius:36px; overflow:hidden; height:clamp(280px,48vh,460px); }
-    .qclay-banner img { width:100%; height:100%; object-fit:cover; }
+    .gallery { display:flex; gap:24px; overflow-x:auto; scroll-snap-type:x mandatory; scrollbar-width:none; padding:6px 4% 18px 0; }
+    .gallery::-webkit-scrollbar { display:none; }
+    .g-fig { flex:0 0 min(360px,80vw); scroll-snap-align:start; container-type:inline-size; }
+    .creative { position:relative; aspect-ratio:4/5; border:6px solid var(--white); border-radius:8px; overflow:hidden; cursor:zoom-in; margin-bottom:16px; }
+    .poster img { width:100%; height:100%; object-fit:cover; filter:brightness(0.75); }
+    .c-tag-top { position:absolute; top:14px; right:14px; font-size:0.74rem; font-weight:700; text-transform:uppercase; letter-spacing:0.08em; background:rgba(0,0,0,0.65); padding:5px 10px; border-radius:4px; }
+    .c-poster-txt { position:absolute; bottom:16px; left:16px; right:16px; font-size:15cqw; font-weight:800; line-height:0.86; letter-spacing:-0.07em; color:var(--white); text-transform:uppercase; }
 
-    .hero-kamui { position:relative; min-height:92dvh; display:flex; align-items:center; text-align:center; padding:110px 0 72px; color:#fff; overflow:hidden; }
-    .kamui-scrim { position:absolute; inset:0; background:linear-gradient(180deg,rgba(12,16,22,0.46),rgba(12,16,22,0.88)); }
-    .kamui-center { position:relative; z-index:2; max-width:860px; }
-    .kamui-center h1 { font-size:clamp(2.4rem,5.2vw,4.3rem); line-height:1.08; letter-spacing:0.04em; margin-bottom:18px; }
-    .kamui-center p { color:rgba(255,255,255,0.88); max-width:640px; margin:0 auto 30px; font-size:1.04rem; }
-    .booking-bar { background:rgba(255,255,255,0.12); backdrop-filter:blur(16px); border:1px solid rgba(255,255,255,0.28); border-radius:20px; padding:18px 22px; display:grid; grid-template-columns:1fr 1fr auto; gap:18px; align-items:center; text-align:left; }
-    .booking-bar small { display:block; font-size:0.7rem; text-transform:uppercase; letter-spacing:0.14em; color:#F2D29B; }
+    .booking { background:var(--cream); color:#1b1a18; padding:22px; display:flex; flex-direction:column; justify-content:space-between; }
+    .c-mini-kicker { font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.08em; opacity:0.75; }
+    .c-book-hd { font-size:15cqw; font-weight:800; line-height:0.92; letter-spacing:-0.06em; }
+    .c-pills-3 { display:flex; gap:8px; }
+    .c-pills-3 span { width:48px; height:48px; border-radius:50%; border:1.5px solid #111; display:inline-flex; align-items:center; justify-content:center; font-weight:700; font-size:0.8rem; }
+    .c-pills-3 .cp-red { background:var(--red); color:#fff; border-color:var(--red); }
+    .c-mini-photo { height:120px; border-radius:8px; overflow:hidden; }
+    .c-mini-photo img { width:100%; height:100%; object-fit:cover; }
+    .c-dark-btn { background:#121211; color:var(--white); text-align:center; padding:11px; border-radius:99px; font-weight:700; font-size:0.85rem; }
 
-    .hero-botanical { padding:112px 0 80px; background:radial-gradient(circle at 80% 20%, color-mix(in srgb, var(--acc) 22%, transparent), transparent 48%), var(--bg); }
-    .bot-grid { display:grid; grid-template-columns:1.1fr 0.9fr; gap:40px; align-items:center; }
-    .bot-grid h1 { font-size:clamp(2.5rem,5vw,4.3rem); line-height:1.04; margin-bottom:18px; }
-    .bot-grid p { color:var(--muted); font-size:1.05rem; }
-    .bot-card { background:var(--surf); border:1px solid var(--bdr); border-radius:28px; overflow:hidden; box-shadow:0 24px 60px rgba(0,0,0,0.35); }
-    .bot-card img { width:100%; height:360px; object-fit:cover; }
-    .bot-info { padding:20px 22px; display:grid; gap:4px; }
-    .bot-info span { font-size:0.88rem; color:var(--muted); }
+    .confirm { background:var(--red); padding:24px; display:flex; align-items:center; justify-content:center; }
+    .c-tilted-sheet { background:#f6f3ee; color:#151515; padding:18px; border-radius:8px; width:100%; transform:rotate(-4.5deg); box-shadow:0 18px 40px rgba(0,0,0,0.28); }
+    .c-tilted-sheet small { display:block; font-size:0.68rem; font-weight:700; letter-spacing:0.1em; color:#666; margin-bottom:4px; }
+    .c-tilted-sheet strong { display:block; font-size:1.35rem; letter-spacing:-0.04em; margin-bottom:10px; }
+    .c-sheet-img { height:150px; border-radius:6px; overflow:hidden; }
+    .c-sheet-img img { width:100%; height:100%; object-fit:cover; }
+    .c-seal { position:absolute; bottom:18px; right:18px; width:66px; height:66px; border-radius:50%; background:var(--yellow); color:#111; border:3px solid #111; display:flex; align-items:center; justify-content:center; font-size:1.7rem; font-weight:800; transform:rotate(10deg); }
 
-    .hero-mag { padding:44px 0 72px; }
-    .mag-frame { border:2px solid var(--ink); padding:32px; background:var(--surf); }
-    .mag-meta { display:flex; justify-content:space-between; font-size:0.78rem; font-weight:700; text-transform:uppercase; letter-spacing:0.14em; color:var(--acc); padding-bottom:14px; border-bottom:1px solid var(--bdr); margin-bottom:22px; }
-    .mag-frame h1 { font-size:clamp(2.4rem,5.2vw,4.3rem); line-height:1.02; margin-bottom:24px; }
-    .mag-grid { display:grid; grid-template-columns:1.3fr 0.7fr; gap:26px; }
-    .mag-photo img { width:100%; height:100%; min-height:340px; object-fit:cover; }
-    .mag-side { display:flex; flex-direction:column; justify-content:space-between; gap:16px; }
-    .mag-box { padding:14px 16px; background:var(--alt); border-left:3px solid var(--acc); }
-    .mag-box small { display:block; font-size:0.7rem; text-transform:uppercase; letter-spacing:0.12em; color:var(--acc); }
+    .return-c { background:#151513; display:flex; align-items:flex-end; padding:22px; }
+    .c-bg-dim { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; opacity:0.48; filter:grayscale(35%); }
+    .c-ret-body { position:relative; z-index:2; width:100%; }
+    .c-ret-hd { font-size:13cqw; font-weight:800; line-height:0.95; letter-spacing:-0.055em; margin:8px 0 16px; }
+    .c-yel-btn { display:inline-block; background:var(--yellow); color:#111; padding:10px 18px; border-radius:99px; font-weight:800; font-size:0.84rem; }
 
-    .hero-clay { padding:112px 0 72px; }
-    .clay-shell { background:var(--surf); border:1px solid var(--bdr); border-radius:36px; padding:42px; display:grid; grid-template-columns:1.05fr 0.95fr; gap:36px; align-items:center; box-shadow:0 24px 60px rgba(18,36,48,0.08); }
-    .clay-shell h1 { font-size:clamp(2.4rem,4.8vw,4rem); line-height:1.06; margin-bottom:16px; }
-    .clay-shell p { color:var(--muted); font-size:1.04rem; }
-    .clay-photo { border-radius:26px; overflow:hidden; height:400px; }
-    .clay-photo img { width:100%; height:100%; object-fit:cover; }
+    .g-fig figcaption h3 { font-size:clamp(1.25rem,1.7vw,1.65rem); letter-spacing:-0.04em; margin-bottom:6px; }
+    .g-fig figcaption p { color:var(--muted); font-size:0.95rem; }
 
-    .hero-steel { padding:56px 0 76px; }
-    .steel-top { display:grid; grid-template-columns:1.1fr 0.9fr; gap:28px; align-items:end; margin-bottom:32px; }
-    .steel-top h1 { font-size:clamp(2.3rem,4.8vw,3.9rem); line-height:1.06; }
-    .steel-top p { color:var(--muted); font-size:1.02rem; }
-    .steel-grid { display:grid; grid-template-columns:1.35fr 0.65fr; gap:22px; }
-    .steel-photo { border-radius:16px; overflow:hidden; border:1px solid var(--bdr); min-height:400px; }
-    .steel-photo img { width:100%; height:100%; object-fit:cover; }
-    .steel-meta { background:var(--surf); border:1px solid var(--bdr); border-radius:16px; padding:24px; display:flex; flex-direction:column; justify-content:space-between; gap:16px; }
-    .steel-row { padding-bottom:14px; border-bottom:1px solid var(--bdr); }
-    .steel-row small { display:block; font-size:0.7rem; letter-spacing:0.14em; color:var(--acc); margin-bottom:4px; }
+    .gallery-controls { display:flex; align-items:center; gap:18px; margin-top:26px; padding-right:4%; }
+    .g-prog { flex:1; height:4px; appearance:none; background:#ffffff38; border:none; border-radius:99px; overflow:hidden; }
+    .g-prog::-webkit-progress-bar { background:#ffffff38; }
+    .g-prog::-webkit-progress-value { background:var(--yellow); transition:width 0.25s; }
+    .disc-btn { width:54px; height:54px; border-radius:50%; border:none; font-size:1.3rem; font-weight:800; cursor:pointer; display:inline-flex; align-items:center; justify-content:center; transition:transform 0.2s, background 0.2s; }
+    .disc-prev { background:var(--white); color:#111; }
+    .disc-next { background:var(--yellow); color:#111; }
+    .disc-next:hover { background:var(--red); color:#fff; }
 
-    /* Rich Inner Architectures */
-    .marquee-wrap { overflow:hidden; border-top:1px solid var(--bdr); border-bottom:1px solid var(--bdr); padding:14px 0; background:var(--alt); }
-    .marquee-track { display:flex; gap:22px; white-space:nowrap; font-size:0.84rem; font-weight:700; text-transform:uppercase; letter-spacing:0.14em; animation:marq 26s linear infinite; }
-    .marquee-track .dot { color:var(--acc); }
-    @keyframes marq { from { transform:translateX(0); } to { transform:translateX(-33.33%); } }
+    /* Section 2: Tilted Airmail Postcard — Highlights & Facilities */
+    .postcard-sec { padding:72px 0; }
+    .postcard { background:repeating-linear-gradient(-58deg, var(--ink) 0 16px, #f4f1e8 16px 32px, var(--yellow) 32px 48px, #f4f1e8 48px 64px); padding:14px; border-radius:28px; transform:rotate(-0.8deg); }
+    .postcard-in { background:#f4f1e8; color:#151515; border-radius:18px; padding:44px; }
+    .postcard-in h2 { font-size:clamp(2.3rem,5vw,4.5rem); font-weight:800; letter-spacing:-0.06em; line-height:0.96; margin-bottom:26px; }
+    .pc-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; }
+    .pc-card { background:#121211; color:var(--white); border-radius:16px; padding:24px; }
+    .pc-dot { display:inline-flex; align-items:center; justify-content:center; width:36px; height:36px; border-radius:50%; background:var(--yellow); color:#111; font-weight:800; font-size:0.84rem; margin-bottom:14px; }
+    .pc-card h3 { font-size:1.18rem; letter-spacing:-0.03em; margin-bottom:8px; }
+    .pc-card p { color:var(--muted); font-size:0.9rem; }
 
-    .sec { padding:84px 0; }
-    .sec-alt { background:var(--alt); }
-    .sec-title { font-size:clamp(2rem,3.8vw,3.1rem); line-height:1.08; margin-bottom:18px; }
-    .sec-head-row { display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:20px; margin-bottom:34px; }
-    .tab-row { display:flex; flex-wrap:wrap; gap:8px; }
-    .tab-btn { padding:9px 18px; border-radius:999px; border:1px solid var(--bdr); background:var(--surf); color:var(--ink); font-weight:600; font-size:0.85rem; cursor:pointer; min-height:42px; }
-    .tab-btn.active { background:var(--acc); color:var(--acc-t); border-color:var(--acc); }
+    /* Section 3: Vignelli Subway Mosaic + Menu & Space */
+    .mosaic-panel { background:var(--white); color:#151515; border-radius:28px; overflow:hidden; margin:40px auto; width:min(1220px,92%); }
+    .tiles { height:34px; background-image:repeating-linear-gradient(90deg, #111 0 18px, var(--white) 18px 36px, var(--yellow) 36px 54px, var(--white) 54px 72px); border-bottom:3px solid #111; }
+    .station-sign { background:#121211; color:var(--white); padding:28px 40px; border-top:4px solid var(--white); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px; }
+    .station-sign h2 { font-size:clamp(2rem,4.4vw,3.8rem); font-weight:800; letter-spacing:-0.055em; }
+    .m-body { padding:40px; }
+    .m-list { border-top:2px solid #111; }
+    .m-row { display:grid; grid-template-columns:64px 1fr auto; gap:18px; align-items:center; padding:22px 0; border-bottom:1px solid rgba(18,18,17,0.2); }
+    .m-num { font-weight:800; font-size:1.4rem; color:var(--red); letter-spacing:-0.04em; }
+    .m-info h3 { font-size:1.35rem; letter-spacing:-0.04em; margin-bottom:4px; }
+    .m-info p { color:#4c4a42; font-size:0.94rem; }
+    .m-tag { background:var(--yellow); color:#111; font-weight:700; font-size:0.74rem; text-transform:uppercase; padding:5px 12px; border-radius:99px; }
 
-    /* Menu Style 1: Photo Cards */
-    .m-photo-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
-    .m-photo-card { background:var(--surf); border:1px solid var(--bdr); border-radius:22px; overflow:hidden; transition:transform 0.25s; }
-    .m-photo-card:hover { transform:translateY(-6px); }
-    .m-photo-thumb { position:relative; height:210px; overflow:hidden; }
-    .m-photo-thumb img { width:100%; height:100%; object-fit:cover; transition:transform 0.4s; }
-    .m-photo-card:hover .m-photo-thumb img { transform:scale(1.06); }
-    .m-photo-tag { position:absolute; top:12px; left:12px; padding:5px 12px; border-radius:999px; background:rgba(0,0,0,0.68); backdrop-filter:blur(8px); color:#fff; font-size:0.72rem; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; }
-    .m-photo-body { padding:22px; }
-    .m-photo-body h3 { font-size:1.3rem; margin-bottom:8px; }
-    .m-photo-body p { color:var(--muted); font-size:0.93rem; }
-
-    /* Menu Style 2: Editorial Ruled Rows */
-    .m-ed-list { display:grid; border-top:1px solid var(--bdr); }
-    .m-ed-row { display:grid; grid-template-columns:72px 1fr; gap:20px; padding:26px 0; border-bottom:1px solid var(--bdr); align-items:start; transition:padding-left 0.2s; }
-    .m-ed-row:hover { padding-left:10px; }
-    .m-ed-num { font-family:'Fraunces',Georgia,serif; font-size:1.8rem; color:var(--acc); line-height:1; }
-    .m-ed-top { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; margin-bottom:6px; }
-    .m-ed-top h3 { font-size:1.45rem; }
-    .m-ed-tag { font-size:0.72rem; font-weight:700; text-transform:uppercase; letter-spacing:0.14em; color:var(--acc); padding:4px 10px; border:1px solid var(--bdr); border-radius:999px; }
-    .m-ed-main p { color:var(--muted); max-width:700px; }
-
-    /* Menu Style 3: Sticky Split Showcase */
-    .m-split-wrap { display:grid; grid-template-columns:0.95fr 1.05fr; gap:44px; align-items:start; }
-    .m-split-sticky { position:sticky; top:96px; }
-    .m-split-photo { margin-top:24px; border-radius:24px; overflow:hidden; height:360px; border:1px solid var(--bdr); }
-    .m-split-photo img { width:100%; height:100%; object-fit:cover; }
-    .m-split-list { display:grid; gap:18px; }
-    .m-split-item { padding:24px; border-radius:20px; background:var(--surf); border:1px solid var(--bdr); }
-    .m-split-item h3 { font-size:1.3rem; margin:10px 0 6px; }
-    .m-split-item p { color:var(--muted); font-size:0.94rem; }
-
-    /* Environment Bento Gallery */
-    .env-head { display:grid; grid-template-columns:1fr 1fr; gap:32px; align-items:end; margin-bottom:34px; }
-    .env-desc { color:var(--muted); font-size:1.04rem; }
-    .bento-gal { display:grid; grid-template-columns:repeat(4,1fr); grid-auto-rows:210px; gap:16px; }
-    .b-tile { position:relative; border-radius:22px; overflow:hidden; cursor:zoom-in; border:1px solid var(--bdr); }
-    .b-main { grid-column:span 2; grid-row:span 2; }
-    .b-wide { grid-column:span 2; }
-    .b-tile img { width:100%; height:100%; object-fit:cover; transition:transform 0.45s; }
-    .b-tile:hover img { transform:scale(1.06); }
-    .b-tile figcaption { position:absolute; bottom:14px; left:14px; padding:7px 14px; border-radius:999px; background:rgba(12,12,14,0.72); backdrop-filter:blur(10px); color:#fff; font-size:0.78rem; font-weight:600; }
-
-    /* Pull Quote Band */
-    .quote-band { padding:76px 0; text-align:center; border-top:1px solid var(--bdr); border-bottom:1px solid var(--bdr); background:radial-gradient(circle at 50% 50%, color-mix(in srgb, var(--acc) 14%, transparent), transparent 65%); }
-    .quote-band blockquote { font-size:clamp(1.6rem,3.4vw,2.7rem); line-height:1.22; max-width:880px; margin:0 auto 14px; }
-    .quote-meta { font-size:0.82rem; font-weight:700; text-transform:uppercase; letter-spacing:0.16em; color:var(--acc); }
-
-    /* Facilities Strip */
-    .fac-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:18px; margin-top:26px; }
-    .fac-card { padding:26px 22px; border-radius:20px; background:var(--surf); border:1px solid var(--bdr); }
-    .fac-idx { display:inline-block; font-family:'Fraunces',Georgia,serif; font-size:1.5rem; color:var(--acc); margin-bottom:12px; }
-    .fac-card h3 { font-size:1.15rem; margin-bottom:8px; }
-    .fac-card p { color:var(--muted); font-size:0.9rem; }
-
-    .press-strip { padding:28px 0; border-top:1px solid var(--bdr); border-bottom:1px solid var(--bdr); }
-    .press-inner { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px; }
-    .press-label { font-size:0.76rem; font-weight:700; text-transform:uppercase; letter-spacing:0.14em; color:var(--muted); }
-    .press-list { display:flex; flex-wrap:wrap; gap:10px; }
-    .press-pill { padding:8px 16px; border-radius:999px; background:var(--surf); border:1px solid var(--bdr); font-size:0.84rem; font-weight:600; }
-
-    /* 4 Distinct Location Architectures (ZERO 2x2 social-cards!) */
-    .loc-overlay-stage { position:relative; border-radius:28px; overflow:hidden; border:1px solid var(--bdr); min-height:460px; }
-    .loc-overlay-stage iframe { width:100%; height:460px; border:0; display:block; }
-    .loc-float-card { position:absolute; top:28px; left:28px; width:min(400px,calc(100% - 56px)); background:color-mix(in srgb, var(--surf) 94%, transparent); backdrop-filter:blur(16px); border:1px solid var(--bdr); border-radius:22px; padding:26px; box-shadow:0 20px 50px rgba(0,0,0,0.22); }
-    .loc-float-card h3 { font-size:1.45rem; margin-bottom:8px; }
-    .loc-addr { color:var(--muted); font-size:0.92rem; margin-bottom:12px; }
-    .loc-hrs { display:flex; align-items:center; gap:8px; font-size:0.88rem; font-weight:600; }
-    .loc-pill-row { display:flex; flex-wrap:wrap; gap:8px; margin-top:18px; }
-
-    .loc-ed-grid { display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:stretch; }
-    .dir-table { border-top:1px solid var(--bdr); margin-top:18px; }
-    .dir-row { display:flex; justify-content:space-between; align-items:center; gap:16px; padding:16px 0; border-bottom:1px solid var(--bdr); font-size:0.94rem; }
-    .dir-row span { font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.14em; color:var(--muted); }
-    .dir-row strong { text-align:right; max-width:65%; }
-    .dir-row a { color:var(--acc); font-weight:700; text-decoration:none; }
-    .map-tall { border-radius:24px; overflow:hidden; border:1px solid var(--bdr); min-height:380px; }
-    .map-tall iframe { width:100%; height:100%; min-height:380px; border:0; display:block; }
-
-    .dark-visit-ribbon { display:grid; grid-template-columns:1.1fr 0.9fr 1fr; gap:24px; background:var(--surf); border:1px solid var(--bdr); border-radius:22px; padding:28px; margin-bottom:20px; }
-    .dvr-col small { display:block; font-size:0.7rem; font-weight:700; letter-spacing:0.16em; color:var(--acc); margin-bottom:6px; }
-    .map-wide { border-radius:24px; overflow:hidden; border:1px solid var(--bdr); height:360px; }
-    .map-wide iframe { width:100%; height:100%; border:0; display:block; }
-
-    .loc-poster-grid { display:grid; grid-template-columns:1.1fr 0.9fr; gap:40px; align-items:center; }
-    .story-lead { color:var(--muted); font-size:1.04rem; margin-bottom:18px; }
-
-    /* FAQ & Studio/Venue Booking */
-    .faq-wrap { max-width:840px; }
-    .faq-list { display:grid; gap:12px; }
-    .faq-item { background:var(--surf); border:1px solid var(--bdr); border-radius:16px; overflow:hidden; }
-    .faq-q { width:100%; display:flex; align-items:center; justify-content:space-between; gap:16px; padding:18px 20px; background:none; border:none; color:var(--ink); font-size:1rem; font-weight:700; text-align:left; cursor:pointer; }
-    .faq-a { max-height:0; overflow:hidden; transition:max-height 0.25s ease; padding:0 20px; color:var(--muted); }
-    .faq-item.open .faq-a { max-height:220px; padding:0 20px 18px; }
-
-    .book-box { background:var(--surf); border:1px solid var(--bdr); border-radius:28px; padding:38px; display:grid; grid-template-columns:1fr 1fr; gap:32px; align-items:center; }
-    .wa-form { display:grid; gap:12px; }
-    .wa-form input,.wa-form textarea { width:100%; padding:13px 16px; border-radius:14px; border:1px solid var(--bdr); background:var(--bg); color:var(--ink); font-family:inherit; font-size:16px; }
-
-    footer { padding:42px 0 48px; border-top:1px solid var(--bdr); font-size:0.88rem; color:var(--muted); }
-    .foot-inner { display:flex; flex-wrap:wrap; justify-content:space-between; gap:16px; }
-
-    #lbModal { position:fixed; inset:0; background:rgba(0,0,0,0.92); z-index:200; display:none; align-items:center; justify-content:center; padding:24px; flex-direction:column; gap:14px; }
-    #lbModal.open { display:flex; }
-    #lbModal img { max-height:80vh; border-radius:16px; }
-    #lbCap { color:#fff; font-size:0.95rem; }
-    #lbClose { position:absolute; top:20px; right:20px; width:44px; height:44px; border-radius:50%; border:none; background:rgba(255,255,255,0.16); color:#fff; font-size:1.4rem; cursor:pointer; }
-
-    #hbBackdrop { position:fixed; inset:0; background:rgba(0,0,0,0.55); z-index:140; display:none; }
-    #hbBackdrop.open { display:block; }
-    #hbDrawer { position:fixed; top:0; right:-100%; width:min(320px,86vw); height:100dvh; background:var(--surf); color:var(--ink); z-index:150; padding:24px; transition:right 0.28s ease; display:flex; flex-direction:column; gap:18px; border-left:1px solid var(--bdr); }
-    #hbDrawer.open { right:0; }
-    #hbDrawer a { color:var(--ink); text-decoration:none; font-size:1.08rem; font-weight:700; padding:10px 0; border-bottom:1px solid var(--bdr); }
-
-
-.reveal { opacity:0; transform:translateY(18px); transition:opacity 0.55s ease, transform 0.55s ease; }
-    .reveal.in { opacity:1; transform:none; }
-
-    @media (max-width:920px) {
-      .d-nav, .cta-pill, .hdr-loc { display:none !important; }
-      .hb-btn { display:inline-flex !important; }
-      .hb-btn { display:inline-flex; }
-      .hero-split, .dim-stage, .bot-grid, .mag-grid, .clay-shell, .steel-top, .steel-grid, .m-photo-grid, .m-split-wrap, .env-head, .fac-grid, .loc-ed-grid, .dark-visit-ribbon, .loc-poster-grid, .book-box, .booking-bar { grid-template-columns:1fr; }
-      .bento-gal { grid-template-columns:1fr 1fr; grid-auto-rows:190px; }
-      .b-main, .b-wide { grid-column:span 2; grid-row:span 1; }
-      .m-split-sticky { position:static; }
-      .loc-float-card { position:static; width:100%; border-radius:0; border:none; border-top:1px solid var(--bdr); }
-      .loc-overlay-stage iframe { height:280px; }
-.clay-shell, .mag-frame, .book-box { padding:24px; }
-    }
-  
-    /* Top 3 Social Posts & Verified Google Reviews */
-    .soc-rev-sec { padding:76px 0; border-top:1px solid var(--bdr); }
+    /* Section 4: Top 3 Social Posts + Verified Google Reviews */
+    .soc-rev-sec { padding:76px 0; }
     .soc-rev-head { display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:18px; margin-bottom:28px; }
-    .soc-feed-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; margin-bottom:44px; }
-    .soc-post { display:flex; flex-direction:column; background:var(--surf); border:1px solid var(--bdr); border-radius:20px; overflow:hidden; color:var(--ink); text-decoration:none; transition:transform 0.24s, border-color 0.24s; }
-    .soc-post:hover { transform:translateY(-5px); border-color:var(--acc); }
+    .soc-feed-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; margin-bottom:36px; }
+    .soc-post { display:flex; flex-direction:column; background:#181816; border:1px solid var(--bdr); border-radius:18px; overflow:hidden; color:var(--white); text-decoration:none; transition:transform 0.24s, border-color 0.24s; }
+    .soc-post:hover { transform:translateY(-5px); border-color:var(--yellow); }
     .soc-post-top { display:flex; align-items:center; justify-content:space-between; padding:12px 16px; font-size:0.78rem; font-weight:700; border-bottom:1px solid var(--bdr); }
-    .soc-post-handle { display:inline-flex; align-items:center; gap:7px; color:var(--ink); }
-    .soc-post-badge { font-size:0.68rem; text-transform:uppercase; letter-spacing:0.12em; color:var(--acc); }
-    .soc-post-media { position:relative; aspect-ratio:4/3; overflow:hidden; background:var(--alt); }
-    .soc-post-media img { width:100%; height:100%; object-fit:cover; display:block; transition:transform 0.4s; }
-    .soc-post:hover .soc-post-media img { transform:scale(1.05); }
+    .soc-post-handle { display:inline-flex; align-items:center; gap:7px; }
+    .soc-post-badge { font-size:0.68rem; text-transform:uppercase; letter-spacing:0.12em; color:var(--yellow); }
+    .soc-post-media { aspect-ratio:4/3; overflow:hidden; }
+    .soc-post-media img { width:100%; height:100%; object-fit:cover; }
     .soc-post-body { padding:16px 18px 18px; display:flex; flex-direction:column; gap:8px; flex:1; }
-    .soc-post-body strong { font-size:0.98rem; line-height:1.35; }
-    .soc-post-body p { font-size:0.86rem; color:var(--muted); line-height:1.5; }
-    .soc-post-cta { margin-top:auto; padding-top:8px; display:inline-flex; align-items:center; gap:6px; font-size:0.78rem; font-weight:700; color:var(--acc); }
-
-    .g-rev-card { display:grid; grid-template-columns:1.15fr 0.85fr; gap:28px; align-items:center; background:var(--surf); border:1px solid var(--bdr); border-radius:24px; padding:30px 32px; }
+    .soc-post-body p { font-size:0.88rem; color:var(--muted); }
+    .soc-post-cta { margin-top:auto; display:inline-flex; align-items:center; gap:6px; font-size:0.8rem; font-weight:700; color:var(--yellow); }
+    .g-rev-card { display:grid; grid-template-columns:1.15fr 0.85fr; gap:24px; align-items:center; background:#181816; border:1px solid var(--bdr); border-radius:22px; padding:28px 32px; }
     .g-rev-stars { display:inline-flex; align-items:center; gap:4px; margin-bottom:10px; }
-    .g-rev-badge { display:inline-flex; align-items:center; gap:8px; font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.14em; color:var(--acc); margin-left:10px; }
-    .g-rev-card h3 { font-size:clamp(1.35rem,2.4vw,1.9rem); margin-bottom:8px; line-height:1.2; }
-    .g-rev-card p { color:var(--muted); font-size:0.94rem; }
+    .g-rev-badge { font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.14em; color:var(--yellow); margin-left:10px; }
     .g-rev-actions { display:flex; flex-wrap:wrap; gap:12px; justify-content:flex-end; }
-    @media (max-width:920px) {
-      .soc-feed-grid, .g-rev-card { grid-template-columns:1fr; }
-      .g-rev-actions { justify-content:flex-start; }
-      .g-rev-card { padding:24px; }
-    }
 
-  
+    /* Section 5: Location & FAQ (NO FORM FOR CAFES) */
+    .loc-sec { padding:64px 0 80px; border-top:1px solid var(--bdr); }
+    .loc-grid { display:grid; grid-template-columns:1fr 1.1fr; gap:36px; align-items:stretch; }
+    .dir-table { border-top:1px solid var(--bdr); margin:20px 0 24px; }
+    .dir-row { display:flex; justify-content:space-between; gap:16px; padding:15px 0; border-bottom:1px solid var(--bdr); font-size:0.94rem; }
+    .dir-row span { font-size:0.74rem; text-transform:uppercase; letter-spacing:0.14em; color:var(--yellow); font-weight:700; }
+    .dir-row strong { text-align:right; max-width:68%; }
+    .map-box { border-radius:20px; overflow:hidden; border:2px solid var(--white); min-height:340px; }
+    .map-box iframe { width:100%; height:100%; min-height:340px; border:0; display:block; }
+    .faq-sec { padding:56px 0 72px; }
+    .qa { border-bottom:1px solid #ffffff38; padding:18px 0; }
+    .qa summary { font-weight:700; font-size:1.12rem; cursor:pointer; list-style:none; display:flex; justify-content:space-between; align-items:center; }
+    .qa summary::after { content:'+'; color:var(--yellow); font-size:1.4rem; }
+    .qa[open] summary::after { content:'−'; }
+    .qa p { color:var(--muted); margin-top:10px; max-width:740px; }
+
+    footer { padding:36px 0 44px; border-top:1px solid var(--bdr); color:#ddd; font-size:0.88rem; }
+    .foot-in { display:flex; flex-wrap:wrap; justify-content:space-between; gap:14px; }
+
+    /* Lightbox + Mobile Drawer */
+    #lbModal { position:fixed; inset:0; background:rgba(0,0,0,0.92); z-index:200; display:none; align-items:center; justify-content:center; padding:24px; flex-direction:column; gap:12px; }
+    #lbModal.open { display:flex; }
+    #lbModal img { max-height:80vh; border-radius:12px; border:4px solid var(--white); }
+    #lbClose { position:absolute; top:20px; right:20px; width:44px; height:44px; border-radius:50%; border:none; background:var(--yellow); color:#111; font-size:1.4rem; font-weight:800; cursor:pointer; }
+    #hbBackdrop { position:fixed; inset:0; background:rgba(0,0,0,0.65); z-index:140; display:none; }
+    #hbBackdrop.open { display:block; }
+    #hbDrawer { position:fixed; top:0; right:-100%; width:min(320px,86vw); height:100dvh; background:#121211; color:var(--white); z-index:150; padding:24px; transition:right 0.28s ease; display:flex; flex-direction:column; gap:16px; border-left:2px solid var(--yellow); }
+    #hbDrawer.open { right:0; }
+    #hbDrawer a { color:var(--white); text-decoration:none; font-size:1.1rem; font-weight:700; padding:10px 0; border-bottom:1px solid var(--bdr); }
+
     /* Final Mobile Header Guard (Zero Double CTA on Mobile) */
     @media (max-width:920px) {
       .d-nav, .cta-pill, .hdr-loc, .wa-float { display:none !important; }
       .hb-btn { display:inline-flex !important; }
+      .hero-foot, .track-head, .pc-grid, .soc-feed-grid, .g-rev-card, .loc-grid { grid-template-columns:1fr; }
+      .track-rail { padding:28px 0 0 18px; border-radius:26px 0 0 0; }
+      .postcard { transform:none; }
+      .postcard-in, .m-body, .station-sign { padding:24px; }
+      .m-row { grid-template-columns:44px 1fr; }
+      .m-tag { grid-column:2; justify-self:start; }
+      .g-rev-actions { justify-content:flex-start; }
     }
   </style>
 </head>
 <body>
-  <div class="progress" id="progBar"></div>
-  <header class="hdr">
-    <div class="wrap hdr-inner">
-      <a class="brand" href="#">Ban Ke Cafe</a>
-      <div class="hdr-right">
-        <nav class="d-nav"><a href="#offerings">Menu</a><a href="#environment">Our Space</a><a href="#facilities">Highlights</a><a href="#location">Visit</a><a href="#faq">FAQ</a></nav>
-        <a class="cta-pill" href="https://wa.me/60165771828?text=Hi+Ban+Ke+Cafe%2C+I+would+like+to+check+availability+%2F+details." target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg><span>WhatsApp / Order</span></a>
-        <button class="hb-btn" id="hbOpen" aria-label="Open menu">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
-        </button>
-      </div>
-    </div>
+  <div class="ticker"><div class="crawl"><span>HAPPY MANSION PJ</span><span class="t-star">&#10022;</span><span>CRAFT COFFEE & TEAS</span><span class="t-star">&#10022;</span><span>FRI–SAT TILL 9PM</span><span class="t-star">&#10022;</span><span>SEKSYEN 17 FAVORITE</span><span class="t-star">&#10022;</span><span>HOUSE CAKES</span><span class="t-star">&#10022;</span><span>HAPPY MANSION PJ</span><span class="t-star">&#10022;</span><span>CRAFT COFFEE & TEAS</span><span class="t-star">&#10022;</span><span>FRI–SAT TILL 9PM</span><span class="t-star">&#10022;</span><span>SEKSYEN 17 FAVORITE</span><span class="t-star">&#10022;</span><span>HOUSE CAKES</span><span class="t-star">&#10022;</span><span>HAPPY MANSION PJ</span><span class="t-star">&#10022;</span><span>CRAFT COFFEE & TEAS</span><span class="t-star">&#10022;</span><span>FRI–SAT TILL 9PM</span><span class="t-star">&#10022;</span><span>SEKSYEN 17 FAVORITE</span><span class="t-star">&#10022;</span><span>HOUSE CAKES</span><span class="t-star">&#10022;</span><span>HAPPY MANSION PJ</span><span class="t-star">&#10022;</span><span>CRAFT COFFEE & TEAS</span><span class="t-star">&#10022;</span><span>FRI–SAT TILL 9PM</span><span class="t-star">&#10022;</span><span>SEKSYEN 17 FAVORITE</span><span class="t-star">&#10022;</span><span>HOUSE CAKES</span><span class="t-star">&#10022;</span></div></div>
+
+  <header class="nav">
+    <a class="stamp-logo" href="#">BAN KE</a>
+    <nav class="d-nav">
+      <a href="#example">In Action</a>
+      <a href="#highlights">Highlights</a>
+      <a href="#menu">Menu</a>
+      <a href="#social-highlights">Social</a>
+      <a href="#location">Visit</a>
+    </nav>
+    <a class="cta-pill" href="https://wa.me/60165771828?text=Hi+Ban+Ke+Cafe%2C+checking+today%27s+menu%21" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg><span>WhatsApp</span></a>
+    <button class="hb-btn" id="hbOpen" aria-label="Open menu">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="4" y1="9" x2="20" y2="9"/><line x1="4" y1="15" x2="20" y2="15"/></svg>
+    </button>
   </header>
 
   <div id="hbBackdrop"></div>
   <aside id="hbDrawer">
     <div style="display:flex;justify-content:space-between;align-items:center;">
-      <strong class="brand">Ban Ke Cafe</strong>
-      <button id="hbClose" aria-label="Close menu" style="width:44px;height:44px;border-radius:12px;border:1px solid var(--bdr);background:var(--alt);color:var(--ink);font-size:1.3rem;cursor:pointer;">&times;</button>
+      <span class="stamp-logo">BAN KE</span>
+      <button id="hbClose" aria-label="Close menu" style="width:44px;height:44px;border-radius:50%;border:1px solid var(--bdr);background:#1c1c1a;color:#fff;font-size:1.3rem;cursor:pointer;">&times;</button>
     </div>
-    <a href="#offerings" class="hb-link">Menu</a>
-    <a href="#environment" class="hb-link">Our Space & Gallery</a>
-    <a href="#facilities" class="hb-link">Highlights</a>
-    <a href="#location" class="hb-link">Location & Waze</a>
-    <a href="#faq" class="hb-link">FAQ</a>
-    <a class="btn-solid" style="margin-top:auto;border:none;" href="https://wa.me/60165771828?text=Hi+Ban+Ke+Cafe%2C+I+would+like+to+check+availability+%2F+details." target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg><span>WhatsApp / Order</span></a>
+    <a href="#example" class="hb-link">In Action</a>
+    <a href="#highlights" class="hb-link">Space Highlights</a>
+    <a href="#menu" class="hb-link">Menu</a>
+    <a href="#social-highlights" class="hb-link">Social &amp; Reviews</a>
+    <a href="#location" class="hb-link">Visit &amp; Waze</a>
+    <a class="pill-cta" style="margin-top:auto;justify-content:center;border:none;" href="https://waze.com/ul?q=Ban+Ke+Cafe%2C+Happy+Mansion%2C+BG-6+Block+B%2C+Jalan+17%2F13%2C+Seksyen+17%2C+46400+Petaling+Jaya%2C+Selangor&navigate=yes" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg><span>Open in Waze</span></a>
   </aside>
 
   <main>
-    
-<section class="hero-split">
-  <div class="split-left">
-    <span class="eyebrow">Petaling Jaya · Selangor</span>
-    <h1>Ban Ke Cafe</h1>
-    <p>Nestled in the beloved ground-floor row of Happy Mansion in Seksyen 17, Petaling Jaya, Ban Ke Cafe is a serene neighborhood sanctuary for craft coffee, cakes, and unhurried conversation.</p>
-    <div class="split-facts">
-      <div><small>ADDRESS</small>Happy Mansion, BG-6 Block B, Jalan 17/13, Seksyen 17, 46400 Petaling Jaya, Selangor</div>
-      <div><small>HOURS</small>Mon–Thu & Sun: 11:00 AM – 7:00 PM | Fri–Sat: 11:00 AM – 9:00 PM</div>
-    </div>
-    <div class="btn-row">
-      <a class="btn-solid" href="https://wa.me/60165771828?text=Hi+Ban+Ke+Cafe%2C+I+would+like+to+check+availability+%2F+details." target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg><span>WhatsApp / Order</span></a>
-      <a class="btn-line" href="https://waze.com/ul?q=Ban+Ke+Cafe%2C+Happy+Mansion%2C+BG-6+Block+B%2C+Jalan+17%2F13%2C+Seksyen+17%2C+46400+Petaling+Jaya%2C+Selangor&navigate=yes" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg><span>Open in Waze</span></a>
-    </div>
-  </div>
-  <div class="split-right"><img src="./hero.jpg" alt="Ban Ke Cafe" /></div>
-</section>
-    <div class="marquee-wrap"><div class="marquee-track"><span>Happy Mansion Seksyen 17</span><span class="dot">•</span><span>Craft Coffee & Teas</span><span class="dot">•</span><span>Weekend Evening Hours Till 9PM</span><span class="dot">•</span><span>Petaling Jaya Neighborhood Gem</span><span class="dot">•</span><span>Warm Cozy Seating</span><span class="dot">•</span><span>Happy Mansion Seksyen 17</span><span class="dot">•</span><span>Craft Coffee & Teas</span><span class="dot">•</span><span>Weekend Evening Hours Till 9PM</span><span class="dot">•</span><span>Petaling Jaya Neighborhood Gem</span><span class="dot">•</span><span>Warm Cozy Seating</span><span class="dot">•</span><span>Happy Mansion Seksyen 17</span><span class="dot">•</span><span>Craft Coffee & Teas</span><span class="dot">•</span><span>Weekend Evening Hours Till 9PM</span><span class="dot">•</span><span>Petaling Jaya Neighborhood Gem</span><span class="dot">•</span><span>Warm Cozy Seating</span><span class="dot">•</span></div></div>
-<section id="offerings" class="sec">
-  <div class="wrap">
-    <div class="sec-head-row">
-      <div><span class="eyebrow">Curated Menu</span><h2 class="sec-title">What Makes Ban Ke Cafe Special</h2></div>
-      <div class="tab-row"><button class="tab-btn active" data-cat="All">All</button><button class="tab-btn" data-cat="Coffee">Coffee</button><button class="tab-btn" data-cat="Tea & Specialty">Tea & Specialty</button><button class="tab-btn" data-cat="Desserts">Desserts</button><button class="tab-btn" data-cat="Mains">Mains</button><button class="tab-btn" data-cat="Space">Space</button><button class="tab-btn" data-cat="Contact">Contact</button></div>
-    </div>
-    <div class="m-ed-list"><article class="m-ed-row reveal" data-cat="Coffee">
-              <div class="m-ed-num">01</div>
-              <div class="m-ed-main">
-                <div class="m-ed-top"><h3>House Espresso & Filter Brews</h3><span class="m-ed-tag">Coffee</span></div>
-                <p>Thoughtfully dialed espresso drinks and smooth milk coffees served all day.</p>
-              </div>
-            </article><article class="m-ed-row reveal" data-cat="Tea & Specialty">
-              <div class="m-ed-num">02</div>
-              <div class="m-ed-main">
-                <div class="m-ed-top"><h3>Handcrafted Specialty Drinks</h3><span class="m-ed-tag">Tea & Specialty</span></div>
-                <p>Botanical teas, matcha lattes, and refreshing house-mixed coolers.</p>
-              </div>
-            </article><article class="m-ed-row reveal" data-cat="Desserts">
-              <div class="m-ed-num">03</div>
-              <div class="m-ed-main">
-                <div class="m-ed-top"><h3>Artisanal Cakes & Sweet Treats</h3><span class="m-ed-tag">Desserts</span></div>
-                <p>Rotating daily cakes and pastries made to pair with afternoon coffee.</p>
-              </div>
-            </article><article class="m-ed-row reveal" data-cat="Mains">
-              <div class="m-ed-num">04</div>
-              <div class="m-ed-main">
-                <div class="m-ed-top"><h3>Cozy Cafe Comfort Bites</h3><span class="m-ed-tag">Mains</span></div>
-                <p>Light savory plates and satisfying bowls crafted for lunch or casual weekend dinners.</p>
-              </div>
-            </article><article class="m-ed-row reveal" data-cat="Space">
-              <div class="m-ed-num">05</div>
-              <div class="m-ed-main">
-                <div class="m-ed-top"><h3>Relaxed Happy Mansion Corner</h3><span class="m-ed-tag">Space</span></div>
-                <p>Sunlit neighborhood seating at Block B, ideal for catching up or quiet reading.</p>
-              </div>
-            </article><article class="m-ed-row reveal" data-cat="Contact">
-              <div class="m-ed-num">06</div>
-              <div class="m-ed-main">
-                <div class="m-ed-top"><h3>Direct WhatsApp Reservations</h3><span class="m-ed-tag">Contact</span></div>
-                <p>Reach us at +60 16-577 1828 for table inquiries or takeaway pickups.</p>
-              </div>
-            </article></div>
-  </div>
-</section>
-<section id="environment" class="sec sec-alt">
-  <div class="wrap">
-    <div class="env-head reveal">
-      <div><span class="eyebrow">Atmosphere &amp; Vibe</span><h2 class="sec-title">Serene Ground-Floor Sanctuary at Happy Mansion</h2></div>
-      <p class="env-desc">Soft natural daylight, warm wood tones, and calm neighborhood energy — a favorite Petaling Jaya corner for slow coffee and quiet conversations.</p>
-    </div>
-    <div class="bento-gal">
-      <figure class="b-tile b-main gal-item reveal" data-src="./hero.jpg" data-cap="Ban Ke Cafe — Signature Space"><img src="./hero.jpg" alt="Ban Ke Cafe space" /><figcaption>Signature Atmosphere</figcaption></figure>
-      <figure class="b-tile gal-item reveal" data-src="./gallery-1.jpg" data-cap="Ban Ke Cafe — Craft & Details"><img src="./gallery-1.jpg" alt="Ban Ke Cafe detail" loading="lazy" decoding="async" /><figcaption>Craft & Details</figcaption></figure>
-      <figure class="b-tile gal-item reveal" data-src="./gallery-2.jpg" data-cap="Ban Ke Cafe — Interior & Vibe"><img src="./gallery-2.jpg" alt="Ban Ke Cafe interior" loading="lazy" decoding="async" /><figcaption>Interior & Vibe</figcaption></figure>
-      <figure class="b-tile b-wide gal-item reveal" data-src="./gallery-3.jpg" data-cap="Ban Ke Cafe — Experience"><img src="./gallery-3.jpg" alt="Ban Ke Cafe experience" loading="lazy" decoding="async" /><figcaption>The Experience</figcaption></figure>
-      <figure class="b-tile gal-item reveal" data-src="./gallery-4.jpg" data-cap="Signature Details"><img src="./gallery-4.jpg" alt="Signature details" loading="lazy" decoding="async" /><figcaption>Signature Details</figcaption></figure>
-      <figure class="b-tile gal-item reveal" data-src="./gallery-5.jpg" data-cap="Guest Moments"><img src="./gallery-5.jpg" alt="Guest moments" loading="lazy" decoding="async" /><figcaption>Guest Moments</figcaption></figure>
-    </div>
-  </div>
-</section>
-<section class="quote-band reveal">
-  <div class="wrap">
-    <blockquote>&ldquo;Unhurried afternoons, craft coffee, and warm Seksyen 17 charm at Happy Mansion.&rdquo;</blockquote>
-    <div class="quote-meta">Ban Ke Cafe · Petaling Jaya, Selangor</div>
-  </div>
-</section>
-<section id="facilities" class="sec">
-  <div class="wrap">
-    <span class="eyebrow">Space Highlights</span>
-    <h2 class="sec-title">Designed for Comfort & Quality</h2>
-    <div class="fac-grid"><div class="fac-card reveal"><span class="fac-idx">01</span><h3>Relaxed Dine-In Seating</h3><p>Comfortable ground-floor space at Happy Mansion Block B.</p></div><div class="fac-card reveal"><span class="fac-idx">02</span><h3>Weekend Late Hours</h3><p>Extended Friday & Saturday hours until 9:00 PM.</p></div><div class="fac-card reveal"><span class="fac-idx">03</span><h3>Craft Coffee & Cakes</h3><p>Dialed espresso, botanical teas, and daily house cakes.</p></div><div class="fac-card reveal"><span class="fac-idx">04</span><h3>Easy PJ Parking</h3><p>Public neighborhood bays right around Jalan 17/13.</p></div></div>
-  </div>
-</section><section class="press-strip"><div class="wrap press-inner"><span class="press-label">Featured & Verified On</span><div class="press-list"><div class="press-pill">Happy Mansion Seksyen 17</div><div class="press-pill">Petaling Jaya Cafe Guide</div><div class="press-pill">Linktree Official</div></div></div></section>
-<section id="location" class="sec sec-alt">
-  <div class="wrap loc-poster-grid">
-    <div class="map-tall reveal">
-      <iframe title="Map for Ban Ke Cafe" src="https://maps.google.com/maps?q=Ban+Ke+Cafe%2C+Happy+Mansion%2C+BG-6+Block+B%2C+Jalan+17%2F13%2C+Seksyen+17%2C+46400+Petaling+Jaya%2C+Selangor&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-    </div>
-    <div class="loc-poster-copy reveal">
-      <span class="eyebrow">Drop By Anytime</span>
-      <h2 class="sec-title">Petaling Jaya, Selangor</h2>
-      <p class="story-lead">Happy Mansion, BG-6 Block B, Jalan 17/13, Seksyen 17, 46400 Petaling Jaya, Selangor</p>
-      <p class="loc-hrs" style="margin-bottom:18px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>Mon–Thu & Sun: 11:00 AM – 7:00 PM | Fri–Sat: 11:00 AM – 9:00 PM</span></p>
-      <div class="btn-row">
-        <a class="btn-solid" href="https://waze.com/ul?q=Ban+Ke+Cafe%2C+Happy+Mansion%2C+BG-6+Block+B%2C+Jalan+17%2F13%2C+Seksyen+17%2C+46400+Petaling+Jaya%2C+Selangor&navigate=yes" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg><span>Open in Waze</span></a>
-        <a class="btn-line" href="https://www.google.com/maps/search/?api=1&query=Ban+Ke+Cafe%2C+Happy+Mansion%2C+BG-6+Block+B%2C+Jalan+17%2F13%2C+Seksyen+17%2C+46400+Petaling+Jaya%2C+Selangor" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Google Maps</span></a>
-        <a class="btn-line" href="https://linktr.ee/bankecafe" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg><span>linktr.ee/bankecafe</span></a>
+    <section class="hero">
+      <img src="./hero.jpg" alt="Ban Ke Cafe" class="hero-bg" />
+      <div class="hero-vig"></div>
+      <div class="hero-inner">
+        <div class="hero-top-row">
+          <span class="hand hero-note">Happy Mansion Seksyen 17 gem!</span>
+          <div class="mode-badge">FRESH<br />DAILY<br />PETALING</div>
+        </div>
+        <h1>Slow.<br />Warm.<br />Local.</h1>
+        <div class="hero-foot">
+          <p class="hero-lead">Nestled at ground floor Block B of Happy Mansion in Seksyen 17, Petaling Jaya — craft espresso, botanical teas, and unhurried neighborhood afternoons.</p>
+          <div class="dual-cta">
+            <a class="pill-cta" href="#menu">Explore Menu</a>
+            <a class="disc-cta" href="https://waze.com/ul?q=Ban+Ke+Cafe%2C+Happy+Mansion%2C+BG-6+Block+B%2C+Jalan+17%2F13%2C+Seksyen+17%2C+46400+Petaling+Jaya%2C+Selangor&navigate=yes" target="_blank" rel="noopener" aria-label="Open in Waze"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg></a>
+          </div>
+        </div>
       </div>
-    </div>
-  </div>
-</section><section id="faq" class="sec"><div class="wrap faq-wrap"><span class="eyebrow">Helpful Answers</span><h2 class="sec-title">Frequently Asked Questions</h2><div class="faq-list"><div class="faq-item"><button class="faq-q" type="button"><span>Where exactly is Ban Ke Cafe in Happy Mansion?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>We are located at Happy Mansion, BG-6 Block B, Jalan 17/13, Seksyen 17, 46400 Petaling Jaya, Selangor.</p></div></div><div class="faq-item"><button class="faq-q" type="button"><span>What are your opening hours?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>Monday to Thursday and Sunday: 11:00 AM – 7:00 PM. Friday and Saturday: 11:00 AM – 9:00 PM.</p></div></div><div class="faq-item"><button class="faq-q" type="button"><span>How can I contact Ban Ke Cafe?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>You can call or WhatsApp us at +60 16-577 1828, or view our latest links at linktr.ee/bankecafe.</p></div></div><div class="faq-item"><button class="faq-q" type="button"><span>Is parking available near Happy Mansion?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>Yes, public neighborhood parking bays are available right around Happy Mansion Block B.</p></div></div></div></div></section>
-  
-  <section id="social-highlights" class="soc-rev-sec">
-    <div class="wrap">
-      <div class="soc-rev-head">
-        <div>
-          <span class="eyebrow">Top 3 From Social Hub</span>
-          <h2 class="sec-title">Featured Posts · linktr.ee/bankecafe</h2>
-        </div>
-        <a class="btn-line" href="https://linktr.ee/bankecafe" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg><span>Follow linktr.ee/bankecafe</span></a>
-      </div>
-      <div class="soc-feed-grid">
-      <a class="soc-post" href="https://linktr.ee/bankecafe" target="_blank" rel="noopener">
-        <div class="soc-post-top">
-          <span class="soc-post-handle"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg><span>linktr.ee/bankecafe</span></span>
-          <span class="soc-post-badge">Pinned Highlight</span>
-        </div>
-        <div class="soc-post-media"><img src="./hero.jpg" alt="Ban Ke Cafe — Signature Experience at Ban Ke Cafe" style="object-position:center;" /></div>
-        <div class="soc-post-body">
-          <strong>Signature Experience at Ban Ke Cafe</strong>
-          <p>Explore our most-loved highlights, atmosphere, and latest updates directly on Social Hub.</p>
-          <span class="soc-post-cta">View on Social Hub <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></span>
-        </div>
-      </a>
-      <a class="soc-post" href="https://linktr.ee/bankecafe" target="_blank" rel="noopener">
-        <div class="soc-post-top">
-          <span class="soc-post-handle"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg><span>linktr.ee/bankecafe</span></span>
-          <span class="soc-post-badge">Community Favorite</span>
-        </div>
-        <div class="soc-post-media"><img src="./gallery-1.jpg" alt="Ban Ke Cafe — Inside Ban Ke Cafe" style="object-position:center;" loading="lazy" decoding="async" /></div>
-        <div class="soc-post-body">
-          <strong>Inside Ban Ke Cafe</strong>
-          <p>See real guest moments, space details, and behind-the-scenes snapshots shared with our community.</p>
-          <span class="soc-post-cta">View on Social Hub <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></span>
-        </div>
-      </a>
-      <a class="soc-post" href="https://linktr.ee/bankecafe" target="_blank" rel="noopener">
-        <div class="soc-post-top">
-          <span class="soc-post-handle"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg><span>linktr.ee/bankecafe</span></span>
-          <span class="soc-post-badge">Latest Update</span>
-        </div>
-        <div class="soc-post-media"><img src="./gallery-2.jpg" alt="Ban Ke Cafe — Seasonal Releases & Availability" style="object-position:center;" loading="lazy" decoding="async" /></div>
-        <div class="soc-post-body">
-          <strong>Seasonal Releases & Availability</strong>
-          <p>Follow linktr.ee/bankecafe on Social Hub for fresh announcements, hours, and booking openings.</p>
-          <span class="soc-post-cta">View on Social Hub <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></span>
-        </div>
-      </a>
-      </div>
+    </section>
 
-      <div class="g-rev-card">
-        <div>
-          <div class="g-rev-stars"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" style="flex-shrink:0;color:#F59E0B"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" style="flex-shrink:0;color:#F59E0B"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" style="flex-shrink:0;color:#F59E0B"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" style="flex-shrink:0;color:#F59E0B"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" style="flex-shrink:0;color:#F59E0B"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><span class="g-rev-badge">Google Maps Reviews</span></div>
-          <h3>Verified Guest Feedback for Ban Ke Cafe</h3>
-          <p>Read real, up-to-date customer reviews, visitor photos, and directions directly on Ban Ke Cafe&rsquo;s official Google Maps listing.</p>
-        </div>
-        <div class="g-rev-actions">
-          <a class="btn-solid" href="https://www.google.com/maps/search/?api=1&query=Ban+Ke+Cafe%2C+Happy+Mansion%2C+BG-6+Block+B%2C+Jalan+17%2F13%2C+Seksyen+17%2C+46400+Petaling+Jaya%2C+Selangor" target="_blank" rel="noopener"><span>Read Google Reviews</span> <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-          <a class="btn-line" href="https://linktr.ee/bankecafe" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg><span>Visit Social Hub</span></a>
+    <section id="example" class="track-sec">
+      <div class="wrap">
+        <div class="track-rail">
+          <div class="track-head">
+            <div>
+              <div class="kicker"><span class="k-num">1</span><span>In action &middot; Petaling Jaya, Selangor</span></div>
+              <h2 class="sec-h2">Inside <span class="ul-yel">BAN KE.</span></h2>
+            </div>
+            <p class="track-sub">Nestled at ground floor Block B of Happy Mansion in Seksyen 17, Petaling Jaya — craft espresso, botanical teas, and unhurried neighborhood afternoons.</p>
+          </div>
+          <div class="gallery" id="galTrack"><figure class="g-fig"><div class="creative poster gal-item" data-src="./hero.jpg" data-cap="Ban Ke Cafe — Neighborhood Pour">
+          <img src="./hero.jpg" alt="Ban Ke Cafe" />
+          <span class="c-tag-top">Ban Ke Cafe</span>
+          <div class="c-poster-txt">SLOW DAYS. GOOD BREWS.</div>
+        </div><figcaption><h3>Neighborhood Pour</h3><p>Balanced espresso and smooth milk coffees served at Happy Mansion.</p></figcaption></figure><figure class="g-fig"><div class="creative booking gal-item" data-src="./gallery-1.jpg" data-cap="Ban Ke Cafe — Tea & Cakes">
+          <span class="c-mini-kicker">Ban Ke Cafe</span>
+          <div class="c-book-hd">Afternoon treats.</div>
+          <div class="c-pills-3"><span class="cp-red">Hot</span><span>Iced</span><span>Box</span></div>
+          <div class="c-mini-photo"><img src="./gallery-1.jpg" alt="Tea & Cakes" loading="lazy" decoding="async" /></div>
+          <div class="c-dark-btn">Explore Menu</div>
+        </div><figcaption><h3>Tea & Cakes</h3><p>Rotating artisanal cakes and handcrafted botanical tea coolers.</p></figcaption></figure><figure class="g-fig"><div class="creative confirm gal-item" data-src="./gallery-2.jpg" data-cap="Ban Ke Cafe — Happy Mansion">
+          <div class="c-tilted-sheet">
+            <small>VISIT BAN KE CAFE</small>
+            <strong>Block B ground floor.</strong>
+            <div class="c-sheet-img"><img src="./gallery-2.jpg" alt="Happy Mansion" loading="lazy" decoding="async" /></div>
+          </div>
+          <span class="c-seal">&#10003;</span>
+        </div><figcaption><h3>Happy Mansion</h3><p>Sunlit neighborhood corner built for unhurried catch-ups and quiet reading.</p></figcaption></figure><figure class="g-fig"><div class="creative return-c gal-item" data-src="./gallery-3.jpg" data-cap="Ban Ke Cafe — Weekend Nights">
+          <img src="./gallery-3.jpg" alt="Weekend Nights" loading="lazy" decoding="async" class="c-bg-dim" />
+          <div class="c-ret-body">
+            <span class="c-mini-kicker" style="color:#ffca1b;">Ban Ke Cafe</span>
+            <div class="c-ret-hd">Stay till 9PM?</div>
+            <span class="c-yel-btn">Drop By Today</span>
+          </div>
+        </div><figcaption><h3>Weekend Nights</h3><p>Extended Friday and Saturday evening hours for cozy PJ dinners.</p></figcaption></figure></div>
+          <div class="gallery-controls">
+            <progress class="g-prog" id="galProg" value="1" max="4"></progress>
+            <button class="disc-btn disc-prev" id="galPrev" aria-label="Previous">&#8592;</button>
+            <button class="disc-btn disc-next" id="galNext" aria-label="Next">&#8594;</button>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
+    <section id="highlights" class="postcard-sec">
+      <div class="wrap">
+        <div class="postcard">
+          <div class="postcard-in">
+            <div class="kicker" style="color:#151515;"><span class="k-num">2</span><span>Our Space &amp; Highlights</span></div>
+            <h2>Why locals love Ban Ke Cafe.</h2>
+            <div class="pc-grid"><div class="pc-card"><span class="pc-dot">01</span><h3>Ground-Floor Seating</h3><p>Relaxed, accessible dining at Happy Mansion BG-6 Block B.</p></div><div class="pc-card"><span class="pc-dot">02</span><h3>Weekend Late Hours</h3><p>Open until 9:00 PM every Friday and Saturday.</p></div><div class="pc-card"><span class="pc-dot">03</span><h3>Direct WhatsApp Line</h3><p>Reach +60 16-577 1828 for quick takeaway or table checks.</p></div><div class="pc-card"><span class="pc-dot">04</span><h3>Neighborhood Parking</h3><p>Public Seksyen 17 bays right around Happy Mansion.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="mosaic-panel">
+      <div class="tiles"></div>
+      <div class="station-sign">
+        <div class="kicker" style="margin:0;"><span class="k-num">3</span><span>Curated Menu</span></div>
+        <h2>Ban Ke Cafe</h2>
+      </div>
+      <div class="m-body">
+        <div class="m-list"><div class="m-row"><span class="m-num">01</span><div class="m-info"><h3>House Espresso & Filter</h3><p>Thoughtfully dialed espresso pours and smooth iced lattes.</p></div><span class="m-tag">Coffee</span></div><div class="m-row"><span class="m-num">02</span><div class="m-info"><h3>Botanical Teas & Matcha</h3><p>Handcrafted matcha lattes and refreshing house-mixed tea coolers.</p></div><span class="m-tag">Specialty</span></div><div class="m-row"><span class="m-num">03</span><div class="m-info"><h3>Artisanal Daily Cakes</h3><p>Rotating slices made to pair effortlessly with afternoon coffee.</p></div><span class="m-tag">Dessert</span></div><div class="m-row"><span class="m-num">04</span><div class="m-info"><h3>Cozy Comfort Bites</h3><p>Light savory plates and satisfying bowls for lunch or weekend evenings.</p></div><span class="m-tag">Mains</span></div></div>
+      </div>
+    </section>
+
+    <section id="social-highlights" class="soc-rev-sec">
+      <div class="wrap">
+        <div class="soc-rev-head">
+          <div>
+            <div class="kicker"><span class="k-num">4</span><span>Top 3 Social Posts</span></div>
+            <h2 class="sec-h2">Featured &middot; linktr.ee/bankecafe</h2>
+          </div>
+          <a class="pill-cta" href="https://linktr.ee/bankecafe" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg><span>Follow linktr.ee/bankecafe</span></a>
+        </div>
+        <div class="soc-feed-grid"><a class="soc-post" href="https://linktr.ee/bankecafe" target="_blank" rel="noopener"><div class="soc-post-top"><span class="soc-post-handle"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg><span>linktr.ee/bankecafe</span></span><span class="soc-post-badge">Pinned</span></div><div class="soc-post-media"><img src="./gallery-3.jpg" alt="Ban Ke Cafe" loading="lazy" decoding="async" /></div><div class="soc-post-body"><strong>Inside Ban Ke Cafe</strong><p>Daily craft, pours, and atmosphere straight from our counter.</p><span class="soc-post-cta">View on Instagram <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></span></div></a><a class="soc-post" href="https://linktr.ee/bankecafe" target="_blank" rel="noopener"><div class="soc-post-top"><span class="soc-post-handle"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg><span>linktr.ee/bankecafe</span></span><span class="soc-post-badge">Favorite</span></div><div class="soc-post-media"><img src="./gallery-4.jpg" alt="Ban Ke Cafe" loading="lazy" decoding="async" /></div><div class="soc-post-body"><strong>Fresh From The Bar</strong><p>Guest moments and signature flavors in Petaling Jaya.</p><span class="soc-post-cta">View on Instagram <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></span></div></a><a class="soc-post" href="https://linktr.ee/bankecafe" target="_blank" rel="noopener"><div class="soc-post-top"><span class="soc-post-handle"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg><span>linktr.ee/bankecafe</span></span><span class="soc-post-badge">Update</span></div><div class="soc-post-media"><img src="./gallery-5.jpg" alt="Ban Ke Cafe" loading="lazy" decoding="async" /></div><div class="soc-post-body"><strong>Seasonal Drops</strong><p>Follow linktr.ee/bankecafe for new releases and cafe updates.</p><span class="soc-post-cta">View on Instagram <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></span></div></a></div>
+        <div class="g-rev-card">
+          <div>
+            <div class="g-rev-stars"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" style="flex-shrink:0;color:#ffca1b"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" style="flex-shrink:0;color:#ffca1b"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" style="flex-shrink:0;color:#ffca1b"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" style="flex-shrink:0;color:#ffca1b"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" style="flex-shrink:0;color:#ffca1b"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><span class="g-rev-badge">Google Maps Reviews</span></div>
+            <h3 style="font-size:1.5rem;margin-bottom:6px;">Verified Guest Feedback for Ban Ke Cafe</h3>
+            <p style="color:var(--muted);">Read real customer reviews, visitor photos, and directions directly on Google Maps.</p>
+          </div>
+          <div class="g-rev-actions">
+            <a class="pill-cta" href="https://www.google.com/maps/search/?api=1&query=Ban+Ke+Cafe%2C+Happy+Mansion%2C+BG-6+Block+B%2C+Jalan+17%2F13%2C+Seksyen+17%2C+46400+Petaling+Jaya%2C+Selangor" target="_blank" rel="noopener"><span>Read Google Reviews</span> <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="location" class="loc-sec">
+      <div class="wrap loc-grid">
+        <div>
+          <div class="kicker"><span class="k-num">5</span><span>Visit &amp; Directions</span></div>
+          <h2 class="sec-h2">Find us in Petaling Jaya.</h2>
+          <div class="dir-table">
+            <div class="dir-row"><span>Address</span><strong>Happy Mansion, BG-6 Block B, Jalan 17/13, Seksyen 17, 46400 Petaling Jaya, Selangor</strong></div>
+            <div class="dir-row"><span>Hours</span><strong>Mon–Thu & Sun: 11AM–7PM | Fri–Sat: 11AM–9PM</strong></div>
+            <div class="dir-row"><span>Contact</span><strong>+60 16-577 1828</strong></div>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:12px;">
+            <a class="pill-cta" href="https://waze.com/ul?q=Ban+Ke+Cafe%2C+Happy+Mansion%2C+BG-6+Block+B%2C+Jalan+17%2F13%2C+Seksyen+17%2C+46400+Petaling+Jaya%2C+Selangor&navigate=yes" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg><span>Open in Waze</span></a>
+            <a class="pill-cta" style="background:var(--white);" href="https://www.google.com/maps/search/?api=1&query=Ban+Ke+Cafe%2C+Happy+Mansion%2C+BG-6+Block+B%2C+Jalan+17%2F13%2C+Seksyen+17%2C+46400+Petaling+Jaya%2C+Selangor" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Google Maps</span></a>
+          </div>
+        </div>
+        <div class="map-box"><iframe title="Map for Ban Ke Cafe" src="https://maps.google.com/maps?q=Ban+Ke+Cafe%2C+Happy+Mansion%2C+BG-6+Block+B%2C+Jalan+17%2F13%2C+Seksyen+17%2C+46400+Petaling+Jaya%2C+Selangor&output=embed" loading="lazy"></iframe></div>
+      </div>
+    </section>
+
+    <section id="faq" class="faq-sec">
+      <div class="wrap">
+        <div class="kicker"><span class="k-num">6</span><span>Quick Answers</span></div>
+        <h2 class="sec-h2" style="margin-bottom:24px;">FAQ</h2>
+        <details class="qa"><summary>Where in Happy Mansion is Ban Ke Cafe?</summary><p>BG-6, Block B, Jalan 17/13, Seksyen 17, 46400 Petaling Jaya, Selangor.</p></details><details class="qa"><summary>What are your opening hours?</summary><p>Mon–Thu & Sun: 11AM–7PM; Fri–Sat: 11AM–9PM.</p></details><details class="qa"><summary>How can I contact Ban Ke Cafe?</summary><p>Call or WhatsApp +60 16-577 1828 or visit linktr.ee/bankecafe.</p></details>
+      </div>
+    </section>
   </main>
 
-  <footer>
-    <div class="wrap foot-inner">
-      <div><strong>Ban Ke Cafe</strong> · Happy Mansion, BG-6 Block B, Jalan 17/13, Seksyen 17, 46400 Petaling Jaya, Selangor</div>
-      <div>Mon–Thu & Sun: 11:00 AM – 7:00 PM | Fri–Sat: 11:00 AM – 9:00 PM</div>
-    </div>
-  </footer>
-<div id="lbModal">
-    <button id="lbClose" aria-label="Close">&times;</button>
-    <img id="lbImg" src="" alt="" />
-    <div id="lbCap"></div>
-  </div>
+  <footer><div class="wrap foot-in"><strong>Ban Ke Cafe</strong><span>Happy Mansion, BG-6 Block B, Jalan 17/13, Seksyen 17, 46400 Petaling Jaya, Selangor</span></div></footer>
+
+  <div id="lbModal"><button id="lbClose" aria-label="Close">&times;</button><img id="lbImg" src="" alt="" /><div id="lbCap" style="color:#fff;"></div></div>
 
   <script>
-    window.addEventListener('scroll', () => {
-      const h = document.documentElement.scrollHeight - window.innerHeight;
-      document.getElementById('progBar').style.width = h > 0 ? (window.scrollY / h * 100) + '%' : '0%';
+    const trk = document.getElementById('galTrack'), prog = document.getElementById('galProg');
+    const stepW = () => (trk.querySelector('.g-fig')?.offsetWidth || 340) + 24;
+    document.getElementById('galNext').addEventListener('click', () => trk.scrollBy({ left: stepW(), behavior: 'smooth' }));
+    document.getElementById('galPrev').addEventListener('click', () => trk.scrollBy({ left: -stepW(), behavior: 'smooth' }));
+    trk.addEventListener('scroll', () => {
+      const maxS = trk.scrollWidth - trk.clientWidth;
+      prog.value = maxS > 0 ? 1 + (trk.scrollLeft / maxS) * 3 : 1;
     }, { passive: true });
 
-    const obs = new IntersectionObserver((entries) => {
-      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); });
-    }, { threshold: 0.08 });
-    document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
-
-    document.querySelectorAll('.tab-btn').forEach(btn => {
-      btn.addEventListener('click', () => {
-        document.querySelectorAll('.tab-btn').forEach(x => x.classList.remove('active'));
-        btn.classList.add('active');
-        const cat = btn.dataset.cat;
-        document.querySelectorAll('[data-cat]').forEach(card => {
-          if (!card.classList.contains('tab-btn')) {
-            card.style.display = (cat === 'All' || card.dataset.cat === cat) ? '' : 'none';
-          }
-        });
-      });
-    });
-
-    document.querySelectorAll('.faq-q').forEach(q => {
-      q.addEventListener('click', () => q.parentElement.classList.toggle('open'));
-    });
-
     const lb = document.getElementById('lbModal'), lbImg = document.getElementById('lbImg'), lbCap = document.getElementById('lbCap');
-    document.querySelectorAll('.gal-item').forEach(item => {
-      item.addEventListener('click', () => {
-        lbImg.src = item.dataset.src; lbCap.textContent = item.dataset.cap; lb.classList.add('open');
-      });
-    });
+    document.querySelectorAll('.gal-item').forEach(el => el.addEventListener('click', () => { lbImg.src = el.dataset.src; lbCap.textContent = el.dataset.cap; lb.classList.add('open'); }));
     const closeLb = () => lb.classList.remove('open');
     document.getElementById('lbClose').addEventListener('click', closeLb);
     lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
     document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
 
     const drw = document.getElementById('hbDrawer'), bkd = document.getElementById('hbBackdrop');
-    const toggleHb = (open) => { drw.classList.toggle('open', open); bkd.classList.toggle('open', open); };
+    const toggleHb = (o) => { drw.classList.toggle('open', o); bkd.classList.toggle('open', o); };
     document.getElementById('hbOpen').addEventListener('click', () => toggleHb(true));
     document.getElementById('hbClose').addEventListener('click', () => toggleHb(false));
     bkd.addEventListener('click', () => toggleHb(false));
     document.querySelectorAll('.hb-link').forEach(a => a.addEventListener('click', () => toggleHb(false)));
-const waF = document.getElementById('waForm');
-    if (waF) {
-      waF.addEventListener('submit', (e) => {
-        e.preventDefault();
-        const msg = `Hi Ban Ke Cafe, my name is ${document.getElementById('fName').value}. Inquiry: ${document.getElementById('fTopic').value}. Notes: ${document.getElementById('fNote').value}`;
-        const target = "https://wa.me/60165771828" ? `https://wa.me/60165771828?text=${encodeURIComponent(msg)}` : "https://linktr.ee/bankecafe";
-        window.open(target, '_blank', 'noopener');
-      });
-    }
   </script>
 </body>
 </html>
