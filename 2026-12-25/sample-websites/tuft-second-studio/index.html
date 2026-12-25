@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#FFFCF7" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="pinterest-design" content="P165 — Creative Studio Bold Playful Modern — Swiss Tactile Yarn & Coral" />
+  <meta property="og:title" content="Tuft Second Studio | DIY Rug Tufting in Seksyen 19, PJ" />
+  <meta property="og:description" content="Beginner-friendly DIY rug tufting, tufted mirrors & wall hangings at 19 Sentral (The Hub SS2), Petaling Jaya. Book via WhatsApp." />
+  <meta property="og:image" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-25/sample-websites/tuft-second-studio/hero.jpg" />
+  <meta property="og:url" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-25/sample-websites/tuft-second-studio/" />
+  <meta property="og:type" content="website" />
+  <title>Tuft Second Studio — DIY Rug Tufting Workshop | Seksyen 19, PJ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#FFFCF7; --surf:#FFFFFF; --alt:#FFF1EC; --ink:#19181A; --muted:#5B575E; --acc:#FF5A3C; --acc2:#F5B82E; --bdr:rgba(25,24,26,0.14); }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    img { display:block; max-width:100%; }
+    html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; overflow-x:clip; }
+    body { font-family:'Space Grotesk',sans-serif; background:var(--bg); color:var(--ink); line-height:1.62; overflow-x:clip; padding-bottom:env(safe-area-inset-bottom); }
+    h1,h2,h3,.brand { font-family:'Syne',sans-serif; font-weight:800; letter-spacing:-0.03em; line-height:0.98; }
+    .wrap { width:min(1180px,92%); margin:0 auto; }
+    .progress { position:fixed; top:0; left:0; height:4px; width:0; background:var(--acc); z-index:150; }
+
+    /* Swiss Pill Sticky Header */
+    .hdr { position:sticky; top:0; z-index:80; background:rgba(255,252,247,0.92); backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px); border-bottom:1px solid var(--bdr); padding-top:env(safe-area-inset-top); }
+    .hdr-inner { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:13px 0; }
+    .brand { font-size:1.35rem; color:var(--ink); text-decoration:none; white-space:nowrap; }
+    .d-nav { display:flex; gap:20px; align-items:center; }
+    .d-nav a { color:var(--ink); text-decoration:none; font-size:0.88rem; font-weight:600; }
+    .d-nav a:hover { color:var(--acc); }
+    .cta-pill { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:10px 18px; border-radius:999px; background:var(--acc); color:#fff; font-weight:700; font-size:0.85rem; text-decoration:none; min-height:44px; flex-shrink:0; }
+    .hb-btn { display:none; width:44px; height:44px; border-radius:14px; border:1.5px solid var(--ink); background:var(--surf); color:var(--ink); align-items:center; justify-content:center; cursor:pointer; }
+
+    /* Swiss Inline-Pill Headline Hero */
+    .hero-swiss { padding:56px 0 68px; }
+    .swiss-tag { display:inline-flex; align-items:center; gap:8px; padding:6px 14px; border-radius:999px; background:var(--acc2); color:var(--ink); font-size:0.78rem; font-weight:700; text-transform:uppercase; letter-spacing:0.1em; margin-bottom:18px; }
+    .hero-swiss h1 { font-size:clamp(2.8rem,6.5vw,5.4rem); margin-bottom:20px; }
+    .inline-pill { display:inline-flex; align-items:center; justify-content:center; line-height:0; font-size:0; overflow:hidden; width:clamp(100px,13vw,168px); height:clamp(46px,5.8vw,74px); border-radius:999px; vertical-align:middle; margin:0 6px; border:2px solid var(--ink); }
+    .inline-pill img { display:block; width:100%; height:100%; object-fit:cover; object-position:center; }
+    .swiss-sub { display:grid; grid-template-columns:1fr 1fr; gap:28px; align-items:center; margin-top:26px; }
+    .swiss-sub p { color:var(--muted); font-size:1.04rem; max-width:520px; }
+    .btn-row { display:flex; flex-wrap:wrap; gap:12px; }
+    .btn-solid, .btn-line { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:12px 22px; border-radius:999px; font-weight:700; font-size:0.9rem; text-decoration:none; min-height:44px; cursor:pointer; border:none; }
+    .btn-solid { background:var(--acc); color:#fff; }
+    .btn-line { background:var(--surf); color:var(--ink); border:1.5px solid var(--ink); }
+
+    .hero-collage { display:grid; grid-template-columns:1.3fr 0.7fr; gap:16px; margin-top:34px; }
+    .col-main, .col-side { border-radius:26px; overflow:hidden; border:1.5px solid var(--ink); height:390px; }
+    .col-main img, .col-side img { width:100%; height:100%; object-fit:cover; }
+
+    .marquee-wrap { overflow:hidden; background:var(--ink); color:var(--acc2); padding:13px 0; }
+    .marquee-track { display:flex; gap:24px; white-space:nowrap; font-size:0.84rem; font-weight:700; text-transform:uppercase; letter-spacing:0.14em; animation:marq 26s linear infinite; }
+    @keyframes marq { from { transform:translateX(0); } to { transform:translateX(-33.33%); } }
+
+    .sec { padding:76px 0; }
+    .sec-alt { background:var(--alt); }
+    .sec-head { display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:18px; margin-bottom:30px; }
+    .sec-title { font-size:clamp(2rem,4vw,3.1rem); }
+    .tab-row { display:flex; flex-wrap:wrap; gap:8px; }
+    .tab-btn { padding:10px 18px; border-radius:999px; border:1.5px solid var(--ink); background:var(--surf); color:var(--ink); font-weight:700; font-size:0.84rem; cursor:pointer; min-height:44px; }
+    .tab-btn.active { background:var(--acc); color:#fff; border-color:var(--acc); }
+
+    /* Workshop Cards + 4-Step Timeline */
+    .craft-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-bottom:38px; }
+    .c-card { background:var(--surf); border:1.5px solid var(--ink); border-radius:22px; overflow:hidden; transition:transform 0.22s; }
+    .c-card:hover { transform:translateY(-4px); }
+    .c-card img { width:100%; height:210px; object-fit:cover; border-bottom:1.5px solid var(--ink); }
+    .c-body { padding:20px; }
+    .c-tag { font-size:0.74rem; font-weight:700; text-transform:uppercase; color:var(--acc); display:block; margin-bottom:6px; }
+    .c-body h3 { font-size:1.3rem; margin-bottom:6px; }
+    .c-body p { color:var(--muted); font-size:0.9rem; }
+
+    .step-strip { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; }
+    .step-box { background:var(--surf); border:1.5px solid var(--ink); border-radius:18px; padding:20px; }
+    .step-num { display:inline-flex; width:34px; height:34px; border-radius:50%; background:var(--acc2); color:var(--ink); align-items:center; justify-content:center; font-weight:800; margin-bottom:10px; }
+    .step-box h3 { font-size:1.1rem; margin-bottom:4px; }
+    .step-box p { color:var(--muted); font-size:0.86rem; }
+
+    .bento-gal { display:grid; grid-template-columns:repeat(4,1fr); grid-auto-rows:200px; gap:14px; }
+    .b-tile { position:relative; border-radius:20px; overflow:hidden; cursor:zoom-in; border:1.5px solid var(--ink); }
+    .b-main { grid-column:span 2; grid-row:span 2; }
+    .b-wide { grid-column:span 2; }
+    .b-tile img { width:100%; height:100%; object-fit:cover; transition:transform 0.4s; }
+    .b-tile:hover img { transform:scale(1.06); }
+    .b-tile figcaption { position:absolute; bottom:10px; left:10px; padding:4px 12px; border-radius:999px; background:var(--ink); color:#fff; font-size:0.75rem; font-weight:700; }
+
+    .press-strip { padding:22px 0; background:var(--ink); color:#fff; }
+    .press-inner { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; }
+    .press-list { display:flex; flex-wrap:wrap; gap:8px; }
+    .press-pill { background:rgba(255,255,255,0.12); border:1px solid rgba(255,255,255,0.22); padding:7px 14px; border-radius:999px; font-size:0.82rem; font-weight:600; }
+
+    .soc-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+    .soc-card { background:var(--surf); border:1.5px solid var(--ink); border-radius:20px; overflow:hidden; text-decoration:none; color:var(--ink); display:flex; flex-direction:column; }
+    .soc-top { display:flex; justify-content:space-between; padding:12px 16px; border-bottom:1px solid var(--bdr); font-size:0.78rem; font-weight:700; }
+    .soc-media { aspect-ratio:4/3; overflow:hidden; }
+    .soc-media img { width:100%; height:100%; object-fit:cover; }
+    .soc-body { padding:16px; }
+    .soc-body p { color:var(--muted); font-size:0.88rem; margin-top:4px; }
+
+    /* Interactive Booking + Coral Floating Map */
+    .book-grid { display:grid; grid-template-columns:0.95fr 1.05fr; gap:24px; align-items:stretch; }
+    .book-form { background:var(--surf); border:1.5px solid var(--ink); border-radius:24px; padding:28px; display:grid; gap:14px; }
+    .f-grp label { display:block; font-size:0.82rem; font-weight:700; text-transform:uppercase; margin-bottom:5px; }
+    .f-grp input, .f-grp select { width:100%; min-height:44px; padding:10px 12px; border:1.5px solid var(--ink); border-radius:12px; background:var(--bg); color:var(--ink); font-family:inherit; font-size:16px; }
+    .loc-stage { position:relative; border-radius:24px; overflow:hidden; border:1.5px solid var(--ink); min-height:420px; }
+    .loc-stage iframe { width:100%; height:100%; min-height:420px; border:0; display:block; }
+    .loc-coral { position:absolute; bottom:18px; left:18px; right:18px; background:var(--acc); color:#fff; border-radius:18px; padding:18px 20px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; }
+
+    .faq-list { display:grid; gap:12px; max-width:860px; }
+    .faq-item { background:var(--surf); border:1.5px solid var(--ink); border-radius:16px; overflow:hidden; }
+    .faq-q { width:100%; display:flex; justify-content:space-between; align-items:center; gap:16px; padding:18px 20px; background:none; border:none; color:var(--ink); font-family:inherit; font-size:1rem; font-weight:700; text-align:left; cursor:pointer; min-height:44px; }
+    .faq-a { max-height:0; overflow:hidden; transition:max-height 0.25s ease; padding:0 20px; color:var(--muted); font-size:0.94rem; }
+    .faq-item.open .faq-a { max-height:200px; padding:0 20px 18px; }
+
+    footer { padding:40px 0 48px; border-top:1.5px solid var(--ink); color:var(--muted); font-size:0.88rem; }
+    .foot-inner { display:flex; flex-wrap:wrap; justify-content:space-between; gap:16px; }
+
+    #lbModal { position:fixed; inset:0; background:rgba(25,24,26,0.94); z-index:200; display:none; align-items:center; justify-content:center; padding:24px; flex-direction:column; gap:12px; }
+    #lbModal.open { display:flex; }
+    #lbModal img { max-height:80vh; border-radius:16px; }
+    #lbCap { color:#fff; }
+    #lbClose { position:absolute; top:20px; right:20px; width:44px; height:44px; border-radius:50%; border:none; background:rgba(255,255,255,0.16); color:#fff; font-size:1.4rem; cursor:pointer; }
+
+    #hbBackdrop { position:fixed; inset:0; background:rgba(0,0,0,0.55); z-index:140; display:none; }
+    #hbBackdrop.open { display:block; }
+    #hbDrawer { position:fixed; top:0; right:-100%; width:min(320px,86vw); height:100dvh; background:var(--bg); color:var(--ink); z-index:150; padding:24px; transition:right 0.28s ease; display:flex; flex-direction:column; gap:16px; border-left:2px solid var(--ink); }
+    #hbDrawer.open { right:0; }
+    #hbDrawer a { color:var(--ink); text-decoration:none; font-size:1.05rem; font-weight:700; padding:10px 0; border-bottom:1px solid var(--bdr); min-height:44px; display:flex; align-items:center; }
+
+    .reveal { opacity:0; transform:translateY(16px); transition:opacity 0.5s ease, transform 0.5s ease; }
+    .reveal.in { opacity:1; transform:none; }
+
+    @media (max-width:920px) {
+      .swiss-sub, .hero-collage, .craft-grid, .step-strip, .soc-grid, .book-grid { grid-template-columns:1fr; }
+      .col-main, .col-side { height:260px; }
+      .bento-gal { grid-template-columns:1fr 1fr; grid-auto-rows:170px; }
+      .b-main, .b-wide { grid-column:span 2; grid-row:span 1; }
+      .loc-coral { position:static; border-radius:0; }
+    }
+    @media (max-width:920px) { .d-nav, .cta-pill, .hdr-loc, .wa-float { display:none !important; } .hb-btn { display:inline-flex !important; } }
+  </style>
+</head>
+<body>
+  <div class="progress" id="progBar"></div>
+  <header class="hdr">
+    <div class="wrap hdr-inner">
+      <a class="brand" href="#">TUFT SECOND</a>
+      <nav class="d-nav">
+        <a href="#offerings">Workshops</a>
+        <a href="#space">Studio</a>
+        <a href="#book">Book Slot</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="cta-pill" href="https://wa.me/60174760902" target="_blank" rel="noopener">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+        <span>WhatsApp Booking</span>
+      </a>
+      <button class="hb-btn" id="hbOpen" aria-label="Open menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div id="hbBackdrop"></div>
+  <aside id="hbDrawer">
+    <div style="display:flex;justify-content:space-between;align-items:center;">
+      <strong class="brand">TUFT SECOND</strong>
+      <button id="hbClose" aria-label="Close menu" style="width:44px;height:44px;border-radius:12px;border:1.5px solid var(--ink);background:var(--surf);color:var(--ink);font-size:1.3rem;cursor:pointer;">&times;</button>
+    </div>
+    <a href="#offerings" class="hb-link">Workshops &amp; Process</a>
+    <a href="#space" class="hb-link">Studio Gallery</a>
+    <a href="#book" class="hb-link">Book Slot &amp; Location</a>
+    <a href="#faq" class="hb-link">FAQ</a>
+    <a class="btn-solid" style="margin-top:auto;" href="https://wa.me/60174760902" target="_blank" rel="noopener">WhatsApp +60 17-476 0902</a>
+  </aside>
+
+  <main>
+    <section class="hero-swiss">
+      <div class="wrap">
+        <span class="swiss-tag">19 Sentral (The Hub @ SS2) &middot; Seksyen 19, PJ</span>
+        <h1>Tuft Your <span class="inline-pill"><img src="./hero.jpg" alt="Tufting yarn texture" /></span> Own Custom Rug.</h1>
+        <div class="swiss-sub">
+          <p>Step into Tuft Second Studio at C-05-3A, 19 Sentral for therapeutic, beginner-friendly DIY rug tufting, custom mirrors, and wall art — complete with colorful yarns, patient guidance, and light refreshments.</p>
+          <div class="btn-row">
+            <a class="btn-solid" href="#book">Reserve Workshop Slot</a>
+            <a class="btn-line" href="https://www.instagram.com/tuftsecond/" target="_blank" rel="noopener">@tuftsecond</a>
+          </div>
+        </div>
+        <div class="hero-collage">
+          <div class="col-main"><img src="./hero.jpg" alt="Tuft Second Studio rug tufting frame in Petaling Jaya" /></div>
+          <div class="col-side"><img src="./gallery-1.jpg" alt="Colorful yarn wall at Tuft Second Studio" /></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee-wrap">
+      <div class="marquee-track">
+        <span>DIY RUG TUFTING</span><span>&bull;</span><span>CUSTOM TUFTED MIRRORS</span><span>&bull;</span><span>WALL HANGINGS</span><span>&bull;</span><span>BUDDY &amp; GROUP PROMOS</span><span>&bull;</span><span>COMPLIMENTARY REFRESHMENTS</span><span>&bull;</span>
+        <span>DIY RUG TUFTING</span><span>&bull;</span><span>CUSTOM TUFTED MIRRORS</span><span>&bull;</span><span>WALL HANGINGS</span><span>&bull;</span><span>BUDDY &amp; GROUP PROMOS</span><span>&bull;</span><span>COMPLIMENTARY REFRESHMENTS</span><span>&bull;</span>
+      </div>
+    </div>
+
+    <section id="offerings" class="sec">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <h2 class="sec-title">Workshops &amp; Craft Process</h2>
+          </div>
+          <div class="tab-row">
+            <button class="tab-btn active" data-cat="All">All</button>
+            <button class="tab-btn" data-cat="Rugs">Rugs &amp; Wall</button>
+            <button class="tab-btn" data-cat="Mirrors">Mirrors</button>
+            <button class="tab-btn" data-cat="Group">Group Dates</button>
+          </div>
+        </div>
+        <div class="craft-grid">
+          <article class="c-card reveal" data-cat="Rugs"><img src="./gallery-2.jpg" alt="DIY Custom Tufted Rugs" loading="lazy" decoding="async" /><div class="c-body"><span class="c-tag">Most Popular</span><h3>Custom Tufted Rugs</h3><p>Choose from compact beginner frames or bold statement rug sizes with full yarn color wall access.</p></div></article>
+          <article class="c-card reveal" data-cat="Mirrors"><img src="./gallery-3.jpg" alt="Tufted Decorative Mirrors" loading="lazy" decoding="async" /><div class="c-body"><span class="c-tag">Home Decor</span><h3>Tufted Mirrors &amp; Hangings</h3><p>Frame wavy organic mirrors or playful wall art pieces tailored to your bedroom aesthetic.</p></div></article>
+          <article class="c-card reveal" data-cat="Group"><img src="./gallery-4.jpg" alt="Buddy and Team Building Tufting" loading="lazy" decoding="async" /><div class="c-body"><span class="c-tag">Dates &amp; Teams</span><h3>Buddy &amp; Corporate Sessions</h3><p>Frequent buddy discounts and private studio bookings for weekend dates and team-building.</p></div></article>
+        </div>
+        <div class="step-strip">
+          <div class="step-box reveal"><span class="step-num">1</span><h3>Sketch &amp; Project</h3><p>Trace your favorite illustration or pattern directly onto stretched tufting cloth.</p></div>
+          <div class="step-box reveal"><span class="step-num">2</span><h3>Tuft With Guidance</h3><p>Our patient instructors coach you on handling the tufting gun comfortably.</p></div>
+          <div class="step-box reveal"><span class="step-num">3</span><h3>Snack &amp; Bond</h3><p>Enjoy complimentary light snacks and refreshments while filling in vibrant colors.</p></div>
+          <div class="step-box reveal"><span class="step-num">4</span><h3>Finish &amp; Shave</h3><p>Backings and clean sculptural trimming turn your artwork into a lush finished rug.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="press-strip">
+      <div class="wrap press-inner">
+        <span style="font-weight:700;text-transform:uppercase;letter-spacing:0.12em;font-size:0.78rem;">Featured &amp; Verified On</span>
+        <div class="press-list">
+          <div class="press-pill">Zafigo</div>
+          <div class="press-pill">The Interview Asia</div>
+          <div class="press-pill">PopDaily MY</div>
+          <div class="press-pill">Lemon8 MY</div>
+          <div class="press-pill">Settlers Directory</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="space" class="sec sec-alt">
+      <div class="wrap">
+        <div class="sec-head">
+          <div><h2 class="sec-title">Our Space at 19 Sentral</h2></div>
+        </div>
+        <div class="bento-gal">
+          <figure class="b-tile b-main gal-item reveal" data-src="./hero.jpg" data-cap="Tuft Second Studio — Cozy Minimalist Tufting Frames"><img src="./hero.jpg" alt="Tufting studio" loading="lazy" decoding="async" /><figcaption>Tufting Frames</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-1.jpg" data-cap="Curated Pastel & Bold Yarn Bar"><img src="./gallery-1.jpg" alt="Yarn wall" loading="lazy" decoding="async" /><figcaption>Yarn Palette</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-2.jpg" data-cap="Handmade Custom Rugs"><img src="./gallery-2.jpg" alt="Tufted rugs" loading="lazy" decoding="async" /><figcaption>Custom Rugs</figcaption></figure>
+          <figure class="b-tile b-wide gal-item reveal" data-src="./gallery-5.jpg" data-cap="Beginner-Friendly Staff Coaching"><img src="./gallery-5.jpg" alt="Craft workshop" loading="lazy" decoding="async" /><figcaption>Patient Staff Guidance</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-3.jpg" data-cap="Tufted Mirrors & Decor"><img src="./gallery-3.jpg" alt="Tufted mirror" loading="lazy" decoding="async" /><figcaption>Tufted Mirrors</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-4.jpg" data-cap="Weekend Date & Group Sessions"><img src="./gallery-4.jpg" alt="Group workshop" loading="lazy" decoding="async" /><figcaption>Group Bonding</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="wrap">
+        <div class="sec-head">
+          <div><h2 class="sec-title">Community &amp; Features</h2></div>
+          <a class="btn-line" href="https://www.instagram.com/tuftsecond/" target="_blank" rel="noopener">Follow @tuftsecond</a>
+        </div>
+        <div class="soc-grid">
+          <a class="soc-card reveal" href="https://www.instagram.com/tuftsecond/" target="_blank" rel="noopener">
+            <div class="soc-top"><span>@tuftsecond</span><span>Instagram</span></div>
+            <div class="soc-media"><img src="./gallery-1.jpg" alt="Tuft Second Instagram" loading="lazy" decoding="async" /></div>
+            <div class="soc-body"><strong>Monthly Slot Drops</strong><p>Check open dates, buddy promotions, and finished guest rug showcases.</p></div>
+          </a>
+          <a class="soc-card reveal" href="https://wa.me/60174760902" target="_blank" rel="noopener">
+            <div class="soc-top"><span>WhatsApp Direct</span><span>+60 17-476 0902</span></div>
+            <div class="soc-media"><img src="./gallery-2.jpg" alt="WhatsApp booking" loading="lazy" decoding="async" /></div>
+            <div class="soc-body"><strong>Instant Slot Confirmation</strong><p>Message directly for frame sizes, buddy promos, and private group inquiries.</p></div>
+          </a>
+          <a class="soc-card reveal" href="https://www.google.com/maps/search/?api=1&query=Tuft+Second+19+Sentral+Jalan+Harapan+Seksyen+19+Petaling+Jaya" target="_blank" rel="noopener">
+            <div class="soc-top"><span>Seksyen 19 PJ</span><span>Google Maps</span></div>
+            <div class="soc-media"><img src="./gallery-5.jpg" alt="19 Sentral location" loading="lazy" decoding="async" /></div>
+            <div class="soc-body"><strong>The Hub @ SS2 Access</strong><p>Easy Petaling Jaya access with cozy dining and coffee options downstairs.</p></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="book" class="sec sec-alt">
+      <div class="wrap book-grid">
+        <form class="book-form reveal" id="tuftForm">
+          <h2 class="sec-title" style="font-size:2rem;">Book via WhatsApp</h2>
+          <div class="f-grp"><label for="tName">Your Name</label><input id="tName" type="text" placeholder="e.g. Mei &amp; Jason" required /></div>
+          <div class="f-grp"><label for="tProj">Workshop Interest</label><select id="tProj"><option>Custom Tufted Rug (Solo / Buddy)</option><option>Tufted Mirror / Wall Hanging</option><option>Private Group / Team Building</option></select></div>
+          <div class="f-grp"><label for="tDate">Preferred Date &amp; Pax</label><input id="tDate" type="text" placeholder="e.g. Sunday afternoon, 2 pax" required /></div>
+          <button class="btn-solid" type="submit">Send Inquiry to WhatsApp (+60 17-476 0902)</button>
+        </form>
+        <div class="loc-stage reveal">
+          <iframe title="Map for Tuft Second Studio PJ" src="https://maps.google.com/maps?q=19+Sentral+Jalan+Harapan+Seksyen+19+46300+Petaling+Jaya+Selangor&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <div class="loc-coral">
+            <div><strong>C-05-3A, 19 Sentral (The Hub @ SS2)</strong><div style="font-size:0.86rem;">Jalan Harapan, Seksyen 19, 46300 Petaling Jaya</div></div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <a class="btn-line" style="padding:8px 16px;" href="https://waze.com/ul?q=19+Sentral+Jalan+Harapan+Seksyen+19+Petaling+Jaya&navigate=yes" target="_blank" rel="noopener">Waze</a>
+              <a class="btn-line" style="padding:8px 16px;" href="https://www.google.com/maps/search/?api=1&query=Tuft+Second+19+Sentral+Jalan+Harapan+Petaling+Jaya" target="_blank" rel="noopener">Maps</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="sec">
+      <div class="wrap">
+        <h2 class="sec-title" style="margin-bottom:22px;">Workshop FAQ</h2>
+        <div class="faq-list">
+          <div class="faq-item"><button class="faq-q" type="button"><span>Is Tuft Second Studio suitable for complete beginners?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>Yes — reviewers highlight our patient, friendly instructors who guide first-timers step-by-step from sketching to tufting.</p></div></div>
+          <div class="faq-item"><button class="faq-q" type="button"><span>What is included in a tufting workshop?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>Tufting gun usage, colorful yarn selection, backing cloth, tools, guided coaching, plus complimentary light snacks and refreshments.</p></div></div>
+          <div class="faq-item"><button class="faq-q" type="button"><span>How do I check monthly slots and pricing?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>Pricing depends on your chosen canvas frame size. Message +60 17-476 0902 on WhatsApp or @tuftsecond on Instagram for monthly schedules and buddy promos.</p></div></div>
+          <div class="faq-item"><button class="faq-q" type="button"><span>Can we host private team-building or birthday groups?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>Yes! Use the WhatsApp builder above to share your group size and preferred date.</p></div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot-inner">
+      <div><strong>Tuft Second Studio</strong> &middot; C-05-3A, 19 Sentral (The Hub @ SS2), Jalan Harapan, Seksyen 19, 46300 PJ</div>
+      <div>By Appointment &middot; +60 17-476 0902 &middot; @tuftsecond</div>
+    </div>
+  </footer>
+
+  <div id="lbModal"><button id="lbClose" aria-label="Close">&times;</button><img id="lbImg" src="" alt="" /><div id="lbCap"></div></div>
+
+  <script>
+    window.addEventListener('scroll', () => {
+      const h = document.documentElement.scrollHeight - window.innerHeight;
+      document.getElementById('progBar').style.width = h > 0 ? (window.scrollY / h * 100) + '%' : '0%';
+    }, { passive: true });
+    const obs = new IntersectionObserver((es) => es.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); }), { threshold: 0.08 });
+    document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+    document.querySelectorAll('.tab-btn').forEach(b => b.addEventListener('click', () => {
+      document.querySelectorAll('.tab-btn').forEach(x => x.classList.remove('active'));
+      b.classList.add('active');
+      const cat = b.dataset.cat;
+      document.querySelectorAll('.c-card').forEach(c => c.style.display = (cat === 'All' || c.dataset.cat === cat) ? '' : 'none');
+    }));
+    document.getElementById('tuftForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const msg = `Hi Tuft Second Studio! Name: ${document.getElementById('tName').value}, Workshop: ${document.getElementById('tProj').value}, Preferred Slot: ${document.getElementById('tDate').value}.`;
+      window.open(`https://wa.me/60174760902?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+    });
+    document.querySelectorAll('.faq-q').forEach(q => q.addEventListener('click', () => q.parentElement.classList.toggle('open')));
+    const lb = document.getElementById('lbModal'), lbImg = document.getElementById('lbImg'), lbCap = document.getElementById('lbCap');
+    document.querySelectorAll('.gal-item').forEach(it => it.addEventListener('click', () => {
+      lbImg.src = it.dataset.src; lbCap.textContent = it.dataset.cap; lb.classList.add('open');
+    }));
+    const closeLb = () => lb.classList.remove('open');
+    document.getElementById('lbClose').addEventListener('click', closeLb);
+    lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
+    const drw = document.getElementById('hbDrawer'), bkd = document.getElementById('hbBackdrop');
+    const toggleHb = (o) => { drw.classList.toggle('open', o); bkd.classList.toggle('open', o); };
+    document.getElementById('hbOpen').addEventListener('click', () => toggleHb(true));
+    document.getElementById('hbClose').addEventListener('click', () => toggleHb(false));
+    bkd.addEventListener('click', () => toggleHb(false));
+    document.querySelectorAll('.hb-link').forEach(a => a.addEventListener('click', () => toggleHb(false)));
+  </script>
+</body>
+</html>

@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0D1511" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="pinterest-design" content="P178 — Dark Botanical Glow Floral Studio" />
+  <meta property="og:title" content="Sariya Florist | Taman Miharja, Kuala Lumpur" />
+  <meta property="og:description" content="Wholesale fresh flowers, custom seasonal bouquets &amp; hands-on floral workshops in Taman Miharja, KL." />
+  <meta property="og:image" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-23/sample-websites/sariya-florist/hero.jpg" />
+  <meta property="og:url" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-23/sample-websites/sariya-florist/" />
+  <meta property="og:type" content="website" />
+  <title>Sariya Florist — Wholesale Blooms &amp; Floral Workshops | Taman Miharja, KL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#0D1511; --surf:#14211B; --alt:#101B16; --ink:#F7F3EC; --muted:#B8C2BA; --acc:#E2A4A8; --acc-t:#0D1511; --bdr:rgba(247,243,236,0.14); }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    img { display:block; max-width:100%; }
+    html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; overflow-x:clip; }
+    body { font-family:'Outfit',sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; overflow-x:clip; padding-bottom:env(safe-area-inset-bottom); }
+    h1,h2,h3,.brand { font-family:'Cormorant Garamond',Georgia,serif; letter-spacing:-0.01em; }
+    .wrap { width:min(1180px,92%); margin:0 auto; }
+    .progress { position:fixed; top:0; left:0; height:3px; width:0; background:var(--acc); z-index:130; }
+
+    /* Translucent Botanical Header */
+    .hdr { position:sticky; top:0; z-index:80; background:rgba(13,21,17,0.88); backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px); border-bottom:1px solid var(--bdr); padding-top:env(safe-area-inset-top); }
+    .hdr-inner { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:14px 0; }
+    .brand { font-size:1.5rem; font-weight:700; color:var(--ink); text-decoration:none; white-space:nowrap; }
+    .hdr-right { display:flex; align-items:center; gap:20px; }
+    .d-nav { display:flex; gap:18px; }
+    .d-nav a { text-decoration:none; color:var(--ink); font-size:0.88rem; font-weight:500; opacity:0.82; }
+    .d-nav a:hover { opacity:1; color:var(--acc); }
+    .cta-pill { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:10px 18px; border-radius:999px; background:var(--acc); color:var(--acc-t); font-weight:600; font-size:0.85rem; text-decoration:none; min-height:44px; flex-shrink:0; }
+    .hb-btn { display:none; width:44px; height:44px; border-radius:12px; border:1px solid var(--bdr); background:var(--surf); color:var(--ink); align-items:center; justify-content:center; cursor:pointer; }
+
+    /* Dark Botanical Glow Hero */
+    .hero-bot { padding:64px 0 74px; min-height:88dvh; display:flex; align-items:center; background:radial-gradient(circle at 75% 25%, rgba(226,164,168,0.22), transparent 46%), radial-gradient(circle at 20% 80%, rgba(74,122,95,0.25), transparent 50%), var(--bg); }
+    .bot-grid { display:grid; grid-template-columns:1.08fr 0.92fr; gap:40px; align-items:center; }
+    .eyebrow { display:inline-block; font-size:0.75rem; font-weight:600; text-transform:uppercase; letter-spacing:0.18em; color:var(--acc); margin-bottom:12px; }
+    .hero-bot h1 { font-size:clamp(2.8rem,5.6vw,4.8rem); line-height:0.98; margin-bottom:18px; }
+    .hero-bot h1 em { font-style:italic; color:var(--acc); font-weight:500; }
+    .hero-bot p { color:var(--muted); font-size:1.06rem; max-width:520px; margin-bottom:26px; }
+    .btn-row { display:flex; flex-wrap:wrap; gap:12px; }
+    .btn-solid, .btn-line { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:12px 22px; border-radius:999px; font-weight:600; font-size:0.88rem; text-decoration:none; min-height:44px; cursor:pointer; }
+    .btn-solid { background:var(--acc); color:var(--acc-t); border:1px solid var(--acc); }
+    .btn-line { background:transparent; color:var(--ink); border:1.5px solid rgba(247,243,236,0.34); }
+    .bot-arch { background:var(--surf); border:1px solid var(--bdr); border-radius:180px 180px 28px 28px; overflow:hidden; box-shadow:0 28px 64px rgba(0,0,0,0.45); }
+    .bot-arch img { width:100%; height:400px; object-fit:cover; }
+    .bot-cap { padding:18px 24px; display:flex; justify-content:space-between; align-items:center; border-top:1px solid var(--bdr); font-size:0.88rem; }
+
+    .marquee-wrap { overflow:hidden; border-top:1px solid var(--bdr); border-bottom:1px solid var(--bdr); padding:13px 0; background:var(--alt); }
+    .marquee-track { display:flex; gap:24px; white-space:nowrap; font-size:0.82rem; font-weight:600; text-transform:uppercase; letter-spacing:0.15em; animation:marq 28s linear infinite; }
+    .marquee-track .dot { color:var(--acc); }
+    @keyframes marq { from { transform:translateX(0); } to { transform:translateX(-33.33%); } }
+
+    .sec { padding:78px 0; }
+    .sec-alt { background:var(--alt); }
+    .sec-title { font-size:clamp(2.1rem,3.8vw,3.2rem); line-height:1.05; }
+    .tab-row { display:flex; flex-wrap:wrap; gap:8px; margin:16px 0 22px; }
+    .tab-btn { padding:10px 18px; border-radius:999px; border:1px solid var(--bdr); background:var(--surf); color:var(--ink); font-weight:600; font-size:0.84rem; cursor:pointer; min-height:44px; }
+    .tab-btn.active { background:var(--acc); color:var(--acc-t); border-color:var(--acc); }
+
+    /* Sticky Split Floral Showcase */
+    .m-split { display:grid; grid-template-columns:0.95fr 1.05fr; gap:38px; align-items:start; }
+    .m-sticky { position:sticky; top:92px; }
+    .m-sticky-photo { border-radius:22px; overflow:hidden; border:1px solid var(--bdr); height:330px; }
+    .m-sticky-photo img { width:100%; height:100%; object-fit:cover; }
+    .m-list { display:grid; gap:14px; }
+    .m-item { background:var(--surf); border:1px solid var(--bdr); border-radius:18px; padding:22px; }
+    .m-item small { font-size:0.72rem; text-transform:uppercase; letter-spacing:0.14em; color:var(--acc); font-weight:600; }
+    .m-item h3 { font-size:1.45rem; margin:4px 0 6px; }
+    .m-item p { color:var(--muted); font-size:0.92rem; }
+
+    .fac-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:18px; margin-top:24px; }
+    .fac-card { background:var(--surf); border:1px solid var(--bdr); border-radius:18px; padding:24px 20px; }
+    .fac-card h3 { font-size:1.3rem; margin:8px 0 6px; }
+    .fac-card p { color:var(--muted); font-size:0.89rem; }
+
+    .bento-gal { display:grid; grid-template-columns:repeat(4,1fr); grid-auto-rows:205px; gap:16px; margin-top:24px; }
+    .b-tile { position:relative; border-radius:20px; overflow:hidden; cursor:zoom-in; border:1px solid var(--bdr); }
+    .b-main { grid-column:span 2; grid-row:span 2; }
+    .b-wide { grid-column:span 2; }
+    .b-tile img { width:100%; height:100%; object-fit:cover; transition:transform 0.45s; }
+    .b-tile:hover img { transform:scale(1.06); }
+    .b-tile figcaption { position:absolute; bottom:10px; left:10px; padding:6px 14px; border-radius:999px; background:rgba(13,21,17,0.82); color:#fff; font-size:0.78rem; font-weight:600; }
+
+    .rev-panel { background:var(--surf); border:1px solid var(--bdr); border-radius:20px; padding:28px; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:18px; margin-bottom:28px; }
+    .soc-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+    .soc-card { background:var(--surf); border:1px solid var(--bdr); border-radius:20px; overflow:hidden; text-decoration:none; color:var(--ink); display:flex; flex-direction:column; }
+    .soc-top { display:flex; justify-content:space-between; padding:12px 16px; border-bottom:1px solid var(--bdr); font-size:0.78rem; font-weight:600; }
+    .soc-media { aspect-ratio:4/3; overflow:hidden; }
+    .soc-media img { width:100%; height:100%; object-fit:cover; }
+    .soc-body { padding:16px; }
+    .soc-body p { color:var(--muted); font-size:0.88rem; margin-top:4px; }
+
+    .press-strip { padding:24px 0; border-top:1px solid var(--bdr); border-bottom:1px solid var(--bdr); background:var(--surf); }
+    .press-inner { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px; }
+    .press-pill { padding:8px 16px; border-radius:999px; background:var(--bg); border:1px solid var(--bdr); font-size:0.84rem; font-weight:600; }
+
+    .dark-ribbon { display:grid; grid-template-columns:1.1fr 0.9fr 1fr; gap:20px; background:var(--surf); border:1px solid var(--bdr); border-radius:20px; padding:26px; margin-bottom:18px; }
+    .dark-ribbon small { display:block; font-size:0.72rem; text-transform:uppercase; letter-spacing:0.14em; color:var(--acc); margin-bottom:6px; font-weight:600; }
+    .map-wide { border-radius:20px; overflow:hidden; border:1px solid var(--bdr); height:350px; }
+    .map-wide iframe { width:100%; height:100%; border:0; display:block; }
+
+    .book-box { background:var(--surf); border:1px solid var(--bdr); border-radius:22px; padding:34px; display:grid; grid-template-columns:1fr 1fr; gap:28px; align-items:center; }
+    .wa-form { display:grid; gap:12px; }
+    .wa-form input, .wa-form select, .wa-form textarea { width:100%; padding:12px 14px; border-radius:12px; border:1px solid var(--bdr); background:var(--bg); color:var(--ink); font-family:inherit; font-size:16px; }
+
+    .faq-list { display:grid; gap:12px; max-width:860px; margin-top:24px; }
+    .faq-item { background:var(--surf); border:1px solid var(--bdr); border-radius:16px; overflow:hidden; }
+    .faq-q { width:100%; display:flex; justify-content:space-between; align-items:center; gap:16px; padding:18px 20px; background:none; border:none; color:var(--ink); font-family:inherit; font-size:1rem; font-weight:600; text-align:left; cursor:pointer; min-height:44px; }
+    .faq-a { max-height:0; overflow:hidden; transition:max-height 0.25s ease; padding:0 20px; color:var(--muted); font-size:0.94rem; }
+    .faq-item.open .faq-a { max-height:220px; padding:0 20px 18px; }
+
+    footer { padding:40px 0 48px; border-top:1px solid var(--bdr); color:var(--muted); font-size:0.88rem; }
+    .foot-inner { display:flex; flex-wrap:wrap; justify-content:space-between; gap:16px; }
+
+    #lbModal { position:fixed; inset:0; background:rgba(0,0,0,0.92); z-index:200; display:none; align-items:center; justify-content:center; padding:24px; flex-direction:column; gap:14px; }
+    #lbModal.open { display:flex; }
+    #lbModal img { max-height:80vh; border-radius:14px; }
+    #lbCap { color:#fff; font-size:0.95rem; }
+    #lbClose { position:absolute; top:20px; right:20px; width:44px; height:44px; border-radius:50%; border:none; background:rgba(255,255,255,0.16); color:#fff; font-size:1.4rem; cursor:pointer; }
+
+    #hbBackdrop { position:fixed; inset:0; background:rgba(0,0,0,0.55); z-index:140; display:none; }
+    #hbBackdrop.open { display:block; }
+    #hbDrawer { position:fixed; top:0; right:-100%; width:min(320px,86vw); height:100dvh; background:var(--surf); color:var(--ink); z-index:150; padding:24px; transition:right 0.28s ease; display:flex; flex-direction:column; gap:16px; border-left:1px solid var(--bdr); }
+    #hbDrawer.open { right:0; }
+    #hbDrawer a { color:var(--ink); text-decoration:none; font-size:1.05rem; font-weight:600; padding:10px 0; border-bottom:1px solid var(--bdr); min-height:44px; display:flex; align-items:center; }
+
+    .reveal { opacity:0; transform:translateY(18px); transition:opacity 0.55s ease, transform 0.55s ease; }
+    .reveal.in { opacity:1; transform:none; }
+
+    @media (max-width:920px) {
+      .bot-grid, .m-split, .fac-grid, .soc-grid, .dark-ribbon, .book-box { grid-template-columns:1fr; }
+      .m-sticky { position:static; }
+      .bento-gal { grid-template-columns:1fr 1fr; grid-auto-rows:180px; }
+      .b-main, .b-wide { grid-column:span 2; grid-row:span 1; }
+    }
+    @media (max-width:920px) { .d-nav, .cta-pill, .hdr-loc, .wa-float { display:none !important; } .hb-btn { display:inline-flex !important; } }
+  </style>
+</head>
+<body>
+  <div class="progress" id="progBar"></div>
+  <header class="hdr">
+    <div class="wrap hdr-inner">
+      <a class="brand" href="#">Sariya Florist</a>
+      <div class="hdr-right">
+        <nav class="d-nav">
+          <a href="#offerings">Florals &amp; Classes</a>
+          <a href="#space">Gallery</a>
+          <a href="#visit">Visit</a>
+          <a href="#book">Order</a>
+        </nav>
+        <a class="cta-pill" href="https://wa.me/601167687881?text=Hi+Sariya+Florist%2C+I+would+like+to+enquire+about+fresh+flowers+or+workshops." target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="flex-shrink:0"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          <span>WhatsApp Studio</span>
+        </a>
+        <button class="hb-btn" id="hbOpen" aria-label="Open menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="hbBackdrop"></div>
+  <aside id="hbDrawer">
+    <div style="display:flex;justify-content:space-between;align-items:center;">
+      <strong class="brand">Sariya Florist</strong>
+      <button id="hbClose" aria-label="Close menu" style="width:44px;height:44px;border-radius:12px;border:1px solid var(--bdr);background:var(--bg);color:var(--ink);font-size:1.3rem;cursor:pointer;">&times;</button>
+    </div>
+    <a href="#offerings" class="hb-link">Florals &amp; Workshops</a>
+    <a href="#space" class="hb-link">Studio Gallery</a>
+    <a href="#visit" class="hb-link">Visit &amp; Waze</a>
+    <a href="#book" class="hb-link">Order / Workshop</a>
+    <a class="btn-solid" style="margin-top:auto;" href="https://wa.me/601167687881?text=Hi+Sariya+Florist%2C+I+would+like+to+enquire+about+fresh+flowers+or+workshops." target="_blank" rel="noopener">WhatsApp +60 11-6768 7881</a>
+  </aside>
+
+  <main>
+    <section class="hero-bot">
+      <div class="wrap bot-grid">
+        <div>
+          <span class="eyebrow">Taman Miharja &middot; Kuala Lumpur</span>
+          <h1>Wholesale Blooms <em>&amp;</em> Floral Craft.</h1>
+          <p>Fresh wholesale stems, seasonal hand bouquets, bridal florals, and beginner-friendly floral arrangement workshops tucked in Taman Miharja — backed by 4.8&#9733; customer love.</p>
+          <div class="btn-row">
+            <a class="btn-solid" href="#book">Order / Book Workshop</a>
+            <a class="btn-line" href="https://linktr.ee/sariyaflorist" target="_blank" rel="noopener">Linktree Hub</a>
+          </div>
+        </div>
+        <div class="bot-arch">
+          <img src="./hero.jpg" alt="Sariya Florist handcrafted fresh floral bouquet in Taman Miharja, KL" />
+          <div class="bot-cap">
+            <span>1, Jalan 4/93, Taman Miharja, KL</span>
+            <strong style="color:var(--acc);">10AM &ndash; 6PM Daily</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee-wrap">
+      <div class="marquee-track">
+        <span>Wholesale Fresh Stems</span><span class="dot">&bull;</span><span>Bespoke Hand Bouquets</span><span class="dot">&bull;</span><span>Beginner Floral Workshops</span><span class="dot">&bull;</span><span>Bridal &amp; Event Styling</span><span class="dot">&bull;</span><span>4.8&#9733; KL Local Favorite</span><span class="dot">&bull;</span>
+        <span>Wholesale Fresh Stems</span><span class="dot">&bull;</span><span>Bespoke Hand Bouquets</span><span class="dot">&bull;</span><span>Beginner Floral Workshops</span><span class="dot">&bull;</span><span>Bridal &amp; Event Styling</span><span class="dot">&bull;</span><span>4.8&#9733; KL Local Favorite</span><span class="dot">&bull;</span>
+      </div>
+    </div>
+
+    <section id="offerings" class="sec">
+      <div class="wrap m-split">
+        <div class="m-sticky">
+          <span class="eyebrow">Studio Services</span>
+          <h2 class="sec-title">Fresh Stems to Hands-On Craft</h2>
+          <p style="color:var(--muted);margin-top:8px;">Whether sourcing wholesale stems for events or learning bouquet wrapping from scratch.</p>
+          <div class="tab-row">
+            <button class="tab-btn active" data-cat="All">All</button>
+            <button class="tab-btn" data-cat="Bouquets">Bouquets</button>
+            <button class="tab-btn" data-cat="Wholesale">Wholesale</button>
+            <button class="tab-btn" data-cat="Workshops">Workshops</button>
+          </div>
+          <div class="m-sticky-photo"><img src="./gallery-1.jpg" alt="Fresh rose bouquet" loading="lazy" decoding="async" /></div>
+        </div>
+        <div class="m-list">
+          <article class="m-item reveal" data-cat="Wholesale"><small>Wholesale</small><h3>Fresh Wholesale Cut Flowers</h3><p>Direct fresh flower bundles curated for florists, event stylists, and celebration hosts across Kuala Lumpur.</p></article>
+          <article class="m-item reveal" data-cat="Bouquets"><small>Bouquets</small><h3>Custom Seasonal Hand Bouquets</h3><p>Tailored color palettes wrapped for birthdays, anniversaries, graduations, and corporate milestones.</p></article>
+          <article class="m-item reveal" data-cat="Workshops"><small>Workshops</small><h3>Beginner Floral Arrangement Workshops</h3><p>Guided small-group classes teaching stem conditioning, color balance, and Korean-style bouquet wrapping.</p></article>
+          <article class="m-item reveal" data-cat="Bouquets"><small>Events</small><h3>Bridal &amp; Table Floral Styling</h3><p>Bespoke bridal posies, centerpiece arrangements, and grand-opening stands crafted to your brief.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec sec-alt">
+      <div class="wrap">
+        <span class="eyebrow">Why Sariya Florist</span>
+        <h2 class="sec-title">Thoughtful Craft in Taman Miharja</h2>
+        <div class="fac-grid">
+          <div class="fac-card reveal"><strong style="color:var(--acc);">01</strong><h3>Wholesale Quality</h3><p>Crisp, vibrant stems sourced fresh so bouquets last longer at home.</p></div>
+          <div class="fac-card reveal"><strong style="color:var(--acc);">02</strong><h3>Workshop Friendly</h3><p>Patient beginner-level instruction with tools and fresh blooms provided.</p></div>
+          <div class="fac-card reveal"><strong style="color:var(--acc);">03</strong><h3>Open 7 Days</h3><p>Operating Monday to Sunday 10:00 AM &ndash; 6:00 PM (appointment recommended).</p></div>
+          <div class="fac-card reveal"><strong style="color:var(--acc);">04</strong><h3>4.8&#9733;&ndash;4.9&#9733; Rated</h3><p>Trusted across Magicpin &amp; Google Maps for service and freshness.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="space" class="sec">
+      <div class="wrap">
+        <span class="eyebrow">Floral Gallery</span>
+        <h2 class="sec-title">Inside the Taman Miharja Studio</h2>
+        <div class="bento-gal">
+          <figure class="b-tile b-main gal-item reveal" data-src="./hero.jpg" data-cap="Sariya Florist — Signature Seasonal Bouquet"><img src="./hero.jpg" alt="Seasonal rose bouquet" loading="lazy" decoding="async" /><figcaption>Signature Bouquets</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-1.jpg" data-cap="Fresh Rose & Eucalyptus Stems"><img src="./gallery-1.jpg" alt="Fresh flowers" loading="lazy" decoding="async" /><figcaption>Fresh Stems</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-2.jpg" data-cap="Wholesale Flower Buckets"><img src="./gallery-2.jpg" alt="Wholesale blooms" loading="lazy" decoding="async" /><figcaption>Wholesale Stock</figcaption></figure>
+          <figure class="b-tile b-wide gal-item reveal" data-src="./gallery-3.jpg" data-cap="Hands-On Floral Workshop Table"><img src="./gallery-3.jpg" alt="Floral workshop" loading="lazy" decoding="async" /><figcaption>Floral Workshops</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-4.jpg" data-cap="Bridal & Event Florals"><img src="./gallery-4.jpg" alt="Bridal bouquet" loading="lazy" decoding="async" /><figcaption>Bridal Florals</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-5.jpg" data-cap="Gift Wrapping & Ribbon Finishing"><img src="./gallery-5.jpg" alt="Bouquet wrapping" loading="lazy" decoding="async" /><figcaption>Artisan Wrapping</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec sec-alt">
+      <div class="wrap">
+        <div class="rev-panel reveal">
+          <div>
+            <span class="eyebrow">Customer Reputation</span>
+            <h2 style="font-size:1.85rem;">4.8 &ndash; 4.9 / 5.0 Stars Across Directories</h2>
+            <p style="color:var(--muted);margin-top:4px;">Praised for fresh wholesale blooms, thoughtful wrapping, and welcoming floral workshops.</p>
+          </div>
+          <a class="btn-solid" href="https://www.google.com/maps/search/?api=1&query=Sariya+Florist+1+Jalan+4%2F93+Taman+Miharja+Kuala+Lumpur" target="_blank" rel="noopener">Read Live Google Reviews</a>
+        </div>
+        <div class="soc-grid">
+          <a class="soc-card reveal" href="https://linktr.ee/sariyaflorist" target="_blank" rel="noopener">
+            <div class="soc-top"><span>linktr.ee/sariyaflorist</span><span style="color:var(--acc);">Instagram</span></div>
+            <div class="soc-media"><img src="./gallery-1.jpg" alt="Bouquet showcase" loading="lazy" decoding="async" /></div>
+            <div class="soc-body"><strong>Daily Stem &amp; Bouquet Drops</strong><p>View seasonal arrivals and custom bouquet palettes via Linktree.</p></div>
+          </a>
+          <a class="soc-card reveal" href="https://linktr.ee/sariyaflorist" target="_blank" rel="noopener">
+            <div class="soc-top"><span>linktr.ee/sariyaflorist</span><span style="color:var(--acc);">TikTok</span></div>
+            <div class="soc-media"><img src="./gallery-3.jpg" alt="Floral workshop clips" loading="lazy" decoding="async" /></div>
+            <div class="soc-body"><strong>Floral Workshop Moments</strong><p>Watch behind-the-scenes clips from Taman Miharja classes.</p></div>
+          </a>
+          <a class="soc-card reveal" href="https://wa.me/601167687881" target="_blank" rel="noopener">
+            <div class="soc-top"><span>+60 11-6768 7881</span><span style="color:var(--acc);">WhatsApp</span></div>
+            <div class="soc-media"><img src="./gallery-5.jpg" alt="Order via WhatsApp" loading="lazy" decoding="async" /></div>
+            <div class="soc-body"><strong>Wholesale &amp; Custom Orders</strong><p>Coordinate same-week orders and workshop seat reservations directly.</p></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="press-strip">
+      <div class="wrap press-inner">
+        <span style="font-size:0.75rem;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:var(--muted);">Verified Directories</span>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;">
+          <div class="press-pill">Magicpin (4.8&#9733;&ndash;4.9&#9733;)</div>
+          <div class="press-pill">Linktree Verified Hub</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit" class="sec">
+      <div class="wrap">
+        <span class="eyebrow">Visit Studio</span>
+        <h2 class="sec-title" style="margin-bottom:22px;">1, Jalan 4/93, Taman Miharja</h2>
+        <div class="dark-ribbon reveal">
+          <div><small>Address</small><strong>1, Jalan 4/93, Taman Miharja, 55200 Kuala Lumpur</strong></div>
+          <div><small>Hours</small><strong>Mon &ndash; Sun: 10:00 AM &ndash; 6:00 PM<br/>(Appointment Recommended)</strong></div>
+          <div>
+            <small>Directions &amp; Contact</small>
+            <div class="btn-row" style="margin-top:4px;">
+              <a class="btn-solid" href="https://waze.com/ul?q=Sariya+Florist+1+Jalan+4%2F93+Taman+Miharja+Kuala+Lumpur&navigate=yes" target="_blank" rel="noopener">Waze</a>
+              <a class="btn-line" href="https://www.google.com/maps/search/?api=1&query=Sariya+Florist+1+Jalan+4%2F93+Taman+Miharja+Kuala+Lumpur" target="_blank" rel="noopener">Maps</a>
+            </div>
+          </div>
+        </div>
+        <div class="map-wide reveal">
+          <iframe title="Map for Sariya Florist" src="https://maps.google.com/maps?q=1+Jalan+4%2F93+Taman+Miharja+55200+Kuala+Lumpur&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section id="book" class="sec sec-alt">
+      <div class="wrap book-box reveal">
+        <div>
+          <span class="eyebrow">Custom Order &amp; Workshop</span>
+          <h2 class="sec-title" style="margin-bottom:12px;">Message Sariya Florist</h2>
+          <p style="color:var(--muted);">Tell us your preferred flower colors, occasion, or workshop date — sends straight to +60 11-6768 7881 on WhatsApp.</p>
+        </div>
+        <form class="wa-form" id="waForm">
+          <input id="fName" type="text" placeholder="Your Name" required />
+          <select id="fTopic">
+            <option value="Custom Hand Bouquet">Custom Hand Bouquet</option>
+            <option value="Floral Arrangement Workshop">Floral Arrangement Workshop</option>
+            <option value="Wholesale Fresh Flowers">Wholesale Fresh Flowers</option>
+          </select>
+          <input id="fNote" type="text" placeholder="Date, preferred colors &amp; budget" required />
+          <button class="btn-solid" type="submit">Send Inquiry via WhatsApp</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="faq" class="sec">
+      <div class="wrap">
+        <span class="eyebrow">FAQ</span>
+        <h2 class="sec-title">Helpful Answers</h2>
+        <div class="faq-list">
+          <div class="faq-item"><button class="faq-q" type="button"><span>Where is Sariya Florist located?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>We are at 1, Jalan 4/93, Taman Miharja, 55200 Kuala Lumpur.</p></div></div>
+          <div class="faq-item"><button class="faq-q" type="button"><span>Should I book an appointment before visiting?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>Yes — while hours run 10:00 AM to 6:00 PM daily, messaging +60 11-6768 7881 ahead ensures your stems or workshop seats are ready.</p></div></div>
+          <div class="faq-item"><button class="faq-q" type="button"><span>Do beginners need experience for floral workshops?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>Not at all! Our workshops are beginner-friendly with guided floral design step by step.</p></div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot-inner">
+      <div><strong>Sariya Florist</strong> &middot; 1, Jalan 4/93, Taman Miharja, 55200 Kuala Lumpur</div>
+      <div>Mon &ndash; Sun: 10:00 AM &ndash; 6:00 PM &middot; +60 11-6768 7881</div>
+    </div>
+  </footer>
+
+  <div id="lbModal"><button id="lbClose" aria-label="Close">&times;</button><img id="lbImg" src="" alt="" /><div id="lbCap"></div></div>
+
+  <script>
+    window.addEventListener('scroll', () => {
+      const h = document.documentElement.scrollHeight - window.innerHeight;
+      document.getElementById('progBar').style.width = h > 0 ? (window.scrollY / h * 100) + '%' : '0%';
+    }, { passive: true });
+    const obs = new IntersectionObserver((entries) => entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); }), { threshold: 0.08 });
+    document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab-btn').forEach(x => x.classList.remove('active'));
+        btn.classList.add('active');
+        const cat = btn.dataset.cat;
+        document.querySelectorAll('[data-cat]').forEach(card => {
+          if (!card.classList.contains('tab-btn')) card.style.display = (cat === 'All' || card.dataset.cat === cat) ? '' : 'none';
+        });
+      });
+    });
+    document.querySelectorAll('.faq-q').forEach(q => q.addEventListener('click', () => q.parentElement.classList.toggle('open')));
+    const lb = document.getElementById('lbModal'), lbImg = document.getElementById('lbImg'), lbCap = document.getElementById('lbCap');
+    const IMG_FALLBACK = {
+      './hero.jpg': 'https://images.pexels.com/photos/30891127/pexels-photo-30891127.jpeg?auto=compress&cs=tinysrgb&w=1280',
+      './gallery-1.jpg': 'https://images.pexels.com/photos/30972357/pexels-photo-30972357.jpeg?auto=compress&cs=tinysrgb&w=960',
+      './gallery-2.jpg': 'https://images.pexels.com/photos/5409690/pexels-photo-5409690.jpeg?auto=compress&cs=tinysrgb&w=960',
+      './gallery-3.jpg': 'https://images.pexels.com/photos/5410085/pexels-photo-5410085.jpeg?auto=compress&cs=tinysrgb&w=960',
+      './gallery-4.jpg': 'https://images.pexels.com/photos/13306125/pexels-photo-13306125.jpeg?auto=compress&cs=tinysrgb&w=960',
+      './gallery-5.jpg': 'https://images.pexels.com/photos/7858828/pexels-photo-7858828.jpeg?auto=compress&cs=tinysrgb&w=960'
+    };
+    document.querySelectorAll('img').forEach(img => {
+      const raw = img.getAttribute('src');
+      const fb = IMG_FALLBACK[raw];
+      if (!fb) return;
+      const applyFb = () => { if (!img.dataset.fbApplied) { img.dataset.fbApplied = '1'; img.src = fb; } };
+      img.addEventListener('error', applyFb);
+      if (img.complete && img.naturalWidth === 0) applyFb();
+    });
+    document.querySelectorAll('.gal-item').forEach(item => item.addEventListener('click', () => {
+      const im = item.querySelector('img');
+      lbImg.src = (im && im.naturalWidth > 0 ? (im.currentSrc || im.src) : (IMG_FALLBACK[item.dataset.src] || item.dataset.src));
+      lbCap.textContent = item.dataset.cap;
+      lb.classList.add('open');
+    }));
+    const closeLb = () => lb.classList.remove('open');
+    document.getElementById('lbClose').addEventListener('click', closeLb);
+    lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
+    const drw = document.getElementById('hbDrawer'), bkd = document.getElementById('hbBackdrop');
+    const toggleHb = (open) => { drw.classList.toggle('open', open); bkd.classList.toggle('open', open); };
+    document.getElementById('hbOpen').addEventListener('click', () => toggleHb(true));
+    document.getElementById('hbClose').addEventListener('click', () => toggleHb(false));
+    bkd.addEventListener('click', () => toggleHb(false));
+    document.querySelectorAll('.hb-link').forEach(a => a.addEventListener('click', () => toggleHb(false)));
+    document.getElementById('waForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const msg = `Hi Sariya Florist, my name is ${document.getElementById('fName').value}. Request: ${document.getElementById('fTopic').value}. Notes: ${document.getElementById('fNote').value}`;
+      window.open(`https://wa.me/601167687881?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#FBF6EE" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="pinterest-design" content="P150 — The Crumb Theory — Artisanal Croissant & Sourdough Bakery" />
+  <meta property="og:title" content="The Baking Trip | Taman Gembira (Happy Garden), Kuala Lumpur" />
+  <meta property="og:description" content="Creative sourdough loaves, stuffed boules & Amai Genmai Pistachio tea cakes in Happy Garden, KL." />
+  <meta property="og:image" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-23/sample-websites/the-baking-trip/hero.jpg" />
+  <meta property="og:url" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-23/sample-websites/the-baking-trip/" />
+  <meta property="og:type" content="website" />
+  <title>The Baking Trip — Artisanal Sourdough & Tea Cake Bakery | Happy Garden, KL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#FBF6EE; --surf:#FFFDF9; --alt:#F2E7D8; --ink:#2B1C14; --muted:#6D574A; --acc:#B85231; --acc-t:#FFFFFF; --sage:#6E8458; --bdr:rgba(43,28,20,0.13); }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    img { display:block; max-width:100%; }
+    html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; overflow-x:clip; }
+    body { font-family:'Work Sans',sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; overflow-x:clip; padding-bottom:env(safe-area-inset-bottom); }
+    h1,h2,h3,.brand,blockquote { font-family:'Fraunces',Georgia,serif; letter-spacing:-0.02em; }
+    .wrap { width:min(1180px,92%); margin:0 auto; }
+    .progress { position:fixed; top:0; left:0; height:3px; width:0; background:var(--acc); z-index:130; }
+
+    /* Floating Frosted Pill Header */
+    .hdr { position:fixed; top:calc(12px + env(safe-area-inset-top)); left:50%; transform:translateX(-50%); width:min(1140px,92%); z-index:80; background:rgba(255,253,249,0.88); backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px); border:1px solid var(--bdr); border-radius:999px; box-shadow:0 12px 32px rgba(43,28,20,0.08); }
+    .hdr-inner { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:10px 20px; }
+    .brand { font-size:1.25rem; font-weight:700; color:var(--ink); text-decoration:none; white-space:nowrap; }
+    .hdr-right { display:flex; align-items:center; gap:20px; }
+    .d-nav { display:flex; gap:18px; }
+    .d-nav a { text-decoration:none; color:var(--ink); font-size:0.88rem; font-weight:600; opacity:0.8; }
+    .d-nav a:hover { opacity:1; color:var(--acc); }
+    .cta-pill { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:10px 18px; border-radius:999px; background:var(--acc); color:var(--acc-t); font-weight:600; font-size:0.85rem; text-decoration:none; min-height:44px; flex-shrink:0; }
+    .hb-btn { display:none; width:44px; height:44px; border-radius:50%; border:1px solid var(--bdr); background:var(--bg); color:var(--ink); align-items:center; justify-content:center; cursor:pointer; }
+
+    /* Overlapping Wordmark Hero */
+    .hero-overlap { padding:116px 0 64px; min-height:92dvh; display:flex; align-items:center; }
+    .ov-title { font-size:clamp(3rem,8.4vw,6.8rem); line-height:0.92; text-align:center; position:relative; z-index:3; margin-bottom:-28px; color:var(--ink); }
+    .ov-title em { font-style:italic; color:var(--acc); font-weight:500; }
+    .ov-stage { position:relative; border-radius:28px; overflow:hidden; border:1px solid var(--bdr); height:clamp(360px,58vh,540px); box-shadow:0 24px 60px rgba(43,28,20,0.14); }
+    .ov-stage img { width:100%; height:100%; object-fit:cover; }
+    .ov-scrim { position:absolute; inset:0; background:linear-gradient(180deg,rgba(43,28,20,0.08) 40%,rgba(43,28,20,0.88) 100%); }
+    .ov-bottom { position:absolute; bottom:28px; left:28px; right:28px; display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:18px; color:#fff; z-index:2; }
+    .ov-bottom p { max-width:520px; font-size:1rem; color:rgba(255,255,255,0.9); }
+    .btn-row { display:flex; flex-wrap:wrap; gap:10px; }
+    .btn-solid, .btn-line, .btn-ghost { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:12px 22px; border-radius:999px; font-weight:600; font-size:0.88rem; text-decoration:none; min-height:44px; cursor:pointer; }
+    .btn-solid { background:var(--acc); color:var(--acc-t); border:1px solid var(--acc); }
+    .btn-line { background:transparent; color:var(--ink); border:1.5px solid var(--ink); }
+    .btn-ghost { background:rgba(255,255,255,0.16); border:1px solid rgba(255,255,255,0.36); color:#fff; backdrop-filter:blur(8px); }
+
+    .eyebrow { display:inline-block; font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.16em; color:var(--acc); margin-bottom:10px; }
+    .sec { padding:78px 0; }
+    .sec-alt { background:var(--alt); }
+    .sec-title { font-size:clamp(2rem,3.8vw,3.1rem); line-height:1.08; }
+
+    /* Press Strip */
+    .press-strip { padding:24px 0; border-top:1px solid var(--bdr); border-bottom:1px solid var(--bdr); background:var(--surf); }
+    .press-inner { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px; }
+    .press-label { font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.14em; color:var(--muted); }
+    .press-list { display:flex; flex-wrap:wrap; gap:10px; }
+    .press-pill { padding:8px 16px; border-radius:999px; background:var(--bg); border:1px solid var(--bdr); font-size:0.84rem; font-weight:600; }
+
+    /* Bento Gallery */
+    .bento-gal { display:grid; grid-template-columns:repeat(4,1fr); grid-auto-rows:205px; gap:16px; margin-top:28px; }
+    .b-tile { position:relative; border-radius:20px; overflow:hidden; cursor:zoom-in; border:1px solid var(--bdr); }
+    .b-main { grid-column:span 2; grid-row:span 2; }
+    .b-wide { grid-column:span 2; }
+    .b-tile img { width:100%; height:100%; object-fit:cover; transition:transform 0.45s; }
+    .b-tile:hover img { transform:scale(1.06); }
+    .b-tile figcaption { position:absolute; bottom:12px; left:12px; padding:6px 14px; border-radius:999px; background:rgba(43,28,20,0.8); color:#fff; font-size:0.78rem; font-weight:600; }
+
+    /* Marquee */
+    .marquee-wrap { overflow:hidden; border-top:1px solid var(--bdr); border-bottom:1px solid var(--bdr); padding:14px 0; background:var(--sage); color:#fff; }
+    .marquee-track { display:flex; gap:24px; white-space:nowrap; font-size:0.82rem; font-weight:700; text-transform:uppercase; letter-spacing:0.14em; animation:marq 26s linear infinite; }
+    @keyframes marq { from { transform:translateX(0); } to { transform:translateX(-33.33%); } }
+
+    /* Editorial Menu Rows */
+    .sec-head { display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:18px; margin-bottom:28px; }
+    .tab-row { display:flex; flex-wrap:wrap; gap:8px; }
+    .tab-btn { padding:10px 18px; border-radius:999px; border:1px solid var(--bdr); background:var(--surf); color:var(--ink); font-weight:600; font-size:0.85rem; cursor:pointer; min-height:44px; }
+    .tab-btn.active { background:var(--acc); color:var(--acc-t); border-color:var(--acc); }
+    .ed-list { border-top:1px solid var(--bdr); }
+    .ed-row { display:grid; grid-template-columns:80px 104px 1fr; gap:20px; padding:22px 0; border-bottom:1px solid var(--bdr); align-items:center; }
+    .ed-num { font-family:'Fraunces',serif; font-size:1.8rem; color:var(--acc); font-weight:700; }
+    .ed-thumb { width:104px; height:78px; border-radius:14px; overflow:hidden; border:1px solid var(--bdr); }
+    .ed-thumb img { width:100%; height:100%; object-fit:cover; }
+    .ed-top { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; margin-bottom:4px; }
+    .ed-top h3 { font-size:1.35rem; }
+    .ed-tag { font-size:0.72rem; font-weight:700; text-transform:uppercase; letter-spacing:0.12em; color:var(--sage); padding:4px 10px; border:1px solid var(--bdr); border-radius:999px; background:var(--surf); }
+    .ed-row p { color:var(--muted); font-size:0.93rem; }
+
+    /* Reviews & Social */
+    .rev-box { background:var(--surf); border:1px solid var(--bdr); border-radius:22px; padding:28px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:20px; margin-bottom:32px; }
+    .soc-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+    .soc-card { display:flex; flex-direction:column; background:var(--surf); border:1px solid var(--bdr); border-radius:20px; overflow:hidden; text-decoration:none; color:var(--ink); transition:transform 0.24s; }
+    .soc-card:hover { transform:translateY(-4px); border-color:var(--acc); }
+    .soc-top { display:flex; justify-content:space-between; align-items:center; padding:12px 16px; border-bottom:1px solid var(--bdr); font-size:0.78rem; font-weight:700; }
+    .soc-media { aspect-ratio:4/3; overflow:hidden; }
+    .soc-media img { width:100%; height:100%; object-fit:cover; }
+    .soc-body { padding:16px 18px 18px; }
+    .soc-body p { color:var(--muted); font-size:0.88rem; margin-top:4px; }
+
+    /* Highlights Strip */
+    .fac-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:18px; margin-top:24px; }
+    .fac-card { background:var(--surf); border:1px solid var(--bdr); border-radius:18px; padding:24px 20px; }
+    .fac-card h3 { font-size:1.22rem; margin:10px 0 6px; }
+    .fac-card p { color:var(--muted); font-size:0.9rem; }
+
+    /* Split Ruled Directory Location */
+    .loc-ed { display:grid; grid-template-columns:1fr 1fr; gap:36px; align-items:stretch; }
+    .dir-table { border-top:1px solid var(--bdr); margin-top:16px; }
+    .dir-row { display:flex; justify-content:space-between; align-items:center; gap:14px; padding:14px 0; border-bottom:1px solid var(--bdr); font-size:0.92rem; }
+    .dir-row span { font-size:0.74rem; font-weight:700; text-transform:uppercase; letter-spacing:0.12em; color:var(--muted); }
+    .dir-row strong { text-align:right; max-width:65%; }
+    .map-tall { border-radius:22px; overflow:hidden; border:1px solid var(--bdr); min-height:360px; }
+    .map-tall iframe { width:100%; height:100%; min-height:360px; border:0; display:block; }
+
+    /* FAQ */
+    .faq-list { display:grid; gap:12px; max-width:860px; margin-top:24px; }
+    .faq-item { background:var(--surf); border:1px solid var(--bdr); border-radius:16px; overflow:hidden; }
+    .faq-q { width:100%; display:flex; justify-content:space-between; align-items:center; gap:16px; padding:18px 20px; background:none; border:none; color:var(--ink); font-family:inherit; font-size:1rem; font-weight:600; text-align:left; cursor:pointer; min-height:44px; }
+    .faq-a { max-height:0; overflow:hidden; transition:max-height 0.25s ease; padding:0 20px; color:var(--muted); font-size:0.94rem; }
+    .faq-item.open .faq-a { max-height:220px; padding:0 20px 18px; }
+
+    footer { padding:40px 0 48px; border-top:1px solid var(--bdr); color:var(--muted); font-size:0.88rem; }
+    .foot-inner { display:flex; flex-wrap:wrap; justify-content:space-between; gap:16px; }
+
+    #lbModal { position:fixed; inset:0; background:rgba(0,0,0,0.92); z-index:200; display:none; align-items:center; justify-content:center; padding:24px; flex-direction:column; gap:14px; }
+    #lbModal.open { display:flex; }
+    #lbModal img { max-height:80vh; border-radius:14px; }
+    #lbCap { color:#fff; font-size:0.95rem; }
+    #lbClose { position:absolute; top:20px; right:20px; width:44px; height:44px; border-radius:50%; border:none; background:rgba(255,255,255,0.16); color:#fff; font-size:1.4rem; cursor:pointer; }
+
+    #hbBackdrop { position:fixed; inset:0; background:rgba(0,0,0,0.5); z-index:140; display:none; }
+    #hbBackdrop.open { display:block; }
+    #hbDrawer { position:fixed; top:0; right:-100%; width:min(320px,86vw); height:100dvh; background:var(--surf); color:var(--ink); z-index:150; padding:24px; transition:right 0.28s ease; display:flex; flex-direction:column; gap:16px; border-left:1px solid var(--bdr); }
+    #hbDrawer.open { right:0; }
+    #hbDrawer a { color:var(--ink); text-decoration:none; font-size:1.05rem; font-weight:600; padding:10px 0; border-bottom:1px solid var(--bdr); min-height:44px; display:flex; align-items:center; }
+
+    .reveal { opacity:0; transform:translateY(18px); transition:opacity 0.55s ease, transform 0.55s ease; }
+    .reveal.in { opacity:1; transform:none; }
+
+    @media (max-width:920px) {
+      .ov-title { margin-bottom:14px; }
+      .ed-row { grid-template-columns:56px 1fr; }
+      .ed-thumb { display:none; }
+      .soc-grid, .fac-grid, .loc-ed { grid-template-columns:1fr; }
+      .bento-gal { grid-template-columns:1fr 1fr; grid-auto-rows:180px; }
+      .b-main, .b-wide { grid-column:span 2; grid-row:span 1; }
+    }
+    @media (max-width:920px) { .d-nav, .cta-pill, .hdr-loc, .wa-float { display:none !important; } .hb-btn { display:inline-flex !important; } }
+  </style>
+</head>
+<body>
+  <div class="progress" id="progBar"></div>
+  <header class="hdr">
+    <div class="hdr-inner">
+      <a class="brand" href="#">The Baking Trip</a>
+      <div class="hdr-right">
+        <nav class="d-nav">
+          <a href="#space">Our Space</a>
+          <a href="#offerings">Bakes &amp; Cakes</a>
+          <a href="#highlights">Highlights</a>
+          <a href="#visit">Visit</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <a class="cta-pill" href="https://wa.me/60195761419?text=Hi+The+Baking+Trip%2C+I+would+like+to+check+today%27s+sourdough+and+cake+availability." target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          <span>WhatsApp Pre-Order</span>
+        </a>
+        <button class="hb-btn" id="hbOpen" aria-label="Open menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="hbBackdrop"></div>
+  <aside id="hbDrawer">
+    <div style="display:flex;justify-content:space-between;align-items:center;">
+      <strong class="brand">The Baking Trip</strong>
+      <button id="hbClose" aria-label="Close menu" style="width:44px;height:44px;border-radius:12px;border:1px solid var(--bdr);background:var(--bg);color:var(--ink);font-size:1.3rem;cursor:pointer;">&times;</button>
+    </div>
+    <a href="#space" class="hb-link">Our Space</a>
+    <a href="#offerings" class="hb-link">Sourdough &amp; Tea Cakes</a>
+    <a href="#highlights" class="hb-link">Highlights</a>
+    <a href="#visit" class="hb-link">Location &amp; Hours</a>
+    <a href="#faq" class="hb-link">FAQ</a>
+    <a class="btn-solid" style="margin-top:auto;" href="https://wa.me/60195761419?text=Hi+The+Baking+Trip%2C+I+would+like+to+check+today%27s+sourdough+and+cake+availability." target="_blank" rel="noopener">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      <span>WhatsApp +60 19-576 1419</span>
+    </a>
+  </aside>
+
+  <main>
+    <section class="hero-overlap">
+      <div class="wrap">
+        <h1 class="ov-title">Sourdough <em>&amp;</em> Tea Cakes</h1>
+        <div class="ov-stage">
+          <img src="./hero.jpg" alt="The Baking Trip sourdough loaves and pistachio tea cake in Taman Gembira, Kuala Lumpur" />
+          <div class="ov-scrim"></div>
+          <div class="ov-bottom">
+            <div>
+              <span class="eyebrow" style="color:#F5D2B5;">Taman Gembira (Happy Garden), Kuala Lumpur</span>
+              <p>From creative Pumpkin &amp; Olive Sourdough loaves to our flagship Amai Genmai Pistachio Cake — baked fresh in Happy Garden, Wed to Sun.</p>
+            </div>
+            <div class="btn-row">
+              <a class="btn-solid" href="#offerings">View Daily Bake Menu</a>
+              <a class="btn-ghost" href="https://waze.com/ul?q=The+Baking+Trip%2C+A6+Jalan+Rukun+7+Taman+Gembira+58200+Kuala+Lumpur&navigate=yes" target="_blank" rel="noopener">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+                <span>Waze</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="press-strip">
+      <div class="wrap press-inner">
+        <span class="press-label">Featured &amp; Verified On</span>
+        <div class="press-list">
+          <div class="press-pill">Eat Drink KL</div>
+          <div class="press-pill">Free Malaysia Today</div>
+          <div class="press-pill">EatStory (4.3&#9733; &middot; 270+ Reviews)</div>
+          <div class="press-pill">Wanderlog KL</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="space" class="sec">
+      <div class="wrap">
+        <span class="eyebrow">Our Space &amp; Craft</span>
+        <h2 class="sec-title">Neighborhood Bakehouse &amp; Alfresco Patio</h2>
+        <div class="bento-gal">
+          <figure class="b-tile b-main gal-item reveal" data-src="./hero.jpg" data-cap="The Baking Trip — Fresh Sourdough & Tea Cake Counter"><img src="./hero.jpg" alt="The Baking Trip bakery counter" loading="lazy" decoding="async" /><figcaption>Morning Bake Counter</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-1.jpg" data-cap="Pumpkin & Olive Sourdough Loaves"><img src="./gallery-1.jpg" alt="Sourdough loaves" loading="lazy" decoding="async" /><figcaption>Artisan Sourdough</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-2.jpg" data-cap="Amai Genmai Pistachio Tea Cake"><img src="./gallery-2.jpg" alt="Genmai Pistachio Cake" loading="lazy" decoding="async" /><figcaption>Genmai Pistachio Cake</figcaption></figure>
+          <figure class="b-tile b-wide gal-item reveal" data-src="./gallery-3.jpg" data-cap="Truffle & Stuffed Sourdough Boules"><img src="./gallery-3.jpg" alt="Stuffed sourdough boules" loading="lazy" decoding="async" /><figcaption>Stuffed Boules &amp; Toasts</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-4.jpg" data-cap="Hand-Brewed Filter Coffee"><img src="./gallery-4.jpg" alt="Hand-brewed filter coffee" loading="lazy" decoding="async" /><figcaption>Filter Coffee Bar</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-5.jpg" data-cap="Happy Garden Alfresco Coffee Moment"><img src="./gallery-5.jpg" alt="Outdoor cafe patio" loading="lazy" decoding="async" /><figcaption>Alfresco Takeaway Patio</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee-wrap">
+      <div class="marquee-track">
+        <span>Amai Genmai Pistachio Cake</span><span>&bull;</span><span>Pumpkin &amp; Olive Sourdough</span><span>&bull;</span><span>Truffle Cream Cheese Baguettes</span><span>&bull;</span><span>Matcha Babka</span><span>&bull;</span><span>Sumatran Aceh Gayo Filter Coffee</span><span>&bull;</span>
+        <span>Amai Genmai Pistachio Cake</span><span>&bull;</span><span>Pumpkin &amp; Olive Sourdough</span><span>&bull;</span><span>Truffle Cream Cheese Baguettes</span><span>&bull;</span><span>Matcha Babka</span><span>&bull;</span><span>Sumatran Aceh Gayo Filter Coffee</span><span>&bull;</span>
+      </div>
+    </div>
+
+    <section id="offerings" class="sec sec-alt">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="eyebrow">Bakery Menu</span>
+            <h2 class="sec-title">Loaves, Tea Cakes &amp; Filter Brews</h2>
+          </div>
+          <div class="tab-row">
+            <button class="tab-btn active" data-cat="All">All</button>
+            <button class="tab-btn" data-cat="Sourdough">Sourdough</button>
+            <button class="tab-btn" data-cat="Cakes">Tea Cakes</button>
+            <button class="tab-btn" data-cat="Toasts">Toasts &amp; Drinks</button>
+          </div>
+        </div>
+        <div class="ed-list">
+          <article class="ed-row reveal" data-cat="Cakes">
+            <div class="ed-num">01</div>
+            <div class="ed-thumb"><img src="./gallery-2.jpg" alt="Amai Genmai Pistachio Cake" loading="lazy" decoding="async" /></div>
+            <div>
+              <div class="ed-top"><h3>Amai Genmai Pistachio Cake (RM15&ndash;RM18)</h3><span class="ed-tag">Flagship Cake</span></div>
+              <p>Our signature tea cake uniting Japanese green tea (genmaicha) and toasted rice with fresh cream and roasted pistachios.</p>
+            </div>
+          </article>
+          <article class="ed-row reveal" data-cat="Sourdough">
+            <div class="ed-num">02</div>
+            <div class="ed-thumb"><img src="./gallery-1.jpg" alt="Pumpkin & Olive Sourdough" loading="lazy" decoding="async" /></div>
+            <div>
+              <div class="ed-top"><h3>Pumpkin &amp; Olive / Oregano Sourdough</h3><span class="ed-tag">Artisan Loaf</span></div>
+              <p>Naturally leavened loaves crafted for balanced tang and tender crumb — also featuring Blueberry Raisin Cream Cheese Rye.</p>
+            </div>
+          </article>
+          <article class="ed-row reveal" data-cat="Sourdough">
+            <div class="ed-num">03</div>
+            <div class="ed-thumb"><img src="./gallery-3.jpg" alt="Stuffed Boules & Truffle Baguettes" loading="lazy" decoding="async" /></div>
+            <div>
+              <div class="ed-top"><h3>Truffle Cream Cheese Baguettes &amp; Stuffed Boules</h3><span class="ed-tag">Savory Bake</span></div>
+              <p>Rotating savory fillings including Cream Cheese Cheddar Boules, Potato &amp; Leek, and Mushroom Mozzarella pans.</p>
+            </div>
+          </article>
+          <article class="ed-row reveal" data-cat="Cakes">
+            <div class="ed-num">04</div>
+            <div class="ed-thumb"><img src="./hero.jpg" alt="Seasonal Tea Cakes" loading="lazy" decoding="async" /></div>
+            <div>
+              <div class="ed-top"><h3>Black Sesame Pistachio, Baileys Tiramisu &amp; Matcha Babka</h3><span class="ed-tag">Rotating Slices</span></div>
+              <p>Small-batch cake drops alongside Thai Milk Tea Coconut Cake — message us on WhatsApp or Instagram for weekly selections.</p>
+            </div>
+          </article>
+          <article class="ed-row reveal" data-cat="Toasts">
+            <div class="ed-num">05</div>
+            <div class="ed-thumb"><img src="./gallery-4.jpg" alt="Savory Sourdough Toasts & Filter Coffee" loading="lazy" decoding="async" /></div>
+            <div>
+              <div class="ed-top"><h3>Kimchi / Gochujang Tofu Toast &amp; Hand-Brewed Coffee</h3><span class="ed-tag">Toasts &amp; Brews</span></div>
+              <p>Double Grilled Cheese with caramelized onions paired with Sumatran Aceh Gayo, Nicaraguan pour-overs, matcha lattes, and cold drip teas.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="wrap">
+        <div class="rev-box reveal">
+          <div>
+            <span class="eyebrow">Verified Reputation</span>
+            <h2 style="font-size:1.85rem;margin-bottom:6px;">4.3 / 5.0 Stars Across 270+ Reviews</h2>
+            <p style="color:var(--muted);">Praised on Google Maps &amp; EatStory for inventive sourdough loaves, friendly service, and Japanese-inspired tea cakes.</p>
+          </div>
+          <a class="btn-solid" href="https://www.google.com/maps/search/?api=1&query=The+Baking+Trip+A6+Jalan+Rukun+7+Taman+Gembira+Kuala+Lumpur" target="_blank" rel="noopener">Read Live Google Reviews</a>
+        </div>
+        <div class="soc-grid">
+          <a class="soc-card reveal" href="https://www.instagram.com/_thebakingtrip_/" target="_blank" rel="noopener">
+            <div class="soc-top"><span>@_thebakingtrip_</span><span style="color:var(--acc);">Instagram</span></div>
+            <div class="soc-media"><img src="./gallery-1.jpg" alt="Weekly sourdough menu" loading="lazy" decoding="async" /></div>
+            <div class="soc-body"><strong>Weekly Sourdough Bake Drops</strong><p>Check freshly updated loaf schedules and stuffed boule flavors on Instagram.</p></div>
+          </a>
+          <a class="soc-card reveal" href="https://www.instagram.com/_thebakingtrip_/" target="_blank" rel="noopener">
+            <div class="soc-top"><span>@_thebakingtrip_</span><span style="color:var(--acc);">Instagram</span></div>
+            <div class="soc-media"><img src="./gallery-2.jpg" alt="Tea cake showcase" loading="lazy" decoding="async" /></div>
+            <div class="soc-body"><strong>Amai Genmai &amp; Seasonal Cakes</strong><p>See daily slice availability and whole-cake pre-order announcements.</p></div>
+          </a>
+          <a class="soc-card reveal" href="https://www.instagram.com/_thebakingtrip_/" target="_blank" rel="noopener">
+            <div class="soc-top"><span>@_thebakingtrip_</span><span style="color:var(--acc);">Instagram</span></div>
+            <div class="soc-media"><img src="./gallery-5.jpg" alt="Happy Garden storefront" loading="lazy" decoding="async" /></div>
+            <div class="soc-body"><strong>Happy Garden Alfresco Corner</strong><p>Visit us Wed&ndash;Sun in Taman Gembira for takeaway boxes and quick patio coffees.</p></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="highlights" class="sec sec-alt">
+      <div class="wrap">
+        <span class="eyebrow">Bakehouse Highlights</span>
+        <h2 class="sec-title">Built for Takeaway Boxes &amp; Morning Coffee Stops</h2>
+        <div class="fac-grid">
+          <div class="fac-card reveal"><span style="color:var(--acc);font-weight:700;">01</span><h3>WhatsApp Pre-Orders</h3><p>Reserve signature loaves and cake slices ahead via +60 19-576 1419 before bakes sell out.</p></div>
+          <div class="fac-card reveal"><span style="color:var(--acc);font-weight:700;">02</span><h3>Outdoor Alfresco Patio</h3><p>Relaxed neighborhood outdoor seating for a quick coffee and toast break.</p></div>
+          <div class="fac-card reveal"><span style="color:var(--acc);font-weight:700;">03</span><h3>Specialty Filter Beans</h3><p>Rotating Aceh Gayo and Nicaraguan coffees plus cold drip teas.</p></div>
+          <div class="fac-card reveal"><span style="color:var(--acc);font-weight:700;">04</span><h3>Wednesday&ndash;Sunday</h3><p>Open 9:00 AM to 6:00 PM Wed&ndash;Sun; closed Mondays &amp; Tuesdays for prep.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit" class="sec">
+      <div class="wrap loc-ed">
+        <div>
+          <span class="eyebrow">Visit The Bakehouse</span>
+          <h2 class="sec-title">Happy Garden, Kuala Lumpur</h2>
+          <div class="dir-table">
+            <div class="dir-row"><span>Address</span><strong>A6, Jalan Rukun 7, Taman Gembira, 58200 Kuala Lumpur</strong></div>
+            <div class="dir-row"><span>Hours</span><strong>Wed &ndash; Sun: 9:00 AM &ndash; 6:00 PM (Closed Mon &amp; Tue)</strong></div>
+            <div class="dir-row"><span>Phone / WhatsApp</span><strong><a href="https://wa.me/60195761419" style="color:var(--acc);text-decoration:none;">+60 19-576 1419</a></strong></div>
+            <div class="dir-row"><span>Instagram</span><strong><a href="https://www.instagram.com/_thebakingtrip_/" target="_blank" rel="noopener" style="color:var(--acc);text-decoration:none;">@_thebakingtrip_</a></strong></div>
+          </div>
+          <div class="btn-row" style="margin-top:22px;">
+            <a class="btn-solid" href="https://waze.com/ul?q=The+Baking+Trip%2C+A6+Jalan+Rukun+7+Taman+Gembira+58200+Kuala+Lumpur&navigate=yes" target="_blank" rel="noopener">Open in Waze</a>
+            <a class="btn-line" href="https://www.google.com/maps/search/?api=1&query=The+Baking+Trip+A6+Jalan+Rukun+7+Taman+Gembira+Kuala+Lumpur" target="_blank" rel="noopener">Google Maps</a>
+          </div>
+        </div>
+        <div class="map-tall reveal">
+          <iframe title="Map for The Baking Trip" src="https://maps.google.com/maps?q=A6+Jalan+Rukun+7+Taman+Gembira+58200+Kuala+Lumpur&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="sec sec-alt">
+      <div class="wrap">
+        <span class="eyebrow">Helpful Answers</span>
+        <h2 class="sec-title">Frequently Asked Questions</h2>
+        <div class="faq-list">
+          <div class="faq-item"><button class="faq-q" type="button"><span>What are The Baking Trip&rsquo;s opening days?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>We open Wednesday to Sunday from 9:00 AM to 6:00 PM, and are closed on Mondays and Tuesdays.</p></div></div>
+          <div class="faq-item"><button class="faq-q" type="button"><span>How can I pre-order sourdough loaves or whole cakes?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>WhatsApp us directly at +60 19-576 1419 or DM @_thebakingtrip_ on Instagram to reserve loaves and seasonal tea cakes.</p></div></div>
+          <div class="faq-item"><button class="faq-q" type="button"><span>Is there dine-in seating?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>We operate mainly as a neighborhood takeaway bakery with limited outdoor alfresco seating for coffee and toast.</p></div></div>
+          <div class="faq-item"><button class="faq-q" type="button"><span>What is your most popular signature cake?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>Our Amai Genmai Pistachio Cake (Japanese genmaicha green tea, toasted rice, fresh cream &amp; pistachio) is our signature favorite.</p></div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot-inner">
+      <div><strong>The Baking Trip</strong> &middot; A6, Jalan Rukun 7, Taman Gembira (Happy Garden), 58200 Kuala Lumpur</div>
+      <div>Wed &ndash; Sun: 9:00 AM &ndash; 6:00 PM &middot; +60 19-576 1419</div>
+    </div>
+  </footer>
+
+  <div id="lbModal"><button id="lbClose" aria-label="Close">&times;</button><img id="lbImg" src="" alt="" /><div id="lbCap"></div></div>
+
+  <script>
+    window.addEventListener('scroll', () => {
+      const h = document.documentElement.scrollHeight - window.innerHeight;
+      document.getElementById('progBar').style.width = h > 0 ? (window.scrollY / h * 100) + '%' : '0%';
+    }, { passive: true });
+    const obs = new IntersectionObserver((entries) => entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); }), { threshold: 0.08 });
+    document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab-btn').forEach(x => x.classList.remove('active'));
+        btn.classList.add('active');
+        const cat = btn.dataset.cat;
+        document.querySelectorAll('[data-cat]').forEach(card => {
+          if (!card.classList.contains('tab-btn')) card.style.display = (cat === 'All' || card.dataset.cat === cat) ? '' : 'none';
+        });
+      });
+    });
+    document.querySelectorAll('.faq-q').forEach(q => q.addEventListener('click', () => q.parentElement.classList.toggle('open')));
+    const lb = document.getElementById('lbModal'), lbImg = document.getElementById('lbImg'), lbCap = document.getElementById('lbCap');
+    const IMG_FALLBACK = {
+      './hero.jpg': 'https://images.pexels.com/photos/36202913/pexels-photo-36202913.jpeg?auto=compress&cs=tinysrgb&w=1280',
+      './gallery-1.jpg': 'https://images.pexels.com/photos/38959004/pexels-photo-38959004.jpeg?auto=compress&cs=tinysrgb&w=960',
+      './gallery-2.jpg': 'https://images.pexels.com/photos/39240989/pexels-photo-39240989.jpeg?auto=compress&cs=tinysrgb&w=960',
+      './gallery-3.jpg': 'https://images.pexels.com/photos/30403209/pexels-photo-30403209.jpeg?auto=compress&cs=tinysrgb&w=960',
+      './gallery-4.jpg': 'https://images.pexels.com/photos/15822363/pexels-photo-15822363.jpeg?auto=compress&cs=tinysrgb&w=960',
+      './gallery-5.jpg': 'https://images.pexels.com/photos/30472483/pexels-photo-30472483.jpeg?auto=compress&cs=tinysrgb&w=960'
+    };
+    document.querySelectorAll('img').forEach(img => {
+      const raw = img.getAttribute('src');
+      const fb = IMG_FALLBACK[raw];
+      if (!fb) return;
+      const applyFb = () => { if (!img.dataset.fbApplied) { img.dataset.fbApplied = '1'; img.src = fb; } };
+      img.addEventListener('error', applyFb);
+      if (img.complete && img.naturalWidth === 0) applyFb();
+    });
+    document.querySelectorAll('.gal-item').forEach(item => item.addEventListener('click', () => {
+      const im = item.querySelector('img');
+      lbImg.src = (im && im.naturalWidth > 0 ? (im.currentSrc || im.src) : (IMG_FALLBACK[item.dataset.src] || item.dataset.src));
+      lbCap.textContent = item.dataset.cap;
+      lb.classList.add('open');
+    }));
+    const closeLb = () => lb.classList.remove('open');
+    document.getElementById('lbClose').addEventListener('click', closeLb);
+    lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
+    const drw = document.getElementById('hbDrawer'), bkd = document.getElementById('hbBackdrop');
+    const toggleHb = (open) => { drw.classList.toggle('open', open); bkd.classList.toggle('open', open); };
+    document.getElementById('hbOpen').addEventListener('click', () => toggleHb(true));
+    document.getElementById('hbClose').addEventListener('click', () => toggleHb(false));
+    bkd.addEventListener('click', () => toggleHb(false));
+    document.querySelectorAll('.hb-link').forEach(a => a.addEventListener('click', () => toggleHb(false)));
+  </script>
+</body>
+</html>

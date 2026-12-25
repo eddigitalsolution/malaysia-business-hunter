@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#F4F6F1" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="pinterest-design" content="P237 — Regency Garden Estate Sage &amp; Mauve" />
+  <meta property="og:title" content="Riyaaz Event Space | Pulau Meranti, Puchong, Selangor" />
+  <meta property="og:description" content="Semi-outdoor garden wedding &amp; nikah event space at 64F Jalan Pulau Meranti, Puchong with ample compound parking." />
+  <meta property="og:image" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-23/sample-websites/riyaaz-event-space/hero.jpg" />
+  <meta property="og:url" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-23/sample-websites/riyaaz-event-space/" />
+  <meta property="og:type" content="website" />
+  <title>Riyaaz Event Space — Garden Wedding &amp; Nikah Venue | Puchong, Selangor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,700;1,500&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#F4F6F1; --surf:#FFFFFF; --alt:#E6ECE1; --ink:#1D2921; --muted:#526157; --acc:#5B7553; --acc-t:#FFFFFF; --mauve:#9E6B7B; --bdr:rgba(29,41,33,0.13); }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    img { display:block; max-width:100%; }
+    html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; overflow-x:clip; }
+    body { font-family:'Nunito Sans',sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; overflow-x:clip; padding-bottom:env(safe-area-inset-bottom); }
+    h1,h2,h3,.brand { font-family:'Lora',Georgia,serif; letter-spacing:-0.015em; }
+    .wrap { width:min(1180px,92%); margin:0 auto; }
+    .progress { position:fixed; top:0; left:0; height:3px; width:0; background:var(--mauve); z-index:130; }
+
+    /* Soft Sage Pill Header */
+    .hdr { position:sticky; top:0; z-index:80; background:rgba(244,246,241,0.9); backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px); border-bottom:1px solid var(--bdr); padding-top:env(safe-area-inset-top); }
+    .hdr-inner { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:12px 0; }
+    .brand { font-size:1.35rem; font-weight:700; color:var(--ink); text-decoration:none; white-space:nowrap; }
+    .hdr-right { display:flex; align-items:center; gap:18px; }
+    .d-nav { display:flex; gap:18px; }
+    .d-nav a { text-decoration:none; color:var(--ink); font-size:0.88rem; font-weight:700; opacity:0.8; }
+    .d-nav a:hover { opacity:1; color:var(--mauve); }
+    .cta-pill { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:10px 18px; border-radius:999px; background:var(--mauve); color:#fff; font-weight:700; font-size:0.84rem; text-decoration:none; min-height:44px; flex-shrink:0; }
+    .hb-btn { display:none; width:44px; height:44px; border-radius:12px; border:1px solid var(--bdr); background:var(--surf); color:var(--ink); align-items:center; justify-content:center; cursor:pointer; }
+
+    /* Soft Pastel Floating Card Hero */
+    .hero-pastel { padding:46px 0 68px; min-height:86dvh; display:flex; align-items:center; background:radial-gradient(circle at 12% 20%, rgba(158,107,123,0.12), transparent 45%), var(--bg); }
+    .pastel-shell { background:var(--surf); border:1px solid var(--bdr); border-radius:32px; padding:38px; display:grid; grid-template-columns:1.05fr 0.95fr; gap:34px; align-items:center; box-shadow:0 24px 60px rgba(29,41,33,0.08); }
+    .eyebrow { display:inline-block; font-size:0.74rem; font-weight:700; text-transform:uppercase; letter-spacing:0.16em; color:var(--mauve); margin-bottom:10px; }
+    .pastel-shell h1 { font-size:clamp(2.4rem,4.7vw,3.9rem); line-height:1.06; margin-bottom:16px; }
+    .pastel-shell p { color:var(--muted); font-size:1.02rem; margin-bottom:24px; }
+    .btn-row { display:flex; flex-wrap:wrap; gap:12px; }
+    .btn-solid, .btn-line { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:12px 22px; border-radius:999px; font-weight:700; font-size:0.88rem; text-decoration:none; min-height:44px; cursor:pointer; }
+    .btn-solid { background:var(--acc); color:var(--acc-t); border:1px solid var(--acc); }
+    .btn-line { background:transparent; color:var(--ink); border:1.5px solid var(--ink); }
+    .pastel-photo { border-radius:24px; overflow:hidden; height:400px; border:1px solid var(--bdr); }
+    .pastel-photo img { width:100%; height:100%; object-fit:cover; }
+
+    .press-strip { padding:24px 0; border-top:1px solid var(--bdr); border-bottom:1px solid var(--bdr); background:var(--surf); }
+    .press-inner { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px; }
+    .press-pill { padding:8px 16px; border-radius:999px; background:var(--bg); border:1px solid var(--bdr); font-size:0.84rem; font-weight:700; }
+
+    .sec { padding:78px 0; }
+    .sec-alt { background:var(--alt); }
+    .sec-title { font-size:clamp(2rem,3.8vw,3rem); line-height:1.08; }
+    .sec-head { display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:18px; margin-bottom:28px; }
+    .tab-row { display:flex; flex-wrap:wrap; gap:8px; }
+    .tab-btn { padding:10px 18px; border-radius:999px; border:1px solid var(--bdr); background:var(--surf); color:var(--ink); font-weight:700; font-size:0.84rem; cursor:pointer; min-height:44px; }
+    .tab-btn.active { background:var(--mauve); color:#fff; border-color:var(--mauve); }
+
+    .bento-gal { display:grid; grid-template-columns:repeat(4,1fr); grid-auto-rows:205px; gap:16px; margin-top:24px; }
+    .b-tile { position:relative; border-radius:22px; overflow:hidden; cursor:zoom-in; border:1px solid var(--bdr); }
+    .b-main { grid-column:span 2; grid-row:span 2; }
+    .b-wide { grid-column:span 2; }
+    .b-tile img { width:100%; height:100%; object-fit:cover; transition:transform 0.45s; }
+    .b-tile:hover img { transform:scale(1.06); }
+    .b-tile figcaption { position:absolute; bottom:10px; left:10px; padding:6px 14px; border-radius:999px; background:rgba(29,41,33,0.82); color:#fff; font-size:0.78rem; font-weight:700; }
+
+    .marquee-wrap { overflow:hidden; border-top:1px solid var(--bdr); border-bottom:1px solid var(--bdr); padding:13px 0; background:var(--acc); color:#fff; }
+    .marquee-track { display:flex; gap:24px; white-space:nowrap; font-size:0.82rem; font-weight:700; text-transform:uppercase; letter-spacing:0.14em; animation:marq 28s linear infinite; }
+    @keyframes marq { from { transform:translateX(0); } to { transform:translateX(-33.33%); } }
+
+    .m-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+    .m-card { background:var(--surf); border:1px solid var(--bdr); border-radius:22px; overflow:hidden; }
+    .m-thumb { position:relative; height:210px; overflow:hidden; }
+    .m-thumb img { width:100%; height:100%; object-fit:cover; }
+    .m-tag { position:absolute; top:12px; left:12px; padding:5px 12px; border-radius:999px; background:var(--mauve); color:#fff; font-size:0.72rem; font-weight:700; text-transform:uppercase; }
+    .m-body { padding:20px; }
+    .m-body h3 { font-size:1.25rem; margin-bottom:6px; }
+    .m-body p { color:var(--muted); font-size:0.9rem; }
+
+    .fac-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:18px; margin-top:24px; }
+    .fac-card { background:var(--surf); border:1px solid var(--bdr); border-radius:20px; padding:24px 20px; }
+    .fac-card h3 { font-size:1.18rem; margin:10px 0 6px; }
+    .fac-card p { color:var(--muted); font-size:0.89rem; }
+
+    .rev-panel { background:var(--surf); border:1px solid var(--bdr); border-radius:22px; padding:28px; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:18px; margin-bottom:28px; }
+    .soc-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+    .soc-card { background:var(--surf); border:1px solid var(--bdr); border-radius:20px; overflow:hidden; text-decoration:none; color:var(--ink); display:flex; flex-direction:column; }
+    .soc-top { display:flex; justify-content:space-between; padding:12px 16px; border-bottom:1px solid var(--bdr); font-size:0.78rem; font-weight:700; }
+    .soc-media { aspect-ratio:4/3; overflow:hidden; }
+    .soc-media img { width:100%; height:100%; object-fit:cover; }
+    .soc-body { padding:16px; }
+    .soc-body p { color:var(--muted); font-size:0.88rem; margin-top:4px; }
+
+    .faq-list { display:grid; gap:12px; max-width:860px; margin-top:24px; }
+    .faq-item { background:var(--surf); border:1px solid var(--bdr); border-radius:16px; overflow:hidden; }
+    .faq-q { width:100%; display:flex; justify-content:space-between; align-items:center; gap:16px; padding:18px 20px; background:none; border:none; color:var(--ink); font-family:inherit; font-size:1rem; font-weight:700; text-align:left; cursor:pointer; min-height:44px; }
+    .faq-a { max-height:0; overflow:hidden; transition:max-height 0.25s ease; padding:0 20px; color:var(--muted); font-size:0.94rem; }
+    .faq-item.open .faq-a { max-height:220px; padding:0 20px 18px; }
+
+    .book-box { background:var(--ink); color:#fff; border-radius:26px; padding:36px; display:grid; grid-template-columns:1fr 1fr; gap:28px; align-items:center; }
+    .wa-form { display:grid; gap:12px; }
+    .wa-form input, .wa-form select, .wa-form textarea { width:100%; padding:12px 14px; border-radius:12px; border:1px solid rgba(255,255,255,0.2); background:rgba(255,255,255,0.1); color:#fff; font-family:inherit; font-size:16px; }
+    .wa-form option { color:#1D2921; }
+
+    .loc-ed { display:grid; grid-template-columns:1fr 1fr; gap:36px; align-items:stretch; }
+    .dir-table { border-top:1px solid var(--bdr); margin-top:16px; }
+    .dir-row { display:flex; justify-content:space-between; align-items:center; gap:14px; padding:14px 0; border-bottom:1px solid var(--bdr); font-size:0.92rem; }
+    .dir-row span { font-size:0.74rem; font-weight:700; text-transform:uppercase; letter-spacing:0.12em; color:var(--muted); }
+    .dir-row strong { text-align:right; max-width:65%; }
+    .map-tall { border-radius:22px; overflow:hidden; border:1px solid var(--bdr); min-height:360px; }
+    .map-tall iframe { width:100%; height:100%; min-height:360px; border:0; display:block; }
+
+    footer { padding:40px 0 48px; border-top:1px solid var(--bdr); color:var(--muted); font-size:0.88rem; }
+    .foot-inner { display:flex; flex-wrap:wrap; justify-content:space-between; gap:16px; }
+
+    #lbModal { position:fixed; inset:0; background:rgba(0,0,0,0.92); z-index:200; display:none; align-items:center; justify-content:center; padding:24px; flex-direction:column; gap:14px; }
+    #lbModal.open { display:flex; }
+    #lbModal img { max-height:80vh; border-radius:14px; }
+    #lbCap { color:#fff; font-size:0.95rem; }
+    #lbClose { position:absolute; top:20px; right:20px; width:44px; height:44px; border-radius:50%; border:none; background:rgba(255,255,255,0.16); color:#fff; font-size:1.4rem; cursor:pointer; }
+
+    #hbBackdrop { position:fixed; inset:0; background:rgba(0,0,0,0.5); z-index:140; display:none; }
+    #hbBackdrop.open { display:block; }
+    #hbDrawer { position:fixed; top:0; right:-100%; width:min(320px,86vw); height:100dvh; background:var(--surf); color:var(--ink); z-index:150; padding:24px; transition:right 0.28s ease; display:flex; flex-direction:column; gap:16px; border-left:1px solid var(--bdr); }
+    #hbDrawer.open { right:0; }
+    #hbDrawer a { color:var(--ink); text-decoration:none; font-size:1.05rem; font-weight:700; padding:10px 0; border-bottom:1px solid var(--bdr); min-height:44px; display:flex; align-items:center; }
+
+    .reveal { opacity:0; transform:translateY(18px); transition:opacity 0.55s ease, transform 0.55s ease; }
+    .reveal.in { opacity:1; transform:none; }
+
+    @media (max-width:920px) {
+      .pastel-shell { padding:22px; grid-template-columns:1fr; }
+      .pastel-photo { height:280px; }
+      .m-grid, .fac-grid, .soc-grid, .book-box, .loc-ed { grid-template-columns:1fr; }
+      .bento-gal { grid-template-columns:1fr 1fr; grid-auto-rows:180px; }
+      .b-main, .b-wide { grid-column:span 2; grid-row:span 1; }
+    }
+    @media (max-width:920px) { .d-nav, .cta-pill, .hdr-loc, .wa-float { display:none !important; } .hb-btn { display:inline-flex !important; } }
+  </style>
+</head>
+<body>
+  <div class="progress" id="progBar"></div>
+  <header class="hdr">
+    <div class="wrap hdr-inner">
+      <a class="brand" href="#">Riyaaz Event Space</a>
+      <div class="hdr-right">
+        <nav class="d-nav">
+          <a href="#space">Venue</a>
+          <a href="#offerings">Packages</a>
+          <a href="#highlights">Amenities</a>
+          <a href="#book">Inquire</a>
+          <a href="#visit">Visit</a>
+        </nav>
+        <a class="cta-pill" href="https://wa.me/60123693697?text=Hai+Riyaaz+Event+Space%2C+saya+ingin+semak+tarikh+dan+pakej+majlis." target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          <span>WhatsApp Venue</span>
+        </a>
+        <button class="hb-btn" id="hbOpen" aria-label="Open menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="hbBackdrop"></div>
+  <aside id="hbDrawer">
+    <div style="display:flex;justify-content:space-between;align-items:center;">
+      <strong class="brand">Riyaaz Event Space</strong>
+      <button id="hbClose" aria-label="Close menu" style="width:44px;height:44px;border-radius:12px;border:1px solid var(--bdr);background:var(--bg);color:var(--ink);font-size:1.3rem;cursor:pointer;">&times;</button>
+    </div>
+    <a href="#space" class="hb-link">Garden Venue</a>
+    <a href="#offerings" class="hb-link">Packages</a>
+    <a href="#highlights" class="hb-link">Amenities</a>
+    <a href="#book" class="hb-link">WhatsApp Inquiry</a>
+    <a href="#visit" class="hb-link">Location &amp; Waze</a>
+    <a class="btn-solid" style="margin-top:auto;" href="https://wa.me/60123693697?text=Hai+Riyaaz+Event+Space%2C+saya+ingin+semak+tarikh+dan+pakej+majlis." target="_blank" rel="noopener">WhatsApp +60 12-369 3697</a>
+  </aside>
+
+  <main>
+    <section class="hero-pastel">
+      <div class="wrap pastel-shell">
+        <div>
+          <span class="eyebrow">64F Jalan Pulau Meranti &middot; Puchong, Selangor</span>
+          <h1>Serene Semi-Outdoor Garden Gatherings.</h1>
+          <p>Crafted for intimate Malay weddings, solemnizations (nikah), receptions, baby showers, and milestone dinners in Puchong — with cozy garden greenery and ample compound parking.</p>
+          <div class="btn-row">
+            <a class="btn-solid" href="#book">Check Available Dates</a>
+            <a class="btn-line" href="https://waze.com/ul?q=Riyaaz+Event+Space+64F+Jalan+Pulau+Meranti+Puchong&navigate=yes" target="_blank" rel="noopener">Waze Directions</a>
+          </div>
+        </div>
+        <div class="pastel-photo">
+          <img src="./hero.jpg" alt="Riyaaz Event Space garden courtyard in Pulau Meranti, Puchong" />
+        </div>
+      </div>
+    </section>
+
+    <section class="press-strip">
+      <div class="wrap press-inner">
+        <span style="font-size:0.75rem;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:var(--muted);">Featured &amp; Verified On</span>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;">
+          <div class="press-pill">AskVenue Malaysia</div>
+          <div class="press-pill">Waze (4.2&#9733; Rated)</div>
+          <div class="press-pill">Maptons Verified</div>
+          <div class="press-pill">Linktree Hub</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="space" class="sec">
+      <div class="wrap">
+        <span class="eyebrow">Venue Gallery</span>
+        <h2 class="sec-title">Warm Garden Pavilion &amp; Courtyard</h2>
+        <div class="bento-gal">
+          <figure class="b-tile b-main gal-item reveal" data-src="./hero.jpg" data-cap="Riyaaz Event Space — Semi-Outdoor Garden Setup"><img src="./hero.jpg" alt="Riyaaz garden setup" loading="lazy" decoding="async" /><figcaption>Garden Courtyard</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-1.jpg" data-cap="Akad Nikah & Pelamin Dais"><img src="./gallery-1.jpg" alt="Akad nikah dais" loading="lazy" decoding="async" /><figcaption>Nikah Dais</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-2.jpg" data-cap="Intimate Reception Seating"><img src="./gallery-2.jpg" alt="Reception seating" loading="lazy" decoding="async" /><figcaption>Guest Seating</figcaption></figure>
+          <figure class="b-tile b-wide gal-item reveal" data-src="./gallery-3.jpg" data-cap="Evening Fairy-Light Ambiance"><img src="./gallery-3.jpg" alt="Evening lighting" loading="lazy" decoding="async" /><figcaption>Evening Reception Glow</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-4.jpg" data-cap="In-House & Partner Catering"><img src="./gallery-4.jpg" alt="Event catering" loading="lazy" decoding="async" /><figcaption>Catering Spread</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-5.jpg" data-cap="Birthday & Baby Shower Styling"><img src="./gallery-5.jpg" alt="Private celebration" loading="lazy" decoding="async" /><figcaption>Milestone Events</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee-wrap">
+      <div class="marquee-track">
+        <span>Akad Nikah &amp; Bersanding</span><span>&bull;</span><span>Intimate &amp; Mid-Scale Receptions</span><span>&bull;</span><span>Baby Showers &amp; Birthdays</span><span>&bull;</span><span>Ample Compound Parking</span><span>&bull;</span><span>Puchong Garden Setting</span><span>&bull;</span>
+        <span>Akad Nikah &amp; Bersanding</span><span>&bull;</span><span>Intimate &amp; Mid-Scale Receptions</span><span>&bull;</span><span>Baby Showers &amp; Birthdays</span><span>&bull;</span><span>Ample Compound Parking</span><span>&bull;</span><span>Puchong Garden Setting</span><span>&bull;</span>
+      </div>
+    </div>
+
+    <section id="offerings" class="sec sec-alt">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="eyebrow">Event Packages</span>
+            <h2 class="sec-title">Curated for Weddings &amp; Celebrations</h2>
+          </div>
+          <div class="tab-row">
+            <button class="tab-btn active" data-cat="All">All</button>
+            <button class="tab-btn" data-cat="Wedding">Wedding &amp; Nikah</button>
+            <button class="tab-btn" data-cat="Social">Social &amp; Corporate</button>
+          </div>
+        </div>
+        <div class="m-grid">
+          <article class="m-card reveal" data-cat="Wedding">
+            <div class="m-thumb"><img src="./gallery-1.jpg" alt="Akad Nikah Package" loading="lazy" decoding="async" /><span class="m-tag">Wedding</span></div>
+            <div class="m-body"><h3>Solemnization &amp; Intimate Receptions</h3><p>Garden-style compound with pelamin staging, seating tables, and dedicated family gathering flow.</p></div>
+          </article>
+          <article class="m-card reveal" data-cat="Wedding">
+            <div class="m-thumb"><img src="./gallery-4.jpg" alt="Catering & Venue Package" loading="lazy" decoding="async" /><span class="m-tag">Wedding</span></div>
+            <div class="m-body"><h3>Venue + Catering &amp; Pelamin Bundles</h3><p>Seasonal packages combining space rental, tables &amp; chairs, decor, and praised in-house or partner catering.</p></div>
+          </article>
+          <article class="m-card reveal" data-cat="Social">
+            <div class="m-thumb"><img src="./gallery-5.jpg" alt="Baby Showers & Corporate Functions" loading="lazy" decoding="async" /><span class="m-tag">Social</span></div>
+            <div class="m-body"><h3>Baby Showers, Birthdays &amp; Corporate</h3><p>Flexible semi-outdoor pavilion suited for welcoming afternoon tea receptions and private parties.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="highlights" class="sec">
+      <div class="wrap">
+        <span class="eyebrow">Compound &amp; Practicality</span>
+        <h2 class="sec-title">Designed for Smooth Guest Arrival</h2>
+        <div class="fac-grid">
+          <div class="fac-card reveal"><strong style="color:var(--mauve);">01</strong><h3>Ample Parking</h3><p>Generous on-site compound parking noted positively by past guests.</p></div>
+          <div class="fac-card reveal"><strong style="color:var(--mauve);">02</strong><h3>Morning / Evening Flow</h3><p>Semi-outdoor airy garden setting shines brightest during morning nikah and golden-hour dinners.</p></div>
+          <div class="fac-card reveal"><strong style="color:var(--mauve);">03</strong><h3>Private Weekend Slots</h3><p>Mon&ndash;Thu 9 AM &ndash; 9 PM for visits; Fri&ndash;Sun reserved exclusively for private booked events.</p></div>
+          <div class="fac-card reveal"><strong style="color:var(--mauve);">04</strong><h3>Waze Pin Ready</h3><p>Clear Pulau Meranti Waze &amp; Google Maps navigation for stress-free guest arrival.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec sec-alt">
+      <div class="wrap">
+        <div class="rev-panel reveal">
+          <div>
+            <span class="eyebrow">Guest Feedback</span>
+            <h2 style="font-size:1.8rem;">4.2 / 5.0 Stars Across Waze &amp; Venue Guides</h2>
+            <p style="color:var(--muted);margin-top:4px;">Guests commend the cozy traditional Malay ceremony ambiance, catering quality, and ample parking.</p>
+          </div>
+          <a class="btn-solid" href="https://www.google.com/maps/search/?api=1&query=Riyaaz+Event+Space+64F+Jalan+Pulau+Meranti+Puchong" target="_blank" rel="noopener">View Google Maps</a>
+        </div>
+        <div class="soc-grid">
+          <a class="soc-card reveal" href="https://www.instagram.com/riyaazeventspace/" target="_blank" rel="noopener">
+            <div class="soc-top"><span>@riyaazeventspace</span><span style="color:var(--mauve);">Instagram</span></div>
+            <div class="soc-media"><img src="./gallery-1.jpg" alt="Wedding setups" loading="lazy" decoding="async" /></div>
+            <div class="soc-body"><strong>Real Wedding &amp; Nikah Setups</strong><p>Browse recent floral dais and courtyard table arrangements on @riyaazeventspace.</p></div>
+          </a>
+          <a class="soc-card reveal" href="https://www.instagram.com/riyaazeventspace/" target="_blank" rel="noopener">
+            <div class="soc-top"><span>@riyaazeventspace</span><span style="color:var(--mauve);">Reels</span></div>
+            <div class="soc-media"><img src="./gallery-3.jpg" alt="Evening reception" loading="lazy" decoding="async" /></div>
+            <div class="soc-body"><strong>Golden Hour &amp; Evening Lights</strong><p>Watch evening reception highlights under the garden canopy.</p></div>
+          </a>
+          <a class="soc-card reveal" href="https://linktr.ee/Riyaazeventspace" target="_blank" rel="noopener">
+            <div class="soc-top"><span>linktr.ee/Riyaazeventspace</span><span style="color:var(--mauve);">Linktree</span></div>
+            <div class="soc-media"><img src="./gallery-5.jpg" alt="Booking links" loading="lazy" decoding="async" /></div>
+            <div class="soc-body"><strong>Social Channels &amp; Direct Booking</strong><p>Access Facebook, Instagram, TikTok, and WhatsApp inquiries via Linktree.</p></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="sec">
+      <div class="wrap">
+        <span class="eyebrow">FAQ</span>
+        <h2 class="sec-title">Venue Questions</h2>
+        <div class="faq-list">
+          <div class="faq-item"><button class="faq-q" type="button"><span>Where is Riyaaz Event Space located?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>64F, Jalan Pulau Meranti, 47120 Puchong, Selangor — follow Waze or Google Maps directly to the compound.</p></div></div>
+          <div class="faq-item"><button class="faq-q" type="button"><span>When can we visit for a site viewing?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>Monday to Thursday from 9:00 AM to 9:00 PM. Fridays through Sundays are typically reserved for private events — WhatsApp +60 12-369 3697 ahead.</p></div></div>
+          <div class="faq-item"><button class="faq-q" type="button"><span>What events suit Riyaaz Event Space best?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>Intimate-to-medium Malay weddings, akad nikah, receptions, baby showers, birthdays, and private corporate gatherings.</p></div></div>
+          <div class="faq-item"><button class="faq-q" type="button"><span>Is parking available at the venue?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>Yes, guests frequently praise the ample compound parking on site.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="book" class="sec sec-alt">
+      <div class="wrap book-box reveal">
+        <div>
+          <span class="eyebrow" style="color:#E8BFC9;">WhatsApp Inquiry</span>
+          <h2 class="sec-title" style="color:#fff;margin-bottom:12px;">Reserve Your Garden Date</h2>
+          <p style="color:rgba(255,255,255,0.78);">Message +60 12-369 3697 directly on WhatsApp with your preferred date, guest count, and event type.</p>
+        </div>
+        <form class="wa-form" id="waForm">
+          <input id="fName" type="text" placeholder="Your Name" required />
+          <select id="fTopic">
+            <option value="Wedding Reception / Bersanding">Wedding Reception / Bersanding</option>
+            <option value="Akad Nikah & Family Gathering">Akad Nikah &amp; Family Gathering</option>
+            <option value="Birthday / Baby Shower / Corporate">Birthday / Baby Shower / Corporate</option>
+          </select>
+          <input id="fNote" type="text" placeholder="Target date &amp; guest count (e.g. Sun morning, 200 pax)" required />
+          <button class="btn-solid" style="background:var(--mauve);border-color:var(--mauve);" type="submit">Send Inquiry on WhatsApp</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="visit" class="sec">
+      <div class="wrap loc-ed">
+        <div>
+          <span class="eyebrow">Visit Puchong</span>
+          <h2 class="sec-title">64F, Jalan Pulau Meranti</h2>
+          <div class="dir-table">
+            <div class="dir-row"><span>Address</span><strong>64F, Jalan Pulau Meranti, 47120 Puchong, Selangor</strong></div>
+            <div class="dir-row"><span>Viewing Hours</span><strong>Mon &ndash; Thu: 9:00 AM &ndash; 9:00 PM (Fri&ndash;Sun Private Events)</strong></div>
+            <div class="dir-row"><span>Phone / WhatsApp</span><strong><a href="https://wa.me/60123693697" style="color:var(--acc);text-decoration:none;">+60 12-369 3697</a></strong></div>
+            <div class="dir-row"><span>Instagram</span><strong><a href="https://www.instagram.com/riyaazeventspace/" target="_blank" rel="noopener" style="color:var(--acc);text-decoration:none;">@riyaazeventspace</a></strong></div>
+          </div>
+          <div class="btn-row" style="margin-top:20px;">
+            <a class="btn-solid" href="https://waze.com/ul?q=Riyaaz+Event+Space+64F+Jalan+Pulau+Meranti+Puchong&navigate=yes" target="_blank" rel="noopener">Open in Waze</a>
+            <a class="btn-line" href="https://www.google.com/maps/search/?api=1&query=64F+Jalan+Pulau+Meranti+47120+Puchong+Selangor" target="_blank" rel="noopener">Google Maps</a>
+          </div>
+        </div>
+        <div class="map-tall reveal">
+          <iframe title="Map for Riyaaz Event Space" src="https://maps.google.com/maps?q=64F+Jalan+Pulau+Meranti+47120+Puchong+Selangor&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot-inner">
+      <div><strong>Riyaaz Event Space</strong> &middot; 64F, Jalan Pulau Meranti, 47120 Puchong, Selangor</div>
+      <div>+60 12-369 3697 &middot; @riyaazeventspace</div>
+    </div>
+  </footer>
+
+  <div id="lbModal"><button id="lbClose" aria-label="Close">&times;</button><img id="lbImg" src="" alt="" /><div id="lbCap"></div></div>
+
+  <script>
+    window.addEventListener('scroll', () => {
+      const h = document.documentElement.scrollHeight - window.innerHeight;
+      document.getElementById('progBar').style.width = h > 0 ? (window.scrollY / h * 100) + '%' : '0%';
+    }, { passive: true });
+    const obs = new IntersectionObserver((entries) => entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); }), { threshold: 0.08 });
+    document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab-btn').forEach(x => x.classList.remove('active'));
+        btn.classList.add('active');
+        const cat = btn.dataset.cat;
+        document.querySelectorAll('[data-cat]').forEach(card => {
+          if (!card.classList.contains('tab-btn')) card.style.display = (cat === 'All' || card.dataset.cat === cat) ? '' : 'none';
+        });
+      });
+    });
+    document.querySelectorAll('.faq-q').forEach(q => q.addEventListener('click', () => q.parentElement.classList.toggle('open')));
+    const lb = document.getElementById('lbModal'), lbImg = document.getElementById('lbImg'), lbCap = document.getElementById('lbCap');
+    const IMG_FALLBACK = {
+      './hero.jpg': 'https://images.pexels.com/photos/30298624/pexels-photo-30298624.jpeg?auto=compress&cs=tinysrgb&w=1280',
+      './gallery-1.jpg': 'https://images.pexels.com/photos/17206082/pexels-photo-17206082.jpeg?auto=compress&cs=tinysrgb&w=960',
+      './gallery-2.jpg': 'https://images.pexels.com/photos/37828118/pexels-photo-37828118.jpeg?auto=compress&cs=tinysrgb&w=960',
+      './gallery-3.jpg': 'https://images.pexels.com/photos/12954015/pexels-photo-12954015.jpeg?auto=compress&cs=tinysrgb&w=960',
+      './gallery-4.jpg': 'https://images.pexels.com/photos/29051739/pexels-photo-29051739.jpeg?auto=compress&cs=tinysrgb&w=960',
+      './gallery-5.jpg': 'https://images.pexels.com/photos/18322558/pexels-photo-18322558.jpeg?auto=compress&cs=tinysrgb&w=960'
+    };
+    document.querySelectorAll('img').forEach(img => {
+      const raw = img.getAttribute('src');
+      const fb = IMG_FALLBACK[raw];
+      if (!fb) return;
+      const applyFb = () => { if (!img.dataset.fbApplied) { img.dataset.fbApplied = '1'; img.src = fb; } };
+      img.addEventListener('error', applyFb);
+      if (img.complete && img.naturalWidth === 0) applyFb();
+    });
+    document.querySelectorAll('.gal-item').forEach(item => item.addEventListener('click', () => {
+      const im = item.querySelector('img');
+      lbImg.src = (im && im.naturalWidth > 0 ? (im.currentSrc || im.src) : (IMG_FALLBACK[item.dataset.src] || item.dataset.src));
+      lbCap.textContent = item.dataset.cap;
+      lb.classList.add('open');
+    }));
+    const closeLb = () => lb.classList.remove('open');
+    document.getElementById('lbClose').addEventListener('click', closeLb);
+    lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
+    const drw = document.getElementById('hbDrawer'), bkd = document.getElementById('hbBackdrop');
+    const toggleHb = (open) => { drw.classList.toggle('open', open); bkd.classList.toggle('open', open); };
+    document.getElementById('hbOpen').addEventListener('click', () => toggleHb(true));
+    document.getElementById('hbClose').addEventListener('click', () => toggleHb(false));
+    bkd.addEventListener('click', () => toggleHb(false));
+    document.querySelectorAll('.hb-link').forEach(a => a.addEventListener('click', () => toggleHb(false)));
+    document.getElementById('waForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const msg = `Hai Riyaaz Event Space, nama saya ${document.getElementById('fName').value}. Majlis: ${document.getElementById('fTopic').value}. Butiran: ${document.getElementById('fNote').value}`;
+      window.open(`https://wa.me/60123693697?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+    });
+  </script>
+</body>
+</html>

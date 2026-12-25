@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0B0B0D" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="pinterest-design" content="P101 — 1211 — Luxury Black &amp; Gold Editorial" />
+  <meta property="og:title" content="D'Kathira Wedding Hall | Seksyen 14, Shah Alam, Selangor" />
+  <meta property="og:description" content="Indoor wedding banquet hall at Bangunan Kumpulan Muara, Seksyen 14, Shah Alam for 300&ndash;600+ guests." />
+  <meta property="og:image" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-23/sample-websites/dkathira-wedding-hall/hero.jpg" />
+  <meta property="og:url" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-23/sample-websites/dkathira-wedding-hall/" />
+  <meta property="og:type" content="website" />
+  <title>D'Kathira Wedding Hall — Indoor Banquet &amp; Pelamin Hall | Seksyen 14, Shah Alam</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#0B0B0D; --surf:#16161B; --alt:#111115; --ink:#F8F4EC; --muted:#C1B9AA; --acc:#D4AF63; --acc-t:#0B0B0D; --bdr:rgba(212,175,99,0.22); }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    img { display:block; max-width:100%; }
+    html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; overflow-x:clip; }
+    body { font-family:'Source Sans 3',sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; overflow-x:clip; padding-bottom:env(safe-area-inset-bottom); }
+    h1,h2,h3,.brand { font-family:'Playfair Display',Georgia,serif; letter-spacing:-0.01em; }
+    .wrap { width:min(1180px,92%); margin:0 auto; }
+    .progress { position:fixed; top:0; left:0; height:3px; width:0; background:var(--acc); z-index:130; }
+
+    /* Gold-Bordered Translucent Header */
+    .hdr { position:fixed; top:0; left:0; right:0; z-index:80; background:rgba(11,11,13,0.78); backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px); border-bottom:1px solid var(--bdr); padding-top:env(safe-area-inset-top); }
+    .hdr-inner { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:14px 0; }
+    .brand { font-size:1.35rem; font-weight:700; color:var(--acc); text-decoration:none; white-space:nowrap; }
+    .hdr-right { display:flex; align-items:center; gap:20px; }
+    .d-nav { display:flex; gap:18px; }
+    .d-nav a { text-decoration:none; color:var(--ink); font-size:0.88rem; font-weight:600; opacity:0.84; }
+    .d-nav a:hover { opacity:1; color:var(--acc); }
+    .cta-pill { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:10px 18px; border-radius:999px; background:var(--acc); color:var(--acc-t); font-weight:700; font-size:0.84rem; text-decoration:none; min-height:44px; flex-shrink:0; }
+    .hb-btn { display:none; width:44px; height:44px; border-radius:10px; border:1px solid var(--bdr); background:var(--surf); color:var(--acc); align-items:center; justify-content:center; cursor:pointer; }
+
+    /* Full-Bleed Cinematic Bottom-Aligned Hero */
+    .hero-cine { position:relative; min-height:100dvh; display:flex; align-items:flex-end; padding:120px 0 56px; overflow:hidden; }
+    .hero-bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; filter:brightness(0.56); }
+    .hero-scrim { position:absolute; inset:0; background:linear-gradient(180deg,rgba(11,11,13,0.22) 0%,rgba(11,11,13,0.94) 100%); }
+    .cine-inner { position:relative; z-index:2; width:100%; }
+    .eyebrow { display:inline-block; font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.18em; color:var(--acc); margin-bottom:10px; }
+    .cine-inner h1 { font-size:clamp(2.7rem,5.8vw,4.9rem); line-height:1.02; margin-bottom:16px; max-width:780px; }
+    .cine-inner p { color:rgba(248,244,236,0.88); max-width:580px; font-size:1.06rem; }
+    .btn-row { display:flex; flex-wrap:wrap; gap:12px; margin-top:22px; }
+    .btn-solid, .btn-line { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:12px 22px; border-radius:999px; font-weight:700; font-size:0.88rem; text-decoration:none; min-height:44px; cursor:pointer; }
+    .btn-solid { background:var(--acc); color:var(--acc-t); border:1px solid var(--acc); }
+    .btn-line { background:rgba(255,255,255,0.08); color:var(--ink); border:1.5px solid var(--bdr); backdrop-filter:blur(8px); }
+    .cine-strip { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:34px; padding-top:22px; border-top:1px solid var(--bdr); }
+    .cine-tile { background:rgba(22,22,27,0.78); backdrop-filter:blur(10px); border:1px solid var(--bdr); border-radius:14px; padding:16px; }
+    .cine-tile small { display:block; font-size:0.7rem; text-transform:uppercase; letter-spacing:0.14em; color:var(--acc); margin-bottom:4px; font-weight:700; }
+
+    .marquee-wrap { overflow:hidden; border-top:1px solid var(--bdr); border-bottom:1px solid var(--bdr); padding:13px 0; background:var(--surf); }
+    .marquee-track { display:flex; gap:24px; white-space:nowrap; font-size:0.82rem; font-weight:700; text-transform:uppercase; letter-spacing:0.15em; animation:marq 28s linear infinite; }
+    .marquee-track .dot { color:var(--acc); }
+    @keyframes marq { from { transform:translateX(0); } to { transform:translateX(-33.33%); } }
+
+    .sec { padding:78px 0; }
+    .sec-alt { background:var(--alt); }
+    .sec-title { font-size:clamp(2rem,3.8vw,3.1rem); line-height:1.06; }
+    .sec-head { display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:18px; margin-bottom:26px; }
+    .tab-row { display:flex; flex-wrap:wrap; gap:8px; }
+    .tab-btn { padding:10px 18px; border-radius:999px; border:1px solid var(--bdr); background:var(--surf); color:var(--ink); font-weight:600; font-size:0.84rem; cursor:pointer; min-height:44px; }
+    .tab-btn.active { background:var(--acc); color:var(--acc-t); border-color:var(--acc); }
+
+    .ed-list { border-top:1px solid var(--bdr); }
+    .ed-row { display:grid; grid-template-columns:72px 1fr auto; gap:20px; padding:24px 0; border-bottom:1px solid var(--bdr); align-items:center; }
+    .ed-num { font-family:'Playfair Display',serif; font-size:1.85rem; color:var(--acc); }
+    .ed-row h3 { font-size:1.38rem; margin-bottom:4px; }
+    .ed-row p { color:var(--muted); font-size:0.95rem; max-width:680px; }
+    .ed-tag { font-size:0.72rem; font-weight:700; text-transform:uppercase; letter-spacing:0.12em; color:var(--acc); padding:5px 12px; border:1px solid var(--bdr); border-radius:999px; background:var(--surf); }
+
+    .bento-gal { display:grid; grid-template-columns:repeat(4,1fr); grid-auto-rows:205px; gap:16px; margin-top:24px; }
+    .b-tile { position:relative; border-radius:18px; overflow:hidden; cursor:zoom-in; border:1px solid var(--bdr); }
+    .b-main { grid-column:span 2; grid-row:span 2; }
+    .b-wide { grid-column:span 2; }
+    .b-tile img { width:100%; height:100%; object-fit:cover; transition:transform 0.45s; }
+    .b-tile:hover img { transform:scale(1.06); }
+    .b-tile figcaption { position:absolute; bottom:10px; left:10px; padding:6px 14px; border-radius:999px; background:rgba(11,11,13,0.84); color:var(--acc); font-size:0.78rem; font-weight:600; border:1px solid var(--bdr); }
+
+    .fac-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:18px; margin-top:24px; }
+    .fac-card { background:var(--surf); border:1px solid var(--bdr); border-radius:18px; padding:24px 20px; }
+    .fac-card h3 { font-size:1.22rem; margin:8px 0 6px; }
+    .fac-card p { color:var(--muted); font-size:0.9rem; }
+
+    .rev-panel { background:var(--surf); border:1px solid var(--bdr); border-radius:20px; padding:28px; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:18px; margin-bottom:28px; }
+    .soc-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+    .soc-card { background:var(--surf); border:1px solid var(--bdr); border-radius:18px; overflow:hidden; text-decoration:none; color:var(--ink); display:flex; flex-direction:column; }
+    .soc-top { display:flex; justify-content:space-between; padding:12px 16px; border-bottom:1px solid var(--bdr); font-size:0.78rem; font-weight:700; }
+    .soc-media { aspect-ratio:4/3; overflow:hidden; }
+    .soc-media img { width:100%; height:100%; object-fit:cover; }
+    .soc-body { padding:16px; }
+    .soc-body p { color:var(--muted); font-size:0.88rem; margin-top:4px; }
+
+    .press-strip { padding:24px 0; border-top:1px solid var(--bdr); border-bottom:1px solid var(--bdr); background:var(--surf); }
+    .press-inner { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px; }
+    .press-pill { padding:8px 16px; border-radius:999px; background:var(--bg); border:1px solid var(--bdr); font-size:0.84rem; font-weight:600; }
+
+    .book-box { background:var(--surf); border:1px solid var(--bdr); border-radius:22px; padding:34px; display:grid; grid-template-columns:1fr 1fr; gap:28px; align-items:center; }
+    .wa-form { display:grid; gap:12px; }
+    .wa-form input, .wa-form select, .wa-form textarea { width:100%; padding:12px 14px; border-radius:12px; border:1px solid var(--bdr); background:var(--bg); color:var(--ink); font-family:inherit; font-size:16px; }
+
+    .loc-stage { position:relative; border-radius:22px; overflow:hidden; border:1px solid var(--bdr); min-height:420px; }
+    .loc-stage iframe { width:100%; height:420px; border:0; display:block; }
+    .loc-card { position:absolute; top:22px; left:22px; width:min(400px,calc(100% - 44px)); background:rgba(22,22,27,0.95); backdrop-filter:blur(12px); border:1px solid var(--bdr); border-radius:18px; padding:24px; }
+
+    .faq-list { display:grid; gap:12px; max-width:860px; margin-top:24px; }
+    .faq-item { background:var(--surf); border:1px solid var(--bdr); border-radius:16px; overflow:hidden; }
+    .faq-q { width:100%; display:flex; justify-content:space-between; align-items:center; gap:16px; padding:18px 20px; background:none; border:none; color:var(--ink); font-family:inherit; font-size:1rem; font-weight:600; text-align:left; cursor:pointer; min-height:44px; }
+    .faq-a { max-height:0; overflow:hidden; transition:max-height 0.25s ease; padding:0 20px; color:var(--muted); font-size:0.94rem; }
+    .faq-item.open .faq-a { max-height:220px; padding:0 20px 18px; }
+
+    footer { padding:40px 0 48px; border-top:1px solid var(--bdr); color:var(--muted); font-size:0.88rem; }
+    .foot-inner { display:flex; flex-wrap:wrap; justify-content:space-between; gap:16px; }
+
+    #lbModal { position:fixed; inset:0; background:rgba(0,0,0,0.92); z-index:200; display:none; align-items:center; justify-content:center; padding:24px; flex-direction:column; gap:14px; }
+    #lbModal.open { display:flex; }
+    #lbModal img { max-height:80vh; border-radius:14px; border:1px solid var(--bdr); }
+    #lbCap { color:#fff; font-size:0.95rem; }
+    #lbClose { position:absolute; top:20px; right:20px; width:44px; height:44px; border-radius:50%; border:none; background:var(--acc); color:var(--acc-t); font-size:1.4rem; cursor:pointer; font-weight:700; }
+
+    #hbBackdrop { position:fixed; inset:0; background:rgba(0,0,0,0.6); z-index:140; display:none; }
+    #hbBackdrop.open { display:block; }
+    #hbDrawer { position:fixed; top:0; right:-100%; width:min(320px,86vw); height:100dvh; background:var(--surf); color:var(--ink); z-index:150; padding:24px; transition:right 0.28s ease; display:flex; flex-direction:column; gap:16px; border-left:1px solid var(--bdr); }
+    #hbDrawer.open { right:0; }
+    #hbDrawer a { color:var(--ink); text-decoration:none; font-size:1.05rem; font-weight:600; padding:10px 0; border-bottom:1px solid var(--bdr); min-height:44px; display:flex; align-items:center; }
+
+    .reveal { opacity:0; transform:translateY(18px); transition:opacity 0.55s ease, transform 0.55s ease; }
+    .reveal.in { opacity:1; transform:none; }
+
+    @media (max-width:920px) {
+      .cine-strip, .ed-row, .fac-grid, .soc-grid, .book-box { grid-template-columns:1fr; }
+      .bento-gal { grid-template-columns:1fr 1fr; grid-auto-rows:180px; }
+      .b-main, .b-wide { grid-column:span 2; grid-row:span 1; }
+      .loc-card { position:static; width:100%; border-radius:0; border:none; border-top:1px solid var(--bdr); }
+      .loc-stage iframe { height:280px; }
+    }
+    @media (max-width:920px) { .d-nav, .cta-pill, .hdr-loc, .wa-float { display:none !important; } .hb-btn { display:inline-flex !important; } }
+  </style>
+</head>
+<body>
+  <div class="progress" id="progBar"></div>
+  <header class="hdr">
+    <div class="wrap hdr-inner">
+      <a class="brand" href="#">D'Kathira Wedding Hall</a>
+      <div class="hdr-right">
+        <nav class="d-nav">
+          <a href="#offerings">Packages</a>
+          <a href="#space">Venue</a>
+          <a href="#highlights">Amenities</a>
+          <a href="#book">Check Date</a>
+          <a href="#visit">Location</a>
+        </nav>
+        <a class="cta-pill" href="https://wa.me/60193331556?text=Hai+D%27Kathira+Wedding+Hall%2C+saya+ingin+semak+kekosongan+tarikh+%26+pakej." target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          <span>Check Date</span>
+        </a>
+        <button class="hb-btn" id="hbOpen" aria-label="Open menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="hbBackdrop"></div>
+  <aside id="hbDrawer">
+    <div style="display:flex;justify-content:space-between;align-items:center;">
+      <strong class="brand">D'Kathira Hall</strong>
+      <button id="hbClose" aria-label="Close menu" style="width:44px;height:44px;border-radius:10px;border:1px solid var(--bdr);background:var(--bg);color:var(--acc);font-size:1.3rem;cursor:pointer;">&times;</button>
+    </div>
+    <a href="#offerings" class="hb-link">Packages &amp; Capacity</a>
+    <a href="#space" class="hb-link">Hall Gallery</a>
+    <a href="#highlights" class="hb-link">Amenities</a>
+    <a href="#book" class="hb-link">Check Event Date</a>
+    <a href="#visit" class="hb-link">Location &amp; Waze</a>
+    <a class="btn-solid" style="margin-top:auto;" href="https://wa.me/60193331556?text=Hai+D%27Kathira+Wedding+Hall%2C+saya+ingin+semak+kekosongan+tarikh+%26+pakej." target="_blank" rel="noopener">WhatsApp +60 19-333 1556</a>
+  </aside>
+
+  <main>
+    <section class="hero-cine">
+      <img class="hero-bg" src="./hero.jpg" alt="D'Kathira Wedding Hall grand black and gold reception hall in Shah Alam" />
+      <div class="hero-scrim"></div>
+      <div class="wrap cine-inner">
+        <span class="eyebrow">Seksyen 14 &middot; Shah Alam, Selangor</span>
+        <h1>D'Kathira Wedding Hall</h1>
+        <p>Located at Tingkat 3, Bangunan Kumpulan Muara right beside Shah Alam&rsquo;s city center landmarks — hosting neat, elegant indoor Malay weddings, akad nikah, and banquet receptions.</p>
+        <div class="btn-row">
+          <a class="btn-solid" href="#book">Check Date via WhatsApp</a>
+          <a class="btn-line" href="https://waze.com/ul?q=D+Kathira+Wedding+Hall+Bangunan+Kumpulan+Muara+Seksyen+14+Shah+Alam&navigate=yes" target="_blank" rel="noopener">Open in Waze</a>
+        </div>
+        <div class="cine-strip">
+          <div class="cine-tile"><small>Estimated Capacity</small><strong>300 &ndash; 600+ Pax (Layout Dependent)</strong></div>
+          <div class="cine-tile"><small>Viewing Hours</small><strong>Daily 10:30 AM &ndash; 6:30 PM</strong></div>
+          <div class="cine-tile"><small>Rating</small><strong>4.4 / 5.0 Stars (DewanNearMe)</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee-wrap">
+      <div class="marquee-track">
+        <span>All-Inclusive Wedding Packages</span><span class="dot">&bull;</span><span>Bridal Pelamin Dais</span><span class="dot">&bull;</span><span>Catering &amp; Banquet Setup</span><span class="dot">&bull;</span><span>Seksyen 14 Shah Alam Central</span><span class="dot">&bull;</span><span>PA System &amp; Coordination</span><span class="dot">&bull;</span>
+        <span>All-Inclusive Wedding Packages</span><span class="dot">&bull;</span><span>Bridal Pelamin Dais</span><span class="dot">&bull;</span><span>Catering &amp; Banquet Setup</span><span class="dot">&bull;</span><span>Seksyen 14 Shah Alam Central</span><span class="dot">&bull;</span><span>PA System &amp; Coordination</span><span class="dot">&bull;</span>
+      </div>
+    </div>
+
+    <section id="offerings" class="sec">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="eyebrow">Packages &amp; Configurations</span>
+            <h2 class="sec-title">Tailored Indoor Banquet Setups</h2>
+          </div>
+          <div class="tab-row">
+            <button class="tab-btn active" data-cat="All">All</button>
+            <button class="tab-btn" data-cat="Reception">Reception</button>
+            <button class="tab-btn" data-cat="Nikah">Akad Nikah</button>
+            <button class="tab-btn" data-cat="Add-Ons">Add-Ons</button>
+          </div>
+        </div>
+        <div class="ed-list">
+          <article class="ed-row reveal" data-cat="Reception">
+            <div class="ed-num">01</div>
+            <div><h3>All-Inclusive Wedding Reception Package</h3><p>Bundled indoor hall rental, bridal pelamin dais, banquet seating or dome arrangement, catering coordination, and floor management.</p></div>
+            <span class="ed-tag">300&ndash;600+ Pax</span>
+          </article>
+          <article class="ed-row reveal" data-cat="Nikah">
+            <div class="ed-num">02</div>
+            <div><h3>Solemnization (Akad Nikah) &amp; Intimate Family Ceremony</h3><p>Dedicated air-conditioned seating layout with neat stage focal backdrop and private bridal changing rooms.</p></div>
+            <span class="ed-tag">Nikah</span>
+          </article>
+          <article class="ed-row reveal" data-cat="Add-Ons">
+            <div class="ed-num">03</div>
+            <div><h3>Pelamin Styling, PA System &amp; Event Coordination</h3><p>Customizable stage decor, sound system, and partner catering options with direct WhatsApp quotation.</p></div>
+            <span class="ed-tag">Included</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="space" class="sec sec-alt">
+      <div class="wrap">
+        <span class="eyebrow">Venue Gallery</span>
+        <h2 class="sec-title">Inside Bangunan Kumpulan Muara</h2>
+        <div class="bento-gal">
+          <figure class="b-tile b-main gal-item reveal" data-src="./hero.jpg" data-cap="D'Kathira Wedding Hall — Main Banquet Hall"><img src="./hero.jpg" alt="D'Kathira main banquet hall" loading="lazy" decoding="async" /><figcaption>Main Reception Hall</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-1.jpg" data-cap="Bridal Pelamin Dais Stage"><img src="./gallery-1.jpg" alt="Pelamin dais" loading="lazy" decoding="async" /><figcaption>Pelamin Dais</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-2.jpg" data-cap="Gold Charger Banquet Table Setting"><img src="./gallery-2.jpg" alt="Banquet table setting" loading="lazy" decoding="async" /><figcaption>Banquet Tables</figcaption></figure>
+          <figure class="b-tile b-wide gal-item reveal" data-src="./gallery-3.jpg" data-cap="Akad Nikah & VIP Table Styling"><img src="./gallery-3.jpg" alt="Akad nikah styling" loading="lazy" decoding="async" /><figcaption>VIP &amp; Nikah Seating</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-4.jpg" data-cap="Chandelier & Floral Aisle"><img src="./gallery-4.jpg" alt="Floral aisle" loading="lazy" decoding="async" /><figcaption>Floral Aisle</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-5.jpg" data-cap="Catering & Reception Buffet Area"><img src="./gallery-5.jpg" alt="Catering setup" loading="lazy" decoding="async" /><figcaption>Catering &amp; Service</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="highlights" class="sec">
+      <div class="wrap">
+        <span class="eyebrow">Hall Amenities</span>
+        <h2 class="sec-title">Central Shah Alam Convenience</h2>
+        <div class="fac-grid">
+          <div class="fac-card reveal"><strong style="color:var(--acc);">01</strong><h3>Central Seksyen 14</h3><p>Minutes from PKNS &amp; SACC Mall along Persiaran Perbandaran.</p></div>
+          <div class="fac-card reveal"><strong style="color:var(--acc);">02</strong><h3>Air-Conditioned Comfort</h3><p>Fully enclosed indoor banquet hall built for midday and evening receptions.</p></div>
+          <div class="fac-card reveal"><strong style="color:var(--acc);">03</strong><h3>Bridal Changing Rooms</h3><p>Private preparation rooms plus dedicated pelamin &amp; PA stage setup.</p></div>
+          <div class="fac-card reveal"><strong style="color:var(--acc);">04</strong><h3>Daily Site Visits</h3><p>Open Mon&ndash;Sun 10:30 AM &ndash; 6:30 PM for hall walkthroughs and consultations.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec sec-alt">
+      <div class="wrap">
+        <div class="rev-panel reveal">
+          <div>
+            <span class="eyebrow">Guest Reputation</span>
+            <h2 style="font-size:1.85rem;">4.4 / 5.0 Stars Across Venue Directories</h2>
+            <p style="color:var(--muted);margin-top:4px;">Couples highlight the strategic Seksyen 14 address, neat hall presentation, and smooth Malay wedding flow.</p>
+          </div>
+          <a class="btn-solid" href="https://www.google.com/maps/search/?api=1&query=D%27Kathira+Wedding+Hall+Bangunan+Kumpulan+Muara+Seksyen+14+Shah+Alam" target="_blank" rel="noopener">View Google Maps Reviews</a>
+        </div>
+        <div class="soc-grid">
+          <a class="soc-card reveal" href="https://wa.me/60193331556" target="_blank" rel="noopener">
+            <div class="soc-top"><span>+60 19-333 1556</span><span style="color:var(--acc);">WhatsApp</span></div>
+            <div class="soc-media"><img src="./gallery-1.jpg" alt="Bridal pelamin showcase" loading="lazy" decoding="async" /></div>
+            <div class="soc-body"><strong>Custom Pelamin &amp; Bridal Setup</strong><p>Request recent hall decor photos and seasonal promo brochures via WhatsApp.</p></div>
+          </a>
+          <a class="soc-card reveal" href="https://wa.me/60122493180" target="_blank" rel="noopener">
+            <div class="soc-top"><span>+60 12-249 3180</span><span style="color:var(--acc);">Hotline</span></div>
+            <div class="soc-media"><img src="./gallery-2.jpg" alt="Banquet layout" loading="lazy" decoding="async" /></div>
+            <div class="soc-body"><strong>300&ndash;600+ Guest Layouts</strong><p>Confirm dome or round banquet table availability for your date.</p></div>
+          </a>
+          <a class="soc-card reveal" href="https://waze.com/ul?q=D+Kathira+Wedding+Hall+Bangunan+Kumpulan+Muara+Seksyen+14+Shah+Alam&navigate=yes" target="_blank" rel="noopener">
+            <div class="soc-top"><span>Seksyen 14</span><span style="color:var(--acc);">Waze</span></div>
+            <div class="soc-media"><img src="./gallery-4.jpg" alt="Wedding hall walkthrough" loading="lazy" decoding="async" /></div>
+            <div class="soc-body"><strong>Book a Hall Walkthrough</strong><p>Visit Bangunan Kumpulan Muara Level 3 between 10:30 AM and 6:30 PM daily.</p></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="press-strip">
+      <div class="wrap press-inner">
+        <span style="font-size:0.75rem;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:var(--muted);">Verified Venue Listings</span>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;">
+          <div class="press-pill">DewanNearMe (4.4&#9733;)</div>
+          <div class="press-pill">Pakej.my</div>
+          <div class="press-pill">Waze &amp; Magicpin Verified</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="book" class="sec">
+      <div class="wrap book-box reveal">
+        <div>
+          <span class="eyebrow">Instant Availability Check</span>
+          <h2 class="sec-title" style="margin-bottom:12px;">Check Date &amp; Guest Capacity</h2>
+          <p style="color:var(--muted);">Submit your target wedding date, guest count, and package preference to receive a custom brochure directly on WhatsApp (+60 19-333 1556).</p>
+        </div>
+        <form class="wa-form" id="waForm">
+          <input id="fName" type="text" placeholder="Couple / Host Name" required />
+          <select id="fTopic">
+            <option value="Full Wedding Package (300-600+ pax)">Full Wedding Package (300&ndash;600+ pax)</option>
+            <option value="Akad Nikah & Intimate Reception">Akad Nikah &amp; Intimate Reception</option>
+            <option value="Hall Rental & Site Visit">Hall Rental &amp; Site Visit</option>
+          </select>
+          <input id="fNote" type="text" placeholder="Target date &amp; estimated pax (e.g. Nov 2027, 500 pax)" required />
+          <button class="btn-solid" type="submit">Check Availability on WhatsApp</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="visit" class="sec sec-alt">
+      <div class="wrap">
+        <span class="eyebrow">Visit Hall</span>
+        <h2 class="sec-title" style="margin-bottom:24px;">Bangunan Kumpulan Muara, Shah Alam</h2>
+        <div class="loc-stage reveal">
+          <iframe title="Map for D'Kathira Wedding Hall" src="https://maps.google.com/maps?q=Bangunan+Kumpulan+Muara+Persiaran+Perbandaran+Seksyen+14+40000+Shah+Alam+Selangor&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <div class="loc-card">
+            <h3 style="font-size:1.45rem;margin-bottom:8px;">D'Kathira Wedding Hall</h3>
+            <p style="font-size:0.9rem;color:var(--muted);margin-bottom:10px;">Tingkat 3, Bangunan Kumpulan Muara, Persiaran Perbandaran, Seksyen 14, 40000 Shah Alam, Selangor</p>
+            <p style="font-size:0.86rem;font-weight:700;color:var(--acc);margin-bottom:14px;">Mon&ndash;Sun: 10:30 AM &ndash; 6:30 PM &middot; +60 19-333 1556 / +60 12-249 3180</p>
+            <div class="btn-row" style="margin-top:0;">
+              <a class="btn-solid" href="https://waze.com/ul?q=D+Kathira+Wedding+Hall+Bangunan+Kumpulan+Muara+Seksyen+14+Shah+Alam&navigate=yes" target="_blank" rel="noopener">Waze</a>
+              <a class="btn-line" href="https://www.google.com/maps/search/?api=1&query=D%27Kathira+Wedding+Hall+Seksyen+14+Shah+Alam" target="_blank" rel="noopener">Google Maps</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="sec">
+      <div class="wrap">
+        <span class="eyebrow">FAQ</span>
+        <h2 class="sec-title">Wedding Venue Answers</h2>
+        <div class="faq-list">
+          <div class="faq-item"><button class="faq-q" type="button"><span>Where is D'Kathira Wedding Hall located?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>Tingkat 3, Bangunan Kumpulan Muara, Persiaran Perbandaran, Seksyen 14, 40000 Shah Alam — near PKNS and SACC Mall.</p></div></div>
+          <div class="faq-item"><button class="faq-q" type="button"><span>How many guests can the hall accommodate?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>Depending on dome or round banquet table configuration, the hall typically accommodates 300 to 600+ guests.</p></div></div>
+          <div class="faq-item"><button class="faq-q" type="button"><span>Do packages include pelamin and catering?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>Yes — all-inclusive and customizable packages cover hall rental, bridal pelamin, catering, changing rooms, and PA system.</p></div></div>
+          <div class="faq-item"><button class="faq-q" type="button"><span>When can couples visit for a site walkthrough?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>Consultations operate daily from 10:30 AM to 6:30 PM. WhatsApp +60 19-333 1556 or +60 12-249 3180 to schedule your visit.</p></div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot-inner">
+      <div><strong>D'Kathira Wedding Hall</strong> &middot; Tingkat 3, Bangunan Kumpulan Muara, Seksyen 14, 40000 Shah Alam, Selangor</div>
+      <div>+60 19-333 1556 / +60 12-249 3180 &middot; Daily 10:30 AM &ndash; 6:30 PM</div>
+    </div>
+  </footer>
+
+  <div id="lbModal"><button id="lbClose" aria-label="Close">&times;</button><img id="lbImg" src="" alt="" /><div id="lbCap"></div></div>
+
+  <script>
+    window.addEventListener('scroll', () => {
+      const h = document.documentElement.scrollHeight - window.innerHeight;
+      document.getElementById('progBar').style.width = h > 0 ? (window.scrollY / h * 100) + '%' : '0%';
+    }, { passive: true });
+    const obs = new IntersectionObserver((entries) => entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); }), { threshold: 0.08 });
+    document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab-btn').forEach(x => x.classList.remove('active'));
+        btn.classList.add('active');
+        const cat = btn.dataset.cat;
+        document.querySelectorAll('[data-cat]').forEach(card => {
+          if (!card.classList.contains('tab-btn')) card.style.display = (cat === 'All' || card.dataset.cat === cat) ? '' : 'none';
+        });
+      });
+    });
+    document.querySelectorAll('.faq-q').forEach(q => q.addEventListener('click', () => q.parentElement.classList.toggle('open')));
+    const lb = document.getElementById('lbModal'), lbImg = document.getElementById('lbImg'), lbCap = document.getElementById('lbCap');
+    const IMG_FALLBACK = {
+      './hero.jpg': 'https://images.pexels.com/photos/33852468/pexels-photo-33852468.jpeg?auto=compress&cs=tinysrgb&w=1280',
+      './gallery-1.jpg': 'https://images.pexels.com/photos/30215011/pexels-photo-30215011.jpeg?auto=compress&cs=tinysrgb&w=960',
+      './gallery-2.jpg': 'https://images.pexels.com/photos/37669408/pexels-photo-37669408.jpeg?auto=compress&cs=tinysrgb&w=960',
+      './gallery-3.jpg': 'https://images.pexels.com/photos/31280461/pexels-photo-31280461.jpeg?auto=compress&cs=tinysrgb&w=960',
+      './gallery-4.jpg': 'https://images.pexels.com/photos/32476128/pexels-photo-32476128.jpeg?auto=compress&cs=tinysrgb&w=960',
+      './gallery-5.jpg': 'https://images.pexels.com/photos/17315403/pexels-photo-17315403.jpeg?auto=compress&cs=tinysrgb&w=960'
+    };
+    document.querySelectorAll('img').forEach(img => {
+      const raw = img.getAttribute('src');
+      const fb = IMG_FALLBACK[raw];
+      if (!fb) return;
+      const applyFb = () => { if (!img.dataset.fbApplied) { img.dataset.fbApplied = '1'; img.src = fb; } };
+      img.addEventListener('error', applyFb);
+      if (img.complete && img.naturalWidth === 0) applyFb();
+    });
+    document.querySelectorAll('.gal-item').forEach(item => item.addEventListener('click', () => {
+      const im = item.querySelector('img');
+      lbImg.src = (im && im.naturalWidth > 0 ? (im.currentSrc || im.src) : (IMG_FALLBACK[item.dataset.src] || item.dataset.src));
+      lbCap.textContent = item.dataset.cap;
+      lb.classList.add('open');
+    }));
+    const closeLb = () => lb.classList.remove('open');
+    document.getElementById('lbClose').addEventListener('click', closeLb);
+    lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
+    const drw = document.getElementById('hbDrawer'), bkd = document.getElementById('hbBackdrop');
+    const toggleHb = (open) => { drw.classList.toggle('open', open); bkd.classList.toggle('open', open); };
+    document.getElementById('hbOpen').addEventListener('click', () => toggleHb(true));
+    document.getElementById('hbClose').addEventListener('click', () => toggleHb(false));
+    bkd.addEventListener('click', () => toggleHb(false));
+    document.querySelectorAll('.hb-link').forEach(a => a.addEventListener('click', () => toggleHb(false)));
+    document.getElementById('waForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const msg = `Hai D'Kathira Wedding Hall, nama saya ${document.getElementById('fName').value}. Pakej: ${document.getElementById('fTopic').value}. Tarikh & Pax: ${document.getElementById('fNote').value}`;
+      window.open(`https://wa.me/60193331556?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+    });
+  </script>
+</body>
+</html>

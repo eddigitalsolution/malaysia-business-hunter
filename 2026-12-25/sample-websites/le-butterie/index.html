@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#FDF9F0" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="pinterest-design" content="P168 — Artisan Bakery Website Design — Scalloped Butter-Cream Patisserie" />
+  <meta property="og:title" content="Le Butterie | French Viennoiserie & Bakehouse, Bayan Lepas Penang" />
+  <meta property="og:description" content="100% handmade croissants, Niko Neko Matcha Tea-ramisu, Oolong Basque Cheesecake & bagels by a Le Cordon Bleu Japan-trained baker in Bayan Lepas." />
+  <meta property="og:image" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-25/sample-websites/le-butterie/hero.jpg" />
+  <meta property="og:url" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-25/sample-websites/le-butterie/" />
+  <meta property="og:type" content="website" />
+  <title>Le Butterie — French Patisserie &amp; Croissant Bakehouse | Bayan Lepas, Penang</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#FDF9F0; --surf:#FFFFFF; --alt:#F4EBDA; --ink:#1B2A4A; --muted:#56617A; --acc:#D4963A; --acc-t:#151B2B; --bdr:rgba(27,42,74,0.14); }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    img { display:block; max-width:100%; }
+    html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; overflow-x:clip; }
+    body { font-family:'Work Sans',sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; overflow-x:clip; padding-bottom:env(safe-area-inset-bottom); }
+    h1,h2,h3,.brand { font-family:'Bodoni Moda',Georgia,serif; font-weight:600; letter-spacing:-0.02em; }
+    .wrap { width:min(1180px,92%); margin:0 auto; }
+    .progress { position:fixed; top:0; left:0; height:3px; width:0; background:var(--ink); z-index:150; }
+
+    /* Minimalist Magazine Masthead */
+    .hdr { position:sticky; top:0; z-index:80; background:rgba(253,249,240,0.94); backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px); border-bottom:1.5px solid var(--ink); padding-top:env(safe-area-inset-top); }
+    .hdr-inner { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:14px 0; }
+    .brand { font-size:1.7rem; color:var(--ink); text-decoration:none; letter-spacing:0.04em; white-space:nowrap; }
+    .d-nav { display:flex; gap:22px; align-items:center; }
+    .d-nav a { color:var(--ink); text-decoration:none; font-size:0.86rem; font-weight:600; text-transform:uppercase; letter-spacing:0.08em; }
+    .d-nav a:hover { color:var(--acc); }
+    .cta-pill { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:10px 18px; border-radius:999px; background:var(--ink); color:#FDF9F0; font-weight:600; font-size:0.84rem; text-decoration:none; min-height:44px; flex-shrink:0; }
+    .hb-btn { display:none; width:44px; height:44px; border-radius:12px; border:1.5px solid var(--ink); background:var(--surf); color:var(--ink); align-items:center; justify-content:center; cursor:pointer; }
+
+    /* Scalloped / Arch Magazine Cover Hero */
+    .hero-patis { padding:46px 0 68px; border-bottom:1.5px solid var(--ink); }
+    .patis-card { background:var(--alt); border:1.5px solid var(--ink); border-radius:36px; padding:38px; display:grid; grid-template-columns:1.05fr 0.95fr; gap:34px; align-items:center; position:relative; }
+    .crest-pill { display:inline-flex; align-items:center; gap:8px; padding:6px 14px; border-radius:999px; background:var(--ink); color:#FDF9F0; font-size:0.74rem; font-weight:700; text-transform:uppercase; letter-spacing:0.14em; margin-bottom:14px; }
+    .patis-card h1 { font-size:clamp(2.8rem,5.4vw,4.6rem); line-height:0.96; margin-bottom:16px; }
+    .patis-card p { color:var(--muted); font-size:1.02rem; max-width:500px; margin-bottom:24px; }
+    .btn-row { display:flex; flex-wrap:wrap; gap:12px; margin-bottom:24px; }
+    .btn-solid, .btn-line { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:12px 22px; border-radius:999px; font-weight:600; font-size:0.9rem; text-decoration:none; min-height:44px; cursor:pointer; }
+    .btn-solid { background:var(--acc); color:var(--acc-t); border:1.5px solid var(--ink); }
+    .btn-line { background:var(--surf); color:var(--ink); border:1.5px solid var(--ink); }
+    .arch-frame { border-radius:200px 200px 28px 28px; overflow:hidden; border:2px solid var(--ink); aspect-ratio:4/5; background:var(--surf); box-shadow:0 22px 46px rgba(27,42,74,0.14); }
+    .arch-frame img { width:100%; height:100%; object-fit:cover; }
+
+    .marquee-wrap { overflow:hidden; border-bottom:1.5px solid var(--ink); padding:13px 0; background:var(--ink); color:#FDF9F0; }
+    .marquee-track { display:flex; gap:24px; white-space:nowrap; font-size:0.82rem; font-weight:600; text-transform:uppercase; letter-spacing:0.16em; animation:marq 28s linear infinite; }
+    @keyframes marq { from { transform:translateX(0); } to { transform:translateX(-33.33%); } }
+
+    .sec { padding:76px 0; }
+    .sec-alt { background:var(--alt); }
+    .sec-head { display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:18px; margin-bottom:32px; }
+    .sec-title { font-size:clamp(2.1rem,4vw,3.15rem); line-height:1.04; }
+    .tab-row { display:flex; flex-wrap:wrap; gap:8px; }
+    .tab-btn { padding:10px 18px; border-radius:999px; border:1px solid var(--ink); background:var(--surf); color:var(--ink); font-weight:600; font-size:0.84rem; cursor:pointer; min-height:44px; }
+    .tab-btn.active { background:var(--ink); color:#FDF9F0; }
+
+    /* 2-Column Patisserie Lookbook */
+    .look-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:22px; }
+    .look-card { background:var(--surf); border:1.5px solid var(--ink); border-radius:24px; overflow:hidden; display:grid; grid-template-columns:0.45fr 0.55fr; transition:transform 0.22s; }
+    .look-card:hover { transform:translateY(-4px); }
+    .look-card img { width:100%; height:100%; min-height:210px; object-fit:cover; }
+    .look-body { padding:22px; display:flex; flex-direction:column; justify-content:center; gap:8px; }
+    .look-tag { font-size:0.72rem; font-weight:700; text-transform:uppercase; letter-spacing:0.12em; color:var(--acc); }
+    .look-body h3 { font-size:1.5rem; }
+    .look-body p { color:var(--muted); font-size:0.9rem; }
+
+    /* Bento Gallery */
+    .bento-gal { display:grid; grid-template-columns:repeat(4,1fr); grid-auto-rows:205px; gap:16px; }
+    .b-tile { position:relative; border-radius:20px; overflow:hidden; cursor:zoom-in; border:1.5px solid var(--ink); }
+    .b-main { grid-column:span 2; grid-row:span 2; }
+    .b-wide { grid-column:span 2; }
+    .b-tile img { width:100%; height:100%; object-fit:cover; transition:transform 0.45s; }
+    .b-tile:hover img { transform:scale(1.06); }
+    .b-tile figcaption { position:absolute; bottom:10px; left:10px; padding:5px 12px; border-radius:999px; background:var(--bg); color:var(--ink); border:1px solid var(--ink); font-size:0.76rem; font-weight:700; }
+
+    .press-strip { padding:24px 0; border-top:1.5px solid var(--ink); border-bottom:1.5px solid var(--ink); background:var(--surf); }
+    .press-inner { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; }
+    .press-list { display:flex; flex-wrap:wrap; gap:10px; }
+    .press-pill { padding:8px 15px; border-radius:999px; background:var(--alt); border:1px solid var(--ink); font-size:0.84rem; font-weight:600; }
+
+    .fac-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; }
+    .fac-card { background:var(--surf); border:1.5px solid var(--ink); border-radius:20px; padding:22px; }
+    .fac-card small { font-weight:700; color:var(--acc); text-transform:uppercase; letter-spacing:0.12em; display:block; margin-bottom:8px; }
+    .fac-card h3 { font-size:1.3rem; margin-bottom:6px; }
+    .fac-card p { color:var(--muted); font-size:0.88rem; }
+
+    .soc-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+    .soc-card { background:var(--surf); border:1.5px solid var(--ink); border-radius:20px; overflow:hidden; text-decoration:none; color:var(--ink); display:flex; flex-direction:column; transition:transform 0.22s; }
+    .soc-card:hover { transform:translateY(-4px); }
+    .soc-top { display:flex; justify-content:space-between; padding:12px 16px; border-bottom:1px solid var(--bdr); font-size:0.78rem; font-weight:700; }
+    .soc-media { aspect-ratio:4/3; overflow:hidden; }
+    .soc-media img { width:100%; height:100%; object-fit:cover; }
+    .soc-body { padding:16px; }
+    .soc-body p { color:var(--muted); font-size:0.88rem; margin-top:4px; }
+
+    /* Architectural Ruled Penang Directory + Map */
+    .dir-grid { display:grid; grid-template-columns:0.9fr 1.1fr; gap:24px; align-items:stretch; }
+    .dir-card { background:var(--surf); border:1.5px solid var(--ink); border-radius:24px; padding:30px; display:flex; flex-direction:column; justify-content:space-between; }
+    .dir-row { padding:12px 0; border-bottom:1px solid var(--bdr); display:flex; justify-content:space-between; gap:14px; font-size:0.92rem; }
+    .dir-map { border:1.5px solid var(--ink); border-radius:24px; overflow:hidden; min-height:360px; }
+    .dir-map iframe { width:100%; height:100%; min-height:360px; border:0; display:block; }
+
+    .faq-list { display:grid; gap:12px; max-width:860px; }
+    .faq-item { background:var(--surf); border:1.5px solid var(--ink); border-radius:16px; overflow:hidden; }
+    .faq-q { width:100%; display:flex; justify-content:space-between; align-items:center; gap:16px; padding:18px 20px; background:none; border:none; color:var(--ink); font-family:inherit; font-size:1rem; font-weight:600; text-align:left; cursor:pointer; min-height:44px; }
+    .faq-a { max-height:0; overflow:hidden; transition:max-height 0.25s ease; padding:0 20px; color:var(--muted); font-size:0.94rem; }
+    .faq-item.open .faq-a { max-height:200px; padding:0 20px 18px; }
+
+    footer { padding:40px 0 48px; border-top:1.5px solid var(--ink); color:var(--muted); font-size:0.88rem; }
+    .foot-inner { display:flex; flex-wrap:wrap; justify-content:space-between; gap:16px; }
+
+    #lbModal { position:fixed; inset:0; background:rgba(27,42,74,0.94); z-index:200; display:none; align-items:center; justify-content:center; padding:24px; flex-direction:column; gap:12px; }
+    #lbModal.open { display:flex; }
+    #lbModal img { max-height:80vh; border-radius:16px; border:2px solid var(--acc); }
+    #lbCap { color:#FDF9F0; }
+    #lbClose { position:absolute; top:20px; right:20px; width:44px; height:44px; border-radius:50%; border:none; background:rgba(255,255,255,0.18); color:#fff; font-size:1.4rem; cursor:pointer; }
+
+    #hbBackdrop { position:fixed; inset:0; background:rgba(0,0,0,0.5); z-index:140; display:none; }
+    #hbBackdrop.open { display:block; }
+    #hbDrawer { position:fixed; top:0; right:-100%; width:min(320px,86vw); height:100dvh; background:var(--bg); color:var(--ink); z-index:150; padding:24px; transition:right 0.28s ease; display:flex; flex-direction:column; gap:16px; border-left:2px solid var(--ink); }
+    #hbDrawer.open { right:0; }
+    #hbDrawer a { color:var(--ink); text-decoration:none; font-size:1.05rem; font-weight:600; padding:10px 0; border-bottom:1px solid var(--bdr); min-height:44px; display:flex; align-items:center; }
+
+    .reveal { opacity:0; transform:translateY(16px); transition:opacity 0.5s ease, transform 0.5s ease; }
+    .reveal.in { opacity:1; transform:none; }
+
+    @media (max-width:920px) {
+      .patis-card, .look-grid, .look-card, .fac-grid, .soc-grid, .dir-grid { grid-template-columns:1fr; }
+      .patis-card { padding:24px; }
+      .bento-gal { grid-template-columns:1fr 1fr; grid-auto-rows:175px; }
+      .b-main, .b-wide { grid-column:span 2; grid-row:span 1; }
+    }
+    @media (max-width:920px) { .d-nav, .cta-pill, .hdr-loc, .wa-float { display:none !important; } .hb-btn { display:inline-flex !important; } }
+  </style>
+</head>
+<body>
+  <div class="progress" id="progBar"></div>
+  <header class="hdr">
+    <div class="wrap hdr-inner">
+      <a class="brand" href="#">Le Butterie</a>
+      <nav class="d-nav">
+        <a href="#offerings">Patisserie</a>
+        <a href="#space">Our Space</a>
+        <a href="#highlights">Craft</a>
+        <a href="#visit">Visit</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="cta-pill" href="https://waze.com/ul?q=Le+Butterie+The+Zen+Jalan+Bayan+Mutiara+1+Bayan+Lepas+Penang&navigate=yes" target="_blank" rel="noopener">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+        <span>Waze Bayan Lepas</span>
+      </a>
+      <button class="hb-btn" id="hbOpen" aria-label="Open menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div id="hbBackdrop"></div>
+  <aside id="hbDrawer">
+    <div style="display:flex;justify-content:space-between;align-items:center;">
+      <strong class="brand" style="font-size:1.35rem;">Le Butterie</strong>
+      <button id="hbClose" aria-label="Close menu" style="width:44px;height:44px;border-radius:12px;border:1.5px solid var(--ink);background:var(--alt);color:var(--ink);font-size:1.3rem;cursor:pointer;">&times;</button>
+    </div>
+    <a href="#offerings" class="hb-link">Patisserie Menu</a>
+    <a href="#space" class="hb-link">Our Space</a>
+    <a href="#highlights" class="hb-link">Craft &amp; Reviews</a>
+    <a href="#visit" class="hb-link">Visit Bayan Lepas</a>
+    <a href="#faq" class="hb-link">FAQ</a>
+    <a class="btn-solid" style="margin-top:auto;" href="https://wa.me/601129012608" target="_blank" rel="noopener">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span>WhatsApp +60 11-2901 2608</span>
+    </a>
+  </aside>
+
+  <main>
+    <section class="hero-patis">
+      <div class="wrap">
+        <div class="patis-card">
+          <div>
+            <span class="crest-pill">Le Cordon Bleu Japan-Trained &middot; Penang</span>
+            <h1>100% Handmade Viennoiserie &amp; Cakes.</h1>
+            <p>Nestled at The Zen in Bayan Lepas, Le Butterie crafts flaky laminated croissants, Smoked Salmon Cream Cheese Bagels, Niko Neko Matcha Tea-ramisu, and Oolong Basque Cheesecake from scratch.</p>
+            <div class="btn-row">
+              <a class="btn-solid" href="#offerings">Explore Pastries</a>
+              <a class="btn-line" href="https://linktr.ee/lebutterie" target="_blank" rel="noopener">Order &amp; Linktree</a>
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:16px;font-size:0.86rem;font-weight:600;">
+              <span>4.8&#9733; Trip.com Rating</span>
+              <span>&bull;</span>
+              <span>Mon, Thu&ndash;Sun: 11:30 AM &ndash; 7:00 PM</span>
+            </div>
+          </div>
+          <div class="arch-frame">
+            <img src="./hero.jpg" alt="Le Butterie handmade French croissants in Bayan Lepas Penang" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee-wrap">
+      <div class="marquee-track">
+        <span>100% Handmade Croissants</span><span>&bull;</span><span>Niko Neko Matcha Tea-Ramisu</span><span>&bull;</span><span>Oolong Basque Cheesecake</span><span>&bull;</span><span>Smoked Salmon Bagels</span><span>&bull;</span><span>Custom Celebration Cakes</span><span>&bull;</span>
+        <span>100% Handmade Croissants</span><span>&bull;</span><span>Niko Neko Matcha Tea-Ramisu</span><span>&bull;</span><span>Oolong Basque Cheesecake</span><span>&bull;</span><span>Smoked Salmon Bagels</span><span>&bull;</span><span>Custom Celebration Cakes</span><span>&bull;</span>
+      </div>
+    </div>
+
+    <section id="offerings" class="sec">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span style="font-size:0.76rem;font-weight:700;text-transform:uppercase;letter-spacing:0.15em;color:var(--acc);display:block;margin-bottom:6px;">Daily Bakehouse Counter</span>
+            <h2 class="sec-title">Patisserie Lookbook</h2>
+          </div>
+          <div class="tab-row">
+            <button class="tab-btn active" data-cat="All">All</button>
+            <button class="tab-btn" data-cat="Viennoiserie">Croissants &amp; Bagels</button>
+            <button class="tab-btn" data-cat="Cakes">Cakes &amp; Tea-ramisu</button>
+            <button class="tab-btn" data-cat="Drinks">Coffee &amp; Matcha</button>
+          </div>
+        </div>
+        <div class="look-grid">
+          <article class="look-card reveal" data-cat="Viennoiserie"><img src="./gallery-1.jpg" alt="Handmade French croissants" loading="lazy" decoding="async" /><div class="look-body"><span class="look-tag">Viennoiserie</span><h3>Handmade Butter Croissants</h3><p>Honeycomb-layered pastry laminated by hand using French culinary technique learned in Japan.</p></div></article>
+          <article class="look-card reveal" data-cat="Viennoiserie"><img src="./gallery-2.jpg" alt="Smoked salmon and sweet bagels" loading="lazy" decoding="async" /><div class="look-body"><span class="look-tag">Bagels</span><h3>Savory &amp; Sweet Bagels</h3><p>Smoked Salmon with Cream Cheese alongside Peanut Butter Banana Nutella &amp; Very Berry Creamy.</p></div></article>
+          <article class="look-card reveal" data-cat="Cakes"><img src="./gallery-3.jpg" alt="Niko Neko Matcha Tea-ramisu" loading="lazy" decoding="async" /><div class="look-body"><span class="look-tag">Signature Dessert</span><h3>Niko Neko Matcha Tea-ramisu</h3><p>Velvety mascarpone infused with vibrant Niko Neko matcha alongside our Dirty Tiramisu.</p></div></article>
+          <article class="look-card reveal" data-cat="Cakes"><img src="./gallery-4.jpg" alt="Oolong Basque Cheesecake" loading="lazy" decoding="async" /><div class="look-body"><span class="look-tag">Cheesecake &amp; Custom</span><h3>Oolong Basque Cheesecake</h3><p>Roasted tea aroma baked into a caramelized custard heart, plus custom celebration cakes to order.</p></div></article>
+          <article class="look-card reveal" data-cat="Drinks"><img src="./gallery-5.jpg" alt="Niko Neko Matcha Latte and coffee" loading="lazy" decoding="async" /><div class="look-body"><span class="look-tag">Beverages</span><h3>Specialty Coffee &amp; Matcha</h3><p>Freshly pulled espresso, Niko Neko Matcha Lattes, and soothing non-coffee drinks.</p></div></article>
+          <article class="look-card reveal" data-cat="Cakes"><img src="./hero.jpg" alt="Custom celebration cakes" loading="lazy" decoding="async" /><div class="look-body"><span class="look-tag">Bespoke Orders</span><h3>Custom Celebration Cakes</h3><p>Artisanal whole cakes crafted to order for Penang birthdays, anniversaries, and intimate gatherings.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="space" class="sec sec-alt">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span style="font-size:0.76rem;font-weight:700;text-transform:uppercase;letter-spacing:0.15em;color:var(--acc);display:block;margin-bottom:6px;">Our Space &amp; Counter</span>
+            <h2 class="sec-title">Warm Bayan Lepas Bakehouse</h2>
+          </div>
+        </div>
+        <div class="bento-gal">
+          <figure class="b-tile b-main gal-item reveal" data-src="./hero.jpg" data-cap="Le Butterie — Bayan Lepas French Bakehouse"><img src="./hero.jpg" alt="Le Butterie interior" loading="lazy" decoding="async" /><figcaption>Pastry Showcase</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-1.jpg" data-cap="100% Handmade Croissants"><img src="./gallery-1.jpg" alt="Croissants" loading="lazy" decoding="async" /><figcaption>Handmade Croissants</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-2.jpg" data-cap="Smoked Salmon & Cream Cheese Bagels"><img src="./gallery-2.jpg" alt="Bagels" loading="lazy" decoding="async" /><figcaption>Fresh Bagels</figcaption></figure>
+          <figure class="b-tile b-wide gal-item reveal" data-src="./gallery-3.jpg" data-cap="Niko Neko Matcha Tea-ramisu"><img src="./gallery-3.jpg" alt="Matcha tiramisu" loading="lazy" decoding="async" /><figcaption>Matcha Tea-ramisu</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-4.jpg" data-cap="Oolong Basque Cheesecake"><img src="./gallery-4.jpg" alt="Basque cheesecake" loading="lazy" decoding="async" /><figcaption>Oolong Cheesecake</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-5.jpg" data-cap="Coffee & Matcha Lattes"><img src="./gallery-5.jpg" alt="Matcha latte" loading="lazy" decoding="async" /><figcaption>Matcha &amp; Espresso</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="press-strip">
+      <div class="wrap press-inner">
+        <span style="font-size:0.75rem;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:var(--muted);">Featured &amp; Verified On</span>
+        <div class="press-list">
+          <div class="press-pill">Trip.com (4.8&#9733; Rated)</div>
+          <div class="press-pill">Linktree (@lebutterie)</div>
+          <div class="press-pill">Foodpanda Penang</div>
+          <div class="press-pill">Le Cordon Bleu Japan Alumni</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="highlights" class="sec">
+      <div class="wrap">
+        <h2 class="sec-title" style="margin-bottom:26px;">Why Penang Pastry Lovers Visit The Zen</h2>
+        <div class="fac-grid" style="margin-bottom:36px;">
+          <div class="fac-card reveal"><small>01 &middot; Pedigree</small><h3>Le Cordon Bleu Trained</h3><p>Pastry craft guided by Le Cordon Bleu Japan culinary training.</p></div>
+          <div class="fac-card reveal"><small>02 &middot; Craft</small><h3>100% Handmade</h3><p>Laminated viennoiserie, bagels, and delicate cakes baked in small batches.</p></div>
+          <div class="fac-card reveal"><small>03 &middot; Ingredients</small><h3>Niko Neko Matcha</h3><p>Authentic ceremonial-grade matcha &amp; roasted oolong infusions across drinks and cakes.</p></div>
+          <div class="fac-card reveal"><small>04 &middot; Rating</small><h3>4.8&#9733; Guest Praise</h3><p>Renowned for flaky layers, cozy seating, and warm neighborhood hospitality.</p></div>
+        </div>
+        <div class="soc-grid">
+          <a class="soc-card reveal" href="https://www.instagram.com/lebutterie/" target="_blank" rel="noopener">
+            <div class="soc-top"><span>@lebutterie</span><span>Instagram</span></div>
+            <div class="soc-media"><img src="./gallery-1.jpg" alt="Le Butterie Instagram" loading="lazy" decoding="async" /></div>
+            <div class="soc-body"><strong>Fresh Pastry Drops</strong><p>See daily croissant batches, custom cake commissions, and seasonal menus.</p></div>
+          </a>
+          <a class="soc-card reveal" href="https://linktr.ee/lebutterie" target="_blank" rel="noopener">
+            <div class="soc-top"><span>Linktree Hub</span><span>Socials &amp; Orders</span></div>
+            <div class="soc-media"><img src="./gallery-3.jpg" alt="Le Butterie Linktree" loading="lazy" decoding="async" /></div>
+            <div class="soc-body"><strong>Direct Pre-Orders &amp; Channels</strong><p>Access TikTok, Instagram, Facebook, and custom cake inquiries in one hub.</p></div>
+          </a>
+          <a class="soc-card reveal" href="https://wa.me/601129012608" target="_blank" rel="noopener">
+            <div class="soc-top"><span>WhatsApp</span><span>+60 11-2901 2608</span></div>
+            <div class="soc-media"><img src="./gallery-4.jpg" alt="Custom cake inquiries" loading="lazy" decoding="async" /></div>
+            <div class="soc-body"><strong>Custom Cakes &amp; Inquiries</strong><p>Message +60 11-2901 2608 for celebration cake reservations or pastry box holds.</p></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit" class="sec sec-alt">
+      <div class="wrap dir-grid reveal">
+        <div class="dir-card">
+          <div>
+            <span style="font-size:0.76rem;font-weight:700;text-transform:uppercase;letter-spacing:0.15em;color:var(--acc);display:block;margin-bottom:6px;">Bayan Lepas &middot; Penang</span>
+            <h2 class="sec-title" style="font-size:2.2rem;margin-bottom:14px;">Visit Le Butterie</h2>
+            <div class="dir-row"><strong>Address</strong><span style="text-align:right;">01-02-02, The Zen, Jalan Bayan Mutiara 1, 11900 Bayan Lepas, Pulau Pinang</span></div>
+            <div class="dir-row"><strong>Open Hours</strong><span style="text-align:right;">Mon, Thu&ndash;Sun: 11:30 AM &ndash; 7:00 PM</span></div>
+            <div class="dir-row"><strong>Closed</strong><span>Tuesday &amp; Wednesday</span></div>
+            <div class="dir-row" style="border-bottom:none;"><strong>Phone</strong><span>+60 11-2901 2608</span></div>
+          </div>
+          <div class="btn-row" style="margin-bottom:0;margin-top:16px;">
+            <a class="btn-solid" href="https://waze.com/ul?q=Le+Butterie+The+Zen+Jalan+Bayan+Mutiara+1+Bayan+Lepas+Penang&navigate=yes" target="_blank" rel="noopener">Open in Waze</a>
+            <a class="btn-line" href="https://www.google.com/maps/search/?api=1&query=Le+Butterie+The+Zen+Jalan+Bayan+Mutiara+1+Bayan+Lepas+Penang" target="_blank" rel="noopener">Google Maps</a>
+          </div>
+        </div>
+        <div class="dir-map">
+          <iframe title="Map for Le Butterie Penang" src="https://maps.google.com/maps?q=The+Zen+Jalan+Bayan+Mutiara+1+11900+Bayan+Lepas+Penang&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="sec">
+      <div class="wrap">
+        <h2 class="sec-title" style="margin-bottom:24px;">Frequently Asked Questions</h2>
+        <div class="faq-list">
+          <div class="faq-item"><button class="faq-q" type="button"><span>Which days is Le Butterie closed?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>We close on Tuesdays and Wednesdays, and welcome guests Monday and Thursday through Sunday from 11:30 AM to 7:00 PM.</p></div></div>
+          <div class="faq-item"><button class="faq-q" type="button"><span>Do you accept custom celebration cake orders?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>Yes — reach out via WhatsApp at +60 11-2901 2608 or @lebutterie on Instagram to discuss flavors and dates.</p></div></div>
+          <div class="faq-item"><button class="faq-q" type="button"><span>What are the must-try items?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>Our 100% handmade croissants, Niko Neko Matcha Tea-ramisu, Oolong Basque Cheesecake, and Smoked Salmon Cream Cheese Bagels.</p></div></div>
+          <div class="faq-item"><button class="faq-q" type="button"><span>Can I order Le Butterie for delivery in Penang?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>Yes, select pastries, bagels, and drinks are available via Foodpanda Penang as well as dine-in at The Zen.</p></div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot-inner">
+      <div><strong>Le Butterie</strong> &middot; 01-02-02, The Zen, Jalan Bayan Mutiara 1, 11900 Bayan Lepas, Pulau Pinang</div>
+      <div>Mon, Thu&ndash;Sun 11:30 AM &ndash; 7:00 PM (Tue&ndash;Wed Closed) &middot; +60 11-2901 2608</div>
+    </div>
+  </footer>
+
+  <div id="lbModal"><button id="lbClose" aria-label="Close">&times;</button><img id="lbImg" src="" alt="" /><div id="lbCap"></div></div>
+
+  <script>
+    window.addEventListener('scroll', () => {
+      const h = document.documentElement.scrollHeight - window.innerHeight;
+      document.getElementById('progBar').style.width = h > 0 ? (window.scrollY / h * 100) + '%' : '0%';
+    }, { passive: true });
+    const obs = new IntersectionObserver((es) => es.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); }), { threshold: 0.08 });
+    document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+    document.querySelectorAll('.tab-btn').forEach(b => b.addEventListener('click', () => {
+      document.querySelectorAll('.tab-btn').forEach(x => x.classList.remove('active'));
+      b.classList.add('active');
+      const cat = b.dataset.cat;
+      document.querySelectorAll('.look-card').forEach(c => c.style.display = (cat === 'All' || c.dataset.cat === cat) ? '' : 'none');
+    }));
+    document.querySelectorAll('.faq-q').forEach(q => q.addEventListener('click', () => q.parentElement.classList.toggle('open')));
+    const lb = document.getElementById('lbModal'), lbImg = document.getElementById('lbImg'), lbCap = document.getElementById('lbCap');
+    document.querySelectorAll('.gal-item').forEach(it => it.addEventListener('click', () => {
+      lbImg.src = it.dataset.src; lbCap.textContent = it.dataset.cap; lb.classList.add('open');
+    }));
+    const closeLb = () => lb.classList.remove('open');
+    document.getElementById('lbClose').addEventListener('click', closeLb);
+    lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
+    const drw = document.getElementById('hbDrawer'), bkd = document.getElementById('hbBackdrop');
+    const toggleHb = (o) => { drw.classList.toggle('open', o); bkd.classList.toggle('open', o); };
+    document.getElementById('hbOpen').addEventListener('click', () => toggleHb(true));
+    document.getElementById('hbClose').addEventListener('click', () => toggleHb(false));
+    bkd.addEventListener('click', () => toggleHb(false));
+    document.querySelectorAll('.hb-link').forEach(a => a.addEventListener('click', () => toggleHb(false)));
+  </script>
+</body>
+</html>

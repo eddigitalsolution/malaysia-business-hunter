@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#1E1D1B" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="pinterest-design" content="P070 — Modern Airy Interior Design Landing Page" />
+  <meta property="og:title" content="LDS Interior Studio PLT | Bandar Sri Damansara, Kuala Lumpur" />
+  <meta property="og:description" content="Where Lifestyle meets Dream Space — space planning, 3D visualisation, custom joinery &amp; renovations at Ativo Plaza, KL." />
+  <meta property="og:image" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-23/sample-websites/lds-interior-studio/hero.jpg" />
+  <meta property="og:url" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-23/sample-websites/lds-interior-studio/" />
+  <meta property="og:type" content="website" />
+  <title>LDS Interior Studio PLT — Residential &amp; Commercial Design | Bandar Sri Damansara, KL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#F5F2EC; --surf:#FFFFFF; --alt:#EAE4DA; --ink:#1E1D1B; --muted:#5D5850; --acc:#8E7254; --acc-t:#FFFFFF; --bdr:rgba(30,29,27,0.14); }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    img { display:block; max-width:100%; }
+    html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; overflow-x:clip; }
+    body { font-family:'Manrope',sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; overflow-x:clip; padding-bottom:env(safe-area-inset-bottom); }
+    h1,h2,h3,.brand { font-family:'Bodoni Moda',Georgia,serif; letter-spacing:-0.02em; }
+    .wrap { width:min(1180px,92%); margin:0 auto; }
+    .progress { position:fixed; top:0; left:0; height:3px; width:0; background:var(--acc); z-index:130; }
+
+    /* Architectural Dark Top Bar */
+    .hdr { position:sticky; top:0; z-index:80; background:#1E1D1B; color:#fff; border-bottom:1px solid rgba(255,255,255,0.12); padding-top:env(safe-area-inset-top); }
+    .hdr-inner { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:14px 0; }
+    .brand { font-size:1.3rem; font-weight:700; color:#fff; text-decoration:none; white-space:nowrap; }
+    .hdr-right { display:flex; align-items:center; gap:20px; }
+    .d-nav { display:flex; gap:18px; }
+    .d-nav a { text-decoration:none; color:rgba(255,255,255,0.82); font-size:0.86rem; font-weight:600; }
+    .d-nav a:hover { color:#E4C7A6; }
+    .cta-pill { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:10px 18px; border-radius:8px; background:var(--acc); color:#fff; font-weight:600; font-size:0.84rem; text-decoration:none; min-height:44px; flex-shrink:0; }
+    .hb-btn { display:none; width:44px; height:44px; border-radius:8px; border:1px solid rgba(255,255,255,0.22); background:rgba(255,255,255,0.08); color:#fff; align-items:center; justify-content:center; cursor:pointer; }
+
+    /* Architectural Ruled Grid Hero */
+    .hero-arch { padding:46px 0 64px; min-height:86dvh; display:flex; align-items:center; }
+    .arch-top { display:grid; grid-template-columns:1.15fr 0.85fr; gap:28px; align-items:end; padding-bottom:24px; border-bottom:1px solid var(--bdr); margin-bottom:26px; }
+    .eyebrow { display:inline-block; font-size:0.74rem; font-weight:700; text-transform:uppercase; letter-spacing:0.16em; color:var(--acc); margin-bottom:10px; }
+    .arch-top h1 { font-size:clamp(2.4rem,4.9vw,4.1rem); line-height:1.02; }
+    .arch-top p { color:var(--muted); font-size:1.02rem; }
+    .arch-grid { display:grid; grid-template-columns:1.35fr 0.65fr; gap:22px; }
+    .arch-photo { border-radius:14px; overflow:hidden; border:1px solid var(--bdr); min-height:390px; }
+    .arch-photo img { width:100%; height:100%; object-fit:cover; }
+    .arch-meta { background:var(--surf); border:1px solid var(--bdr); border-radius:14px; padding:24px; display:flex; flex-direction:column; justify-content:space-between; gap:14px; }
+    .arch-row { padding-bottom:12px; border-bottom:1px solid var(--bdr); }
+    .arch-row small { display:block; font-size:0.7rem; text-transform:uppercase; letter-spacing:0.14em; color:var(--acc); font-weight:700; margin-bottom:4px; }
+    .btn-row { display:flex; flex-wrap:wrap; gap:10px; }
+    .btn-solid, .btn-line { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:12px 20px; border-radius:10px; font-weight:600; font-size:0.86rem; text-decoration:none; min-height:44px; cursor:pointer; }
+    .btn-solid { background:var(--ink); color:#fff; border:1px solid var(--ink); }
+    .btn-line { background:transparent; color:var(--ink); border:1.5px solid var(--ink); }
+
+    .press-strip { padding:24px 0; border-top:1px solid var(--bdr); border-bottom:1px solid var(--bdr); background:var(--surf); }
+    .press-inner { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px; }
+    .press-label { font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.14em; color:var(--muted); }
+    .press-list { display:flex; flex-wrap:wrap; gap:10px; }
+    .press-pill { padding:7px 14px; border-radius:8px; background:var(--bg); border:1px solid var(--bdr); font-size:0.82rem; font-weight:600; }
+
+    .sec { padding:78px 0; }
+    .sec-alt { background:var(--alt); }
+    .sec-title { font-size:clamp(2rem,3.6vw,2.9rem); line-height:1.06; }
+    .sec-head { display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:18px; margin-bottom:26px; }
+    .tab-row { display:flex; flex-wrap:wrap; gap:8px; }
+    .tab-btn { padding:10px 18px; border-radius:8px; border:1px solid var(--bdr); background:var(--surf); color:var(--ink); font-weight:600; font-size:0.84rem; cursor:pointer; min-height:44px; }
+    .tab-btn.active { background:var(--ink); color:#fff; border-color:var(--ink); }
+
+    .ed-list { border-top:1px solid var(--bdr); }
+    .ed-row { display:grid; grid-template-columns:72px 1fr auto; gap:20px; padding:24px 0; border-bottom:1px solid var(--bdr); align-items:center; }
+    .ed-num { font-family:'Bodoni Moda',serif; font-size:1.8rem; color:var(--acc); }
+    .ed-row h3 { font-size:1.35rem; margin-bottom:4px; }
+    .ed-row p { color:var(--muted); font-size:0.93rem; max-width:680px; }
+    .ed-tag { font-size:0.72rem; font-weight:700; text-transform:uppercase; letter-spacing:0.12em; color:var(--acc); padding:5px 12px; border:1px solid var(--bdr); border-radius:8px; background:var(--surf); }
+
+    .bento-gal { display:grid; grid-template-columns:repeat(4,1fr); grid-auto-rows:205px; gap:16px; margin-top:24px; }
+    .b-tile { position:relative; border-radius:14px; overflow:hidden; cursor:zoom-in; border:1px solid var(--bdr); }
+    .b-main { grid-column:span 2; grid-row:span 2; }
+    .b-wide { grid-column:span 2; }
+    .b-tile img { width:100%; height:100%; object-fit:cover; transition:transform 0.45s; }
+    .b-tile:hover img { transform:scale(1.06); }
+    .b-tile figcaption { position:absolute; bottom:10px; left:10px; padding:6px 12px; border-radius:8px; background:rgba(30,29,27,0.82); color:#fff; font-size:0.78rem; font-weight:600; }
+
+    .fac-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:18px; margin-top:24px; }
+    .fac-card { background:var(--surf); border:1px solid var(--bdr); border-radius:14px; padding:24px 20px; }
+    .fac-card h3 { font-size:1.18rem; margin:10px 0 6px; }
+    .fac-card p { color:var(--muted); font-size:0.89rem; }
+
+    .rev-panel { background:var(--surf); border:1px solid var(--bdr); border-radius:16px; padding:28px; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:18px; margin-bottom:28px; }
+    .soc-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+    .soc-card { background:var(--surf); border:1px solid var(--bdr); border-radius:14px; overflow:hidden; text-decoration:none; color:var(--ink); display:flex; flex-direction:column; }
+    .soc-top { display:flex; justify-content:space-between; padding:12px 16px; border-bottom:1px solid var(--bdr); font-size:0.78rem; font-weight:700; }
+    .soc-media { aspect-ratio:4/3; overflow:hidden; }
+    .soc-media img { width:100%; height:100%; object-fit:cover; }
+    .soc-body { padding:16px; }
+    .soc-body p { color:var(--muted); font-size:0.88rem; margin-top:4px; }
+
+    .faq-list { display:grid; gap:12px; max-width:860px; margin-top:24px; }
+    .faq-item { background:var(--surf); border:1px solid var(--bdr); border-radius:12px; overflow:hidden; }
+    .faq-q { width:100%; display:flex; justify-content:space-between; align-items:center; gap:16px; padding:18px 20px; background:none; border:none; color:var(--ink); font-family:inherit; font-size:1rem; font-weight:600; text-align:left; cursor:pointer; min-height:44px; }
+    .faq-a { max-height:0; overflow:hidden; transition:max-height 0.25s ease; padding:0 20px; color:var(--muted); font-size:0.94rem; }
+    .faq-item.open .faq-a { max-height:220px; padding:0 20px 18px; }
+
+    .book-box { background:var(--ink); color:#fff; border-radius:16px; padding:34px; display:grid; grid-template-columns:1fr 1fr; gap:28px; align-items:center; }
+    .wa-form { display:grid; gap:12px; }
+    .wa-form input, .wa-form select, .wa-form textarea { width:100%; padding:12px 14px; border-radius:10px; border:1px solid rgba(255,255,255,0.22); background:rgba(255,255,255,0.08); color:#fff; font-family:inherit; font-size:16px; }
+    .wa-form option { color:#1E1D1B; }
+
+    .loc-ed { display:grid; grid-template-columns:1fr 1fr; gap:36px; align-items:stretch; }
+    .dir-table { border-top:1px solid var(--bdr); margin-top:16px; }
+    .dir-row { display:flex; justify-content:space-between; align-items:center; gap:14px; padding:14px 0; border-bottom:1px solid var(--bdr); font-size:0.92rem; }
+    .dir-row span { font-size:0.74rem; font-weight:700; text-transform:uppercase; letter-spacing:0.12em; color:var(--muted); }
+    .dir-row strong { text-align:right; max-width:65%; }
+    .map-tall { border-radius:14px; overflow:hidden; border:1px solid var(--bdr); min-height:360px; }
+    .map-tall iframe { width:100%; height:100%; min-height:360px; border:0; display:block; }
+
+    footer { padding:40px 0 48px; border-top:1px solid var(--bdr); color:var(--muted); font-size:0.88rem; }
+    .foot-inner { display:flex; flex-wrap:wrap; justify-content:space-between; gap:16px; }
+
+    #lbModal { position:fixed; inset:0; background:rgba(0,0,0,0.92); z-index:200; display:none; align-items:center; justify-content:center; padding:24px; flex-direction:column; gap:14px; }
+    #lbModal.open { display:flex; }
+    #lbModal img { max-height:80vh; border-radius:12px; }
+    #lbCap { color:#fff; font-size:0.95rem; }
+    #lbClose { position:absolute; top:20px; right:20px; width:44px; height:44px; border-radius:50%; border:none; background:rgba(255,255,255,0.16); color:#fff; font-size:1.4rem; cursor:pointer; }
+
+    #hbBackdrop { position:fixed; inset:0; background:rgba(0,0,0,0.55); z-index:140; display:none; }
+    #hbBackdrop.open { display:block; }
+    #hbDrawer { position:fixed; top:0; right:-100%; width:min(320px,86vw); height:100dvh; background:var(--surf); color:var(--ink); z-index:150; padding:24px; transition:right 0.28s ease; display:flex; flex-direction:column; gap:16px; border-left:1px solid var(--bdr); }
+    #hbDrawer.open { right:0; }
+    #hbDrawer a { color:var(--ink); text-decoration:none; font-size:1.05rem; font-weight:600; padding:10px 0; border-bottom:1px solid var(--bdr); min-height:44px; display:flex; align-items:center; }
+
+    .reveal { opacity:0; transform:translateY(18px); transition:opacity 0.55s ease, transform 0.55s ease; }
+    .reveal.in { opacity:1; transform:none; }
+
+    @media (max-width:920px) {
+      .arch-top, .arch-grid, .ed-row, .fac-grid, .soc-grid, .book-box, .loc-ed { grid-template-columns:1fr; }
+      .bento-gal { grid-template-columns:1fr 1fr; grid-auto-rows:180px; }
+      .b-main, .b-wide { grid-column:span 2; grid-row:span 1; }
+    }
+    @media (max-width:920px) { .d-nav, .cta-pill, .hdr-loc, .wa-float { display:none !important; } .hb-btn { display:inline-flex !important; } }
+  </style>
+</head>
+<body>
+  <div class="progress" id="progBar"></div>
+  <header class="hdr">
+    <div class="wrap hdr-inner">
+      <a class="brand" href="#">LDS Interior Studio</a>
+      <div class="hdr-right">
+        <nav class="d-nav">
+          <a href="#offerings">Services</a>
+          <a href="#space">Portfolio</a>
+          <a href="#book">Consult</a>
+          <a href="#visit">Studio</a>
+        </nav>
+        <a class="cta-pill" href="https://wa.me/60173729081?text=Hi+LDS+Interior+Studio%2C+I+would+like+to+enquire+about+an+interior+design+project." target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="flex-shrink:0"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          <span>Consult WhatsApp</span>
+        </a>
+        <button class="hb-btn" id="hbOpen" aria-label="Open menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="hbBackdrop"></div>
+  <aside id="hbDrawer">
+    <div style="display:flex;justify-content:space-between;align-items:center;">
+      <strong class="brand" style="color:var(--ink);">LDS Interior Studio</strong>
+      <button id="hbClose" aria-label="Close menu" style="width:44px;height:44px;border-radius:8px;border:1px solid var(--bdr);background:var(--bg);color:var(--ink);font-size:1.3rem;cursor:pointer;">&times;</button>
+    </div>
+    <a href="#offerings" class="hb-link">Services &amp; Scope</a>
+    <a href="#space" class="hb-link">Portfolio Space</a>
+    <a href="#book" class="hb-link">Book Consultation</a>
+    <a href="#visit" class="hb-link">Studio &amp; Waze</a>
+    <a class="btn-solid" style="margin-top:auto;" href="https://wa.me/60173729081?text=Hi+LDS+Interior+Studio%2C+I+would+like+to+enquire+about+an+interior+design+project." target="_blank" rel="noopener">WhatsApp +60 17-372 9081</a>
+  </aside>
+
+  <main>
+    <section class="hero-arch">
+      <div class="wrap">
+        <div class="arch-top">
+          <div>
+            <span class="eyebrow">Ativo Plaza &middot; Bandar Sri Damansara, KL</span>
+            <h1>Where Lifestyle Meets Dream Space.</h1>
+          </div>
+          <p>LDS Interior Studio PLT curates modern residential and commercial interiors across the Klang Valley — uniting architectural space planning, custom joinery, and reliable site execution.</p>
+        </div>
+        <div class="arch-grid">
+          <div class="arch-photo">
+            <img src="./hero.jpg" alt="LDS Interior Studio PLT contemporary residence design in Kuala Lumpur" />
+          </div>
+          <div class="arch-meta">
+            <div class="arch-row"><small>Studio Address</small><strong>Unit A-6-8, Ativo Plaza, Bandar Sri Damansara, 52200 KL</strong></div>
+            <div class="arch-row"><small>Studio Hours</small><strong>Mon &ndash; Fri: 10:00 AM &ndash; 7:00 PM (Sat&ndash;Sun Closed)</strong></div>
+            <div class="arch-row"><small>Direct Line</small><strong>+60 17-372 9081</strong></div>
+            <div class="btn-row">
+              <a class="btn-solid" href="#book">Book Consultation</a>
+              <a class="btn-line" href="https://linktr.ee/ldsinterior" target="_blank" rel="noopener">Linktree</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="press-strip">
+      <div class="wrap press-inner">
+        <span class="press-label">Verified &amp; Listed On</span>
+        <div class="press-list">
+          <div class="press-pill">Atap.co Verified Interior Firm</div>
+          <div class="press-pill">Magicpin (5.0&#9733; Rating)</div>
+          <div class="press-pill">OpenTender Malaysia</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="offerings" class="sec">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="eyebrow">Studio Capabilities</span>
+            <h2 class="sec-title">End-to-End Interior Architecture</h2>
+          </div>
+          <div class="tab-row">
+            <button class="tab-btn active" data-cat="All">All</button>
+            <button class="tab-btn" data-cat="Design">Design &amp; 3D</button>
+            <button class="tab-btn" data-cat="Build">Joinery &amp; Build</button>
+          </div>
+        </div>
+        <div class="ed-list">
+          <article class="ed-row reveal" data-cat="Design">
+            <div class="ed-num">01</div>
+            <div><h3>Space Planning &amp; Layout Consultation</h3><p>Architectural spatial flow optimization tailored for Klang Valley condominiums, landed homes, and commercial offices.</p></div>
+            <span class="ed-tag">Design</span>
+          </article>
+          <article class="ed-row reveal" data-cat="Design">
+            <div class="ed-num">02</div>
+            <div><h3>Interior Styling &amp; 3D Visualisation</h3><p>Photorealistic material boards, color curation, and lighting scenes translating your lifestyle vision before site work begins.</p></div>
+            <span class="ed-tag">Design</span>
+          </article>
+          <article class="ed-row reveal" data-cat="Build">
+            <div class="ed-num">03</div>
+            <div><h3>Custom Joinery &amp; Carpentry</h3><p>Precision built-in wardrobes, fluted walnut feature walls, kitchen cabinetry, and bespoke storage millwork.</p></div>
+            <span class="ed-tag">Build</span>
+          </article>
+          <article class="ed-row reveal" data-cat="Build">
+            <div class="ed-num">04</div>
+            <div><h3>Turnkey Renovation &amp; Project Management</h3><p>Full on-site contractor coordination, quality checks, and timeline management for stress-free handovers.</p></div>
+            <span class="ed-tag">Build</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="space" class="sec sec-alt">
+      <div class="wrap">
+        <span class="eyebrow">Spatial Aesthetics</span>
+        <h2 class="sec-title">Modern, Contemporary &amp; Zen Residences</h2>
+        <div class="bento-gal">
+          <figure class="b-tile b-main gal-item reveal" data-src="./hero.jpg" data-cap="Travertine & Fluted Walnut Living Room"><img src="./hero.jpg" alt="Contemporary living room" loading="lazy" decoding="async" /><figcaption>Contemporary Living</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-1.jpg" data-cap="Custom Kitchen Carpentry"><img src="./gallery-1.jpg" alt="Custom kitchen cabinetry" loading="lazy" decoding="async" /><figcaption>Bespoke Joinery</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-2.jpg" data-cap="Serene Master Suite Styling"><img src="./gallery-2.jpg" alt="Minimalist bedroom" loading="lazy" decoding="async" /><figcaption>Zen Master Suite</figcaption></figure>
+          <figure class="b-tile b-wide gal-item reveal" data-src="./gallery-3.jpg" data-cap="Warm Dining & Pendant Lighting"><img src="./gallery-3.jpg" alt="Dining room lighting" loading="lazy" decoding="async" /><figcaption>Dining &amp; Millwork</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-4.jpg" data-cap="Material & Stone Palette"><img src="./gallery-4.jpg" alt="Material samples" loading="lazy" decoding="async" /><figcaption>Material Curation</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-5.jpg" alt="Modern Commercial Office Space"><img src="./gallery-5.jpg" alt="Office interior" loading="lazy" decoding="async" /><figcaption>Commercial Spaces</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="wrap">
+        <span class="eyebrow">Studio Pillars</span>
+        <h2 class="sec-title">Practicality Meets Visual Calm</h2>
+        <div class="fac-grid">
+          <div class="fac-card reveal"><strong style="color:var(--acc);">01</strong><h3>Lifestyle-First Briefs</h3><p>Layouts shaped around how your household cooks, works, and hosts daily.</p></div>
+          <div class="fac-card reveal"><strong style="color:var(--acc);">02</strong><h3>Condo &amp; Landed</h3><p>Experience spanning high-rise residences, landed homes, and commercial offices.</p></div>
+          <div class="fac-card reveal"><strong style="color:var(--acc);">03</strong><h3>Ativo Plaza Studio</h3><p>Convenient Damansara Avenue showroom for material and floor-plan reviews.</p></div>
+          <div class="fac-card reveal"><strong style="color:var(--acc);">04</strong><h3>Reliable Execution</h3><p>Dedicated project supervision from carpentry fabrication to final styling.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec sec-alt">
+      <div class="wrap">
+        <div class="rev-panel reveal">
+          <div>
+            <span class="eyebrow">Client Reputation</span>
+            <h2 style="font-size:1.8rem;">5.0&#9733; Directory Rating &amp; Verified on Atap.co</h2>
+            <p style="color:var(--muted);margin-top:4px;">Recognized on Atap.co and Magicpin for thoughtful spatial planning and dependable execution.</p>
+          </div>
+          <a class="btn-solid" href="https://www.google.com/maps/search/?api=1&query=LDS+Interior+Studio+Ativo+Plaza+Bandar+Sri+Damansara+Kuala+Lumpur" target="_blank" rel="noopener">View Google Maps</a>
+        </div>
+        <div class="soc-grid">
+          <a class="soc-card reveal" href="https://www.instagram.com/ldsinterior/" target="_blank" rel="noopener">
+            <div class="soc-top"><span>@ldsinterior</span><span style="color:var(--acc);">Instagram</span></div>
+            <div class="soc-media"><img src="./gallery-1.jpg" alt="Kitchen joinery" loading="lazy" decoding="async" /></div>
+            <div class="soc-body"><strong>Completed Kitchens &amp; Living Spaces</strong><p>Browse finished condos and modern interiors on @ldsinterior.</p></div>
+          </a>
+          <a class="soc-card reveal" href="https://www.instagram.com/ldsinterior/" target="_blank" rel="noopener">
+            <div class="soc-top"><span>@ldsinterior</span><span style="color:var(--acc);">Instagram</span></div>
+            <div class="soc-media"><img src="./gallery-4.jpg" alt="Material selection" loading="lazy" decoding="async" /></div>
+            <div class="soc-body"><strong>3D Renders to Reality</strong><p>See site progress and bespoke material pairings.</p></div>
+          </a>
+          <a class="soc-card reveal" href="https://linktr.ee/ldsinterior" target="_blank" rel="noopener">
+            <div class="soc-top"><span>linktr.ee/ldsinterior</span><span style="color:var(--acc);">Linktree</span></div>
+            <div class="soc-media"><img src="./gallery-5.jpg" alt="Commercial studio" loading="lazy" decoding="async" /></div>
+            <div class="soc-body"><strong>Direct Project Inquiries</strong><p>Submit floor plans and book consultations via Linktree or WhatsApp.</p></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="sec">
+      <div class="wrap">
+        <span class="eyebrow">Questions</span>
+        <h2 class="sec-title">Consultation FAQ</h2>
+        <div class="faq-list">
+          <div class="faq-item"><button class="faq-q" type="button"><span>Where is LDS Interior Studio located?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>Unit A-6-8, Ativo Plaza, No. 1, Jalan PJU 9/1, Damansara Avenue, Bandar Sri Damansara, 52200 Kuala Lumpur.</p></div></div>
+          <div class="faq-item"><button class="faq-q" type="button"><span>What are your studio consultation hours?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>Monday to Friday from 10:00 AM to 7:00 PM (closed Saturdays and Sundays).</p></div></div>
+          <div class="faq-item"><button class="faq-q" type="button"><span>Do you handle both design and renovation build?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>Yes — we cover space planning, 3D visualisation, custom joinery/carpentry, and full renovation project management.</p></div></div>
+          <div class="faq-item"><button class="faq-q" type="button"><span>How do I start a quotation?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>Use the WhatsApp inquiry form below or message +60 17-372 9081 with your property type and floor-plan size.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="book" class="sec sec-alt">
+      <div class="wrap book-box reveal">
+        <div>
+          <span class="eyebrow" style="color:#E4C7A6;">Start Your Space</span>
+          <h2 class="sec-title" style="color:#fff;margin-bottom:12px;">Request a Design Consultation</h2>
+          <p style="color:rgba(255,255,255,0.78);">Share your property location, layout size, and target timeline directly with LDS Interior Studio PLT via WhatsApp.</p>
+        </div>
+        <form class="wa-form" id="waForm">
+          <input id="fName" type="text" placeholder="Your Name" required />
+          <select id="fTopic">
+            <option value="Residential Condo / Apartment">Residential Condo / Apartment</option>
+            <option value="Landed House Interior & Build">Landed House Interior &amp; Build</option>
+            <option value="Commercial / Office Space">Commercial / Office Space</option>
+          </select>
+          <input id="fNote" type="text" placeholder="Property name, sq ft &amp; target move-in" required />
+          <button class="btn-solid" style="background:var(--acc);border-color:var(--acc);" type="submit">Send Brief via WhatsApp</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="visit" class="sec">
+      <div class="wrap loc-ed">
+        <div>
+          <span class="eyebrow">Studio Office</span>
+          <h2 class="sec-title">Ativo Plaza, Bandar Sri Damansara</h2>
+          <div class="dir-table">
+            <div class="dir-row"><span>Address</span><strong>A-6-8, Ativo Plaza, No. 1, Jalan PJU 9/1, Bandar Sri Damansara, 52200 KL</strong></div>
+            <div class="dir-row"><span>Hours</span><strong>Mon &ndash; Fri: 10:00 AM &ndash; 7:00 PM (Sat&ndash;Sun Closed)</strong></div>
+            <div class="dir-row"><span>Phone / WhatsApp</span><strong><a href="https://wa.me/60173729081" style="color:var(--acc);text-decoration:none;">+60 17-372 9081</a></strong></div>
+            <div class="dir-row"><span>Instagram</span><strong><a href="https://www.instagram.com/ldsinterior/" target="_blank" rel="noopener" style="color:var(--acc);text-decoration:none;">@ldsinterior</a></strong></div>
+          </div>
+          <div class="btn-row" style="margin-top:20px;">
+            <a class="btn-solid" href="https://waze.com/ul?q=Ativo+Plaza+Bandar+Sri+Damansara+52200+Kuala+Lumpur&navigate=yes" target="_blank" rel="noopener">Open in Waze</a>
+            <a class="btn-line" href="https://www.google.com/maps/search/?api=1&query=LDS+Interior+Studio+Ativo+Plaza+Bandar+Sri+Damansara" target="_blank" rel="noopener">Google Maps</a>
+          </div>
+        </div>
+        <div class="map-tall reveal">
+          <iframe title="Map for LDS Interior Studio PLT" src="https://maps.google.com/maps?q=Ativo+Plaza+Bandar+Sri+Damansara+52200+Kuala+Lumpur&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot-inner">
+      <div><strong>LDS Interior Studio PLT</strong> &middot; Unit A-6-8, Ativo Plaza, Bandar Sri Damansara, 52200 Kuala Lumpur</div>
+      <div>Mon &ndash; Fri: 10:00 AM &ndash; 7:00 PM &middot; +60 17-372 9081</div>
+    </div>
+  </footer>
+
+  <div id="lbModal"><button id="lbClose" aria-label="Close">&times;</button><img id="lbImg" src="" alt="" /><div id="lbCap"></div></div>
+
+  <script>
+    window.addEventListener('scroll', () => {
+      const h = document.documentElement.scrollHeight - window.innerHeight;
+      document.getElementById('progBar').style.width = h > 0 ? (window.scrollY / h * 100) + '%' : '0%';
+    }, { passive: true });
+    const obs = new IntersectionObserver((entries) => entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); }), { threshold: 0.08 });
+    document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab-btn').forEach(x => x.classList.remove('active'));
+        btn.classList.add('active');
+        const cat = btn.dataset.cat;
+        document.querySelectorAll('[data-cat]').forEach(card => {
+          if (!card.classList.contains('tab-btn')) card.style.display = (cat === 'All' || card.dataset.cat === cat) ? '' : 'none';
+        });
+      });
+    });
+    document.querySelectorAll('.faq-q').forEach(q => q.addEventListener('click', () => q.parentElement.classList.toggle('open')));
+    const lb = document.getElementById('lbModal'), lbImg = document.getElementById('lbImg'), lbCap = document.getElementById('lbCap');
+    const IMG_FALLBACK = {
+      './hero.jpg': 'https://images.pexels.com/photos/29012619/pexels-photo-29012619.jpeg?auto=compress&cs=tinysrgb&w=1280',
+      './gallery-1.jpg': 'https://images.pexels.com/photos/7166645/pexels-photo-7166645.jpeg?auto=compress&cs=tinysrgb&w=960',
+      './gallery-2.jpg': 'https://images.pexels.com/photos/6903157/pexels-photo-6903157.jpeg?auto=compress&cs=tinysrgb&w=960',
+      './gallery-3.jpg': 'https://images.pexels.com/photos/8186477/pexels-photo-8186477.jpeg?auto=compress&cs=tinysrgb&w=960',
+      './gallery-4.jpg': 'https://images.pexels.com/photos/38975400/pexels-photo-38975400.jpeg?auto=compress&cs=tinysrgb&w=960',
+      './gallery-5.jpg': 'https://images.pexels.com/photos/8135496/pexels-photo-8135496.jpeg?auto=compress&cs=tinysrgb&w=960'
+    };
+    document.querySelectorAll('img').forEach(img => {
+      const raw = img.getAttribute('src');
+      const fb = IMG_FALLBACK[raw];
+      if (!fb) return;
+      const applyFb = () => { if (!img.dataset.fbApplied) { img.dataset.fbApplied = '1'; img.src = fb; } };
+      img.addEventListener('error', applyFb);
+      if (img.complete && img.naturalWidth === 0) applyFb();
+    });
+    document.querySelectorAll('.gal-item').forEach(item => item.addEventListener('click', () => {
+      const im = item.querySelector('img');
+      lbImg.src = (im && im.naturalWidth > 0 ? (im.currentSrc || im.src) : (IMG_FALLBACK[item.dataset.src] || item.dataset.src));
+      lbCap.textContent = item.dataset.cap;
+      lb.classList.add('open');
+    }));
+    const closeLb = () => lb.classList.remove('open');
+    document.getElementById('lbClose').addEventListener('click', closeLb);
+    lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
+    const drw = document.getElementById('hbDrawer'), bkd = document.getElementById('hbBackdrop');
+    const toggleHb = (open) => { drw.classList.toggle('open', open); bkd.classList.toggle('open', open); };
+    document.getElementById('hbOpen').addEventListener('click', () => toggleHb(true));
+    document.getElementById('hbClose').addEventListener('click', () => toggleHb(false));
+    bkd.addEventListener('click', () => toggleHb(false));
+    document.querySelectorAll('.hb-link').forEach(a => a.addEventListener('click', () => toggleHb(false)));
+    document.getElementById('waForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const msg = `Hi LDS Interior Studio, my name is ${document.getElementById('fName').value}. Project: ${document.getElementById('fTopic').value}. Details: ${document.getElementById('fNote').value}`;
+      window.open(`https://wa.me/60173729081?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+    });
+  </script>
+</body>
+</html>

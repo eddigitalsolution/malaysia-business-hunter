@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#101A2C" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="pinterest-design" content="P221 — Luxury Hotel Ballroom Centered Booking Bar" />
+  <meta property="og:title" content="Astana Salim Wedding &amp; Event Hall | Endah Parade, Sri Petaling, KL" />
+  <meta property="og:description" content="All-in-one wedding hall, catering, pelamin, andaman &amp; photography packages at Endah Parade, Bandar Baru Sri Petaling, KL." />
+  <meta property="og:image" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-23/sample-websites/astana-salim-hall/hero.jpg" />
+  <meta property="og:url" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-23/sample-websites/astana-salim-hall/" />
+  <meta property="og:type" content="website" />
+  <title>Astana Salim Wedding &amp; Event Hall — Pakej Lengkap Perkahwinan | Sri Petaling, KL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#F8F9FC; --surf:#FFFFFF; --alt:#EDF1F7; --ink:#101A2C; --muted:#505D72; --acc:#C9A456; --acc-t:#101A2C; --bdr:rgba(16,26,44,0.12); }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    img { display:block; max-width:100%; }
+    html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; overflow-x:clip; }
+    body { font-family:'Poppins',sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; overflow-x:clip; padding-bottom:env(safe-area-inset-bottom); }
+    h1,h2,h3,.brand { font-family:'Cinzel',Georgia,serif; letter-spacing:0.02em; }
+    .wrap { width:min(1180px,92%); margin:0 auto; }
+    .progress { position:fixed; top:0; left:0; height:3px; width:0; background:var(--acc); z-index:130; }
+
+    /* Navy-Gold Translucent Header */
+    .hdr { position:fixed; top:0; left:0; right:0; z-index:80; background:rgba(16,26,44,0.86); backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px); border-bottom:1px solid rgba(201,164,86,0.28); padding-top:env(safe-area-inset-top); }
+    .hdr-inner { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:14px 0; }
+    .brand { font-size:1.25rem; font-weight:700; color:#fff; text-decoration:none; white-space:nowrap; }
+    .hdr-right { display:flex; align-items:center; gap:18px; }
+    .d-nav { display:flex; gap:18px; }
+    .d-nav a { text-decoration:none; color:rgba(255,255,255,0.85); font-size:0.85rem; font-weight:500; }
+    .d-nav a:hover { color:var(--acc); }
+    .cta-pill { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:10px 18px; border-radius:999px; background:var(--acc); color:var(--acc-t); font-weight:600; font-size:0.84rem; text-decoration:none; min-height:44px; flex-shrink:0; }
+    .hb-btn { display:none; width:44px; height:44px; border-radius:10px; border:1px solid rgba(201,164,86,0.4); background:rgba(255,255,255,0.08); color:var(--acc); align-items:center; justify-content:center; cursor:pointer; }
+
+    /* Centered Ballroom Booking Bar Hero */
+    .hero-ballroom { position:relative; min-height:100dvh; display:flex; align-items:center; text-align:center; padding:116px 0 64px; color:#fff; overflow:hidden; }
+    .hero-bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; filter:brightness(0.5); }
+    .hero-scrim { position:absolute; inset:0; background:linear-gradient(180deg,rgba(16,26,44,0.45),rgba(16,26,44,0.9)); }
+    .ball-center { position:relative; z-index:2; max-width:900px; margin:0 auto; }
+    .eyebrow { display:inline-block; font-size:0.75rem; font-weight:600; text-transform:uppercase; letter-spacing:0.18em; color:var(--acc); margin-bottom:12px; }
+    .ball-center h1 { font-size:clamp(2.4rem,5.2vw,4.3rem); line-height:1.08; margin-bottom:16px; }
+    .ball-center p { color:rgba(255,255,255,0.88); max-width:660px; margin:0 auto 28px; font-size:1.02rem; }
+    .booking-bar { background:rgba(255,255,255,0.12); backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px); border:1px solid rgba(201,164,86,0.42); border-radius:20px; padding:18px 22px; display:grid; grid-template-columns:1fr 1fr auto; gap:14px; align-items:center; text-align:left; }
+    .booking-bar input { width:100%; padding:11px 14px; border-radius:12px; border:1px solid rgba(255,255,255,0.28); background:rgba(16,26,44,0.55); color:#fff; font-family:inherit; font-size:16px; }
+    .booking-bar input::placeholder { color:rgba(255,255,255,0.72); }
+    .btn-solid, .btn-line { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:12px 22px; border-radius:999px; font-weight:600; font-size:0.86rem; text-decoration:none; min-height:44px; cursor:pointer; }
+    .btn-solid { background:var(--acc); color:var(--acc-t); border:1px solid var(--acc); }
+    .btn-line { background:transparent; color:var(--ink); border:1.5px solid var(--ink); }
+
+    .marquee-wrap { overflow:hidden; border-top:1px solid var(--bdr); border-bottom:1px solid var(--bdr); padding:13px 0; background:var(--ink); color:#fff; }
+    .marquee-track { display:flex; gap:24px; white-space:nowrap; font-size:0.8rem; font-weight:600; text-transform:uppercase; letter-spacing:0.15em; animation:marq 28s linear infinite; }
+    .marquee-track .dot { color:var(--acc); }
+    @keyframes marq { from { transform:translateX(0); } to { transform:translateX(-33.33%); } }
+
+    .sec { padding:78px 0; }
+    .sec-alt { background:var(--alt); }
+    .sec-title { font-size:clamp(1.9rem,3.6vw,2.9rem); line-height:1.1; }
+    .tab-row { display:flex; flex-wrap:wrap; gap:8px; margin:16px 0 22px; }
+    .tab-btn { padding:10px 18px; border-radius:999px; border:1px solid var(--bdr); background:var(--surf); color:var(--ink); font-weight:600; font-size:0.84rem; cursor:pointer; min-height:44px; }
+    .tab-btn.active { background:var(--ink); color:#fff; border-color:var(--ink); }
+
+    /* Sticky Split Pakej Lengkap */
+    .m-split { display:grid; grid-template-columns:0.95fr 1.05fr; gap:38px; align-items:start; }
+    .m-sticky { position:sticky; top:92px; }
+    .m-sticky-photo { border-radius:20px; overflow:hidden; border:1px solid var(--bdr); height:320px; }
+    .m-sticky-photo img { width:100%; height:100%; object-fit:cover; }
+    .m-list { display:grid; gap:14px; }
+    .m-item { background:var(--surf); border:1px solid var(--bdr); border-radius:16px; padding:22px; }
+    .m-item small { font-size:0.72rem; text-transform:uppercase; letter-spacing:0.14em; color:var(--acc); font-weight:700; }
+    .m-item h3 { font-size:1.25rem; margin:4px 0 6px; }
+    .m-item p { color:var(--muted); font-size:0.9rem; }
+
+    .fac-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:18px; margin-top:24px; }
+    .fac-card { background:var(--surf); border:1px solid var(--bdr); border-radius:16px; padding:24px 20px; }
+    .fac-card h3 { font-size:1.12rem; margin:10px 0 6px; }
+    .fac-card p { color:var(--muted); font-size:0.88rem; }
+
+    .bento-gal { display:grid; grid-template-columns:repeat(4,1fr); grid-auto-rows:205px; gap:16px; margin-top:24px; }
+    .b-tile { position:relative; border-radius:18px; overflow:hidden; cursor:zoom-in; border:1px solid var(--bdr); }
+    .b-main { grid-column:span 2; grid-row:span 2; }
+    .b-wide { grid-column:span 2; }
+    .b-tile img { width:100%; height:100%; object-fit:cover; transition:transform 0.45s; }
+    .b-tile:hover img { transform:scale(1.06); }
+    .b-tile figcaption { position:absolute; bottom:10px; left:10px; padding:6px 14px; border-radius:999px; background:rgba(16,26,44,0.85); color:var(--acc); font-size:0.78rem; font-weight:600; }
+
+    .press-strip { padding:24px 0; border-top:1px solid var(--bdr); border-bottom:1px solid var(--bdr); background:var(--surf); }
+    .press-inner { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px; }
+    .press-pill { padding:8px 16px; border-radius:999px; background:var(--bg); border:1px solid var(--bdr); font-size:0.82rem; font-weight:600; }
+
+    .rev-panel { background:var(--ink); color:#fff; border-radius:20px; padding:28px; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:18px; margin-bottom:28px; }
+    .soc-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+    .soc-card { background:var(--surf); border:1px solid var(--bdr); border-radius:18px; overflow:hidden; text-decoration:none; color:var(--ink); display:flex; flex-direction:column; }
+    .soc-top { display:flex; justify-content:space-between; padding:12px 16px; border-bottom:1px solid var(--bdr); font-size:0.78rem; font-weight:600; }
+    .soc-media { aspect-ratio:4/3; overflow:hidden; }
+    .soc-media img { width:100%; height:100%; object-fit:cover; }
+    .soc-body { padding:16px; }
+    .soc-body p { color:var(--muted); font-size:0.86rem; margin-top:4px; }
+
+    .book-box { background:var(--surf); border:1px solid var(--bdr); border-radius:22px; padding:34px; display:grid; grid-template-columns:1fr 1fr; gap:28px; align-items:center; }
+    .wa-form { display:grid; gap:12px; }
+    .wa-form input, .wa-form select { width:100%; padding:12px 14px; border-radius:12px; border:1px solid var(--bdr); background:var(--bg); color:var(--ink); font-family:inherit; font-size:16px; }
+
+    .dark-ribbon { display:grid; grid-template-columns:1.1fr 0.9fr 1fr; gap:20px; background:var(--ink); color:#fff; border-radius:20px; padding:26px; margin-bottom:18px; }
+    .dark-ribbon small { display:block; font-size:0.72rem; text-transform:uppercase; letter-spacing:0.14em; color:var(--acc); margin-bottom:6px; font-weight:600; }
+    .map-wide { border-radius:20px; overflow:hidden; border:1px solid var(--bdr); height:350px; }
+    .map-wide iframe { width:100%; height:100%; border:0; display:block; }
+
+    .faq-list { display:grid; gap:12px; max-width:860px; margin-top:24px; }
+    .faq-item { background:var(--surf); border:1px solid var(--bdr); border-radius:16px; overflow:hidden; }
+    .faq-q { width:100%; display:flex; justify-content:space-between; align-items:center; gap:16px; padding:18px 20px; background:none; border:none; color:var(--ink); font-family:inherit; font-size:1rem; font-weight:600; text-align:left; cursor:pointer; min-height:44px; }
+    .faq-a { max-height:0; overflow:hidden; transition:max-height 0.25s ease; padding:0 20px; color:var(--muted); font-size:0.92rem; }
+    .faq-item.open .faq-a { max-height:220px; padding:0 20px 18px; }
+
+    footer { padding:40px 0 48px; border-top:1px solid var(--bdr); color:var(--muted); font-size:0.86rem; }
+    .foot-inner { display:flex; flex-wrap:wrap; justify-content:space-between; gap:16px; }
+
+    #lbModal { position:fixed; inset:0; background:rgba(0,0,0,0.92); z-index:200; display:none; align-items:center; justify-content:center; padding:24px; flex-direction:column; gap:14px; }
+    #lbModal.open { display:flex; }
+    #lbModal img { max-height:80vh; border-radius:14px; }
+    #lbCap { color:#fff; font-size:0.95rem; }
+    #lbClose { position:absolute; top:20px; right:20px; width:44px; height:44px; border-radius:50%; border:none; background:var(--acc); color:var(--acc-t); font-size:1.4rem; cursor:pointer; font-weight:700; }
+
+    #hbBackdrop { position:fixed; inset:0; background:rgba(0,0,0,0.55); z-index:140; display:none; }
+    #hbBackdrop.open { display:block; }
+    #hbDrawer { position:fixed; top:0; right:-100%; width:min(320px,86vw); height:100dvh; background:var(--surf); color:var(--ink); z-index:150; padding:24px; transition:right 0.28s ease; display:flex; flex-direction:column; gap:16px; border-left:1px solid var(--bdr); }
+    #hbDrawer.open { right:0; }
+    #hbDrawer a { color:var(--ink); text-decoration:none; font-size:1.05rem; font-weight:600; padding:10px 0; border-bottom:1px solid var(--bdr); min-height:44px; display:flex; align-items:center; }
+
+    .reveal { opacity:0; transform:translateY(18px); transition:opacity 0.55s ease, transform 0.55s ease; }
+    .reveal.in { opacity:1; transform:none; }
+
+    @media (max-width:920px) {
+      .booking-bar, .m-split, .fac-grid, .soc-grid, .book-box, .dark-ribbon { grid-template-columns:1fr; }
+      .m-sticky { position:static; }
+      .bento-gal { grid-template-columns:1fr 1fr; grid-auto-rows:180px; }
+      .b-main, .b-wide { grid-column:span 2; grid-row:span 1; }
+    }
+    @media (max-width:920px) { .d-nav, .cta-pill, .hdr-loc, .wa-float { display:none !important; } .hb-btn { display:inline-flex !important; } }
+  </style>
+</head>
+<body>
+  <div class="progress" id="progBar"></div>
+  <header class="hdr">
+    <div class="wrap hdr-inner">
+      <a class="brand" href="#">Astana Salim</a>
+      <div class="hdr-right">
+        <nav class="d-nav">
+          <a href="#offerings">Pakej Lengkap</a>
+          <a href="#highlights">Amenities</a>
+          <a href="#space">Ballroom</a>
+          <a href="#book">Inquire</a>
+          <a href="#visit">Visit</a>
+        </nav>
+        <a class="cta-pill" href="https://wa.me/60127347708?text=Hai+Astana+Salim%2C+saya+ingin+dapatkan+sebut+harga+Pakej+Lengkap+Perkahwinan." target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          <span>WhatsApp Hall</span>
+        </a>
+        <button class="hb-btn" id="hbOpen" aria-label="Open menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="hbBackdrop"></div>
+  <aside id="hbDrawer">
+    <div style="display:flex;justify-content:space-between;align-items:center;">
+      <strong class="brand" style="color:var(--ink);">Astana Salim</strong>
+      <button id="hbClose" aria-label="Close menu" style="width:44px;height:44px;border-radius:10px;border:1px solid var(--bdr);background:var(--bg);color:var(--ink);font-size:1.3rem;cursor:pointer;">&times;</button>
+    </div>
+    <a href="#offerings" class="hb-link">Pakej Lengkap</a>
+    <a href="#highlights" class="hb-link">Amenities</a>
+    <a href="#space" class="hb-link">Ballroom Gallery</a>
+    <a href="#book" class="hb-link">Check Date</a>
+    <a href="#visit" class="hb-link">Endah Parade Location</a>
+    <a class="btn-solid" style="margin-top:auto;" href="https://wa.me/60127347708?text=Hai+Astana+Salim%2C+saya+ingin+dapatkan+sebut+harga+Pakej+Lengkap+Perkahwinan." target="_blank" rel="noopener">WhatsApp +60 12-734 7708</a>
+  </aside>
+
+  <main>
+    <section class="hero-ballroom">
+      <img class="hero-bg" src="./hero.jpg" alt="Astana Salim Wedding & Event Hall ballroom at Endah Parade, Sri Petaling" />
+      <div class="hero-scrim"></div>
+      <div class="wrap ball-center">
+        <span class="eyebrow">Endah Parade &middot; Bandar Baru Sri Petaling, KL</span>
+        <h1>Astana Salim Wedding &amp; Event Hall</h1>
+        <p>Stress-free all-in-one wedding packages inside Endah Parade — bundling air-conditioned ballroom, catering, pelamin dais, andaman bridal attire, photography, and covered mall parking.</p>
+        <form class="booking-bar" id="heroBar">
+          <input id="hDate" type="text" placeholder="Preferred Event Date (e.g. 14 Aug 2027)" required />
+          <input id="hPax" type="text" placeholder="Estimated Guest Count (e.g. 500 pax)" required />
+          <button class="btn-solid" type="submit">Check Date via WhatsApp</button>
+        </form>
+      </div>
+    </section>
+
+    <div class="marquee-wrap">
+      <div class="marquee-track">
+        <span>Pakej Lengkap Perkahwinan</span><span class="dot">&bull;</span><span>Dewan &amp; Katering</span><span class="dot">&bull;</span><span>Pelamin &amp; Dekorasi</span><span class="dot">&bull;</span><span>Andaman &amp; Persalinan</span><span class="dot">&bull;</span><span>Fotografi &amp; Videografi</span><span class="dot">&bull;</span>
+        <span>Pakej Lengkap Perkahwinan</span><span class="dot">&bull;</span><span>Dewan &amp; Katering</span><span class="dot">&bull;</span><span>Pelamin &amp; Dekorasi</span><span class="dot">&bull;</span><span>Andaman &amp; Persalinan</span><span class="dot">&bull;</span><span>Fotografi &amp; Videografi</span><span class="dot">&bull;</span>
+      </div>
+    </div>
+
+    <section id="offerings" class="sec">
+      <div class="wrap m-split">
+        <div class="m-sticky">
+          <span class="eyebrow">Pakej Lengkap</span>
+          <h2 class="sec-title">Everything Coordinated Under One Team</h2>
+          <p style="color:var(--muted);margin-top:8px;">From bridal styling to catering and photography, simplify your wedding timeline at Endah Parade.</p>
+          <div class="tab-row">
+            <button class="tab-btn active" data-cat="All">All</button>
+            <button class="tab-btn" data-cat="Hall">Hall &amp; Decor</button>
+            <button class="tab-btn" data-cat="Bridal">Bridal &amp; Media</button>
+          </div>
+          <div class="m-sticky-photo"><img src="./gallery-1.jpg" alt="Astana Salim pelamin dais" loading="lazy" decoding="async" /></div>
+        </div>
+        <div class="m-list">
+          <article class="m-item reveal" data-cat="Hall"><small>Hall &amp; Catering</small><h3>Air-Conditioned Banquet Hall &amp; Catering</h3><p>Flexible dome or buffet reception setups inside Lot 1-063B Endah Parade with full catering coordination.</p></article>
+          <article class="m-item reveal" data-cat="Hall"><small>Decoration</small><h3>Grand Pelamin &amp; Hall Styling</h3><p>Custom bridal stage dais, floral entrance arch, VIP table dressing, and coordinated lighting.</p></article>
+          <article class="m-item reveal" data-cat="Bridal"><small>Andaman</small><h3>Bridal Makeup &amp; Persalinan</h3><p>Curated bridal attire sets paired with professional makeup styling tailored to your ceremony theme.</p></article>
+          <article class="m-item reveal" data-cat="Bridal"><small>Media &amp; Sound</small><h3>Photography, Videography &amp; PA System</h3><p>Complete visual coverage and audio equipment managed seamlessly on your reception day.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="highlights" class="sec sec-alt">
+      <div class="wrap">
+        <span class="eyebrow">Mall Venue Advantages</span>
+        <h2 class="sec-title">Comfort &amp; Accessibility in Sri Petaling</h2>
+        <div class="fac-grid">
+          <div class="fac-card reveal"><strong style="color:var(--acc);">01</strong><h3>Ample Indoor Parking</h3><p>Multilevel covered Endah Parade mall parking keeps elders and guests rain-free.</p></div>
+          <div class="fac-card reveal"><strong style="color:var(--acc);">02</strong><h3>Highway Connected</h3><p>Direct access from KESAS, MEX, and Sri Petaling / Bukit Jalil main roads.</p></div>
+          <div class="fac-card reveal"><strong style="color:var(--acc);">03</strong><h3>Single-Team Peace</h3><p>Hall, katering, pelamin, andaman, and media handled by one coordinated team.</p></div>
+          <div class="fac-card reveal"><strong style="color:var(--acc);">04</strong><h3>10AM &ndash; 10PM Mall Hours</h3><p>Convenient appointment viewings aligned with mall operating hours.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="space" class="sec">
+      <div class="wrap">
+        <span class="eyebrow">Ballroom Showcase</span>
+        <h2 class="sec-title">Lot 1-063B, Endah Parade</h2>
+        <div class="bento-gal">
+          <figure class="b-tile b-main gal-item reveal" data-src="./hero.jpg" data-cap="Astana Salim — Grand Banquet Ballroom"><img src="./hero.jpg" alt="Astana Salim ballroom" loading="lazy" decoding="async" /><figcaption>Main Ballroom</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-1.jpg" data-cap="Grand Pelamin Dais"><img src="./gallery-1.jpg" alt="Pelamin dais" loading="lazy" decoding="async" /><figcaption>Pelamin Dais</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-2.jpg" data-cap="Banquet Tables & Centerpieces"><img src="./gallery-2.jpg" alt="Banquet table" loading="lazy" decoding="async" /><figcaption>VIP &amp; Guest Tables</figcaption></figure>
+          <figure class="b-tile b-wide gal-item reveal" data-src="./gallery-3.jpg" data-cap="Bridal Couple Entrance Walk"><img src="./gallery-3.jpg" alt="Bridal entrance" loading="lazy" decoding="async" /><figcaption>Ceremonial Aisle</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-4.jpg" data-cap="Andaman & Persalinan Showcase"><img src="./gallery-4.jpg" alt="Bridal attire" loading="lazy" decoding="async" /><figcaption>Andaman &amp; Attire</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-5.jpg" data-cap="Catering & Food Tasting"><img src="./gallery-5.jpg" alt="Wedding catering" loading="lazy" decoding="async" /><figcaption>Katering Setup</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="press-strip">
+      <div class="wrap press-inner">
+        <span style="font-size:0.75rem;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:var(--muted);">Featured &amp; Verified On</span>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;">
+          <div class="press-pill">Endah Parade Directory</div>
+          <div class="press-pill">Miztapak</div>
+          <div class="press-pill">PakejKahwin</div>
+          <div class="press-pill">Magicpin Verified</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec sec-alt">
+      <div class="wrap">
+        <div class="rev-panel reveal">
+          <div>
+            <span class="eyebrow">Live Reviews &amp; Socials</span>
+            <h2 style="font-size:1.85rem;color:#fff;">Trusted All-in-One Ballroom in Sri Petaling</h2>
+            <p style="color:rgba(255,255,255,0.8);margin-top:4px;">Check guest reviews on Google Maps and watch real pelamin transformations across TikTok, IG, and Facebook.</p>
+          </div>
+          <a class="btn-solid" href="https://www.google.com/maps/search/?api=1&query=Astana+Salim+Wedding+%26+Event+Hall+Endah+Parade+Sri+Petaling+Kuala+Lumpur" target="_blank" rel="noopener">View Google Maps</a>
+        </div>
+        <div class="soc-grid">
+          <a class="soc-card reveal" href="https://linktr.ee/astanasalim.my" target="_blank" rel="noopener">
+            <div class="soc-top"><span>astanasalim.my</span><span style="color:var(--acc);">TikTok</span></div>
+            <div class="soc-media"><img src="./gallery-1.jpg" alt="Pelamin reels" loading="lazy" decoding="async" /></div>
+            <div class="soc-body"><strong>Pelamin &amp; Entrance Reels</strong><p>Watch real bride-and-groom reception highlights via astanasalim.my.</p></div>
+          </a>
+          <a class="soc-card reveal" href="https://linktr.ee/astanasalim.my" target="_blank" rel="noopener">
+            <div class="soc-top"><span>astanasalim.my</span><span style="color:var(--acc);">Instagram</span></div>
+            <div class="soc-media"><img src="./gallery-4.jpg" alt="Andaman attire" loading="lazy" decoding="async" /></div>
+            <div class="soc-body"><strong>Andaman &amp; Persalinan Gallery</strong><p>Explore latest bridal outfits and decor palettes on Instagram.</p></div>
+          </a>
+          <a class="soc-card reveal" href="https://linktr.ee/astanasalim.my" target="_blank" rel="noopener">
+            <div class="soc-top"><span>astanasalim.my</span><span style="color:var(--acc);">Facebook</span></div>
+            <div class="soc-media"><img src="./gallery-5.jpg" alt="Food tasting" loading="lazy" decoding="async" /></div>
+            <div class="soc-body"><strong>Package Promos &amp; Food Tastings</strong><p>Follow open-day and catering tasting announcements on Facebook.</p></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="book" class="sec">
+      <div class="wrap book-box reveal">
+        <div>
+          <span class="eyebrow">Direct Quotation</span>
+          <h2 class="sec-title" style="margin-bottom:12px;">Request Pakej Lengkap Brochure</h2>
+          <p style="color:var(--muted);">Send your event type, preferred date, and guest count straight to +60 12-734 7708 on WhatsApp.</p>
+        </div>
+        <form class="wa-form" id="waForm">
+          <input id="fName" type="text" placeholder="Your Name" required />
+          <select id="fTopic">
+            <option value="Pakej Lengkap Perkahwinan">Pakej Lengkap Perkahwinan</option>
+            <option value="Majlis Pertunangan / Akad Nikah">Majlis Pertunangan / Akad Nikah</option>
+            <option value="Corporate Dinner / Event Hall">Corporate Dinner / Event Hall</option>
+          </select>
+          <input id="fNote" type="text" placeholder="Event date &amp; estimated pax" required />
+          <button class="btn-solid" type="submit">Send Inquiry on WhatsApp</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="visit" class="sec sec-alt">
+      <div class="wrap">
+        <span class="eyebrow">Directions</span>
+        <h2 class="sec-title" style="margin-bottom:22px;">Endah Parade, Bandar Baru Sri Petaling</h2>
+        <div class="dark-ribbon reveal">
+          <div><small>Address</small><strong>Lot 1-063B, 1st Floor, Endah Parade, No. 1, Jalan 1/149E, Bandar Baru Sri Petaling, 57000 Kuala Lumpur</strong></div>
+          <div><small>Hours</small><strong>10:00 AM &ndash; 10:00 PM (Mall Hours; Appointments Recommended)</strong></div>
+          <div>
+            <small>Quick Navigation</small>
+            <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:4px;">
+              <a class="btn-solid" href="https://waze.com/ul?q=Astana+Salim+Wedding+%26+Event+Hall+Endah+Parade+Sri+Petaling&navigate=yes" target="_blank" rel="noopener">Waze</a>
+              <a class="btn-line" style="color:#fff;border-color:rgba(255,255,255,0.38);" href="https://www.google.com/maps/search/?api=1&query=Endah+Parade+Sri+Petaling+57000+Kuala+Lumpur" target="_blank" rel="noopener">Maps</a>
+            </div>
+          </div>
+        </div>
+        <div class="map-wide reveal">
+          <iframe title="Map for Astana Salim Wedding & Event Hall" src="https://maps.google.com/maps?q=Endah+Parade+1+Jalan+1%2F149E+Bandar+Baru+Sri+Petaling+57000+Kuala+Lumpur&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="sec">
+      <div class="wrap">
+        <span class="eyebrow">FAQ</span>
+        <h2 class="sec-title">Frequently Asked Questions</h2>
+        <div class="faq-list">
+          <div class="faq-item"><button class="faq-q" type="button"><span>Where is Astana Salim Wedding &amp; Event Hall located?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>Lot 1-063B, 1st Floor, Endah Parade, No. 1, Jalan 1/149E, Bandar Baru Sri Petaling, 57000 Kuala Lumpur.</p></div></div>
+          <div class="faq-item"><button class="faq-q" type="button"><span>What is included in Pakej Lengkap?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>Hall rental, catering, pelamin &amp; hall decor, andaman makeup &amp; bridal attire, photography/videography, and PA system.</p></div></div>
+          <div class="faq-item"><button class="faq-q" type="button"><span>Is parking convenient for guests?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>Yes — guests benefit from Endah Parade&rsquo;s indoor multilevel mall parking and direct highway access.</p></div></div>
+          <div class="faq-item"><button class="faq-q" type="button"><span>How do we book a viewing or food tasting?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>WhatsApp +60 12-734 7708 or visit astanasalim.my to schedule your appointment.</p></div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot-inner">
+      <div><strong>Astana Salim Wedding &amp; Event Hall</strong> &middot; Lot 1-063B, 1st Floor, Endah Parade, Sri Petaling, 57000 KL</div>
+      <div>+60 12-734 7708 &middot; linktr.ee/astanasalim.my</div>
+    </div>
+  </footer>
+
+  <div id="lbModal"><button id="lbClose" aria-label="Close">&times;</button><img id="lbImg" src="" alt="" /><div id="lbCap"></div></div>
+
+  <script>
+    window.addEventListener('scroll', () => {
+      const h = document.documentElement.scrollHeight - window.innerHeight;
+      document.getElementById('progBar').style.width = h > 0 ? (window.scrollY / h * 100) + '%' : '0%';
+    }, { passive: true });
+    const obs = new IntersectionObserver((entries) => entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); }), { threshold: 0.08 });
+    document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab-btn').forEach(x => x.classList.remove('active'));
+        btn.classList.add('active');
+        const cat = btn.dataset.cat;
+        document.querySelectorAll('[data-cat]').forEach(card => {
+          if (!card.classList.contains('tab-btn')) card.style.display = (cat === 'All' || card.dataset.cat === cat) ? '' : 'none';
+        });
+      });
+    });
+    document.querySelectorAll('.faq-q').forEach(q => q.addEventListener('click', () => q.parentElement.classList.toggle('open')));
+    const lb = document.getElementById('lbModal'), lbImg = document.getElementById('lbImg'), lbCap = document.getElementById('lbCap');
+    const IMG_FALLBACK = {
+      './hero.jpg': 'https://images.pexels.com/photos/31280461/pexels-photo-31280461.jpeg?auto=compress&cs=tinysrgb&w=1280',
+      './gallery-1.jpg': 'https://images.pexels.com/photos/30215011/pexels-photo-30215011.jpeg?auto=compress&cs=tinysrgb&w=960',
+      './gallery-2.jpg': 'https://images.pexels.com/photos/37669408/pexels-photo-37669408.jpeg?auto=compress&cs=tinysrgb&w=960',
+      './gallery-3.jpg': 'https://images.pexels.com/photos/33852468/pexels-photo-33852468.jpeg?auto=compress&cs=tinysrgb&w=960',
+      './gallery-4.jpg': 'https://images.pexels.com/photos/11712500/pexels-photo-11712500.jpeg?auto=compress&cs=tinysrgb&w=960',
+      './gallery-5.jpg': 'https://images.pexels.com/photos/32476128/pexels-photo-32476128.jpeg?auto=compress&cs=tinysrgb&w=960'
+    };
+    document.querySelectorAll('img').forEach(img => {
+      const raw = img.getAttribute('src');
+      const fb = IMG_FALLBACK[raw];
+      if (!fb) return;
+      const applyFb = () => { if (!img.dataset.fbApplied) { img.dataset.fbApplied = '1'; img.src = fb; } };
+      img.addEventListener('error', applyFb);
+      if (img.complete && img.naturalWidth === 0) applyFb();
+    });
+    document.querySelectorAll('.gal-item').forEach(item => item.addEventListener('click', () => {
+      const im = item.querySelector('img');
+      lbImg.src = (im && im.naturalWidth > 0 ? (im.currentSrc || im.src) : (IMG_FALLBACK[item.dataset.src] || item.dataset.src));
+      lbCap.textContent = item.dataset.cap;
+      lb.classList.add('open');
+    }));
+    const closeLb = () => lb.classList.remove('open');
+    document.getElementById('lbClose').addEventListener('click', closeLb);
+    lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
+    const drw = document.getElementById('hbDrawer'), bkd = document.getElementById('hbBackdrop');
+    const toggleHb = (open) => { drw.classList.toggle('open', open); bkd.classList.toggle('open', open); };
+    document.getElementById('hbOpen').addEventListener('click', () => toggleHb(true));
+    document.getElementById('hbClose').addEventListener('click', () => toggleHb(false));
+    bkd.addEventListener('click', () => toggleHb(false));
+    document.querySelectorAll('.hb-link').forEach(a => a.addEventListener('click', () => toggleHb(false)));
+    document.getElementById('heroBar').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const msg = `Hai Astana Salim, saya ingin semak kekosongan tarikh ${document.getElementById('hDate').value} untuk ${document.getElementById('hPax').value}.`;
+      window.open(`https://wa.me/60127347708?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+    });
+    document.getElementById('waForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const msg = `Hai Astana Salim, nama saya ${document.getElementById('fName').value}. Pakej: ${document.getElementById('fTopic').value}. Butiran: ${document.getElementById('fNote').value}`;
+      window.open(`https://wa.me/60127347708?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+    });
+  </script>
+</body>
+</html>

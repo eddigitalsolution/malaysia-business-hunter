@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#F4F3EE" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="pinterest-design" content="P069 — Ideas in Motion — Brutalist Repeated Typographic Studio Poster" />
+  <meta property="og:title" content="The Fame Studio | Private Self-Photo Studio, Kajang Waterfront" />
+  <meta property="og:description" content="5.0-star private self-photo studio at Kajang Waterfront. Packages from RM35 with Flame & Nude backdrops, printed keepsakes & 100–300 softcopies." />
+  <meta property="og:image" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-25/sample-websites/the-fame-studio/hero.jpg" />
+  <meta property="og:url" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-25/sample-websites/the-fame-studio/" />
+  <meta property="og:type" content="website" />
+  <title>The Fame Studio — Self-Photo Studio | Kajang Waterfront, Selangor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#F4F3EE; --surf:#FFFFFF; --ink:#111111; --muted:#4B4B48; --acc:#2D5BFF; --acc-t:#FFFFFF; --bdr:#111111; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    img { display:block; max-width:100%; }
+    html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; overflow-x:clip; }
+    body { font-family:'Inter',sans-serif; background:var(--bg); color:var(--ink); line-height:1.6; overflow-x:clip; padding-bottom:env(safe-area-inset-bottom); }
+    h1,h2,h3,.brand { font-family:'Bricolage Grotesque',sans-serif; font-weight:800; letter-spacing:-0.03em; line-height:0.98; }
+    .wrap { width:min(1180px,92%); margin:0 auto; }
+    .progress { position:fixed; top:0; left:0; height:4px; width:0; background:var(--acc); z-index:150; }
+
+    /* Hard-Bordered Brutalist Sticky Bar */
+    .hdr { position:sticky; top:0; z-index:80; background:var(--bg); border-bottom:2.5px solid var(--ink); padding-top:env(safe-area-inset-top); }
+    .hdr-inner { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:12px 0; }
+    .brand { font-size:1.38rem; color:var(--ink); text-decoration:none; text-transform:uppercase; padding:6px 12px; border:2px solid var(--ink); background:var(--surf); box-shadow:3px 3px 0 var(--ink); white-space:nowrap; }
+    .d-nav { display:flex; gap:20px; align-items:center; }
+    .d-nav a { color:var(--ink); text-decoration:none; font-size:0.86rem; font-weight:700; text-transform:uppercase; }
+    .d-nav a:hover { color:var(--acc); }
+    .cta-pill { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:10px 18px; background:var(--acc); color:#fff; font-weight:700; font-size:0.85rem; text-decoration:none; border:2px solid var(--ink); box-shadow:3px 3px 0 var(--ink); min-height:44px; flex-shrink:0; }
+    .hb-btn { display:none; width:44px; height:44px; border:2px solid var(--ink); background:var(--surf); color:var(--ink); align-items:center; justify-content:center; cursor:pointer; box-shadow:2px 2px 0 var(--ink); }
+
+    /* Repeated Typographic Framing Hero */
+    .hero-brut { padding:46px 0 68px; position:relative; overflow:hidden; border-bottom:2.5px solid var(--ink); }
+    .repeat-bg { font-family:'Bricolage Grotesque',sans-serif; font-weight:800; font-size:clamp(3.2rem,9vw,7.5rem); line-height:0.86; color:rgba(17,17,17,0.06); user-select:none; pointer-events:none; text-transform:uppercase; white-space:nowrap; }
+    .brut-grid { display:grid; grid-template-columns:1fr 1fr; gap:34px; align-items:center; margin-top:-36px; position:relative; z-index:2; }
+    .eyebrow { display:inline-flex; align-items:center; gap:8px; padding:5px 12px; background:var(--ink); color:#fff; font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.12em; margin-bottom:14px; }
+    .brut-grid h1 { font-size:clamp(2.8rem,5.5vw,4.7rem); margin-bottom:16px; text-transform:uppercase; }
+    .brut-grid p { color:var(--muted); font-size:1.02rem; max-width:510px; margin-bottom:24px; }
+    .btn-row { display:flex; flex-wrap:wrap; gap:12px; margin-bottom:22px; }
+    .btn-solid, .btn-line { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:12px 22px; font-weight:700; font-size:0.9rem; text-decoration:none; min-height:44px; border:2px solid var(--ink); box-shadow:4px 4px 0 var(--ink); cursor:pointer; }
+    .btn-solid { background:var(--acc); color:#fff; }
+    .btn-line { background:var(--surf); color:var(--ink); }
+    .poster-box { border:2.5px solid var(--ink); background:var(--surf); padding:12px; box-shadow:9px 9px 0 var(--acc); position:relative; }
+    .poster-box img { width:100%; aspect-ratio:4/3; object-fit:cover; border:2px solid var(--ink); }
+    .poster-cap { display:flex; justify-content:space-between; align-items:center; padding-top:10px; font-size:0.84rem; font-weight:700; }
+
+    .marquee-wrap { overflow:hidden; background:var(--ink); color:#fff; border-bottom:2.5px solid var(--ink); padding:12px 0; }
+    .marquee-track { display:flex; gap:24px; white-space:nowrap; font-size:0.82rem; font-weight:700; text-transform:uppercase; letter-spacing:0.14em; animation:marq 26s linear infinite; }
+    @keyframes marq { from { transform:translateX(0); } to { transform:translateX(-33.33%); } }
+
+    .sec { padding:74px 0; }
+    .sec-alt { background:#EAE8E0; border-top:2px solid var(--ink); border-bottom:2px solid var(--ink); }
+    .sec-head { display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:18px; margin-bottom:28px; }
+    .sec-title { font-size:clamp(2.1rem,4vw,3.15rem); text-transform:uppercase; }
+    .tab-row { display:flex; flex-wrap:wrap; gap:8px; }
+    .tab-btn { padding:10px 18px; border:2px solid var(--ink); background:var(--surf); color:var(--ink); font-weight:700; font-size:0.84rem; cursor:pointer; min-height:44px; box-shadow:2px 2px 0 var(--ink); }
+    .tab-btn.active { background:var(--acc); color:#fff; }
+
+    /* 4-Tier Package Matrix */
+    .pkg-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:18px; }
+    .pkg-card { background:var(--surf); border:2.5px solid var(--ink); padding:24px; box-shadow:5px 5px 0 var(--ink); display:flex; flex-direction:column; gap:12px; transition:transform 0.2s; }
+    .pkg-card:hover { transform:translate(-2px,-2px); }
+    .pkg-top { display:flex; justify-content:space-between; align-items:baseline; gap:12px; border-bottom:2px solid var(--ink); padding-bottom:10px; }
+    .pkg-price { font-family:'Bricolage Grotesque',sans-serif; font-size:1.85rem; color:var(--acc); }
+    .pkg-thumb { height:185px; overflow:hidden; border:2px solid var(--ink); }
+    .pkg-thumb img { width:100%; height:100%; object-fit:cover; }
+    .pkg-list { list-style:none; display:grid; gap:4px; font-size:0.9rem; color:var(--muted); }
+
+    /* Bento Gallery */
+    .bento-gal { display:grid; grid-template-columns:repeat(4,1fr); grid-auto-rows:200px; gap:14px; }
+    .b-tile { position:relative; border:2.5px solid var(--ink); overflow:hidden; cursor:zoom-in; box-shadow:4px 4px 0 var(--ink); }
+    .b-main { grid-column:span 2; grid-row:span 2; }
+    .b-wide { grid-column:span 2; }
+    .b-tile img { width:100%; height:100%; object-fit:cover; transition:transform 0.4s; }
+    .b-tile:hover img { transform:scale(1.06); }
+    .b-tile figcaption { position:absolute; bottom:10px; left:10px; padding:4px 10px; background:var(--ink); color:#fff; font-size:0.75rem; font-weight:700; text-transform:uppercase; }
+
+    .fac-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; }
+    .fac-card { background:var(--surf); border:2px solid var(--ink); padding:22px; box-shadow:4px 4px 0 var(--ink); }
+    .fac-card small { font-weight:800; color:var(--acc); text-transform:uppercase; letter-spacing:0.1em; display:block; margin-bottom:6px; }
+    .fac-card h3 { font-size:1.25rem; margin-bottom:6px; }
+    .fac-card p { color:var(--muted); font-size:0.88rem; }
+
+    .press-strip { background:var(--acc); color:#fff; border-top:2.5px solid var(--ink); border-bottom:2.5px solid var(--ink); padding:20px 0; }
+    .press-inner { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; }
+    .press-list { display:flex; flex-wrap:wrap; gap:8px; }
+    .press-pill { background:var(--surf); color:var(--ink); border:2px solid var(--ink); padding:6px 14px; font-weight:700; font-size:0.82rem; box-shadow:2px 2px 0 var(--ink); }
+
+    .soc-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+    .soc-card { background:var(--surf); border:2px solid var(--ink); text-decoration:none; color:var(--ink); display:flex; flex-direction:column; box-shadow:4px 4px 0 var(--ink); }
+    .soc-top { display:flex; justify-content:space-between; padding:10px 14px; border-bottom:2px solid var(--ink); font-size:0.78rem; font-weight:700; text-transform:uppercase; }
+    .soc-media { aspect-ratio:4/3; overflow:hidden; }
+    .soc-media img { width:100%; height:100%; object-fit:cover; }
+    .soc-body { padding:16px; }
+    .soc-body p { color:var(--muted); font-size:0.88rem; margin-top:4px; }
+
+    /* Interactive Slot Booking Builder */
+    .book-grid { display:grid; grid-template-columns:1fr 1fr; gap:24px; align-items:start; }
+    .book-form { background:var(--surf); border:2.5px solid var(--ink); padding:28px; box-shadow:7px 7px 0 var(--ink); display:grid; gap:14px; }
+    .f-grp label { display:block; font-size:0.82rem; font-weight:700; text-transform:uppercase; margin-bottom:5px; }
+    .f-grp input, .f-grp select { width:100%; min-height:44px; padding:10px 12px; border:2px solid var(--ink); background:var(--bg); color:var(--ink); font-family:inherit; font-size:16px; }
+    .loc-box { background:var(--surf); border:2.5px solid var(--ink); box-shadow:7px 7px 0 var(--ink); overflow:hidden; }
+    .loc-box iframe { width:100%; height:290px; border:0; display:block; border-bottom:2px solid var(--ink); }
+    .loc-meta { padding:22px; display:grid; gap:8px; }
+
+    .faq-list { display:grid; gap:12px; max-width:860px; }
+    .faq-item { background:var(--surf); border:2px solid var(--ink); box-shadow:3px 3px 0 var(--ink); }
+    .faq-q { width:100%; display:flex; justify-content:space-between; align-items:center; gap:14px; padding:16px 20px; background:none; border:none; color:var(--ink); font-family:inherit; font-size:1rem; font-weight:700; text-align:left; cursor:pointer; min-height:44px; }
+    .faq-a { max-height:0; overflow:hidden; transition:max-height 0.25s ease; padding:0 20px; color:var(--muted); }
+    .faq-item.open .faq-a { max-height:200px; padding:0 20px 16px; }
+
+    footer { background:var(--ink); color:#fff; padding:38px 0 44px; }
+    .foot-inner { display:flex; flex-wrap:wrap; justify-content:space-between; gap:16px; font-size:0.88rem; }
+
+    #lbModal { position:fixed; inset:0; background:rgba(17,17,17,0.94); z-index:200; display:none; align-items:center; justify-content:center; padding:24px; flex-direction:column; gap:12px; }
+    #lbModal.open { display:flex; }
+    #lbModal img { max-height:80vh; border:3px solid #fff; }
+    #lbCap { color:#fff; font-weight:700; }
+    #lbClose { position:absolute; top:20px; right:20px; width:44px; height:44px; border:2px solid #fff; background:var(--ink); color:#fff; font-size:1.4rem; cursor:pointer; }
+
+    #hbBackdrop { position:fixed; inset:0; background:rgba(0,0,0,0.55); z-index:140; display:none; }
+    #hbBackdrop.open { display:block; }
+    #hbDrawer { position:fixed; top:0; right:-100%; width:min(320px,86vw); height:100dvh; background:var(--bg); color:var(--ink); z-index:150; padding:24px; transition:right 0.28s ease; display:flex; flex-direction:column; gap:14px; border-left:3px solid var(--ink); }
+    #hbDrawer.open { right:0; }
+    #hbDrawer a { color:var(--ink); text-decoration:none; font-size:1.05rem; font-weight:700; padding:10px 0; border-bottom:2px solid rgba(17,17,17,0.14); min-height:44px; display:flex; align-items:center; }
+
+    .reveal { opacity:0; transform:translateY(16px); transition:opacity 0.5s ease, transform 0.5s ease; }
+    .reveal.in { opacity:1; transform:none; }
+
+    @media (max-width:920px) {
+      .brut-grid, .pkg-grid, .fac-grid, .soc-grid, .book-grid { grid-template-columns:1fr; }
+      .brut-grid { margin-top:-12px; }
+      .bento-gal { grid-template-columns:1fr 1fr; grid-auto-rows:170px; }
+      .b-main, .b-wide { grid-column:span 2; grid-row:span 1; }
+    }
+    @media (max-width:920px) { .d-nav, .cta-pill, .hdr-loc, .wa-float { display:none !important; } .hb-btn { display:inline-flex !important; } }
+  </style>
+</head>
+<body>
+  <div class="progress" id="progBar"></div>
+  <header class="hdr">
+    <div class="wrap hdr-inner">
+      <a class="brand" href="#">The Fame Studio</a>
+      <nav class="d-nav">
+        <a href="#offerings">Packages</a>
+        <a href="#space">Studio</a>
+        <a href="#highlights">Amenities</a>
+        <a href="#book">Book Slot</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="cta-pill" href="https://linktr.ee/thefamestudiokajang" target="_blank" rel="noopener">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        <span>Book Session</span>
+      </a>
+      <button class="hb-btn" id="hbOpen" aria-label="Open menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div id="hbBackdrop"></div>
+  <aside id="hbDrawer">
+    <div style="display:flex;justify-content:space-between;align-items:center;">
+      <strong class="brand" style="font-size:1.1rem;">The Fame Studio</strong>
+      <button id="hbClose" aria-label="Close menu" style="width:44px;height:44px;border:2px solid var(--ink);background:var(--surf);color:var(--ink);font-size:1.3rem;cursor:pointer;">&times;</button>
+    </div>
+    <a href="#offerings" class="hb-link">Packages (RM35&ndash;RM120)</a>
+    <a href="#space" class="hb-link">Studio &amp; Backdrops</a>
+    <a href="#highlights" class="hb-link">Amenities &amp; Reviews</a>
+    <a href="#book" class="hb-link">Book &amp; Location</a>
+    <a href="#faq" class="hb-link">FAQ</a>
+    <a class="btn-solid" style="margin-top:auto;" href="https://linktr.ee/thefamestudiokajang" target="_blank" rel="noopener">Book via Linktree</a>
+  </aside>
+
+  <main>
+    <section class="hero-brut">
+      <div class="repeat-bg" aria-hidden="true">THE FAME STUDIO &middot; KAJANG &middot; </div>
+      <div class="wrap brut-grid">
+        <div>
+          <span class="eyebrow">Kajang Waterfront &middot; 5.0&#9733; (60+ Reviews)</span>
+          <h1>Private Self-Photo Portraits From RM35.</h1>
+          <p>Located at Kajang Waterfront (Jalan S10/4), The Fame Studio gives couples, friends, and families a private air-conditioned room with wireless remote shutter, Flame &amp; Nude backdrops, instant prints, and up to 300 same-day softcopies.</p>
+          <div class="btn-row">
+            <a class="btn-solid" href="#offerings">Compare Packages</a>
+            <a class="btn-line" href="#book">Prepare Slot Request</a>
+          </div>
+          <div style="font-size:0.86rem;font-weight:700;">Mon&ndash;Fri: 3:00 PM &ndash; 9:00 PM &middot; Sat&ndash;Sun: 12:00 PM &ndash; 9:00 PM (Booking Only)</div>
+        </div>
+        <div class="poster-box">
+          <img src="./hero.jpg" alt="The Fame Studio Kajang Waterfront self portrait setup" />
+          <div class="poster-cap"><span>No. 1-3AR, Lot 90, Kajang Waterfront</span><span style="color:var(--acc);">5.0 &#9733;</span></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee-wrap">
+      <div class="marquee-track">
+        <span>SOLO RM35</span><span>&bull;</span><span>PACKAGE A RM50</span><span>&bull;</span><span>PACKAGE B RM85</span><span>&bull;</span><span>PACKAGE C RM120</span><span>&bull;</span><span>FLAME &amp; NUDE BACKDROPS</span><span>&bull;</span><span>SAME-DAY SOFTCOPIES</span><span>&bull;</span>
+        <span>SOLO RM35</span><span>&bull;</span><span>PACKAGE A RM50</span><span>&bull;</span><span>PACKAGE B RM85</span><span>&bull;</span><span>PACKAGE C RM120</span><span>&bull;</span><span>FLAME &amp; NUDE BACKDROPS</span><span>&bull;</span><span>SAME-DAY SOFTCOPIES</span><span>&bull;</span>
+      </div>
+    </div>
+
+    <section id="offerings" class="sec">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="eyebrow">Transparent Studio Rates</span>
+            <h2 class="sec-title">Self-Photo Packages</h2>
+          </div>
+          <div class="tab-row">
+            <button class="tab-btn active" data-cat="All">All Packages</button>
+            <button class="tab-btn" data-cat="Solo">Solo / Duo</button>
+            <button class="tab-btn" data-cat="Group">Group Sessions</button>
+          </div>
+        </div>
+        <div class="pkg-grid">
+          <article class="pkg-card reveal" data-cat="Solo">
+            <div class="pkg-top"><h3>Solo Package</h3><span class="pkg-price">RM35</span></div>
+            <div class="pkg-thumb"><img src="./gallery-1.jpg" alt="Solo self photo session" loading="lazy" decoding="async" /></div>
+            <ul class="pkg-list"><li>&bull; 15-min photoshoot + 5-min photo selection</li><li>&bull; 1 backdrop (Flame or Nude) &middot; 1 pax</li><li>&bull; 1 printed photo + 100 free digital softcopies</li></ul>
+          </article>
+          <article class="pkg-card reveal" data-cat="Solo">
+            <div class="pkg-top"><h3>Package A (1&ndash;2 Pax)</h3><span class="pkg-price">RM50</span></div>
+            <div class="pkg-thumb"><img src="./gallery-2.jpg" alt="Couple self portrait session" loading="lazy" decoding="async" /></div>
+            <ul class="pkg-list"><li>&bull; 15-min private photoshoot</li><li>&bull; 1 backdrop &middot; 1&ndash;2 pax</li><li>&bull; 1 printed photo + 100 free digital softcopies</li></ul>
+          </article>
+          <article class="pkg-card reveal" data-cat="Group">
+            <div class="pkg-top"><h3>Package B (1&ndash;4 Pax)</h3><span class="pkg-price">RM85</span></div>
+            <div class="pkg-thumb"><img src="./gallery-3.jpg" alt="Small group self photo session" loading="lazy" decoding="async" /></div>
+            <ul class="pkg-list"><li>&bull; 35-min private photoshoot</li><li>&bull; 1 backdrop &middot; 1&ndash;4 pax</li><li>&bull; 2 printed photos + 200 free digital softcopies</li></ul>
+          </article>
+          <article class="pkg-card reveal" data-cat="Group">
+            <div class="pkg-top"><h3>Package C (1&ndash;8 Pax)</h3><span class="pkg-price">RM120</span></div>
+            <div class="pkg-thumb"><img src="./gallery-4.jpg" alt="Large group studio portrait session" loading="lazy" decoding="async" /></div>
+            <ul class="pkg-list"><li>&bull; 60-min private photoshoot</li><li>&bull; 2 backdrops &middot; 1&ndash;8 pax</li><li>&bull; 4 printed photos + 300 free digital softcopies</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="space" class="sec sec-alt">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="eyebrow">Studio &amp; Lighting</span>
+            <h2 class="sec-title">Inside Kajang Waterfront</h2>
+          </div>
+        </div>
+        <div class="bento-gal">
+          <figure class="b-tile b-main gal-item reveal" data-src="./hero.jpg" data-cap="The Fame Studio — Private Strobe Lighting Setup"><img src="./hero.jpg" alt="Studio strobe lighting" loading="lazy" decoding="async" /><figcaption>Studio Lighting Rig</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-1.jpg" data-cap="Solo Portrait Framing"><img src="./gallery-1.jpg" alt="Solo portrait" loading="lazy" decoding="async" /><figcaption>Solo Frame</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-2.jpg" data-cap="Couple & Bestie Portraits"><img src="./gallery-2.jpg" alt="Couple portraits" loading="lazy" decoding="async" /><figcaption>Flame &amp; Nude Backdrops</figcaption></figure>
+          <figure class="b-tile b-wide gal-item reveal" data-src="./gallery-5.jpg" data-cap="Spacious Air-Conditioned Studio Room"><img src="./gallery-5.jpg" alt="Studio interior" loading="lazy" decoding="async" /><figcaption>Spacious &amp; Private Room</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-3.jpg" data-cap="Instant Printed Photo Keepsakes"><img src="./gallery-3.jpg" alt="Printed photos" loading="lazy" decoding="async" /><figcaption>Instant Prints</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-4.jpg" alt="Group Celebration Shoots"><img src="./gallery-4.jpg" alt="Group shoots" loading="lazy" decoding="async" /><figcaption>Up to 8 Pax</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="press-strip">
+      <div class="wrap press-inner">
+        <span style="font-weight:800;text-transform:uppercase;letter-spacing:0.1em;font-size:0.8rem;">Verified Ratings &amp; Portals</span>
+        <div class="press-list">
+          <div class="press-pill">Setmore (5.0&#9733; &middot; 60+ Reviews)</div>
+          <div class="press-pill">Linktree (@thefamestudiokajang)</div>
+          <div class="press-pill">Magicpin Kajang</div>
+          <div class="press-pill">Same-Day Softcopy Delivery</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="highlights" class="sec">
+      <div class="wrap">
+        <div class="fac-grid" style="margin-bottom:36px;">
+          <div class="fac-card reveal"><small>01 &middot; Privacy</small><h3>Shy-Free Room</h3><p>Click at your own pace with a wireless shutter remote and zero photographer pressure.</p></div>
+          <div class="fac-card reveal"><small>02 &middot; Comfort</small><h3>Spacious &amp; Air-Cond</h3><p>Reviewers praise the cool, roomy Kajang Waterfront suite for groups up to 8 pax.</p></div>
+          <div class="fac-card reveal"><small>03 &middot; Delivery</small><h3>Same-Day Softcopies</h3><p>Receive 100 to 300 digital photos fast alongside crisp physical prints.</p></div>
+          <div class="fac-card reveal"><small>04 &middot; Hospitality</small><h3>5.0&#9733; Staff Care</h3><p>Friendly hosts assist with lighting checks and WhatsApp booking confirmation.</p></div>
+        </div>
+        <div class="soc-grid">
+          <a class="soc-card reveal" href="https://www.instagram.com/thefamestudiokajang/" target="_blank" rel="noopener">
+            <div class="soc-top"><span>@thefamestudiokajang</span><span>Instagram</span></div>
+            <div class="soc-media"><img src="./gallery-1.jpg" alt="Fame Studio IG" loading="lazy" decoding="async" /></div>
+            <div class="soc-body"><strong>Studio Reel &amp; Poses</strong><p>Browse real couple, graduation, and birthday shoots on our Instagram feed.</p></div>
+          </a>
+          <a class="soc-card reveal" href="https://linktr.ee/thefamestudiokajang" target="_blank" rel="noopener">
+            <div class="soc-top"><span>Linktree Portal</span><span>Setmore + TikTok</span></div>
+            <div class="soc-media"><img src="./gallery-3.jpg" alt="Linktree booking" loading="lazy" decoding="async" /></div>
+            <div class="soc-body"><strong>Instant Slot Booking</strong><p>Select your date &amp; time directly via Linktree&rsquo;s Setmore &amp; TikTok links.</p></div>
+          </a>
+          <a class="soc-card reveal" href="https://www.google.com/maps/search/?api=1&query=The+Fame+Studio+No+1-3AR+Lot+90+Kajang+Waterfront+Jalan+S10%2F4+Kajang" target="_blank" rel="noopener">
+            <div class="soc-top"><span>Kajang Waterfront</span><span>Google Maps</span></div>
+            <div class="soc-media"><img src="./gallery-5.jpg" alt="Kajang Waterfront studio" loading="lazy" decoding="async" /></div>
+            <div class="soc-body"><strong>5.0&#9733; Studio Reviews</strong><p>Read verified feedback from Kajang &amp; Bangi visitors on Setmore and Maps.</p></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="book" class="sec sec-alt">
+      <div class="wrap book-grid">
+        <form class="book-form reveal" id="slotForm">
+          <span class="eyebrow" style="margin-bottom:2px;">Booking Inquiry Helper</span>
+          <h2 class="sec-title" style="font-size:2rem;">Prepare Your Slot Request</h2>
+          <div class="f-grp"><label for="sName">Your Name</label><input id="sName" type="text" placeholder="e.g. Aina &amp; Amir" required /></div>
+          <div class="f-grp"><label for="sPkg">Package Choice</label><select id="sPkg"><option>Solo Package (RM35 &middot; 1 Pax)</option><option>Package A (RM50 &middot; 1&ndash;2 Pax)</option><option>Package B (RM85 &middot; 1&ndash;4 Pax)</option><option>Package C (RM120 &middot; 1&ndash;8 Pax)</option></select></div>
+          <div class="f-grp"><label for="sDate">Preferred Date &amp; Time</label><input id="sDate" type="text" placeholder="e.g. Saturday 4:00 PM" required /></div>
+          <button class="btn-solid" type="submit">Copy Note &amp; Open Booking Portal</button>
+          <p id="slotStatus" style="font-size:0.86rem;color:var(--acc);font-weight:700;display:none;"></p>
+        </form>
+        <div class="loc-box reveal">
+          <iframe title="Map for The Fame Studio Kajang" src="https://maps.google.com/maps?q=Kajang+Waterfront+Jalan+S10%2F4+Bandar+Kajang+43000+Kajang+Selangor&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <div class="loc-meta">
+            <h3>The Fame Studio &middot; Kajang Waterfront</h3>
+            <p style="font-size:0.9rem;color:var(--muted);">No. 1-3AR, Lot 90, Kajang Waterfront, Jalan S10/4, Bandar Kajang, 43000 Kajang, Selangor</p>
+            <p style="font-size:0.88rem;"><strong>Hours:</strong> Mon&ndash;Fri 3PM&ndash;9PM &middot; Sat&ndash;Sun 12PM&ndash;9PM (By Booking Only)</p>
+            <div class="btn-row" style="margin-bottom:0;margin-top:6px;">
+              <a class="btn-solid" href="https://waze.com/ul?q=Kajang+Waterfront+Jalan+S10%2F4+Bandar+Kajang&navigate=yes" target="_blank" rel="noopener">Open in Waze</a>
+              <a class="btn-line" href="https://www.google.com/maps/search/?api=1&query=The+Fame+Studio+No+1-3AR+Lot+90+Kajang+Waterfront+Kajang" target="_blank" rel="noopener">Google Maps</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="sec">
+      <div class="wrap">
+        <h2 class="sec-title" style="margin-bottom:22px;">Studio FAQ</h2>
+        <div class="faq-list">
+          <div class="faq-item"><button class="faq-q" type="button"><span>Do I need to book in advance before coming?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>Yes — The Fame Studio operates strictly by booking only via our Linktree / Setmore schedule, with full payment securing your slot.</p></div></div>
+          <div class="faq-item"><button class="faq-q" type="button"><span>Which backdrops are included?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>Solo, Package A, and Package B include 1 backdrop (Flame or Nude), while Package C includes 2 backdrops.</p></div></div>
+          <div class="faq-item"><button class="faq-q" type="button"><span>How fast do we get our digital softcopies?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>Guests receive 100 to 300 digital softcopies (often on the same day) along with 1 to 4 printed photos depending on package.</p></div></div>
+          <div class="faq-item"><button class="faq-q" type="button"><span>How many people fit in one session?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>Our packages cover Solo (1 pax), Package A (1&ndash;2 pax), Package B (1&ndash;4 pax), and Package C (1&ndash;8 pax).</p></div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot-inner">
+      <div><strong>The Fame Studio</strong> &middot; No. 1-3AR, Lot 90, Kajang Waterfront, Jalan S10/4, 43000 Kajang, Selangor</div>
+      <div>Mon&ndash;Fri 3PM&ndash;9PM &middot; Sat&ndash;Sun 12PM&ndash;9PM (Booking Only) &middot; @thefamestudiokajang</div>
+    </div>
+  </footer>
+
+  <div id="lbModal"><button id="lbClose" aria-label="Close">&times;</button><img id="lbImg" src="" alt="" /><div id="lbCap"></div></div>
+
+  <script>
+    window.addEventListener('scroll', () => {
+      const h = document.documentElement.scrollHeight - window.innerHeight;
+      document.getElementById('progBar').style.width = h > 0 ? (window.scrollY / h * 100) + '%' : '0%';
+    }, { passive: true });
+    const obs = new IntersectionObserver((es) => es.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); }), { threshold: 0.08 });
+    document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+    document.querySelectorAll('.tab-btn').forEach(b => b.addEventListener('click', () => {
+      document.querySelectorAll('.tab-btn').forEach(x => x.classList.remove('active'));
+      b.classList.add('active');
+      const cat = b.dataset.cat;
+      document.querySelectorAll('.pkg-card').forEach(c => c.style.display = (cat === 'All' || c.dataset.cat === cat) ? '' : 'none');
+    }));
+    document.getElementById('slotForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const txt = `Hi The Fame Studio! Name: ${document.getElementById('sName').value}, Package: ${document.getElementById('sPkg').value}, Preferred Slot: ${document.getElementById('sDate').value}.`;
+      if (navigator.clipboard) navigator.clipboard.writeText(txt).catch(() => {});
+      const st = document.getElementById('slotStatus');
+      st.textContent = 'Request copied! Opening Linktree booking portal...';
+      st.style.display = 'block';
+      window.open('https://linktr.ee/thefamestudiokajang', '_blank', 'noopener');
+    });
+    document.querySelectorAll('.faq-q').forEach(q => q.addEventListener('click', () => q.parentElement.classList.toggle('open')));
+    const lb = document.getElementById('lbModal'), lbImg = document.getElementById('lbImg'), lbCap = document.getElementById('lbCap');
+    document.querySelectorAll('.gal-item').forEach(it => it.addEventListener('click', () => {
+      lbImg.src = it.dataset.src; lbCap.textContent = it.dataset.cap; lb.classList.add('open');
+    }));
+    const closeLb = () => lb.classList.remove('open');
+    document.getElementById('lbClose').addEventListener('click', closeLb);
+    lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
+    const drw = document.getElementById('hbDrawer'), bkd = document.getElementById('hbBackdrop');
+    const toggleHb = (o) => { drw.classList.toggle('open', o); bkd.classList.toggle('open', o); };
+    document.getElementById('hbOpen').addEventListener('click', () => toggleHb(true));
+    document.getElementById('hbClose').addEventListener('click', () => toggleHb(false));
+    bkd.addEventListener('click', () => toggleHb(false));
+    document.querySelectorAll('.hb-link').forEach(a => a.addEventListener('click', () => toggleHb(false)));
+  </script>
+</body>
+</html>

@@ -348,5 +348,145 @@
     "state": "Penang",
     "city": "Bukit Mertajam",
     "dateAdded": "2026-12-22"
+  },
+  {
+    "name": "Ichigo Ichie Cafe",
+    "category": "Local Business (Matcha & Late-Night Workspace Cafe)",
+    "state": "Selangor",
+    "city": "Petaling Jaya",
+    "dateAdded": "2026-12-23"
+  },
+  {
+    "name": "The Baking Trip",
+    "category": "Local Business (Artisanal Sourdough & Tea Cake Bakery)",
+    "state": "Kuala Lumpur",
+    "city": "Taman Gembira",
+    "dateAdded": "2026-12-23"
+  },
+  {
+    "name": "Yue Coffee Bar",
+    "category": "Local Business (Specialty Coffee & Brunch Loft)",
+    "state": "Kuala Lumpur",
+    "city": "Cheras",
+    "dateAdded": "2026-12-23"
+  },
+  {
+    "name": "ST 2.0 – Sugar Tang",
+    "category": "Local Business (Japandi Heritage Cafe & Dessert House)",
+    "state": "Penang",
+    "city": "George Town",
+    "dateAdded": "2026-12-23"
+  },
+  {
+    "name": "Selpho Studio",
+    "category": "Creative Studio (Self-Portrait & Photobooth Studio)",
+    "state": "Penang",
+    "city": "Perai",
+    "dateAdded": "2026-12-23"
+  },
+  {
+    "name": "LDS Interior Studio PLT",
+    "category": "Creative Studio (Interior Design & Joinery Studio)",
+    "state": "Kuala Lumpur",
+    "city": "Bandar Sri Damansara",
+    "dateAdded": "2026-12-23"
+  },
+  {
+    "name": "Sariya Florist",
+    "category": "Creative Studio (Wholesale Floral Studio & Workshops)",
+    "state": "Kuala Lumpur",
+    "city": "Taman Miharja",
+    "dateAdded": "2026-12-23"
+  },
+  {
+    "name": "D'Kathira Wedding Hall",
+    "category": "Wedding Hall / Event Venue",
+    "state": "Selangor",
+    "city": "Shah Alam",
+    "dateAdded": "2026-12-23"
+  },
+  {
+    "name": "Riyaaz Event Space",
+    "category": "Wedding Hall / Event Venue (Garden & Semi-Outdoor Space)",
+    "state": "Selangor",
+    "city": "Puchong",
+    "dateAdded": "2026-12-23"
+  },
+  {
+    "name": "Astana Salim Wedding & Event Hall",
+    "category": "Wedding Hall / Event Venue (All-in-One Banquet Hall)",
+    "state": "Kuala Lumpur",
+    "city": "Sri Petaling",
+    "dateAdded": "2026-12-23"
+  },
+  {
+    "name": "Talker Coffee & Chocolate",
+    "category": "Local Business (Specialty Coffee Roastery & Chocolate Bar)",
+    "state": "Selangor",
+    "city": "Subang Jaya",
+    "dateAdded": "2026-12-25"
+  },
+  {
+    "name": "HeyDay Cafe",
+    "category": "Local Business (All-Day Brunch, Bagels & Coffee)",
+    "state": "Selangor",
+    "city": "Petaling Jaya",
+    "dateAdded": "2026-12-25"
+  },
+  {
+    "name": "Brewside Cafe",
+    "category": "Local Business (Nighttime Open-Site Coffee Bar)",
+    "state": "Kuala Lumpur",
+    "city": "Sentul Pasar",
+    "dateAdded": "2026-12-25"
+  },
+  {
+    "name": "Le Butterie",
+    "category": "Local Business (French Artisanal Viennoiserie & Bakehouse)",
+    "state": "Penang",
+    "city": "Bayan Lepas",
+    "dateAdded": "2026-12-25"
+  },
+  {
+    "name": "The Fame Studio",
+    "category": "Creative Studio (Private Self-Photo Studio)",
+    "state": "Selangor",
+    "city": "Kajang",
+    "dateAdded": "2026-12-25"
+  },
+  {
+    "name": "Tuft Second Studio",
+    "category": "Creative Studio (DIY Rug Tufting Workshop)",
+    "state": "Selangor",
+    "city": "Petaling Jaya",
+    "dateAdded": "2026-12-25"
+  },
+  {
+    "name": "Kelly Florist",
+    "category": "Creative Studio (Bespoke Floral & Bouquet Studio)",
+    "state": "Selangor",
+    "city": "Petaling Jaya",
+    "dateAdded": "2026-12-25"
+  },
+  {
+    "name": "Meloraa Event Space",
+    "category": "Wedding Hall / Event Venue",
+    "state": "Kuala Lumpur",
+    "city": "Wangsa Maju",
+    "dateAdded": "2026-12-25"
+  },
+  {
+    "name": "Alamy Event Hall",
+    "category": "Wedding Hall / Event Venue",
+    "state": "Selangor",
+    "city": "Shah Alam",
+    "dateAdded": "2026-12-25"
+  },
+  {
+    "name": "Urban Park Hall @ LKSA",
+    "category": "Wedding Hall / Event Venue",
+    "state": "Selangor",
+    "city": "Shah Alam",
+    "dateAdded": "2026-12-25"
   }
 ]

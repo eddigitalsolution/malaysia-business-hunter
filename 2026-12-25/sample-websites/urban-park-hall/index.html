@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#ECEAE4" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="pinterest-design" content="P265 — Graphite Architectural Interior — Concrete & Warm Terracotta Hall" />
+  <meta property="og:title" content="Urban Park Hall @ LKSA | Alam Impian, Shah Alam" />
+  <meta property="og:description" content="Contemporary brick-and-concrete wedding & event hall for up to 1,000 guests next to LKSA Alam Impian, Shah Alam. Spacious parking, LED screen & surau." />
+  <meta property="og:image" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-25/sample-websites/urban-park-hall/hero.jpg" />
+  <meta property="og:url" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-25/sample-websites/urban-park-hall/" />
+  <meta property="og:type" content="website" />
+  <title>Urban Park Hall @ LKSA — Grand Architectural Event Hall | Shah Alam</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#ECEAE4; --surf:#F8F7F4; --ink:#1C1D20; --muted:#57595E; --acc:#B55335; --acc-t:#FFFFFF; --bdr:rgba(28,29,32,0.18); }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    img { display:block; max-width:100%; }
+    html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; overflow-x:clip; }
+    body { font-family:'Source Sans 3',sans-serif; background:var(--bg); color:var(--ink); line-height:1.62; overflow-x:clip; padding-bottom:env(safe-area-inset-bottom); }
+    h1,h2,h3,.brand { font-family:'Oswald',sans-serif; font-weight:700; text-transform:uppercase; letter-spacing:0.01em; line-height:0.98; }
+    .wrap { width:min(1200px,92%); margin:0 auto; }
+    .progress { position:fixed; top:0; left:0; height:3px; width:0; background:var(--acc); z-index:150; }
+
+    /* Swiss 1px-Rule Architectural Masthead */
+    .hdr { position:sticky; top:0; z-index:80; background:rgba(236,234,228,0.94); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); border-bottom:1px solid var(--bdr); padding-top:env(safe-area-inset-top); }
+    .hdr-inner { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:12px 0; }
+    .brand { font-size:1.5rem; color:var(--ink); text-decoration:none; letter-spacing:0.04em; white-space:nowrap; }
+    .d-nav { display:flex; gap:20px; align-items:center; }
+    .d-nav a { color:var(--ink); text-decoration:none; font-size:0.86rem; font-weight:700; text-transform:uppercase; letter-spacing:0.06em; }
+    .d-nav a:hover { color:var(--acc); }
+    .cta-pill { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:10px 18px; background:var(--ink); color:#fff; font-weight:700; font-size:0.84rem; text-decoration:none; min-height:44px; flex-shrink:0; }
+    .hb-btn { display:none; width:44px; height:44px; border:1px solid var(--bdr); background:var(--surf); color:var(--ink); align-items:center; justify-content:center; cursor:pointer; }
+
+    /* Architectural Ruled Hero */
+    .hero-arch { padding:46px 0 64px; border-bottom:1px solid var(--bdr); }
+    .arch-top { display:grid; grid-template-columns:1.1fr 0.9fr; gap:34px; align-items:end; margin-bottom:28px; }
+    .eyebrow { display:inline-flex; align-items:center; gap:8px; font-size:0.78rem; font-weight:700; text-transform:uppercase; letter-spacing:0.16em; color:var(--acc); margin-bottom:10px; }
+    .arch-top h1 { font-size:clamp(3rem,6vw,5.2rem); }
+    .arch-meta { display:grid; gap:16px; }
+    .arch-meta p { color:var(--muted); font-size:1.05rem; }
+    .btn-row { display:flex; flex-wrap:wrap; gap:12px; }
+    .btn-solid, .btn-line { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:12px 22px; font-weight:700; font-size:0.9rem; text-decoration:none; min-height:44px; cursor:pointer; border:none; }
+    .btn-solid { background:var(--acc); color:#fff; }
+    .btn-line { background:var(--surf); color:var(--ink); border:1px solid var(--bdr); }
+    .arch-frame { position:relative; border:1px solid var(--bdr); background:var(--surf); padding:12px; }
+    .arch-frame img { width:100%; height:440px; object-fit:cover; }
+    .spec-bar { display:grid; grid-template-columns:repeat(4,1fr); border-top:1px solid var(--bdr); margin-top:12px; padding-top:12px; gap:14px; }
+    .spec-bar small { display:block; font-size:0.72rem; text-transform:uppercase; letter-spacing:0.12em; color:var(--acc); font-weight:700; }
+    .spec-bar strong { font-size:1rem; }
+
+    .sec { padding:72px 0; border-bottom:1px solid var(--bdr); }
+    .sec-surf { background:var(--surf); }
+    .sec-head { display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:18px; margin-bottom:28px; }
+    .sec-title { font-size:clamp(2.1rem,4vw,3.2rem); }
+    .tab-row { display:flex; flex-wrap:wrap; gap:8px; }
+    .tab-btn { padding:10px 18px; border:1px solid var(--bdr); background:var(--bg); color:var(--ink); font-weight:700; font-size:0.84rem; text-transform:uppercase; cursor:pointer; min-height:44px; }
+    .tab-btn.active { background:var(--acc); color:#fff; border-color:var(--acc); }
+
+    .cfg-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+    .cfg-card { background:var(--surf); border:1px solid var(--bdr); padding:16px; display:flex; flex-direction:column; gap:12px; }
+    .cfg-card img { width:100%; height:210px; object-fit:cover; }
+    .cfg-card small { font-size:0.74rem; font-weight:700; text-transform:uppercase; letter-spacing:0.12em; color:var(--acc); }
+    .cfg-card h3 { font-size:1.4rem; }
+    .cfg-card p { color:var(--muted); font-size:0.92rem; }
+
+    .bento-gal { display:grid; grid-template-columns:repeat(4,1fr); grid-auto-rows:200px; gap:12px; }
+    .b-tile { position:relative; border:1px solid var(--bdr); overflow:hidden; cursor:zoom-in; }
+    .b-main { grid-column:span 2; grid-row:span 2; }
+    .b-wide { grid-column:span 2; }
+    .b-tile img { width:100%; height:100%; object-fit:cover; transition:transform 0.45s; }
+    .b-tile:hover img { transform:scale(1.06); }
+    .b-tile figcaption { position:absolute; bottom:10px; left:10px; padding:4px 10px; background:var(--ink); color:#fff; font-size:0.74rem; font-weight:700; text-transform:uppercase; }
+
+    .press-strip { padding:20px 0; background:var(--ink); color:#ECEAE4; }
+    .press-inner { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; }
+    .press-list { display:flex; flex-wrap:wrap; gap:8px; }
+    .press-pill { border:1px solid rgba(236,234,228,0.28); padding:6px 14px; font-size:0.82rem; font-weight:600; }
+
+    .fac-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin-bottom:34px; }
+    .fac-card { background:var(--bg); border:1px solid var(--bdr); padding:22px; }
+    .fac-card small { font-weight:700; color:var(--acc); text-transform:uppercase; letter-spacing:0.1em; display:block; margin-bottom:6px; }
+    .fac-card h3 { font-size:1.3rem; margin-bottom:6px; }
+    .fac-card p { color:var(--muted); font-size:0.9rem; }
+
+    .soc-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+    .soc-card { background:var(--bg); border:1px solid var(--bdr); text-decoration:none; color:var(--ink); display:flex; flex-direction:column; }
+    .soc-top { display:flex; justify-content:space-between; padding:10px 14px; border-bottom:1px solid var(--bdr); font-size:0.78rem; font-weight:700; text-transform:uppercase; }
+    .soc-media { aspect-ratio:4/3; overflow:hidden; }
+    .soc-media img { width:100%; height:100%; object-fit:cover; }
+    .soc-body { padding:16px; }
+    .soc-body p { color:var(--muted); font-size:0.9rem; margin-top:4px; }
+
+    .book-grid { display:grid; grid-template-columns:0.95fr 1.05fr; gap:24px; align-items:stretch; }
+    .book-form { background:var(--surf); border:1px solid var(--bdr); padding:28px; display:grid; gap:14px; }
+    .f-grp label { display:block; font-size:0.8rem; font-weight:700; text-transform:uppercase; margin-bottom:5px; }
+    .f-grp input, .f-grp select { width:100%; min-height:44px; padding:10px 12px; border:1px solid var(--bdr); background:var(--bg); color:var(--ink); font-family:inherit; font-size:16px; }
+    .loc-card { background:var(--surf); border:1px solid var(--bdr); display:flex; flex-direction:column; }
+    .loc-card iframe { width:100%; height:290px; border:0; display:block; }
+    .loc-meta { padding:24px; display:grid; gap:8px; }
+
+    .faq-list { display:grid; gap:10px; max-width:860px; }
+    .faq-item { background:var(--surf); border:1px solid var(--bdr); }
+    .faq-q { width:100%; display:flex; justify-content:space-between; align-items:center; gap:14px; padding:16px 20px; background:none; border:none; color:var(--ink); font-family:inherit; font-size:1rem; font-weight:700; text-align:left; cursor:pointer; min-height:44px; }
+    .faq-a { max-height:0; overflow:hidden; transition:max-height 0.25s ease; padding:0 20px; color:var(--muted); font-size:0.94rem; }
+    .faq-item.open .faq-a { max-height:200px; padding:0 20px 16px; }
+
+    footer { padding:38px 0 44px; color:var(--muted); font-size:0.88rem; }
+    .foot-inner { display:flex; flex-wrap:wrap; justify-content:space-between; gap:16px; }
+
+    #lbModal { position:fixed; inset:0; background:rgba(28,29,32,0.94); z-index:200; display:none; align-items:center; justify-content:center; padding:24px; flex-direction:column; gap:12px; }
+    #lbModal.open { display:flex; }
+    #lbModal img { max-height:80vh; border:2px solid #fff; }
+    #lbCap { color:#fff; }
+    #lbClose { position:absolute; top:20px; right:20px; width:44px; height:44px; border:1px solid #fff; background:var(--ink); color:#fff; font-size:1.4rem; cursor:pointer; }
+
+    #hbBackdrop { position:fixed; inset:0; background:rgba(0,0,0,0.55); z-index:140; display:none; }
+    #hbBackdrop.open { display:block; }
+    #hbDrawer { position:fixed; top:0; right:-100%; width:min(320px,86vw); height:100dvh; background:var(--bg); color:var(--ink); z-index:150; padding:24px; transition:right 0.28s ease; display:flex; flex-direction:column; gap:14px; border-left:1px solid var(--bdr); }
+    #hbDrawer.open { right:0; }
+    #hbDrawer a { color:var(--ink); text-decoration:none; font-size:1.05rem; font-weight:700; padding:10px 0; border-bottom:1px solid var(--bdr); min-height:44px; display:flex; align-items:center; }
+
+    .reveal { opacity:0; transform:translateY(16px); transition:opacity 0.5s ease, transform 0.5s ease; }
+    .reveal.in { opacity:1; transform:none; }
+
+    @media (max-width:920px) {
+      .arch-top, .spec-bar, .cfg-grid, .fac-grid, .soc-grid, .book-grid { grid-template-columns:1fr; }
+      .arch-frame img { height:280px; }
+      .bento-gal { grid-template-columns:1fr 1fr; grid-auto-rows:170px; }
+      .b-main, .b-wide { grid-column:span 2; grid-row:span 1; }
+    }
+    @media (max-width:920px) { .d-nav, .cta-pill, .hdr-loc, .wa-float { display:none !important; } .hb-btn { display:inline-flex !important; } }
+  </style>
+</head>
+<body>
+  <div class="progress" id="progBar"></div>
+  <header class="hdr">
+    <div class="wrap hdr-inner">
+      <a class="brand" href="#">Urban Park Hall @ LKSA</a>
+      <nav class="d-nav">
+        <a href="#offerings">Setups</a>
+        <a href="#space">Gallery</a>
+        <a href="#highlights">Specs</a>
+        <a href="#book">Inquire</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="cta-pill" href="https://wa.me/60133110690" target="_blank" rel="noopener">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+        <span>WhatsApp +60 13-311 0690</span>
+      </a>
+      <button class="hb-btn" id="hbOpen" aria-label="Open menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div id="hbBackdrop"></div>
+  <aside id="hbDrawer">
+    <div style="display:flex;justify-content:space-between;align-items:center;">
+      <strong class="brand" style="font-size:1.25rem;">Urban Park Hall</strong>
+      <button id="hbClose" aria-label="Close menu" style="width:44px;height:44px;border:1px solid var(--bdr);background:var(--surf);color:var(--ink);font-size:1.3rem;cursor:pointer;">&times;</button>
+    </div>
+    <a href="#offerings" class="hb-link">Hall Configurations</a>
+    <a href="#space" class="hb-link">Architecture Gallery</a>
+    <a href="#highlights" class="hb-link">Facility Specs</a>
+    <a href="#book" class="hb-link">Book &amp; LKSA Map</a>
+    <a href="#faq" class="hb-link">FAQ</a>
+    <a class="btn-solid" style="margin-top:auto;" href="https://wa.me/60133110690" target="_blank" rel="noopener">WhatsApp +60 13-311 0690</a>
+  </aside>
+
+  <main>
+    <section class="hero-arch">
+      <div class="wrap">
+        <div class="arch-top">
+          <div>
+            <span class="eyebrow">Alam Impian &middot; LKSA Shah Alam</span>
+            <h1>Brick &amp; Concrete Grand Hall For 1,000 Guests.</h1>
+          </div>
+          <div class="arch-meta">
+            <p>Positioned right off the LKSA Highway at Hentian Sebelah Alam Impian, Urban Park Hall blends raw architectural brick-and-concrete geometry with full banquet air-conditioning, LED screens, surau, and effortless crowd parking.</p>
+            <div class="btn-row">
+              <a class="btn-solid" href="#book">Check Wedding Dates</a>
+              <a class="btn-line" href="https://waze.com/ul?q=Urban+Park+Hall+Alam+Impian+Shah+Alam&navigate=yes" target="_blank" rel="noopener">Waze Directions</a>
+            </div>
+          </div>
+        </div>
+        <div class="arch-frame">
+          <img src="./hero.jpg" alt="Urban Park Hall LKSA Alam Impian architectural wedding hall" />
+          <div class="spec-bar">
+            <div><small>Max Capacity</small><strong>800 &ndash; 1,000 Pax</strong></div>
+            <div><small>Access</small><strong>Direct LKSA Highway</strong></div>
+            <div><small>Guest Rating</small><strong>~4.5 / 5.0 (Hundreds)</strong></div>
+            <div><small>Parking</small><strong>Spacious Surrounding Lots</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="offerings" class="sec">
+      <div class="wrap">
+        <div class="sec-head">
+          <div><h2 class="sec-title">Spatial Configurations</h2></div>
+          <div class="tab-row">
+            <button class="tab-btn active" data-cat="All">All</button>
+            <button class="tab-btn" data-cat="Wedding">Grand Weddings</button>
+            <button class="tab-btn" data-cat="Corporate">Corporate &amp; Ramadan</button>
+          </div>
+        </div>
+        <div class="cfg-grid">
+          <article class="cfg-card reveal" data-cat="Wedding"><img src="./gallery-1.jpg" alt="Grand Malay Wedding Reception" loading="lazy" decoding="async" /><small>800 &ndash; 1,000 Pax</small><h3>Grand Malay Weddings</h3><p>Full pelamin stage, theatrical lighting, LED backdrop, and caterer partnerships like Zai Sri Gemilang.</p></article>
+          <article class="cfg-card reveal" data-cat="Wedding"><img src="./gallery-2.jpg" alt="Akad Nikah Ceremony" loading="lazy" decoding="async" /><small>Ceremonial</small><h3>Akad Nikah &amp; Bersanding</h3><p>Warm brick, wood, and greenery themes tailored seamlessly inside our climate-controlled hall.</p></article>
+          <article class="cfg-card reveal" data-cat="Corporate"><img src="./gallery-3.jpg" alt="Corporate Gala & Ramadan Buffet" loading="lazy" decoding="async" /><small>Large Events</small><h3>Corporate Galas &amp; Buffets</h3><p>Popular Shah Alam hub for annual dinners, townhalls, and large-scale Ramadan buffets.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="space" class="sec sec-surf">
+      <div class="wrap">
+        <div class="sec-head">
+          <div><span class="eyebrow">Architecture &amp; Lighting</span><h2 class="sec-title">Inside Urban Park Hall</h2></div>
+        </div>
+        <div class="bento-gal">
+          <figure class="b-tile b-main gal-item reveal" data-src="./hero.jpg" data-cap="Urban Park Hall @ LKSA — Contemporary Brick & Concrete"><img src="./hero.jpg" alt="Main hall interior" loading="lazy" decoding="async" /><figcaption>Architectural Span</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-1.jpg" data-cap="Grand Pelamin & LED Backdrop"><img src="./gallery-1.jpg" alt="Grand stage" loading="lazy" decoding="async" /><figcaption>Pelamin &amp; LED</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-2.jpg" data-cap="Minimalist Rustic & Greenery Styling"><img src="./gallery-2.jpg" alt="Minimalist wedding" loading="lazy" decoding="async" /><figcaption>Botanical Accents</figcaption></figure>
+          <figure class="b-tile b-wide gal-item reveal" data-src="./gallery-4.jpg" data-cap="Banquet Dining for Up to 1,000 Guests"><img src="./gallery-4.jpg" alt="Banquet dining" loading="lazy" decoding="async" /><figcaption>Up to 1,000 Pax</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-3.jpg" data-cap="Corporate & Buffet Configuration"><img src="./gallery-3.jpg" alt="Corporate event" loading="lazy" decoding="async" /><figcaption>Corporate &amp; Buffets</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-5.jpg" data-cap="Bridal Room, Surau & Highway Parking"><img src="./gallery-5.jpg" alt="Venue facilities" loading="lazy" decoding="async" /><figcaption>Surau &amp; Bridal Room</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="press-strip">
+      <div class="wrap press-inner">
+        <span style="font-weight:700;text-transform:uppercase;letter-spacing:0.12em;font-size:0.8rem;">Featured &amp; Verified On</span>
+        <div class="press-list">
+          <div class="press-pill">DewanNearMe (~4.5&#9733;)</div>
+          <div class="press-pill">Pakej.my</div>
+          <div class="press-pill">WeddingVenueMY</div>
+          <div class="press-pill">The Rakyat Post</div>
+          <div class="press-pill">F8Buzz</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="highlights" class="sec sec-surf">
+      <div class="wrap">
+        <h2 class="sec-title" style="margin-bottom:24px;">Hall Facilities &amp; Social Highlights</h2>
+        <div class="fac-grid">
+          <div class="fac-card reveal"><small>01 &middot; Access</small><h3>LKSA Highway Frontage</h3><p>Direct exit beside Hentian Sebelah Alam Impian with abundant surrounding parking.</p></div>
+          <div class="fac-card reveal"><small>02 &middot; Audio/Visual</small><h3>LED Screen &amp; PA</h3><p>Equipped for grand receptions, live feeds, and corporate presentations.</p></div>
+          <div class="fac-card reveal"><small>03 &middot; Hospitality</small><h3>Surau &amp; Bridal Room</h3><p>Dedicated prayer room and private air-conditioned bridal changing suite on site.</p></div>
+          <div class="fac-card reveal"><small>04 &middot; Scale</small><h3>1,000-Guest Span</h3><p>Flexible floorplate suitable for intimate receptions through full 1,000-pax banquets.</p></div>
+        </div>
+        <div class="soc-grid">
+          <a class="soc-card reveal" href="https://www.tiktok.com/@urbanparkxevent_official" target="_blank" rel="noopener">
+            <div class="soc-top"><span>@urbanparkxevent_official</span><span>TikTok</span></div>
+            <div class="soc-media"><img src="./gallery-1.jpg" alt="Urban Park Hall TikTok" loading="lazy" decoding="async" /></div>
+            <div class="soc-body"><strong>Event Highlights &amp; Reels</strong><p>Watch live weekend reception setups and seasonal events at Alam Impian.</p></div>
+          </a>
+          <a class="soc-card reveal" href="https://wa.me/60133110690" target="_blank" rel="noopener">
+            <div class="soc-top"><span>WhatsApp Direct</span><span>+60 13-311 0690</span></div>
+            <div class="soc-media"><img src="./gallery-2.jpg" alt="WhatsApp booking" loading="lazy" decoding="async" /></div>
+            <div class="soc-body"><strong>All-In Wedding Packages</strong><p>Inquire directly for date availability, catering partners, and hall quotes.</p></div>
+          </a>
+          <a class="soc-card reveal" href="https://www.google.com/maps/search/?api=1&query=Urban+Park+Hall+Alam+Impian+LKSA+Shah+Alam" target="_blank" rel="noopener">
+            <div class="soc-top"><span>Google Maps</span><span>~4.5&#9733; Rated</span></div>
+            <div class="soc-media"><img src="./gallery-4.jpg" alt="Alam Impian map" loading="lazy" decoding="async" /></div>
+            <div class="soc-body"><strong>Hundreds of Guest Reviews</strong><p>Praised for convenient highway access, modern aesthetics, and easy parking.</p></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="book" class="sec">
+      <div class="wrap book-grid">
+        <form class="book-form reveal" id="upForm">
+          <span class="eyebrow" style="margin-bottom:2px;">Event Inquiry</span>
+          <h2 class="sec-title" style="font-size:2rem;">Check Hall Dates</h2>
+          <div class="f-grp"><label for="uName">Your Name</label><input id="uName" type="text" placeholder="e.g. Syafiq &amp; Diyana" required /></div>
+          <div class="f-grp"><label for="uType">Event Type</label><select id="uType"><option>Grand Wedding Reception</option><option>Akad Nikah / Engagement</option><option>Corporate Dinner / Seminar</option></select></div>
+          <div class="f-grp"><label for="uDate">Target Date &amp; Estimated Guests</label><input id="uDate" type="text" placeholder="e.g. 12 Dec, 800 pax" required /></div>
+          <button class="btn-solid" type="submit">Send via WhatsApp (+60 13-311 0690)</button>
+        </form>
+        <div class="loc-card reveal">
+          <iframe title="Map for Urban Park Hall LKSA Alam Impian" src="https://maps.google.com/maps?q=Urban+Park+Hall+Alam+Impian+LKSA+40470+Shah+Alam+Selangor&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <div class="loc-meta">
+            <h3>Urban Park Hall @ LKSA</h3>
+            <p style="font-size:0.9rem;color:var(--muted);">Hentian Sebelah Alam Impian (LKSA Highway), Alam Impian, 40470 Shah Alam, Selangor</p>
+            <p style="font-size:0.88rem;"><strong>WhatsApp:</strong> +60 13-311 0690 &middot; By Appointment</p>
+            <div class="btn-row" style="margin-top:6px;">
+              <a class="btn-solid" href="https://waze.com/ul?q=Urban+Park+Hall+Alam+Impian+Shah+Alam&navigate=yes" target="_blank" rel="noopener">Open in Waze</a>
+              <a class="btn-line" href="https://www.google.com/maps/search/?api=1&query=Urban+Park+Hall+Alam+Impian+LKSA+Shah+Alam" target="_blank" rel="noopener">Google Maps</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="sec sec-surf" style="border-bottom:none;">
+      <div class="wrap">
+        <h2 class="sec-title" style="margin-bottom:22px;">Frequently Asked Questions</h2>
+        <div class="faq-list">
+          <div class="faq-item"><button class="faq-q" type="button"><span>How many guests can Urban Park Hall accommodate?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>The hall accommodates up to 800&ndash;1,000 guests at a time for weddings, receptions, and corporate functions.</p></div></div>
+          <div class="faq-item"><button class="faq-q" type="button"><span>Where is the venue located?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>Right next to Hentian Sebelah Alam Impian along the LKSA Highway in Shah Alam (40470 Selangor).</p></div></div>
+          <div class="faq-item"><button class="faq-q" type="button"><span>Are surau, bridal room, and parking provided?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>Yes — the hall includes a surau, bridal changing room, PA system, LED screen, and spacious surrounding parking grounds.</p></div></div>
+          <div class="faq-item"><button class="faq-q" type="button"><span>How do we book a site visit or check dates?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>Use the inquiry form above or WhatsApp +60 13-311 0690 directly.</p></div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot-inner">
+      <div><strong>Urban Park Hall @ LKSA</strong> &middot; Hentian Sebelah Alam Impian, 40470 Shah Alam, Selangor</div>
+      <div>+60 13-311 0690 &middot; @urbanparkxevent_official</div>
+    </div>
+  </footer>
+
+  <div id="lbModal"><button id="lbClose" aria-label="Close">&times;</button><img id="lbImg" src="" alt="" /><div id="lbCap"></div></div>
+
+  <script>
+    window.addEventListener('scroll', () => {
+      const h = document.documentElement.scrollHeight - window.innerHeight;
+      document.getElementById('progBar').style.width = h > 0 ? (window.scrollY / h * 100) + '%' : '0%';
+    }, { passive: true });
+    const obs = new IntersectionObserver((es) => es.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); }), { threshold: 0.08 });
+    document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+    document.querySelectorAll('.tab-btn').forEach(b => b.addEventListener('click', () => {
+      document.querySelectorAll('.tab-btn').forEach(x => x.classList.remove('active'));
+      b.classList.add('active');
+      const cat = b.dataset.cat;
+      document.querySelectorAll('.cfg-card').forEach(c => c.style.display = (cat === 'All' || c.dataset.cat === cat) ? '' : 'none');
+    }));
+    document.getElementById('upForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const msg = `Hi Urban Park Hall! Name: ${document.getElementById('uName').value}, Event: ${document.getElementById('uType').value}, Target Date & Pax: ${document.getElementById('uDate').value}.`;
+      window.open(`https://wa.me/60133110690?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+    });
+    document.querySelectorAll('.faq-q').forEach(q => q.addEventListener('click', () => q.parentElement.classList.toggle('open')));
+    const lb = document.getElementById('lbModal'), lbImg = document.getElementById('lbImg'), lbCap = document.getElementById('lbCap');
+    document.querySelectorAll('.gal-item').forEach(it => it.addEventListener('click', () => {
+      lbImg.src = it.dataset.src; lbCap.textContent = it.dataset.cap; lb.classList.add('open');
+    }));
+    const closeLb = () => lb.classList.remove('open');
+    document.getElementById('lbClose').addEventListener('click', closeLb);
+    lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
+    const drw = document.getElementById('hbDrawer'), bkd = document.getElementById('hbBackdrop');
+    const toggleHb = (o) => { drw.classList.toggle('open', o); bkd.classList.toggle('open', o); };
+    document.getElementById('hbOpen').addEventListener('click', () => toggleHb(true));
+    document.getElementById('hbClose').addEventListener('click', () => toggleHb(false));
+    bkd.addEventListener('click', () => toggleHb(false));
+    document.querySelectorAll('.hb-link').forEach(a => a.addEventListener('click', () => toggleHb(false)));
+  </script>
+</body>
+</html>

@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#F4EFE6" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="pinterest-design" content="P183 — Vintage Cafe & Restaurant Editorial UI" />
+  <meta property="og:title" content="Yue Coffee Bar | Taman Taynton View, Cheras, KL" />
+  <meta property="og:description" content="Sunlit skylight loft cafe serving Dirty Lattes, Truffle Egg Toast & Kahlua chocolate cakes in Cheras." />
+  <meta property="og:image" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-23/sample-websites/yue-coffee-bar/hero.jpg" />
+  <meta property="og:url" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-23/sample-websites/yue-coffee-bar/" />
+  <meta property="og:type" content="website" />
+  <title>Yue Coffee Bar — Skylight Specialty Coffee Loft | Cheras, Kuala Lumpur</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#F4EFE6; --surf:#FAF7F1; --alt:#EAE1D3; --ink:#1B2E25; --muted:#56625A; --acc:#A46434; --acc-t:#FFFFFF; --bdr:rgba(27,46,37,0.16); }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    img { display:block; max-width:100%; }
+    html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; overflow-x:clip; }
+    body { font-family:'Plus Jakarta Sans',sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; overflow-x:clip; padding-bottom:env(safe-area-inset-bottom); }
+    h1,h2,h3,.brand,blockquote { font-family:'Newsreader',Georgia,serif; letter-spacing:-0.02em; }
+    .wrap { width:min(1180px,92%); margin:0 auto; }
+    .progress { position:fixed; top:0; left:0; height:3px; width:0; background:var(--acc); z-index:130; }
+
+    /* Double-Rule Editorial Header */
+    .hdr { position:sticky; top:0; z-index:80; background:rgba(244,239,230,0.92); backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px); border-bottom:2px solid var(--ink); padding-top:env(safe-area-inset-top); }
+    .hdr-inner { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:14px 0; }
+    .brand { font-size:1.45rem; font-weight:600; color:var(--ink); text-decoration:none; white-space:nowrap; }
+    .hdr-right { display:flex; align-items:center; gap:20px; }
+    .d-nav { display:flex; gap:18px; }
+    .d-nav a { text-decoration:none; color:var(--ink); font-size:0.88rem; font-weight:600; opacity:0.82; }
+    .d-nav a:hover { opacity:1; color:var(--acc); }
+    .cta-pill { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:10px 18px; border-radius:999px; background:var(--ink); color:#fff; font-weight:600; font-size:0.85rem; text-decoration:none; min-height:44px; flex-shrink:0; }
+    .hb-btn { display:none; width:44px; height:44px; border-radius:10px; border:1px solid var(--ink); background:var(--surf); color:var(--ink); align-items:center; justify-content:center; cursor:pointer; }
+
+    /* Framed Magazine Cover Hero */
+    .hero-mag { padding:42px 0 64px; min-height:88dvh; display:flex; align-items:center; }
+    .mag-frame { border:2px solid var(--ink); background:var(--surf); padding:32px; }
+    .mag-meta { display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px; font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.14em; color:var(--acc); padding-bottom:14px; border-bottom:1px solid var(--bdr); margin-bottom:24px; }
+    .mag-frame h1 { font-size:clamp(2.5rem,5.4vw,4.5rem); line-height:1.02; margin-bottom:24px; font-weight:600; }
+    .mag-grid { display:grid; grid-template-columns:1.35fr 0.65fr; gap:24px; }
+    .mag-photo { overflow:hidden; min-height:360px; border:1px solid var(--bdr); }
+    .mag-photo img { width:100%; height:100%; object-fit:cover; }
+    .mag-side { display:flex; flex-direction:column; justify-content:space-between; gap:14px; }
+    .mag-box { padding:16px 18px; background:var(--bg); border-left:3px solid var(--acc); }
+    .mag-box small { display:block; font-size:0.7rem; text-transform:uppercase; letter-spacing:0.14em; color:var(--acc); font-weight:700; margin-bottom:4px; }
+    .btn-row { display:flex; flex-wrap:wrap; gap:10px; margin-top:8px; }
+    .btn-solid, .btn-line { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:12px 20px; border-radius:999px; font-weight:600; font-size:0.88rem; text-decoration:none; min-height:44px; cursor:pointer; }
+    .btn-solid { background:var(--acc); color:var(--acc-t); border:1px solid var(--acc); }
+    .btn-line { background:transparent; color:var(--ink); border:1.5px solid var(--ink); }
+
+    .marquee-wrap { overflow:hidden; border-top:1px solid var(--ink); border-bottom:1px solid var(--ink); padding:13px 0; background:var(--ink); color:#F4EFE6; }
+    .marquee-track { display:flex; gap:24px; white-space:nowrap; font-size:0.8rem; font-weight:700; text-transform:uppercase; letter-spacing:0.16em; animation:marq 28s linear infinite; }
+    @keyframes marq { from { transform:translateX(0); } to { transform:translateX(-33.33%); } }
+
+    .sec { padding:78px 0; }
+    .sec-alt { background:var(--alt); }
+    .eyebrow { display:inline-block; font-size:0.74rem; font-weight:700; text-transform:uppercase; letter-spacing:0.16em; color:var(--acc); margin-bottom:10px; }
+    .sec-title { font-size:clamp(2rem,3.8vw,3.1rem); line-height:1.06; margin-bottom:16px; }
+
+    /* Numbered Strip Highlights */
+    .fac-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin-top:24px; }
+    .fac-card { background:var(--surf); border:1px solid var(--ink); padding:24px 20px; }
+    .fac-idx { font-family:'Newsreader',serif; font-size:1.7rem; color:var(--acc); display:block; margin-bottom:8px; }
+    .fac-card h3 { font-size:1.25rem; margin-bottom:6px; }
+    .fac-card p { color:var(--muted); font-size:0.9rem; }
+
+    /* Sticky Split Menu Showcase */
+    .m-split { display:grid; grid-template-columns:0.92fr 1.08fr; gap:40px; align-items:start; }
+    .m-sticky { position:sticky; top:92px; }
+    .tab-row { display:flex; flex-wrap:wrap; gap:8px; margin:18px 0 20px; }
+    .tab-btn { padding:10px 18px; border-radius:999px; border:1px solid var(--ink); background:var(--surf); color:var(--ink); font-weight:600; font-size:0.84rem; cursor:pointer; min-height:44px; }
+    .tab-btn.active { background:var(--ink); color:#fff; }
+    .m-sticky-photo { border:1px solid var(--ink); height:320px; overflow:hidden; }
+    .m-sticky-photo img { width:100%; height:100%; object-fit:cover; }
+    .m-list { display:grid; gap:14px; }
+    .m-item { background:var(--surf); border:1px solid var(--bdr); padding:22px; display:grid; grid-template-columns:110px 1fr; gap:18px; align-items:center; }
+    .m-item img { width:110px; height:90px; object-fit:cover; border:1px solid var(--bdr); }
+    .m-item small { font-size:0.72rem; text-transform:uppercase; letter-spacing:0.12em; color:var(--acc); font-weight:700; }
+    .m-item h3 { font-size:1.3rem; margin:2px 0 4px; }
+    .m-item p { color:var(--muted); font-size:0.9rem; }
+
+    /* Bento Gallery */
+    .bento-gal { display:grid; grid-template-columns:repeat(4,1fr); grid-auto-rows:205px; gap:16px; margin-top:26px; }
+    .b-tile { position:relative; overflow:hidden; cursor:zoom-in; border:1px solid var(--ink); }
+    .b-main { grid-column:span 2; grid-row:span 2; }
+    .b-wide { grid-column:span 2; }
+    .b-tile img { width:100%; height:100%; object-fit:cover; transition:transform 0.45s; }
+    .b-tile:hover img { transform:scale(1.06); }
+    .b-tile figcaption { position:absolute; bottom:10px; left:10px; padding:5px 12px; background:rgba(27,46,37,0.88); color:#fff; font-size:0.76rem; font-weight:600; }
+
+    /* Reviews & Social */
+    .rev-banner { background:var(--ink); color:#F4EFE6; padding:28px 32px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:18px; margin-bottom:28px; }
+    .rev-banner p { color:rgba(244,239,230,0.8); max-width:580px; font-size:0.95rem; }
+    .soc-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+    .soc-card { background:var(--surf); border:1px solid var(--bdr); text-decoration:none; color:var(--ink); display:flex; flex-direction:column; transition:transform 0.24s; }
+    .soc-card:hover { transform:translateY(-4px); border-color:var(--ink); }
+    .soc-top { display:flex; justify-content:space-between; padding:12px 16px; border-bottom:1px solid var(--bdr); font-size:0.78rem; font-weight:700; }
+    .soc-media { aspect-ratio:4/3; overflow:hidden; }
+    .soc-media img { width:100%; height:100%; object-fit:cover; }
+    .soc-body { padding:16px; }
+    .soc-body p { color:var(--muted); font-size:0.88rem; margin-top:4px; }
+
+    .press-strip { padding:26px 0; border-top:1px solid var(--bdr); border-bottom:1px solid var(--bdr); background:var(--surf); }
+    .press-inner { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px; }
+    .press-label { font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.14em; color:var(--muted); }
+    .press-list { display:flex; flex-wrap:wrap; gap:10px; }
+    .press-pill { padding:8px 16px; border:1px solid var(--ink); font-size:0.82rem; font-weight:600; background:var(--bg); }
+
+    /* Ribbon Info + Wide Map */
+    .dark-ribbon { display:grid; grid-template-columns:1.2fr 0.9fr 1fr; gap:22px; background:var(--ink); color:#F4EFE6; padding:28px; margin-bottom:18px; }
+    .dark-ribbon small { display:block; font-size:0.72rem; text-transform:uppercase; letter-spacing:0.14em; color:#E8B98D; margin-bottom:6px; font-weight:700; }
+    .map-wide { border:1px solid var(--ink); height:360px; overflow:hidden; }
+    .map-wide iframe { width:100%; height:100%; border:0; display:block; }
+
+    .faq-list { display:grid; gap:10px; max-width:860px; margin-top:24px; }
+    .faq-item { background:var(--surf); border:1px solid var(--bdr); }
+    .faq-q { width:100%; display:flex; justify-content:space-between; align-items:center; gap:16px; padding:18px 20px; background:none; border:none; color:var(--ink); font-family:inherit; font-size:1rem; font-weight:600; text-align:left; cursor:pointer; min-height:44px; }
+    .faq-a { max-height:0; overflow:hidden; transition:max-height 0.25s ease; padding:0 20px; color:var(--muted); font-size:0.94rem; }
+    .faq-item.open .faq-a { max-height:220px; padding:0 20px 18px; }
+
+    footer { padding:40px 0 48px; border-top:2px solid var(--ink); color:var(--muted); font-size:0.88rem; }
+    .foot-inner { display:flex; flex-wrap:wrap; justify-content:space-between; gap:16px; }
+
+    #lbModal { position:fixed; inset:0; background:rgba(0,0,0,0.92); z-index:200; display:none; align-items:center; justify-content:center; padding:24px; flex-direction:column; gap:14px; }
+    #lbModal.open { display:flex; }
+    #lbModal img { max-height:80vh; }
+    #lbCap { color:#fff; font-size:0.95rem; }
+    #lbClose { position:absolute; top:20px; right:20px; width:44px; height:44px; border-radius:50%; border:none; background:rgba(255,255,255,0.16); color:#fff; font-size:1.4rem; cursor:pointer; }
+
+    #hbBackdrop { position:fixed; inset:0; background:rgba(0,0,0,0.5); z-index:140; display:none; }
+    #hbBackdrop.open { display:block; }
+    #hbDrawer { position:fixed; top:0; right:-100%; width:min(320px,86vw); height:100dvh; background:var(--surf); color:var(--ink); z-index:150; padding:24px; transition:right 0.28s ease; display:flex; flex-direction:column; gap:16px; border-left:2px solid var(--ink); }
+    #hbDrawer.open { right:0; }
+    #hbDrawer a { color:var(--ink); text-decoration:none; font-size:1.05rem; font-weight:600; padding:10px 0; border-bottom:1px solid var(--bdr); min-height:44px; display:flex; align-items:center; }
+
+    .reveal { opacity:0; transform:translateY(18px); transition:opacity 0.55s ease, transform 0.55s ease; }
+    .reveal.in { opacity:1; transform:none; }
+
+    @media (max-width:920px) {
+      .mag-frame { padding:20px; }
+      .mag-grid, .fac-grid, .m-split, .soc-grid, .dark-ribbon { grid-template-columns:1fr; }
+      .m-sticky { position:static; }
+      .m-item { grid-template-columns:1fr; }
+      .m-item img { width:100%; height:170px; }
+      .bento-gal { grid-template-columns:1fr 1fr; grid-auto-rows:180px; }
+      .b-main, .b-wide { grid-column:span 2; grid-row:span 1; }
+    }
+    @media (max-width:920px) { .d-nav, .cta-pill, .hdr-loc, .wa-float { display:none !important; } .hb-btn { display:inline-flex !important; } }
+  </style>
+</head>
+<body>
+  <div class="progress" id="progBar"></div>
+  <header class="hdr">
+    <div class="wrap hdr-inner">
+      <a class="brand" href="#">Yue Coffee Bar</a>
+      <div class="hdr-right">
+        <nav class="d-nav">
+          <a href="#highlights">Highlights</a>
+          <a href="#offerings">Menu</a>
+          <a href="#space">Our Space</a>
+          <a href="#visit">Visit</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <a class="cta-pill" href="https://www.instagram.com/yuecoffee/" target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          <span>@yuecoffee</span>
+        </a>
+        <button class="hb-btn" id="hbOpen" aria-label="Open menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="hbBackdrop"></div>
+  <aside id="hbDrawer">
+    <div style="display:flex;justify-content:space-between;align-items:center;">
+      <strong class="brand">Yue Coffee Bar</strong>
+      <button id="hbClose" aria-label="Close menu" style="width:44px;height:44px;border-radius:10px;border:1px solid var(--ink);background:var(--bg);color:var(--ink);font-size:1.3rem;cursor:pointer;">&times;</button>
+    </div>
+    <a href="#highlights" class="hb-link">Highlights</a>
+    <a href="#offerings" class="hb-link">Coffee &amp; Brunch Menu</a>
+    <a href="#space" class="hb-link">Our Space</a>
+    <a href="#visit" class="hb-link">Location &amp; Waze</a>
+    <a href="#faq" class="hb-link">FAQ</a>
+    <a class="btn-solid" style="margin-top:auto;" href="https://www.instagram.com/yuecoffee/" target="_blank" rel="noopener">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+      <span>Follow @yuecoffee</span>
+    </a>
+  </aside>
+
+  <main>
+    <section class="hero-mag">
+      <div class="wrap">
+        <div class="mag-frame">
+          <div class="mag-meta">
+            <span>Taman Taynton View &middot; Cheras, KL</span>
+            <span>46A Jalan Mutiara Barat 6 &middot; Near Taman Mutiara MRT</span>
+          </div>
+          <h1>Skylight Coffee, Retro Timber &amp; Quiet Cheras Mornings.</h1>
+          <div class="mag-grid">
+            <div class="mag-photo">
+              <img src="./hero.jpg" alt="Yue Coffee Bar skylight cafe loft in Taman Taynton View, Cheras" />
+            </div>
+            <div class="mag-side">
+              <div class="mag-box"><small>Google Rating</small><strong>4.5 / 5.0 Stars (360+ Reviews)</strong></div>
+              <div class="mag-box"><small>Opening Hours</small><strong>Fri &ndash; Wed: 9:00 AM &ndash; 6:00 PM (Thu Closed)</strong></div>
+              <div class="mag-box"><small>Signature Picks</small><strong>Dirty Latte, Truffle Egg Toast &amp; Kahl&uacute;a Chocolate Cake</strong></div>
+              <div class="btn-row">
+                <a class="btn-solid" href="https://waze.com/ul?q=Yue+Coffee+Bar%2C+46A+Jalan+Mutiara+Barat+6+Taman+Taynton+View+Cheras+Kuala+Lumpur&navigate=yes" target="_blank" rel="noopener">Open in Waze</a>
+                <a class="btn-line" href="https://linktr.ee/yuecoffee" target="_blank" rel="noopener">Linktree</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee-wrap">
+      <div class="marquee-track">
+        <span>Signature Dirty Latte</span><span>&bull;</span><span>Truffle Egg Toast</span><span>&bull;</span><span>Natural Skylight Loft</span><span>&bull;</span><span>Kahl&uacute;a Chocolate Cake</span><span>&bull;</span><span>Walking Distance to Taman Mutiara MRT</span><span>&bull;</span>
+        <span>Signature Dirty Latte</span><span>&bull;</span><span>Truffle Egg Toast</span><span>&bull;</span><span>Natural Skylight Loft</span><span>&bull;</span><span>Kahl&uacute;a Chocolate Cake</span><span>&bull;</span><span>Walking Distance to Taman Mutiara MRT</span><span>&bull;</span>
+      </div>
+    </div>
+
+    <section id="highlights" class="sec">
+      <div class="wrap">
+        <span class="eyebrow">Loft Highlights</span>
+        <h2 class="sec-title">Homey First-Floor Escape in Cheras</h2>
+        <div class="fac-grid">
+          <div class="fac-card reveal"><span class="fac-idx">01</span><h3>Natural Skylight</h3><p>Bright, airy vintage shophouse loft bathed in soft morning daylight and lush greenery.</p></div>
+          <div class="fac-card reveal"><span class="fac-idx">02</span><h3>Near Taman Mutiara MRT</h3><p>Just a short stroll from the MRT station along Jalan Mutiara Barat 6.</p></div>
+          <div class="fac-card reveal"><span class="fac-idx">03</span><h3>Resident Cat</h3><p>Loved by regulars for its calm, homey warmth and resident feline companion.</p></div>
+          <div class="fac-card reveal"><span class="fac-idx">04</span><h3>Morning Best Window</h3><p>Natural skylight &amp; ceiling fans keep mornings cool and crisp from 9:00 AM.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="offerings" class="sec sec-alt">
+      <div class="wrap m-split">
+        <div class="m-sticky">
+          <span class="eyebrow">Concise Curated Menu</span>
+          <h2 class="sec-title">Specialty Brews &amp; Comfort Plates</h2>
+          <p style="color:var(--muted);">Crafted cleanly on the first floor — filter coffees, signature lattes, warm toasts, and house desserts.</p>
+          <div class="tab-row">
+            <button class="tab-btn active" data-cat="All">All</button>
+            <button class="tab-btn" data-cat="Coffee">Coffee</button>
+            <button class="tab-btn" data-cat="Brunch">Brunch</button>
+            <button class="tab-btn" data-cat="Desserts">Desserts</button>
+          </div>
+          <div class="m-sticky-photo"><img src="./gallery-1.jpg" alt="Yue Coffee Bar Dirty Latte" loading="lazy" decoding="async" /></div>
+        </div>
+        <div class="m-list">
+          <article class="m-item reveal" data-cat="Coffee">
+            <img src="./gallery-1.jpg" alt="Dirty Latte" loading="lazy" decoding="async" />
+            <div><small>Coffee</small><h3>Signature Dirty Latte</h3><p>Rich hot espresso pulled directly over chilled silky milk for velvety contrast in every sip.</p></div>
+          </article>
+          <article class="m-item reveal" data-cat="Coffee">
+            <img src="./gallery-2.jpg" alt="Single-Origin Pour-Over" loading="lazy" decoding="async" />
+            <div><small>Coffee</small><h3>Single-Origin Pour-Over &amp; Lemonade</h3><p>Hand-poured filter coffees alongside bright citrus lemonade for non-coffee drinkers.</p></div>
+          </article>
+          <article class="m-item reveal" data-cat="Brunch">
+            <img src="./gallery-3.jpg" alt="Truffle Egg Toast" loading="lazy" decoding="async" />
+            <div><small>Brunch</small><h3>Truffle Egg Toast &amp; Sourdough Cheese Toast</h3><p>Warm toasted sourdough topped with fragrant truffle scrambled eggs or melted cheese and chili flakes.</p></div>
+          </article>
+          <article class="m-item reveal" data-cat="Brunch">
+            <img src="./hero.jpg" alt="Big Breakfast" loading="lazy" decoding="async" />
+            <div><small>Brunch</small><h3>Big Breakfast Platter</h3><p>Hearty morning plate built for slow Cheras weekend catch-ups under the skylight.</p></div>
+          </article>
+          <article class="m-item reveal" data-cat="Desserts">
+            <img src="./gallery-4.jpg" alt="Kahlua Chocolate Cake & Tiramisu" loading="lazy" decoding="async" />
+            <div><small>Desserts</small><h3>Kahl&uacute;a Chocolate Cake &amp; Tiramisu</h3><p>Specialty alcoholic cakes alongside Pandan Coconut Cake and Matcha Rolls.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="space" class="sec">
+      <div class="wrap">
+        <span class="eyebrow">Our Space &amp; Atmosphere</span>
+        <h2 class="sec-title">Vintage Timber, Plants &amp; Skylight Glow</h2>
+        <div class="bento-gal">
+          <figure class="b-tile b-main gal-item reveal" data-src="./hero.jpg" data-cap="Yue Coffee Bar — Sunlit Skylight Loft"><img src="./hero.jpg" alt="Yue Coffee Bar loft" loading="lazy" decoding="async" /><figcaption>Skylight Loft</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-1.jpg" data-cap="Dirty Latte Service"><img src="./gallery-1.jpg" alt="Dirty Latte" loading="lazy" decoding="async" /><figcaption>Dirty Latte</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-2.jpg" data-cap="Filter Coffee Bar"><img src="./gallery-2.jpg" alt="Filter coffee" loading="lazy" decoding="async" /><figcaption>Pour-Over Bar</figcaption></figure>
+          <figure class="b-tile b-wide gal-item reveal" data-src="./gallery-3.jpg" data-cap="Truffle Egg & Cheese Sourdough Toasts"><img src="./gallery-3.jpg" alt="Sourdough toast" loading="lazy" decoding="async" /><figcaption>Brunch Toasts</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-4.jpg" data-cap="House Tiramisu & Cake Slices"><img src="./gallery-4.jpg" alt="House desserts" loading="lazy" decoding="async" /><figcaption>House Cakes</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-5.jpg" data-cap="Retro Shophouse Corner"><img src="./gallery-5.jpg" alt="Retro shophouse plants" loading="lazy" decoding="async" /><figcaption>Botanical Corner</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec sec-alt">
+      <div class="wrap">
+        <div class="rev-banner reveal">
+          <div>
+            <span class="eyebrow" style="color:#E8B98D;">Verified Guest Reputation</span>
+            <h2 style="font-size:1.9rem;color:#fff;margin-bottom:6px;">4.5 / 5.0 Google Rating Across 360+ Reviews</h2>
+            <p>Regulars praise Yue Coffee Bar for its calm vintage charm, signature Dirty Latte, skylight greenery, and resident cat.</p>
+          </div>
+          <a class="btn-solid" href="https://www.google.com/maps/search/?api=1&query=Yue+Coffee+Bar+46A+Jalan+Mutiara+Barat+6+Taman+Taynton+View+Cheras" target="_blank" rel="noopener">Read Live Reviews</a>
+        </div>
+        <div class="soc-grid">
+          <a class="soc-card reveal" href="https://www.instagram.com/yuecoffee/" target="_blank" rel="noopener">
+            <div class="soc-top"><span>@yuecoffee</span><span style="color:var(--acc);">Instagram</span></div>
+            <div class="soc-media"><img src="./gallery-1.jpg" alt="Dirty Latte pour" loading="lazy" decoding="async" /></div>
+            <div class="soc-body"><strong>Signature Espresso Pours</strong><p>Explore seasonal filter beans and Dirty Latte pours on @yuecoffee.</p></div>
+          </a>
+          <a class="soc-card reveal" href="https://www.instagram.com/yuecoffee/" target="_blank" rel="noopener">
+            <div class="soc-top"><span>@yuecoffee</span><span style="color:var(--acc);">Instagram</span></div>
+            <div class="soc-media"><img src="./gallery-4.jpg" alt="Cake drops" loading="lazy" decoding="async" /></div>
+            <div class="soc-body"><strong>Weekend Cake Lineup</strong><p>Follow weekly Kahl&uacute;a chocolate cake, tiramisu, and matcha roll drops.</p></div>
+          </a>
+          <a class="soc-card reveal" href="https://linktr.ee/yuecoffee" target="_blank" rel="noopener">
+            <div class="soc-top"><span>linktr.ee/yuecoffee</span><span style="color:var(--acc);">Linktree</span></div>
+            <div class="soc-media"><img src="./gallery-5.jpg" alt="Cheras cafe corner" loading="lazy" decoding="async" /></div>
+            <div class="soc-body"><strong>Loft Hours &amp; Updates</strong><p>Check holiday openings and Cheras neighborhood announcements.</p></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="press-strip">
+      <div class="wrap press-inner">
+        <span class="press-label">Featured &amp; Verified On</span>
+        <div class="press-list">
+          <div class="press-pill">Eat Drink KL</div>
+          <div class="press-pill">TheSmartLocal MY</div>
+          <div class="press-pill">Cafes in KL</div>
+          <div class="press-pill">IvyAiwei &middot; ThokohMakan</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit" class="sec">
+      <div class="wrap">
+        <span class="eyebrow">Visit &amp; Directions</span>
+        <h2 class="sec-title">Find Us in Taman Taynton View</h2>
+        <div class="dark-ribbon reveal">
+          <div class="dvr-col"><small>Address</small><strong>46A, Jalan Mutiara Barat 6, Taman Taynton View, 56000 Cheras, Kuala Lumpur</strong></div>
+          <div class="dvr-col"><small>Opening Hours</small><strong>Fri &ndash; Wed: 9:00 AM &ndash; 6:00 PM<br/>Closed Thursdays</strong></div>
+          <div class="dvr-col">
+            <small>Quick Navigation</small>
+            <div class="btn-row" style="margin-top:4px;">
+              <a class="btn-solid" href="https://waze.com/ul?q=Yue+Coffee+Bar%2C+46A+Jalan+Mutiara+Barat+6+Taman+Taynton+View+Cheras&navigate=yes" target="_blank" rel="noopener">Waze</a>
+              <a class="btn-line" style="color:#fff;border-color:rgba(255,255,255,0.4);" href="https://www.google.com/maps/search/?api=1&query=Yue+Coffee+Bar+46A+Jalan+Mutiara+Barat+6+Taman+Taynton+View+Cheras" target="_blank" rel="noopener">Maps</a>
+            </div>
+          </div>
+        </div>
+        <div class="map-wide reveal">
+          <iframe title="Map for Yue Coffee Bar" src="https://maps.google.com/maps?q=46A+Jalan+Mutiara+Barat+6+Taman+Taynton+View+56000+Kuala+Lumpur&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="sec sec-alt">
+      <div class="wrap">
+        <span class="eyebrow">Helpful Answers</span>
+        <h2 class="sec-title">Frequently Asked Questions</h2>
+        <div class="faq-list">
+          <div class="faq-item"><button class="faq-q" type="button"><span>Where is Yue Coffee Bar located?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>We are on the first floor at 46A, Jalan Mutiara Barat 6, Taman Taynton View, Cheras — within walking distance of Taman Mutiara MRT Station.</p></div></div>
+          <div class="faq-item"><button class="faq-q" type="button"><span>Which day is Yue Coffee Bar closed?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>We are closed on Thursdays and open Friday through Wednesday from 9:00 AM to 6:00 PM.</p></div></div>
+          <div class="faq-item"><button class="faq-q" type="button"><span>What are the best times to visit?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>Because our loft features a natural skylight and ceiling fans, mornings between 9:00 AM and noon offer the coolest, brightest atmosphere.</p></div></div>
+          <div class="faq-item"><button class="faq-q" type="button"><span>What are your signature menu items?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>Our Dirty Latte, single-origin pour-overs, Truffle Egg Toast, Sourdough Cheese Toast, and house cakes like Kahl&uacute;a chocolate cake and tiramisu.</p></div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot-inner">
+      <div><strong>Yue Coffee Bar</strong> &middot; 46A, Jalan Mutiara Barat 6, Taman Taynton View, 56000 Cheras, KL</div>
+      <div>Fri &ndash; Wed: 9:00 AM &ndash; 6:00 PM (Thu Closed) &middot; @yuecoffee</div>
+    </div>
+  </footer>
+
+  <div id="lbModal"><button id="lbClose" aria-label="Close">&times;</button><img id="lbImg" src="" alt="" /><div id="lbCap"></div></div>
+
+  <script>
+    window.addEventListener('scroll', () => {
+      const h = document.documentElement.scrollHeight - window.innerHeight;
+      document.getElementById('progBar').style.width = h > 0 ? (window.scrollY / h * 100) + '%' : '0%';
+    }, { passive: true });
+    const obs = new IntersectionObserver((entries) => entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); }), { threshold: 0.08 });
+    document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab-btn').forEach(x => x.classList.remove('active'));
+        btn.classList.add('active');
+        const cat = btn.dataset.cat;
+        document.querySelectorAll('[data-cat]').forEach(card => {
+          if (!card.classList.contains('tab-btn')) card.style.display = (cat === 'All' || card.dataset.cat === cat) ? '' : 'none';
+        });
+      });
+    });
+    document.querySelectorAll('.faq-q').forEach(q => q.addEventListener('click', () => q.parentElement.classList.toggle('open')));
+    const lb = document.getElementById('lbModal'), lbImg = document.getElementById('lbImg'), lbCap = document.getElementById('lbCap');
+    const IMG_FALLBACK = {
+      './hero.jpg': 'https://images.pexels.com/photos/30880092/pexels-photo-30880092.jpeg?auto=compress&cs=tinysrgb&w=1280',
+      './gallery-1.jpg': 'https://images.pexels.com/photos/6747870/pexels-photo-6747870.jpeg?auto=compress&cs=tinysrgb&w=960',
+      './gallery-2.jpg': 'https://images.pexels.com/photos/30312693/pexels-photo-30312693.jpeg?auto=compress&cs=tinysrgb&w=960',
+      './gallery-3.jpg': 'https://images.pexels.com/photos/15822363/pexels-photo-15822363.jpeg?auto=compress&cs=tinysrgb&w=960',
+      './gallery-4.jpg': 'https://images.pexels.com/photos/30741549/pexels-photo-30741549.jpeg?auto=compress&cs=tinysrgb&w=960',
+      './gallery-5.jpg': 'https://images.pexels.com/photos/30472483/pexels-photo-30472483.jpeg?auto=compress&cs=tinysrgb&w=960'
+    };
+    document.querySelectorAll('img').forEach(img => {
+      const raw = img.getAttribute('src');
+      const fb = IMG_FALLBACK[raw];
+      if (!fb) return;
+      const applyFb = () => { if (!img.dataset.fbApplied) { img.dataset.fbApplied = '1'; img.src = fb; } };
+      img.addEventListener('error', applyFb);
+      if (img.complete && img.naturalWidth === 0) applyFb();
+    });
+    document.querySelectorAll('.gal-item').forEach(item => item.addEventListener('click', () => {
+      const im = item.querySelector('img');
+      lbImg.src = (im && im.naturalWidth > 0 ? (im.currentSrc || im.src) : (IMG_FALLBACK[item.dataset.src] || item.dataset.src));
+      lbCap.textContent = item.dataset.cap;
+      lb.classList.add('open');
+    }));
+    const closeLb = () => lb.classList.remove('open');
+    document.getElementById('lbClose').addEventListener('click', closeLb);
+    lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
+    const drw = document.getElementById('hbDrawer'), bkd = document.getElementById('hbBackdrop');
+    const toggleHb = (open) => { drw.classList.toggle('open', open); bkd.classList.toggle('open', open); };
+    document.getElementById('hbOpen').addEventListener('click', () => toggleHb(true));
+    document.getElementById('hbClose').addEventListener('click', () => toggleHb(false));
+    bkd.addEventListener('click', () => toggleHb(false));
+    document.querySelectorAll('.hb-link').forEach(a => a.addEventListener('click', () => toggleHb(false)));
+  </script>
+</body>
+</html>

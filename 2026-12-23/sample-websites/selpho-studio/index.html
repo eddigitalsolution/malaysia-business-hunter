@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#F7F7F4" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="pinterest-design" content="P051 — Syvann — Monochrome + Bright Green Accents" />
+  <meta property="og:title" content="Selpho Studio | Self-Portrait &amp; Photobooth Studio, Perai, Penang" />
+  <meta property="og:description" content="5.0-star Korean-style private self-photo studio &amp; instant photobooths at Gravitas Business Park, Perai, Penang." />
+  <meta property="og:image" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-23/sample-websites/selpho-studio/hero.jpg" />
+  <meta property="og:url" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-23/sample-websites/selpho-studio/" />
+  <meta property="og:type" content="website" />
+  <title>Selpho Studio — Private Self-Photo &amp; Photobooth Studio | Perai, Penang</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#F7F7F4; --surf:#FFFFFF; --alt:#ECECE7; --ink:#111111; --muted:#4A4A48; --acc:#2CE56B; --acc-t:#111111; --bdr:#111111; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    img { display:block; max-width:100%; }
+    html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; overflow-x:clip; }
+    body { font-family:'Space Grotesk',sans-serif; background:var(--bg); color:var(--ink); line-height:1.6; overflow-x:clip; padding-bottom:env(safe-area-inset-bottom); }
+    h1,h2,h3,.brand { font-family:'Syne',sans-serif; letter-spacing:-0.03em; }
+    .wrap { width:min(1180px,92%); margin:0 auto; }
+    .progress { position:fixed; top:0; left:0; height:4px; width:0; background:var(--acc); z-index:130; }
+
+    /* Brutalist 2px Border Header */
+    .hdr { position:sticky; top:0; z-index:80; background:var(--bg); border-bottom:2px solid var(--ink); padding-top:env(safe-area-inset-top); }
+    .hdr-inner { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:12px 0; }
+    .brand { font-size:1.35rem; font-weight:800; color:var(--ink); text-decoration:none; text-transform:uppercase; white-space:nowrap; }
+    .hdr-right { display:flex; align-items:center; gap:18px; }
+    .d-nav { display:flex; gap:16px; }
+    .d-nav a { text-decoration:none; color:var(--ink); font-size:0.86rem; font-weight:700; text-transform:uppercase; }
+    .d-nav a:hover { background:var(--acc); padding:2px 6px; }
+    .cta-pill { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:10px 18px; border-radius:10px; background:var(--acc); color:var(--acc-t); border:2px solid var(--ink); box-shadow:3px 3px 0 var(--ink); font-weight:700; font-size:0.84rem; text-decoration:none; min-height:44px; flex-shrink:0; }
+    .hb-btn { display:none; width:44px; height:44px; border-radius:10px; border:2px solid var(--ink); background:var(--acc); color:var(--ink); align-items:center; justify-content:center; cursor:pointer; }
+
+    /* Brutalist Poster Hero */
+    .hero-brutal { padding:52px 0 68px; min-height:86dvh; display:flex; align-items:center; }
+    .brut-grid { display:grid; grid-template-columns:1.05fr 0.95fr; gap:32px; align-items:center; }
+    .neon-chip { display:inline-flex; align-items:center; gap:8px; padding:6px 14px; background:var(--acc); border:2px solid var(--ink); border-radius:999px; font-size:0.78rem; font-weight:700; text-transform:uppercase; margin-bottom:16px; }
+    .hero-brutal h1 { font-size:clamp(2.5rem,5.4vw,4.6rem); line-height:0.96; text-transform:uppercase; margin-bottom:18px; }
+    .hero-brutal p { color:var(--muted); font-size:1.05rem; margin-bottom:24px; max-width:520px; }
+    .btn-row { display:flex; flex-wrap:wrap; gap:12px; }
+    .btn-solid, .btn-line { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:12px 22px; border-radius:12px; font-weight:700; font-size:0.88rem; text-decoration:none; min-height:44px; cursor:pointer; border:2px solid var(--ink); box-shadow:4px 4px 0 var(--ink); transition:transform 0.15s; }
+    .btn-solid { background:var(--acc); color:var(--ink); }
+    .btn-line { background:var(--surf); color:var(--ink); }
+    .btn-solid:hover, .btn-line:hover { transform:translate(-2px,-2px); }
+    .brut-photo { border:2px solid var(--ink); border-radius:18px; overflow:hidden; box-shadow:8px 8px 0 var(--ink); background:var(--surf); }
+    .brut-photo img { width:100%; height:390px; object-fit:cover; }
+    .brut-bar { padding:16px 20px; border-top:2px solid var(--ink); display:flex; justify-content:space-between; align-items:center; font-weight:700; font-size:0.9rem; background:var(--surf); }
+
+    .marquee-wrap { overflow:hidden; border-top:2px solid var(--ink); border-bottom:2px solid var(--ink); padding:13px 0; background:var(--ink); color:#fff; }
+    .marquee-track { display:flex; gap:24px; white-space:nowrap; font-size:0.82rem; font-weight:700; text-transform:uppercase; letter-spacing:0.12em; animation:marq 25s linear infinite; }
+    .marquee-track .dot { color:var(--acc); }
+    @keyframes marq { from { transform:translateX(0); } to { transform:translateX(-33.33%); } }
+
+    .sec { padding:76px 0; }
+    .sec-alt { background:var(--alt); }
+    .eyebrow { display:inline-block; font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.14em; background:var(--acc); padding:3px 10px; border:1.5px solid var(--ink); margin-bottom:10px; }
+    .sec-title { font-size:clamp(2rem,3.8vw,3rem); line-height:1.02; text-transform:uppercase; }
+    .sec-head { display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:18px; margin-bottom:28px; }
+    .tab-row { display:flex; flex-wrap:wrap; gap:8px; }
+    .tab-btn { padding:10px 18px; border-radius:10px; border:2px solid var(--ink); background:var(--surf); color:var(--ink); font-weight:700; font-size:0.84rem; cursor:pointer; min-height:44px; }
+    .tab-btn.active { background:var(--acc); box-shadow:3px 3px 0 var(--ink); }
+
+    .pkg-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+    .pkg-card { background:var(--surf); border:2px solid var(--ink); border-radius:16px; overflow:hidden; box-shadow:5px 5px 0 var(--ink); }
+    .pkg-thumb { height:200px; overflow:hidden; border-bottom:2px solid var(--ink); }
+    .pkg-thumb img { width:100%; height:100%; object-fit:cover; }
+    .pkg-body { padding:20px; }
+    .pkg-body h3 { font-size:1.25rem; margin-bottom:6px; }
+    .pkg-body p { color:var(--muted); font-size:0.9rem; }
+
+    .fac-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:18px; margin-top:24px; }
+    .fac-card { background:var(--surf); border:2px solid var(--ink); border-radius:16px; padding:22px; box-shadow:4px 4px 0 var(--ink); }
+    .fac-card h3 { font-size:1.15rem; margin:10px 0 6px; }
+    .fac-card p { color:var(--muted); font-size:0.88rem; }
+
+    .bento-gal { display:grid; grid-template-columns:repeat(4,1fr); grid-auto-rows:200px; gap:16px; margin-top:24px; }
+    .b-tile { position:relative; border-radius:16px; overflow:hidden; cursor:zoom-in; border:2px solid var(--ink); box-shadow:4px 4px 0 var(--ink); }
+    .b-main { grid-column:span 2; grid-row:span 2; }
+    .b-wide { grid-column:span 2; }
+    .b-tile img { width:100%; height:100%; object-fit:cover; transition:transform 0.4s; }
+    .b-tile:hover img { transform:scale(1.06); }
+    .b-tile figcaption { position:absolute; bottom:10px; left:10px; padding:5px 12px; border-radius:8px; background:var(--ink); color:var(--acc); font-size:0.76rem; font-weight:700; }
+
+    .rev-box { background:var(--ink); color:#fff; border-radius:18px; padding:28px; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:18px; margin-bottom:28px; }
+    .soc-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+    .soc-card { background:var(--surf); border:2px solid var(--ink); border-radius:16px; overflow:hidden; text-decoration:none; color:var(--ink); box-shadow:4px 4px 0 var(--ink); display:flex; flex-direction:column; }
+    .soc-top { display:flex; justify-content:space-between; padding:12px 16px; border-bottom:2px solid var(--ink); font-size:0.78rem; font-weight:700; background:var(--bg); }
+    .soc-media { aspect-ratio:4/3; overflow:hidden; }
+    .soc-media img { width:100%; height:100%; object-fit:cover; }
+    .soc-body { padding:16px; }
+    .soc-body p { color:var(--muted); font-size:0.88rem; margin-top:4px; }
+
+    .press-strip { padding:24px 0; border-top:2px solid var(--ink); border-bottom:2px solid var(--ink); background:var(--surf); }
+    .press-inner { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px; }
+    .press-pill { padding:7px 14px; border:2px solid var(--ink); border-radius:8px; font-size:0.82rem; font-weight:700; background:var(--bg); }
+
+    .loc-stage { position:relative; border-radius:18px; overflow:hidden; border:2px solid var(--ink); box-shadow:6px 6px 0 var(--ink); min-height:420px; }
+    .loc-stage iframe { width:100%; height:420px; border:0; display:block; }
+    .loc-card { position:absolute; top:22px; left:22px; width:min(390px,calc(100% - 44px)); background:var(--surf); border:2px solid var(--ink); border-radius:16px; padding:22px; box-shadow:5px 5px 0 var(--ink); }
+
+    .book-box { background:var(--surf); border:2px solid var(--ink); border-radius:20px; padding:34px; box-shadow:6px 6px 0 var(--ink); display:grid; grid-template-columns:1fr 1fr; gap:28px; align-items:center; }
+    .wa-form { display:grid; gap:12px; }
+    .wa-form input, .wa-form select, .wa-form textarea { width:100%; padding:12px 14px; border-radius:10px; border:2px solid var(--ink); background:var(--bg); color:var(--ink); font-family:inherit; font-size:16px; }
+
+    .faq-list { display:grid; gap:12px; max-width:860px; margin-top:24px; }
+    .faq-item { background:var(--surf); border:2px solid var(--ink); border-radius:14px; overflow:hidden; }
+    .faq-q { width:100%; display:flex; justify-content:space-between; align-items:center; gap:16px; padding:18px 20px; background:none; border:none; color:var(--ink); font-family:inherit; font-size:1rem; font-weight:700; text-align:left; cursor:pointer; min-height:44px; }
+    .faq-a { max-height:0; overflow:hidden; transition:max-height 0.25s ease; padding:0 20px; color:var(--muted); font-size:0.94rem; }
+    .faq-item.open .faq-a { max-height:220px; padding:0 20px 18px; }
+
+    footer { padding:40px 0 48px; border-top:2px solid var(--ink); color:var(--muted); font-size:0.88rem; }
+    .foot-inner { display:flex; flex-wrap:wrap; justify-content:space-between; gap:16px; }
+
+    #lbModal { position:fixed; inset:0; background:rgba(0,0,0,0.92); z-index:200; display:none; align-items:center; justify-content:center; padding:24px; flex-direction:column; gap:14px; }
+    #lbModal.open { display:flex; }
+    #lbModal img { max-height:80vh; border-radius:12px; border:2px solid var(--acc); }
+    #lbCap { color:#fff; font-size:0.95rem; }
+    #lbClose { position:absolute; top:20px; right:20px; width:44px; height:44px; border-radius:50%; border:none; background:var(--acc); color:var(--ink); font-size:1.4rem; cursor:pointer; font-weight:700; }
+
+    #hbBackdrop { position:fixed; inset:0; background:rgba(0,0,0,0.55); z-index:140; display:none; }
+    #hbBackdrop.open { display:block; }
+    #hbDrawer { position:fixed; top:0; right:-100%; width:min(320px,86vw); height:100dvh; background:var(--surf); color:var(--ink); z-index:150; padding:24px; transition:right 0.28s ease; display:flex; flex-direction:column; gap:16px; border-left:2px solid var(--ink); }
+    #hbDrawer.open { right:0; }
+    #hbDrawer a { color:var(--ink); text-decoration:none; font-size:1.05rem; font-weight:700; padding:10px 0; border-bottom:2px solid var(--alt); min-height:44px; display:flex; align-items:center; }
+
+    .reveal { opacity:0; transform:translateY(18px); transition:opacity 0.5s ease, transform 0.5s ease; }
+    .reveal.in { opacity:1; transform:none; }
+
+    @media (max-width:920px) {
+      .brut-grid, .pkg-grid, .fac-grid, .soc-grid, .book-box { grid-template-columns:1fr; }
+      .bento-gal { grid-template-columns:1fr 1fr; grid-auto-rows:180px; }
+      .b-main, .b-wide { grid-column:span 2; grid-row:span 1; }
+      .loc-card { position:static; width:100%; border-radius:0; border:none; border-top:2px solid var(--ink); box-shadow:none; }
+      .loc-stage iframe { height:280px; }
+    }
+    @media (max-width:920px) { .d-nav, .cta-pill, .hdr-loc, .wa-float { display:none !important; } .hb-btn { display:inline-flex !important; } }
+  </style>
+</head>
+<body>
+  <div class="progress" id="progBar"></div>
+  <header class="hdr">
+    <div class="wrap hdr-inner">
+      <a class="brand" href="#">Selpho Studio</a>
+      <div class="hdr-right">
+        <nav class="d-nav">
+          <a href="#offerings">Packages</a>
+          <a href="#studio">Studio</a>
+          <a href="#highlights">Perks</a>
+          <a href="#visit">Location</a>
+          <a href="#book">Book</a>
+        </nav>
+        <a class="cta-pill" href="https://wa.me/60173722449?text=Hi+Selpho+Studio%2C+I+would+like+to+book+a+self-photo+slot." target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          <span>Book Slot</span>
+        </a>
+        <button class="hb-btn" id="hbOpen" aria-label="Open menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="hbBackdrop"></div>
+  <aside id="hbDrawer">
+    <div style="display:flex;justify-content:space-between;align-items:center;">
+      <strong class="brand">Selpho Studio</strong>
+      <button id="hbClose" aria-label="Close menu" style="width:44px;height:44px;border-radius:10px;border:2px solid var(--ink);background:var(--acc);color:var(--ink);font-size:1.3rem;cursor:pointer;font-weight:700;">&times;</button>
+    </div>
+    <a href="#offerings" class="hb-link">Packages</a>
+    <a href="#studio" class="hb-link">Studio &amp; Props</a>
+    <a href="#highlights" class="hb-link">Studio Perks</a>
+    <a href="#visit" class="hb-link">Location &amp; Waze</a>
+    <a href="#book" class="hb-link">Book Slot</a>
+    <a class="btn-solid" style="margin-top:auto;" href="https://wa.me/60173722449?text=Hi+Selpho+Studio%2C+I+would+like+to+book+a+self-photo+slot." target="_blank" rel="noopener">WhatsApp +60 17-372 2449</a>
+  </aside>
+
+  <main>
+    <section class="hero-brutal">
+      <div class="wrap brut-grid">
+        <div>
+          <span class="neon-chip">5.0&#9733; Rated &middot; Gravitas Business Park, Perai</span>
+          <h1>Click Your Own Studio Portraits.</h1>
+          <p>Private Korean-style self-photo rooms and instant photobooths opposite Mydin Jalan Baru — equipped with studio strobes, handheld wireless remote clickers, cute props, and instant prints.</p>
+          <div class="btn-row">
+            <a class="btn-solid" href="#book">Reserve Studio Slot</a>
+            <a class="btn-line" href="https://linktr.ee/Selphostudio" target="_blank" rel="noopener">Linktree &amp; Rates</a>
+          </div>
+        </div>
+        <div class="brut-photo">
+          <img src="./hero.jpg" alt="Selpho Studio self-portrait lighting and remote shutter setup in Perai, Penang" />
+          <div class="brut-bar">
+            <span>Gravitas Business Park &middot; Perai</span>
+            <span style="background:var(--acc);padding:4px 10px;border:1.5px solid var(--ink);border-radius:6px;">300+ Reviews</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee-wrap">
+      <div class="marquee-track">
+        <span>Private Self-Portrait Rooms</span><span class="dot">&bull;</span><span>Handheld Wireless Clicker</span><span class="dot">&bull;</span><span>Instant Photo-Strip Booth</span><span class="dot">&bull;</span><span>Graduation &amp; Birthday Props</span><span class="dot">&bull;</span><span>5.0&#9733; Across 300+ Reviews</span><span class="dot">&bull;</span>
+        <span>Private Self-Portrait Rooms</span><span class="dot">&bull;</span><span>Handheld Wireless Clicker</span><span class="dot">&bull;</span><span>Instant Photo-Strip Booth</span><span class="dot">&bull;</span><span>Graduation &amp; Birthday Props</span><span class="dot">&bull;</span><span>5.0&#9733; Across 300+ Reviews</span><span class="dot">&bull;</span>
+      </div>
+    </div>
+
+    <section id="offerings" class="sec">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="eyebrow">Sessions &amp; Booths</span>
+            <h2 class="sec-title">Zero Awkwardness. All Vibes.</h2>
+          </div>
+          <div class="tab-row">
+            <button class="tab-btn active" data-cat="All">All</button>
+            <button class="tab-btn" data-cat="Self-Photo">Self-Photo</button>
+            <button class="tab-btn" data-cat="Photobooth">Photobooth</button>
+            <button class="tab-btn" data-cat="Occasions">Occasions</button>
+          </div>
+        </div>
+        <div class="pkg-grid">
+          <article class="pkg-card reveal" data-cat="Self-Photo">
+            <div class="pkg-thumb"><img src="./gallery-1.jpg" alt="15 to 30 Minute Self Portrait Room" loading="lazy" decoding="async" /></div>
+            <div class="pkg-body"><h3>Timed Self-Portrait Sessions</h3><p>Private 15&ndash;30 minute enclosed room shoots with unlimited clicks via wireless remote shutter.</p></div>
+          </article>
+          <article class="pkg-card reveal" data-cat="Photobooth">
+            <div class="pkg-thumb"><img src="./gallery-2.jpg" alt="Instant Photo-Strip Machine" loading="lazy" decoding="async" /></div>
+            <div class="pkg-body"><h3>Instant Photo-Strip Booths</h3><p>Quick high-clarity Korean photobooth strips ready in minutes with digital soft copies.</p></div>
+          </article>
+          <article class="pkg-card reveal" data-cat="Occasions">
+            <div class="pkg-thumb"><img src="./gallery-3.jpg" alt="Graduation and Birthday Props" loading="lazy" decoding="async" /></div>
+            <div class="pkg-body"><h3>Graduation &amp; Birthday Themes</h3><p>Student-friendly packages with seasonal banners, floral props, eyewear, headbands, and stools.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="highlights" class="sec sec-alt">
+      <div class="wrap">
+        <span class="eyebrow">Studio Perks</span>
+        <h2 class="sec-title">Why Penang Guests Rate Us 5.0&#9733;</h2>
+        <div class="fac-grid">
+          <div class="fac-card reveal"><strong style="color:var(--ink);">01</strong><h3>Total Room Privacy</h3><p>Shoot couples, friends, or solo portraits freely without a photographer watching.</p></div>
+          <div class="fac-card reveal"><strong style="color:var(--ink);">02</strong><h3>Pro Strobe Clarity</h3><p>Calibrated studio softboxes and backdrops deliver crisp, flattering skin tones.</p></div>
+          <div class="fac-card reveal"><strong style="color:var(--ink);">03</strong><h3>Complimentary Drinks</h3><p>Guests love our warm, helpful crew and complimentary drinks while waiting for prints.</p></div>
+          <div class="fac-card reveal"><strong style="color:var(--ink);">04</strong><h3>Pocket-Friendly Rates</h3><p>Transparent student, couple, and group pricing right opposite Mydin Jalan Baru.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="studio" class="sec">
+      <div class="wrap">
+        <span class="eyebrow">Our Space &amp; Props</span>
+        <h2 class="sec-title">Inside Gravitas Business Park</h2>
+        <div class="bento-gal">
+          <figure class="b-tile b-main gal-item reveal" data-src="./hero.jpg" data-cap="Selpho Studio — Private Self-Portrait Room"><img src="./hero.jpg" alt="Selpho Studio room" loading="lazy" decoding="async" /><figcaption>Main Shooting Room</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-1.jpg" data-cap="Studio Softbox Lighting"><img src="./gallery-1.jpg" alt="Studio strobe lighting" loading="lazy" decoding="async" /><figcaption>Pro Strobe Setup</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-2.jpg" data-cap="Instant Photo Strips"><img src="./gallery-2.jpg" alt="Instant photo strips" loading="lazy" decoding="async" /><figcaption>Instant Prints</figcaption></figure>
+          <figure class="b-tile b-wide gal-item reveal" data-src="./gallery-3.jpg" data-cap="Graduation, Headband & Floral Props"><img src="./gallery-3.jpg" alt="Props rack" loading="lazy" decoding="async" /><figcaption>Curated Props Bar</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-4.jpg" data-cap="Couple & Group Portrait Framing"><img src="./gallery-4.jpg" alt="Couple self portrait" loading="lazy" decoding="async" /><figcaption>Couple &amp; Group</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-5.jpg" data-cap="Print Selection & Waiting Lounge"><img src="./gallery-5.jpg" alt="Print lounge" loading="lazy" decoding="async" /><figcaption>Selection Lounge</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec sec-alt">
+      <div class="wrap">
+        <div class="rev-box reveal">
+          <div>
+            <span class="eyebrow" style="color:var(--ink);">Verified Rating</span>
+            <h2 style="font-size:1.85rem;color:#fff;margin-top:8px;">5.0 / 5.0 Stars Across 300+ Reviews</h2>
+            <p style="color:rgba(255,255,255,0.82);margin-top:6px;">Highlighted on BoothBeacon &amp; Lemon8 MY for crisp prints, clean rooms, cute props, and friendly staff.</p>
+          </div>
+          <a class="btn-solid" href="https://www.google.com/maps/search/?api=1&query=Selpho+Studio+Gravitas+Business+Park+Perai+Penang" target="_blank" rel="noopener">Read Live Reviews</a>
+        </div>
+        <div class="soc-grid">
+          <a class="soc-card reveal" href="https://www.instagram.com/selphostudio/" target="_blank" rel="noopener">
+            <div class="soc-top"><span>@selphostudio</span><span>Instagram</span></div>
+            <div class="soc-media"><img src="./gallery-3.jpg" alt="Pose ideas and props" loading="lazy" decoding="async" /></div>
+            <div class="soc-body"><strong>Seasonal Backdrop Drops</strong><p>Check latest backdrop colors and promo packages on Instagram.</p></div>
+          </a>
+          <a class="soc-card reveal" href="https://www.tiktok.com/@selphostudio" target="_blank" rel="noopener">
+            <div class="soc-top"><span>@selphostudio</span><span>TikTok</span></div>
+            <div class="soc-media"><img src="./gallery-4.jpg" alt="Graduation pose reels" loading="lazy" decoding="async" /></div>
+            <div class="soc-body"><strong>Pose Inspo &amp; Convocation Reels</strong><p>Watch real customer pose guides and graduation studio clips.</p></div>
+          </a>
+          <a class="soc-card reveal" href="https://linktr.ee/Selphostudio" target="_blank" rel="noopener">
+            <div class="soc-top"><span>linktr.ee/Selphostudio</span><span>Linktree</span></div>
+            <div class="soc-media"><img src="./gallery-5.jpg" alt="Studio booking link" loading="lazy" decoding="async" /></div>
+            <div class="soc-body"><strong>Quick Slot &amp; Rate Hub</strong><p>Access WhatsApp booking and directions in one tap.</p></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="press-strip">
+      <div class="wrap press-inner">
+        <span style="font-weight:700;text-transform:uppercase;font-size:0.78rem;">Featured &amp; Verified On</span>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;">
+          <div class="press-pill">BoothBeacon (5.0&#9733; &middot; 300+)</div>
+          <div class="press-pill">Lemon8 Malaysia</div>
+          <div class="press-pill">Joelin.cc Penang Guide</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit" class="sec">
+      <div class="wrap">
+        <span class="eyebrow">Directions</span>
+        <h2 class="sec-title" style="margin-bottom:24px;">Gravitas Business Park, Perai</h2>
+        <div class="loc-stage reveal">
+          <iframe title="Map for Selpho Studio" src="https://maps.google.com/maps?q=Gravitas+Business+Park+Lorong+Pauh+Jaya+1%2F3+13700+Perai+Penang&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <div class="loc-card">
+            <h3 style="font-size:1.35rem;margin-bottom:8px;">Selpho Studio</h3>
+            <p style="font-size:0.9rem;color:var(--muted);margin-bottom:10px;">B1-03-08 (Level 3), Gravitas Business Park, Lorong Pauh Jaya 1/3, Taman Pauh Jaya, 13700 Perai, Penang (Opposite Mydin Jalan Baru)</p>
+            <p style="font-size:0.86rem;font-weight:700;margin-bottom:14px;">Approx. 11:00 AM &ndash; 6:00 PM &middot; WhatsApp +60 17-372 2449 to confirm slot</p>
+            <div class="btn-row">
+              <a class="btn-solid" href="https://waze.com/ul?q=Selpho+Studio+Gravitas+Business+Park+Perai+Penang&navigate=yes" target="_blank" rel="noopener">Waze</a>
+              <a class="btn-line" href="https://www.google.com/maps/search/?api=1&query=Selpho+Studio+Gravitas+Business+Park+Perai+Penang" target="_blank" rel="noopener">Google Maps</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="book" class="sec sec-alt">
+      <div class="wrap book-box reveal">
+        <div>
+          <span class="eyebrow">Instant Booking</span>
+          <h2 class="sec-title" style="margin-bottom:12px;">Reserve Your Studio Slot</h2>
+          <p style="color:var(--muted);">Send your preferred session type, date, and group size directly to Selpho Studio via WhatsApp (+60 17-372 2449).</p>
+        </div>
+        <form class="wa-form" id="waForm">
+          <input id="fName" type="text" placeholder="Your Name" required />
+          <select id="fTopic">
+            <option value="Self-Portrait Room (15-30 min)">Self-Portrait Room (15&ndash;30 min)</option>
+            <option value="Graduation / Birthday Shoot">Graduation / Birthday Shoot</option>
+            <option value="Instant Photobooth Session">Instant Photobooth Session</option>
+          </select>
+          <input id="fNote" type="text" placeholder="Preferred date, time &amp; pax (e.g. Sat 3pm, 2 pax)" required />
+          <button class="btn-solid" type="submit">Send Slot Inquiry on WhatsApp</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="faq" class="sec">
+      <div class="wrap">
+        <span class="eyebrow">FAQ</span>
+        <h2 class="sec-title">Quick Studio Answers</h2>
+        <div class="faq-list">
+          <div class="faq-item"><button class="faq-q" type="button"><span>Where exactly is Selpho Studio in Penang?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>We are at B1-03-08 (Level 3), Gravitas Business Park, Lorong Pauh Jaya 1/3, Permatang Pauh, Perai — right opposite Mydin Jalan Baru.</p></div></div>
+          <div class="faq-item"><button class="faq-q" type="button"><span>How does the self-photo studio work?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>You enter a private studio room with pro strobe lights, a backdrop, props, and a handheld wireless clicker remote to snap unlimited shots during your timed slot.</p></div></div>
+          <div class="faq-item"><button class="faq-q" type="button"><span>Do I need to book before walking in?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>WhatsApp +60 17-372 2449 or message @selphostudio on Instagram before visiting so we can confirm room availability.</p></div></div>
+          <div class="faq-item"><button class="faq-q" type="button"><span>Are props included?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>Yes — headbands, sunglasses, flowers, stools, and celebration props are available on site.</p></div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot-inner">
+      <div><strong>Selpho Studio</strong> &middot; B1-03-08 (Level 3), Gravitas Business Park, Taman Pauh Jaya, 13700 Perai, Penang</div>
+      <div>+60 17-372 2449 &middot; @selphostudio</div>
+    </div>
+  </footer>
+
+  <div id="lbModal"><button id="lbClose" aria-label="Close">&times;</button><img id="lbImg" src="" alt="" /><div id="lbCap"></div></div>
+
+  <script>
+    window.addEventListener('scroll', () => {
+      const h = document.documentElement.scrollHeight - window.innerHeight;
+      document.getElementById('progBar').style.width = h > 0 ? (window.scrollY / h * 100) + '%' : '0%';
+    }, { passive: true });
+    const obs = new IntersectionObserver((entries) => entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); }), { threshold: 0.08 });
+    document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab-btn').forEach(x => x.classList.remove('active'));
+        btn.classList.add('active');
+        const cat = btn.dataset.cat;
+        document.querySelectorAll('[data-cat]').forEach(card => {
+          if (!card.classList.contains('tab-btn')) card.style.display = (cat === 'All' || card.dataset.cat === cat) ? '' : 'none';
+        });
+      });
+    });
+    document.querySelectorAll('.faq-q').forEach(q => q.addEventListener('click', () => q.parentElement.classList.toggle('open')));
+    const lb = document.getElementById('lbModal'), lbImg = document.getElementById('lbImg'), lbCap = document.getElementById('lbCap');
+    const IMG_FALLBACK = {
+      './hero.jpg': 'https://images.pexels.com/photos/30332804/pexels-photo-30332804.jpeg?auto=compress&cs=tinysrgb&w=1280',
+      './gallery-1.jpg': 'https://images.pexels.com/photos/29708251/pexels-photo-29708251.jpeg?auto=compress&cs=tinysrgb&w=960',
+      './gallery-2.jpg': 'https://images.pexels.com/photos/7170875/pexels-photo-7170875.jpeg?auto=compress&cs=tinysrgb&w=960',
+      './gallery-3.jpg': 'https://images.pexels.com/photos/34921744/pexels-photo-34921744.jpeg?auto=compress&cs=tinysrgb&w=960',
+      './gallery-4.jpg': 'https://images.pexels.com/photos/8089669/pexels-photo-8089669.jpeg?auto=compress&cs=tinysrgb&w=960',
+      './gallery-5.jpg': 'https://images.unsplash.com/photo-1591965293284-79d4586f4520?auto=format&fit=crop&w=960&q=75'
+    };
+    document.querySelectorAll('img').forEach(img => {
+      const raw = img.getAttribute('src');
+      const fb = IMG_FALLBACK[raw];
+      if (!fb) return;
+      const applyFb = () => { if (!img.dataset.fbApplied) { img.dataset.fbApplied = '1'; img.src = fb; } };
+      img.addEventListener('error', applyFb);
+      if (img.complete && img.naturalWidth === 0) applyFb();
+    });
+    document.querySelectorAll('.gal-item').forEach(item => item.addEventListener('click', () => {
+      const im = item.querySelector('img');
+      lbImg.src = (im && im.naturalWidth > 0 ? (im.currentSrc || im.src) : (IMG_FALLBACK[item.dataset.src] || item.dataset.src));
+      lbCap.textContent = item.dataset.cap;
+      lb.classList.add('open');
+    }));
+    const closeLb = () => lb.classList.remove('open');
+    document.getElementById('lbClose').addEventListener('click', closeLb);
+    lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
+    const drw = document.getElementById('hbDrawer'), bkd = document.getElementById('hbBackdrop');
+    const toggleHb = (open) => { drw.classList.toggle('open', open); bkd.classList.toggle('open', open); };
+    document.getElementById('hbOpen').addEventListener('click', () => toggleHb(true));
+    document.getElementById('hbClose').addEventListener('click', () => toggleHb(false));
+    bkd.addEventListener('click', () => toggleHb(false));
+    document.querySelectorAll('.hb-link').forEach(a => a.addEventListener('click', () => toggleHb(false)));
+    document.getElementById('waForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const msg = `Hi Selpho Studio, my name is ${document.getElementById('fName').value}. Session: ${document.getElementById('fTopic').value}. Details: ${document.getElementById('fNote').value}`;
+      window.open(`https://wa.me/60173722449?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+    });
+  </script>
+</body>
+</html>

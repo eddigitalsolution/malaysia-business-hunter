@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#FAF5EC" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="pinterest-design" content="P103 — Welcome To Our Cafe Homepage — Warm Cream & Espresso Split Cover" />
+  <meta property="og:title" content="HeyDay Cafe | Dataran Sunway, Kota Damansara" />
+  <meta property="og:description" content="4.7-star Kota Damansara upstairs cafe serving Salmon Supreme Don, Japanese curry, gourmet bagels & specialty coffee." />
+  <meta property="og:image" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-25/sample-websites/heyday-cafe/hero.jpg" />
+  <meta property="og:url" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-25/sample-websites/heyday-cafe/" />
+  <meta property="og:type" content="website" />
+  <title>HeyDay Cafe — Brunch, Rice Bowls &amp; Bagels | Kota Damansara, PJ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#FAF5EC; --surf:#FFFFFF; --alt:#F0E6D6; --ink:#261811; --muted:#685549; --acc:#B85A3A; --acc-t:#FFFFFF; --bdr:rgba(38,24,17,0.13); }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    img { display:block; max-width:100%; }
+    html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; overflow-x:clip; }
+    body { font-family:'Plus Jakarta Sans',sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; overflow-x:clip; padding-bottom:env(safe-area-inset-bottom); }
+    h1,h2,h3,.brand { font-family:'Fraunces',Georgia,serif; font-weight:400; letter-spacing:-0.02em; }
+    .wrap { width:min(1180px,92%); margin:0 auto; }
+    .progress { position:fixed; top:0; left:0; height:3px; width:0; background:var(--acc); z-index:140; }
+
+    /* Left-Brand + Inline Pill Sticky Navbar */
+    .hdr { position:sticky; top:0; z-index:80; background:rgba(250,245,236,0.92); backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px); border-bottom:1px solid var(--bdr); padding-top:env(safe-area-inset-top); }
+    .hdr-inner { display:flex; align-items:center; justify-content:space-between; gap:18px; padding:14px 0; }
+    .brand { font-size:1.55rem; color:var(--ink); text-decoration:none; white-space:nowrap; }
+    .d-nav { display:flex; gap:22px; align-items:center; }
+    .d-nav a { text-decoration:none; color:var(--ink); font-size:0.88rem; font-weight:600; opacity:0.84; }
+    .d-nav a:hover { opacity:1; color:var(--acc); }
+    .cta-pill { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:10px 18px; border-radius:999px; background:var(--acc); color:var(--acc-t); font-weight:600; font-size:0.85rem; text-decoration:none; min-height:44px; flex-shrink:0; }
+    .hb-btn { display:none; width:44px; height:44px; border-radius:12px; border:1px solid var(--bdr); background:var(--surf); color:var(--ink); align-items:center; justify-content:center; cursor:pointer; }
+
+    /* Split Cream & Roast Cover Hero */
+    .hero-cover { padding:54px 0 72px; }
+    .cover-grid { display:grid; grid-template-columns:1.05fr 0.95fr; gap:40px; align-items:center; }
+    .eyebrow { display:inline-flex; align-items:center; gap:8px; font-size:0.76rem; font-weight:700; text-transform:uppercase; letter-spacing:0.16em; color:var(--acc); margin-bottom:14px; }
+    .cover-grid h1 { font-size:clamp(2.8rem,5.4vw,4.7rem); line-height:0.99; margin-bottom:18px; }
+    .cover-lead { color:var(--muted); font-size:1.04rem; max-width:500px; margin-bottom:26px; }
+    .btn-row { display:flex; flex-wrap:wrap; gap:12px; margin-bottom:28px; }
+    .btn-solid, .btn-line { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:12px 22px; border-radius:999px; font-weight:600; font-size:0.9rem; text-decoration:none; min-height:44px; cursor:pointer; }
+    .btn-solid { background:var(--acc); color:var(--acc-t); }
+    .btn-line { background:transparent; color:var(--ink); border:1.5px solid var(--ink); }
+    .stat-strip { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; padding-top:20px; border-top:1px solid var(--bdr); }
+    .stat-strip small { display:block; font-size:0.72rem; text-transform:uppercase; letter-spacing:0.1em; color:var(--acc); font-weight:700; }
+    .stat-strip strong { font-size:1rem; }
+    .cover-media { position:relative; }
+    .cover-photo { border-radius:28px; overflow:hidden; border:1px solid var(--bdr); box-shadow:0 26px 56px rgba(38,24,17,0.12); aspect-ratio:4/5; }
+    .cover-photo img { width:100%; height:100%; object-fit:cover; }
+    .float-rating { position:absolute; bottom:22px; left:-18px; background:var(--ink); color:#FAF5EC; padding:16px 20px; border-radius:20px; box-shadow:0 14px 30px rgba(0,0,0,0.2); }
+    .float-rating strong { font-family:'Fraunces',serif; font-size:1.5rem; font-weight:400; display:block; }
+    .float-rating span { font-size:0.8rem; color:rgba(250,245,236,0.8); }
+
+    /* Marquee */
+    .marquee-wrap { overflow:hidden; border-top:1px solid var(--bdr); border-bottom:1px solid var(--bdr); padding:14px 0; background:var(--alt); }
+    .marquee-track { display:flex; gap:24px; white-space:nowrap; font-size:0.82rem; font-weight:700; text-transform:uppercase; letter-spacing:0.14em; animation:marq 28s linear infinite; }
+    @keyframes marq { from { transform:translateX(0); } to { transform:translateX(-33.33%); } }
+
+    .sec { padding:78px 0; }
+    .sec-alt { background:var(--alt); }
+    .sec-head { display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:18px; margin-bottom:32px; }
+    .sec-title { font-size:clamp(2.1rem,4vw,3.15rem); line-height:1.05; }
+    .tab-row { display:flex; flex-wrap:wrap; gap:8px; }
+    .tab-btn { padding:10px 18px; border-radius:999px; border:1px solid var(--bdr); background:var(--surf); color:var(--ink); font-weight:600; font-size:0.85rem; cursor:pointer; min-height:44px; }
+    .tab-btn.active { background:var(--acc); color:var(--acc-t); border-color:var(--acc); }
+
+    /* Numbered Horizontal Editorial Menu Rows */
+    .menu-rows { display:grid; grid-template-columns:repeat(2,1fr); gap:18px; }
+    .menu-row { display:grid; grid-template-columns:132px 1fr; gap:18px; align-items:center; background:var(--surf); border:1px solid var(--bdr); border-radius:20px; padding:14px; transition:transform 0.22s; }
+    .menu-row:hover { transform:translateY(-3px); border-color:var(--acc); }
+    .menu-row img { width:132px; height:120px; object-fit:cover; border-radius:14px; }
+    .menu-num { font-size:0.74rem; font-weight:700; text-transform:uppercase; letter-spacing:0.12em; color:var(--acc); display:block; margin-bottom:4px; }
+    .menu-row h3 { font-size:1.35rem; margin-bottom:4px; }
+    .menu-row p { color:var(--muted); font-size:0.88rem; }
+
+    /* Bento Space Gallery */
+    .bento-gal { display:grid; grid-template-columns:repeat(4,1fr); grid-auto-rows:205px; gap:16px; }
+    .b-tile { position:relative; border-radius:22px; overflow:hidden; cursor:zoom-in; border:1px solid var(--bdr); }
+    .b-main { grid-column:span 2; grid-row:span 2; }
+    .b-wide { grid-column:span 2; }
+    .b-tile img { width:100%; height:100%; object-fit:cover; transition:transform 0.4s; }
+    .b-tile:hover img { transform:scale(1.06); }
+    .b-tile figcaption { position:absolute; bottom:12px; left:12px; padding:5px 12px; border-radius:999px; background:rgba(38,24,17,0.84); color:#fff; font-size:0.76rem; font-weight:600; }
+
+    /* Press & Reviews */
+    .press-strip { padding:24px 0; border-top:1px solid var(--bdr); border-bottom:1px solid var(--bdr); background:var(--surf); }
+    .press-inner { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; }
+    .press-list { display:flex; flex-wrap:wrap; gap:10px; }
+    .press-pill { padding:8px 15px; border-radius:999px; background:var(--bg); border:1px solid var(--bdr); font-size:0.84rem; font-weight:600; }
+
+    .rev-band { background:var(--ink); color:#FAF5EC; border-radius:26px; padding:34px; display:grid; grid-template-columns:1.2fr 0.8fr; gap:24px; align-items:center; margin-bottom:34px; }
+    .rev-band h3 { font-size:1.8rem; margin-bottom:6px; }
+    .rev-band p { color:rgba(250,245,236,0.78); }
+
+    .fac-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; }
+    .fac-card { background:var(--surf); border:1px solid var(--bdr); border-radius:18px; padding:22px; }
+    .fac-card small { font-weight:700; color:var(--acc); text-transform:uppercase; letter-spacing:0.12em; display:block; margin-bottom:8px; }
+    .fac-card h3 { font-size:1.25rem; margin-bottom:6px; }
+    .fac-card p { color:var(--muted); font-size:0.88rem; }
+
+    .soc-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+    .soc-card { background:var(--surf); border:1px solid var(--bdr); border-radius:20px; overflow:hidden; text-decoration:none; color:var(--ink); display:flex; flex-direction:column; transition:transform 0.22s; }
+    .soc-card:hover { transform:translateY(-4px); border-color:var(--acc); }
+    .soc-top { display:flex; justify-content:space-between; padding:12px 16px; border-bottom:1px solid var(--bdr); font-size:0.78rem; font-weight:700; }
+    .soc-media { aspect-ratio:4/3; overflow:hidden; }
+    .soc-media img { width:100%; height:100%; object-fit:cover; }
+    .soc-body { padding:16px; }
+    .soc-body p { color:var(--muted); font-size:0.88rem; margin-top:4px; }
+
+    /* Split 50/50 Location */
+    .loc-split { display:grid; grid-template-columns:1fr 1fr; border-radius:24px; overflow:hidden; border:1px solid var(--bdr); background:var(--ink); color:#FAF5EC; }
+    .loc-card { padding:34px; display:flex; flex-direction:column; justify-content:center; gap:14px; }
+    .loc-card p { color:rgba(250,245,236,0.8); font-size:0.94rem; }
+    .loc-split iframe { width:100%; height:100%; min-height:380px; border:0; display:block; }
+
+    .faq-list { display:grid; gap:12px; max-width:860px; }
+    .faq-item { background:var(--surf); border:1px solid var(--bdr); border-radius:16px; overflow:hidden; }
+    .faq-q { width:100%; display:flex; justify-content:space-between; align-items:center; gap:16px; padding:18px 20px; background:none; border:none; color:var(--ink); font-family:inherit; font-size:1rem; font-weight:600; text-align:left; cursor:pointer; min-height:44px; }
+    .faq-a { max-height:0; overflow:hidden; transition:max-height 0.25s ease; padding:0 20px; color:var(--muted); font-size:0.94rem; }
+    .faq-item.open .faq-a { max-height:200px; padding:0 20px 18px; }
+
+    footer { padding:40px 0 48px; border-top:1px solid var(--bdr); color:var(--muted); font-size:0.88rem; }
+    .foot-inner { display:flex; flex-wrap:wrap; justify-content:space-between; gap:16px; }
+
+    #lbModal { position:fixed; inset:0; background:rgba(20,14,10,0.92); z-index:200; display:none; align-items:center; justify-content:center; padding:24px; flex-direction:column; gap:12px; }
+    #lbModal.open { display:flex; }
+    #lbModal img { max-height:80vh; border-radius:16px; }
+    #lbCap { color:#FAF5EC; }
+    #lbClose { position:absolute; top:20px; right:20px; width:44px; height:44px; border-radius:50%; border:none; background:rgba(255,255,255,0.16); color:#fff; font-size:1.4rem; cursor:pointer; }
+
+    #hbBackdrop { position:fixed; inset:0; background:rgba(0,0,0,0.5); z-index:140; display:none; }
+    #hbBackdrop.open { display:block; }
+    #hbDrawer { position:fixed; top:0; right:-100%; width:min(320px,86vw); height:100dvh; background:var(--surf); color:var(--ink); z-index:150; padding:24px; transition:right 0.28s ease; display:flex; flex-direction:column; gap:16px; border-left:1px solid var(--bdr); }
+    #hbDrawer.open { right:0; }
+    #hbDrawer a { color:var(--ink); text-decoration:none; font-size:1.05rem; font-weight:600; padding:10px 0; border-bottom:1px solid var(--bdr); min-height:44px; display:flex; align-items:center; }
+
+    .reveal { opacity:0; transform:translateY(16px); transition:opacity 0.5s ease, transform 0.5s ease; }
+    .reveal.in { opacity:1; transform:none; }
+
+    @media (max-width:920px) {
+      .cover-grid, .menu-rows, .rev-band, .fac-grid, .soc-grid, .loc-split { grid-template-columns:1fr; }
+      .stat-strip { grid-template-columns:1fr 1fr; }
+      .float-rating { left:12px; bottom:12px; }
+      .bento-gal { grid-template-columns:1fr 1fr; grid-auto-rows:175px; }
+      .b-main, .b-wide { grid-column:span 2; grid-row:span 1; }
+    }
+    @media (max-width:920px) { .d-nav, .cta-pill, .hdr-loc, .wa-float { display:none !important; } .hb-btn { display:inline-flex !important; } }
+  </style>
+</head>
+<body>
+  <div class="progress" id="progBar"></div>
+  <header class="hdr">
+    <div class="wrap hdr-inner">
+      <a class="brand" href="#">HeyDay Cafe</a>
+      <nav class="d-nav">
+        <a href="#offerings">Menu</a>
+        <a href="#highlights">Highlights</a>
+        <a href="#space">Our Space</a>
+        <a href="#visit">Visit</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="cta-pill" href="https://waze.com/ul?q=HeyDay+Cafe+33-1+Jalan+PJU+5%2F12+Dataran+Sunway+Kota+Damansara&navigate=yes" target="_blank" rel="noopener">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+        <span>Waze Kota Damansara</span>
+      </a>
+      <button class="hb-btn" id="hbOpen" aria-label="Open menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div id="hbBackdrop"></div>
+  <aside id="hbDrawer">
+    <div style="display:flex;justify-content:space-between;align-items:center;">
+      <strong class="brand">HeyDay Cafe</strong>
+      <button id="hbClose" aria-label="Close menu" style="width:44px;height:44px;border-radius:12px;border:1px solid var(--bdr);background:var(--alt);color:var(--ink);font-size:1.3rem;cursor:pointer;">&times;</button>
+    </div>
+    <a href="#offerings" class="hb-link">Menu</a>
+    <a href="#highlights" class="hb-link">Highlights</a>
+    <a href="#space" class="hb-link">Our Space</a>
+    <a href="#visit" class="hb-link">Visit &amp; Map</a>
+    <a href="#faq" class="hb-link">FAQ</a>
+    <a class="btn-solid" style="margin-top:auto;" href="https://wa.me/60107668311" target="_blank" rel="noopener">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span>WhatsApp +60 10-766 8311</span>
+    </a>
+  </aside>
+
+  <main>
+    <section class="hero-cover">
+      <div class="wrap cover-grid">
+        <div>
+          <span class="eyebrow">Dataran Sunway &middot; Kota Damansara</span>
+          <h1>Warm Rice Bowls, Gourmet Bagels &amp; Morning Coffee.</h1>
+          <p class="cover-lead">Upstairs at 33-1, Jalan PJU 5/12 in Dataran Sunway, HeyDay Cafe serves Salmon Supreme Don, comforting Japanese curry, fresh-baked Charcoal Ham Bagels, and specialty brews in a serene sunlit room.</p>
+          <div class="btn-row">
+            <a class="btn-solid" href="#offerings">Explore Our Menu</a>
+            <a class="btn-line" href="https://linktr.ee/heydaycafe" target="_blank" rel="noopener">Order &amp; Linktree</a>
+          </div>
+          <div class="stat-strip">
+            <div><small>Google Reviews</small><strong>4.7 / 5.0 (300+)</strong></div>
+            <div><small>Morning Open</small><strong>From 7:30 AM Thu</strong></div>
+            <div><small>Location</small><strong>Level 1, PJU 5/12</strong></div>
+          </div>
+        </div>
+        <div class="cover-media">
+          <div class="cover-photo"><img src="./hero.jpg" alt="HeyDay Cafe cozy brunch and coffee in Kota Damansara" /></div>
+          <div class="float-rating"><strong>4.7 &#9733; Rated</strong><span>300+ Reviews &middot; PJ Cafe</span></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee-wrap">
+      <div class="marquee-track">
+        <span>Salmon Supreme Don</span><span>&bull;</span><span>Glazed Chicken Don</span><span>&bull;</span><span>Charcoal Ham Bagel</span><span>&bull;</span><span>Double Chocolates Bagel</span><span>&bull;</span><span>Japanese Curry</span><span>&bull;</span><span>Specialty Coffee &amp; Teas</span><span>&bull;</span>
+        <span>Salmon Supreme Don</span><span>&bull;</span><span>Glazed Chicken Don</span><span>&bull;</span><span>Charcoal Ham Bagel</span><span>&bull;</span><span>Double Chocolates Bagel</span><span>&bull;</span><span>Japanese Curry</span><span>&bull;</span><span>Specialty Coffee &amp; Teas</span><span>&bull;</span>
+      </div>
+    </div>
+
+    <section id="offerings" class="sec">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="eyebrow">Kitchen &amp; Espresso Bar</span>
+            <h2 class="sec-title">All-Day Favorites</h2>
+          </div>
+          <div class="tab-row">
+            <button class="tab-btn active" data-cat="All">All</button>
+            <button class="tab-btn" data-cat="Bowls">Rice Bowls &amp; Mains</button>
+            <button class="tab-btn" data-cat="Bagels">Bagels</button>
+            <button class="tab-btn" data-cat="Drinks">Coffee &amp; Tea</button>
+          </div>
+        </div>
+        <div class="menu-rows">
+          <article class="menu-row reveal" data-cat="Bowls"><img src="./gallery-1.jpg" alt="Salmon Supreme Don" loading="lazy" decoding="async" /><div><span class="menu-num">01 &middot; Rice Bowls</span><h3>Salmon Supreme Don</h3><p>Seared salmon over warm rice with rich house seasoning — a consistent crowd favorite in Dataran Sunway.</p></div></article>
+          <article class="menu-row reveal" data-cat="Bowls"><img src="./gallery-2.jpg" alt="Glazed Chicken Don and Japanese curry" loading="lazy" decoding="async" /><div><span class="menu-num">02 &middot; Comfort Mains</span><h3>Glazed Chicken Don &amp; Curry</h3><p>Tender glazed chicken rice bowls alongside rich Japanese curry plates and hearty pastas.</p></div></article>
+          <article class="menu-row reveal" data-cat="Bagels"><img src="./gallery-3.jpg" alt="Charcoal Ham Bagel" loading="lazy" decoding="async" /><div><span class="menu-num">03 &middot; Bagels</span><h3>Charcoal Ham Bagel</h3><p>Chewy toasted charcoal bagel layered with savory ham and creamy fillings for quick morning fuel.</p></div></article>
+          <article class="menu-row reveal" data-cat="Bagels"><img src="./gallery-4.jpg" alt="Double Chocolates Bagel" loading="lazy" decoding="async" /><div><span class="menu-num">04 &middot; Sweet Bakes</span><h3>Double Chocolates Bagel</h3><p>Rich cocoa-loaded bagel crafted to pair effortlessly with flat whites or afternoon teas.</p></div></article>
+          <article class="menu-row reveal" data-cat="Drinks"><img src="./gallery-5.jpg" alt="Specialty coffee and artisan tea" loading="lazy" decoding="async" /><div><span class="menu-num">05 &middot; Brews</span><h3>Specialty Coffee &amp; Teas</h3><p>Balanced espresso classics and curated artisan teas poured fresh from morning through late afternoon.</p></div></article>
+          <article class="menu-row reveal" data-cat="Bowls"><img src="./hero.jpg" alt="Classic Breakfast Stack" loading="lazy" decoding="async" /><div><span class="menu-num">06 &middot; Morning Plates</span><h3>Classic Breakfast Stack</h3><p>Warm toasted brunch stacks ideal for early risers catching calm mornings in Kota Damansara.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="press-strip">
+      <div class="wrap press-inner">
+        <span style="font-size:0.75rem;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:var(--muted);">Featured &amp; Verified On</span>
+        <div class="press-list">
+          <div class="press-pill">PJ Cafe (4.7&#9733; &middot; 300+ Reviews)</div>
+          <div class="press-pill">LiveDamansara</div>
+          <div class="press-pill">GrabFood MY</div>
+          <div class="press-pill">Foodpanda MY</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="highlights" class="sec sec-alt">
+      <div class="wrap">
+        <div class="rev-band reveal">
+          <div>
+            <span class="eyebrow" style="color:#E79F82;">4.7 / 5.0 Across 300+ Google Reviews</span>
+            <h3>Cozy Upstairs Calm &amp; Attentive Service</h3>
+            <p>Reviewers across PJ Cafe and Grab consistently praise HeyDay Cafe&rsquo;s clean, relaxing atmosphere, warm hospitality, and flavorful rice bowls &amp; bagels.</p>
+          </div>
+          <div style="display:flex;justify-content:flex-end;">
+            <a class="btn-solid" href="https://www.google.com/maps/search/?api=1&query=HeyDay+Cafe+33-1+Jalan+PJU+5%2F12+Dataran+Sunway+Petaling+Jaya" target="_blank" rel="noopener">Read Live Google Reviews</a>
+          </div>
+        </div>
+        <div class="fac-grid">
+          <div class="fac-card reveal"><small>01 &middot; Ambiance</small><h3>Clean &amp; Relaxing</h3><p>Quiet first-floor escape tucked above the bustle of Dataran Sunway.</p></div>
+          <div class="fac-card reveal"><small>02 &middot; Kitchen</small><h3>Bowls, Pasta &amp; Bagels</h3><p>Full comfort-food spread from 7:30 AM bagels to lunchtime donburi.</p></div>
+          <div class="fac-card reveal"><small>03 &middot; Service</small><h3>Friendly Staff</h3><p>Repeatedly highlighted in 300+ reviews for warm, attentive care.</p></div>
+          <div class="fac-card reveal"><small>04 &middot; Convenience</small><h3>Dine-In &amp; Delivery</h3><p>Available on-site and via GrabFood, Foodpanda, or WhatsApp inquiry.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="space" class="sec">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="eyebrow">Our Space &amp; Plates</span>
+            <h2 class="sec-title">Inside HeyDay Dataran Sunway</h2>
+          </div>
+        </div>
+        <div class="bento-gal">
+          <figure class="b-tile b-main gal-item reveal" data-src="./hero.jpg" data-cap="HeyDay Cafe — Cozy Dataran Sunway Upstairs Dining"><img src="./hero.jpg" alt="HeyDay Cafe dining room" loading="lazy" decoding="async" /><figcaption>Upstairs Dining Room</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-1.jpg" data-cap="Salmon Supreme Don"><img src="./gallery-1.jpg" alt="Salmon rice bowl" loading="lazy" decoding="async" /><figcaption>Salmon Supreme Don</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-3.jpg" data-cap="Freshly Toasted Bagels"><img src="./gallery-3.jpg" alt="Gourmet bagels" loading="lazy" decoding="async" /><figcaption>Artisan Bagels</figcaption></figure>
+          <figure class="b-tile b-wide gal-item reveal" data-src="./gallery-5.jpg" data-cap="Morning Espresso & Teas"><img src="./gallery-5.jpg" alt="Espresso bar" loading="lazy" decoding="async" /><figcaption>Specialty Coffee Bar</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-2.jpg" data-cap="Japanese Curry & Donburi"><img src="./gallery-2.jpg" alt="Japanese curry" loading="lazy" decoding="async" /><figcaption>Comfort Mains</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-4.jpg" data-cap="Double Chocolate Bakes"><img src="./gallery-4.jpg" alt="Chocolate bagel" loading="lazy" decoding="async" /><figcaption>Sweet Pairings</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec sec-alt">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="eyebrow">Community &amp; Ordering</span>
+            <h2 class="sec-title">Follow &amp; Order Direct</h2>
+          </div>
+          <a class="btn-line" href="https://linktr.ee/heydaycafe" target="_blank" rel="noopener">Open HeyDay Linktree</a>
+        </div>
+        <div class="soc-grid">
+          <a class="soc-card reveal" href="https://linktr.ee/heydaycafe" target="_blank" rel="noopener">
+            <div class="soc-top"><span>Linktree Hub</span><span>@heydaycafe</span></div>
+            <div class="soc-media"><img src="./gallery-1.jpg" alt="HeyDay Cafe Linktree menu" loading="lazy" decoding="async" /></div>
+            <div class="soc-body"><strong>Menu, WhatsApp &amp; Socials</strong><p>Direct portal to HeyDay Cafe&rsquo;s digital menu, WhatsApp ordering, and Instagram updates.</p></div>
+          </a>
+          <a class="soc-card reveal" href="https://wa.me/60107668311" target="_blank" rel="noopener">
+            <div class="soc-top"><span>WhatsApp Direct</span><span>+60 10-766 8311</span></div>
+            <div class="soc-media"><img src="./gallery-3.jpg" alt="Bagels and brunch" loading="lazy" decoding="async" /></div>
+            <div class="soc-body"><strong>Quick Table &amp; Hours Check</strong><p>Message the team directly before heading up to Jalan PJU 5/12 for weekday slots.</p></div>
+          </a>
+          <a class="soc-card reveal" href="https://www.google.com/maps/search/?api=1&query=HeyDay+Cafe+33-1+Jalan+PJU+5%2F12+Dataran+Sunway+Petaling+Jaya" target="_blank" rel="noopener">
+            <div class="soc-top"><span>Google Maps</span><span>4.7&#9733; (300+)</span></div>
+            <div class="soc-media"><img src="./gallery-5.jpg" alt="HeyDay coffee" loading="lazy" decoding="async" /></div>
+            <div class="soc-body"><strong>Dataran Sunway Verified Pin</strong><p>Check live customer photos and navigate right to our first-floor entrance.</p></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit" class="sec">
+      <div class="wrap">
+        <div class="loc-split reveal">
+          <div class="loc-card">
+            <span class="eyebrow" style="color:#E79F82;margin-bottom:0;">Visit Us Upstairs</span>
+            <h2 class="sec-title" style="font-size:2.3rem;">33-1, Jalan PJU 5/12</h2>
+            <p>Dataran Sunway, Kota Damansara, 47810 Petaling Jaya, Selangor</p>
+            <p><strong>Hours:</strong> Thu: 7:30 AM &ndash; 5:00 PM &middot; Fri&ndash;Sun: 8:00 AM &ndash; 5:00 PM (Some guides also list Tue&ndash;Sun; message +60 10-766 8311 to confirm weekday openings)</p>
+            <p><strong>Parking Tip:</strong> Street bays around Dataran Sunway fill fast at lunch; morning visits offer the easiest parking.</p>
+            <div class="btn-row" style="margin-bottom:0;margin-top:6px;">
+              <a class="btn-solid" href="https://waze.com/ul?q=HeyDay+Cafe+33-1+Jalan+PJU+5%2F12+Dataran+Sunway+Kota+Damansara&navigate=yes" target="_blank" rel="noopener">Open in Waze</a>
+              <a class="btn-line" style="color:#FAF5EC;border-color:rgba(250,245,236,0.45);" href="https://www.google.com/maps/search/?api=1&query=HeyDay+Cafe+33-1+Jalan+PJU+5%2F12+Dataran+Sunway+Petaling+Jaya" target="_blank" rel="noopener">Google Maps</a>
+            </div>
+          </div>
+          <iframe title="Map for HeyDay Cafe" src="https://maps.google.com/maps?q=33-1+Jalan+PJU+5%2F12+Dataran+Sunway+Kota+Damansara+47810+Petaling+Jaya+Selangor&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="sec sec-alt">
+      <div class="wrap">
+        <span class="eyebrow">Helpful Answers</span>
+        <h2 class="sec-title" style="margin-bottom:24px;">Frequently Asked Questions</h2>
+        <div class="faq-list">
+          <div class="faq-item"><button class="faq-q" type="button"><span>Where is HeyDay Cafe located in Kota Damansara?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>We are on the first floor at 33-1, Jalan PJU 5/12, Dataran Sunway, Kota Damansara, 47810 Petaling Jaya, Selangor.</p></div></div>
+          <div class="faq-item"><button class="faq-q" type="button"><span>What are your most popular dishes?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>Salmon Supreme Don, Glazed Chicken Don, Japanese curry, Charcoal Ham Bagel, Double Chocolates Bagel, and specialty coffees.</p></div></div>
+          <div class="faq-item"><button class="faq-q" type="button"><span>Can I order delivery or check opening days first?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>Yes — reach us via WhatsApp at +60 10-766 8311, visit linktr.ee/heydaycafe, or order via GrabFood and Foodpanda.</p></div></div>
+          <div class="faq-item"><button class="faq-q" type="button"><span>Is HeyDay Cafe suited for quiet catch-ups?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>Yes, our 4.7-star reviews regularly highlight the clean, cozy, and unhurried upstairs ambiance.</p></div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot-inner">
+      <div><strong>HeyDay Cafe</strong> &middot; 33-1, Jalan PJU 5/12, Dataran Sunway, Kota Damansara, 47810 Petaling Jaya, Selangor</div>
+      <div>+60 10-766 8311 &middot; linktr.ee/heydaycafe</div>
+    </div>
+  </footer>
+
+  <div id="lbModal"><button id="lbClose" aria-label="Close">&times;</button><img id="lbImg" src="" alt="" /><div id="lbCap"></div></div>
+
+  <script>
+    window.addEventListener('scroll', () => {
+      const h = document.documentElement.scrollHeight - window.innerHeight;
+      document.getElementById('progBar').style.width = h > 0 ? (window.scrollY / h * 100) + '%' : '0%';
+    }, { passive: true });
+    const obs = new IntersectionObserver((es) => es.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); }), { threshold: 0.08 });
+    document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+    document.querySelectorAll('.tab-btn').forEach(b => b.addEventListener('click', () => {
+      document.querySelectorAll('.tab-btn').forEach(x => x.classList.remove('active'));
+      b.classList.add('active');
+      const cat = b.dataset.cat;
+      document.querySelectorAll('.menu-row').forEach(c => c.style.display = (cat === 'All' || c.dataset.cat === cat) ? '' : 'none');
+    }));
+    document.querySelectorAll('.faq-q').forEach(q => q.addEventListener('click', () => q.parentElement.classList.toggle('open')));
+    const lb = document.getElementById('lbModal'), lbImg = document.getElementById('lbImg'), lbCap = document.getElementById('lbCap');
+    document.querySelectorAll('.gal-item').forEach(it => it.addEventListener('click', () => {
+      lbImg.src = it.dataset.src; lbCap.textContent = it.dataset.cap; lb.classList.add('open');
+    }));
+    const closeLb = () => lb.classList.remove('open');
+    document.getElementById('lbClose').addEventListener('click', closeLb);
+    lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
+    const drw = document.getElementById('hbDrawer'), bkd = document.getElementById('hbBackdrop');
+    const toggleHb = (o) => { drw.classList.toggle('open', o); bkd.classList.toggle('open', o); };
+    document.getElementById('hbOpen').addEventListener('click', () => toggleHb(true));
+    document.getElementById('hbClose').addEventListener('click', () => toggleHb(false));
+    bkd.addEventListener('click', () => toggleHb(false));
+    document.querySelectorAll('.hb-link').forEach(a => a.addEventListener('click', () => toggleHb(false)));
+  </script>
+</body>
+</html>

@@ -1,13 +1,11 @@
 {
   "total_pinterest_designs": 300,
   "rule": "NEVER repeat a used Pinterest design ID, layout pattern, section structure, or font pairing until all 300 designs in pinterest-300-ideas.md have been used.",
-  "used_count": 50,
+  "used_count": 70,
   "remaining_unused_ids": [
-    "P051",
     "P052",
     "P053",
     "P054",
-    "P055",
     "P056",
     "P057",
     "P058",
@@ -21,8 +19,6 @@
     "P066",
     "P067",
     "P068",
-    "P069",
-    "P070",
     "P071",
     "P072",
     "P073",
@@ -53,9 +49,7 @@
     "P098",
     "P099",
     "P100",
-    "P101",
     "P102",
-    "P103",
     "P104",
     "P105",
     "P106",
@@ -98,11 +92,9 @@
     "P143",
     "P144",
     "P145",
-    "P146",
     "P147",
     "P148",
     "P149",
-    "P150",
     "P151",
     "P152",
     "P153",
@@ -117,10 +109,7 @@
     "P162",
     "P163",
     "P164",
-    "P165",
     "P166",
-    "P167",
-    "P168",
     "P169",
     "P170",
     "P171",
@@ -130,12 +119,10 @@
     "P175",
     "P176",
     "P177",
-    "P178",
     "P179",
     "P180",
     "P181",
     "P182",
-    "P183",
     "P184",
     "P185",
     "P186",
@@ -146,9 +133,7 @@
     "P191",
     "P192",
     "P193",
-    "P194",
     "P195",
-    "P196",
     "P197",
     "P198",
     "P199",
@@ -173,7 +158,6 @@
     "P218",
     "P219",
     "P220",
-    "P221",
     "P222",
     "P223",
     "P224",
@@ -181,15 +165,12 @@
     "P226",
     "P227",
     "P228",
-    "P229",
-    "P230",
     "P231",
     "P232",
     "P233",
     "P234",
     "P235",
     "P236",
-    "P237",
     "P238",
     "P239",
     "P240",
@@ -217,7 +198,6 @@
     "P262",
     "P263",
     "P264",
-    "P265",
     "P266",
     "P267",
     "P268",
@@ -554,6 +534,126 @@
       "slug": "bixzee-event-space",
       "pin": "Interactive Swiss Pill Modern",
       "date": "2026-12-22"
+    },
+    {
+      "id": "P055",
+      "slug": "ichigo-ichie-cafe",
+      "pin": "Mellow — Cozy Specialty Coffee Shop UI",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "P150",
+      "slug": "the-baking-trip",
+      "pin": "The Crumb Theory Web design — croissant bakery website",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "P183",
+      "slug": "yue-coffee-bar",
+      "pin": "Vintage Cafe & Restaurant Website UI/UX Design",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "P167",
+      "slug": "st-sugar-tang",
+      "pin": "Kumo — Interactive Matcha Tea Landing Page UI-UX",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "P051",
+      "slug": "selpho-studio",
+      "pin": "Syvann — Monochrome + Bright Green Accents",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "P070",
+      "slug": "lds-interior-studio",
+      "pin": "Modern Airy Interior Design Landing Page",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "P178",
+      "slug": "sariya-florist",
+      "pin": "Floral-Themed Website Design Layout",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "P101",
+      "slug": "dkathira-wedding-hall",
+      "pin": "1211 — Luxury Gold & Black Editorial",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "P237",
+      "slug": "riyaaz-event-space",
+      "pin": "Regency Garden Estate Sage Green & Mauve Lilac",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "P221",
+      "slug": "astana-salim-hall",
+      "pin": "Luxury Hotel Ballroom Custom UI",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "P196",
+      "slug": "talker-coffee-chocolate",
+      "pin": "Restaurant Retro Concept Web Design — Neo-Retro Transit & Tactile Editorial",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "P103",
+      "slug": "heyday-cafe",
+      "pin": "Welcome To Our Cafe's Homepage — Warm Cream & Espresso Split Editorial",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "P194",
+      "slug": "brewside-cafe",
+      "pin": "Velvet & Oak Coffee Shop — Nocturnal Velvet & Amber Gold",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "P168",
+      "slug": "le-butterie",
+      "pin": "Artisan Bakery Website Design — Scalloped Cream Patisserie Magazine",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "P069",
+      "slug": "the-fame-studio",
+      "pin": "Ideas in Motion — Brutalist Repeated Typographic Studio Poster",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "P165",
+      "slug": "tuft-second-studio",
+      "pin": "Creative Studio Bold Playful Modern — Swiss Tactile Yarn & Acid-Coral",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "P146",
+      "slug": "kelly-florist",
+      "pin": "Clay Art Web Design Project — Sage Botanical & Petal Blush Editorial",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "P229",
+      "slug": "meloraa-event-space",
+      "pin": "Luxury Wedding Website Inspiration — Champagne Ivory Ballroom",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "P230",
+      "slug": "alamy-event-hall",
+      "pin": "Lake Maggiore Wedding Website — Noir Ivory & Champagne Gold Atelier",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "P265",
+      "slug": "urban-park-hall",
+      "pin": "Graphite Architectural Interior Design — Concrete & Terracotta Hall",
+      "date": "2026-12-25"
     }
   ]
 }

@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#EFF4EE" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="pinterest-design" content="P146 — Clay Art Web Design — Sage Botanical & Petal Blush Editorial" />
+  <meta property="og:title" content="Kelly Florist | Bespoke Floral Boutique, Icon City PJ" />
+  <meta property="og:description" content="Handcrafted occasion bouquets, celebration flower boxes & bespoke arrangements at Icon City, Petaling Jaya." />
+  <meta property="og:image" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-25/sample-websites/kelly-florist/hero.jpg" />
+  <meta property="og:url" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-25/sample-websites/kelly-florist/" />
+  <meta property="og:type" content="website" />
+  <title>Kelly Florist — Bespoke Floral Studio | Icon City, Petaling Jaya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#EFF4EE; --surf:#FFFFFF; --alt:#E3ECE2; --ink:#163024; --muted:#4E6559; --acc:#C95D6F; --acc-t:#FFFFFF; --bdr:rgba(22,48,36,0.14); }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    img { display:block; max-width:100%; }
+    html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; overflow-x:clip; }
+    body { font-family:'Plus Jakarta Sans',sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; overflow-x:clip; padding-bottom:env(safe-area-inset-bottom); }
+    h1,h2,h3,.brand { font-family:'Lora',Georgia,serif; font-weight:600; letter-spacing:-0.02em; }
+    .wrap { width:min(1180px,92%); margin:0 auto; }
+    .progress { position:fixed; top:0; left:0; height:3px; width:0; background:var(--acc); z-index:150; }
+
+    .hdr { position:sticky; top:0; z-index:80; background:rgba(239,244,238,0.92); backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px); border-bottom:1px solid var(--bdr); padding-top:env(safe-area-inset-top); }
+    .hdr-inner { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:14px 0; }
+    .brand { font-size:1.55rem; color:var(--ink); text-decoration:none; white-space:nowrap; }
+    .d-nav { display:flex; gap:20px; align-items:center; }
+    .d-nav a { color:var(--ink); text-decoration:none; font-size:0.88rem; font-weight:600; opacity:0.84; }
+    .d-nav a:hover { opacity:1; color:var(--acc); }
+    .cta-pill { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:10px 18px; border-radius:999px; background:var(--acc); color:#fff; font-weight:600; font-size:0.85rem; text-decoration:none; min-height:44px; flex-shrink:0; }
+    .hb-btn { display:none; width:44px; height:44px; border-radius:12px; border:1px solid var(--bdr); background:var(--surf); color:var(--ink); align-items:center; justify-content:center; cursor:pointer; }
+
+    /* Asymmetric Botanical Editorial Hero */
+    .hero-bot { padding:52px 0 70px; }
+    .bot-grid { display:grid; grid-template-columns:1.1fr 0.9fr; gap:40px; align-items:center; }
+    .eyebrow { display:inline-flex; align-items:center; gap:8px; font-size:0.76rem; font-weight:700; text-transform:uppercase; letter-spacing:0.15em; color:var(--acc); margin-bottom:14px; }
+    .bot-grid h1 { font-size:clamp(2.8rem,5.4vw,4.7rem); line-height:0.99; margin-bottom:16px; }
+    .bot-grid p { color:var(--muted); font-size:1.04rem; max-width:510px; margin-bottom:24px; }
+    .btn-row { display:flex; flex-wrap:wrap; gap:12px; }
+    .btn-solid, .btn-line { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:12px 22px; border-radius:999px; font-weight:600; font-size:0.9rem; text-decoration:none; min-height:44px; cursor:pointer; border:none; }
+    .btn-solid { background:var(--acc); color:#fff; }
+    .btn-line { background:var(--surf); color:var(--ink); border:1.5px solid var(--ink); }
+    .petal-frame { position:relative; border-radius:180px 180px 32px 32px; overflow:hidden; border:1.5px solid var(--ink); aspect-ratio:4/5; box-shadow:0 24px 48px rgba(22,48,36,0.12); }
+    .petal-frame img { width:100%; height:100%; object-fit:cover; }
+    .bot-chip { position:absolute; bottom:20px; left:20px; right:20px; background:rgba(255,255,255,0.92); backdrop-filter:blur(10px); border-radius:18px; padding:14px 18px; border:1px solid var(--bdr); }
+
+    .marquee-wrap { overflow:hidden; background:var(--ink); color:#EFF4EE; padding:13px 0; }
+    .marquee-track { display:flex; gap:24px; white-space:nowrap; font-size:0.82rem; font-weight:600; text-transform:uppercase; letter-spacing:0.15em; animation:marq 28s linear infinite; }
+    @keyframes marq { from { transform:translateX(0); } to { transform:translateX(-33.33%); } }
+
+    .sec { padding:76px 0; }
+    .sec-alt { background:var(--alt); }
+    .sec-head { display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:18px; margin-bottom:30px; }
+    .sec-title { font-size:clamp(2.1rem,4vw,3.15rem); line-height:1.04; }
+    .tab-row { display:flex; flex-wrap:wrap; gap:8px; }
+    .tab-btn { padding:10px 18px; border-radius:999px; border:1px solid var(--bdr); background:var(--surf); color:var(--ink); font-weight:600; font-size:0.84rem; cursor:pointer; min-height:44px; }
+    .tab-btn.active { background:var(--ink); color:#fff; border-color:var(--ink); }
+
+    /* Floral Masonry / Staggered Cards */
+    .fl-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+    .fl-card { background:var(--surf); border:1px solid var(--bdr); border-radius:24px; overflow:hidden; transition:transform 0.22s; }
+    .fl-card:hover { transform:translateY(-4px); border-color:var(--acc); }
+    .fl-card img { width:100%; height:230px; object-fit:cover; }
+    .fl-body { padding:20px; }
+    .fl-body small { font-size:0.74rem; font-weight:700; text-transform:uppercase; letter-spacing:0.12em; color:var(--acc); display:block; margin-bottom:6px; }
+    .fl-body h3 { font-size:1.35rem; margin-bottom:6px; }
+    .fl-body p { color:var(--muted); font-size:0.9rem; }
+
+    .bento-gal { display:grid; grid-template-columns:repeat(4,1fr); grid-auto-rows:200px; gap:14px; }
+    .b-tile { position:relative; border-radius:20px; overflow:hidden; cursor:zoom-in; border:1px solid var(--bdr); }
+    .b-main { grid-column:span 2; grid-row:span 2; }
+    .b-wide { grid-column:span 2; }
+    .b-tile img { width:100%; height:100%; object-fit:cover; transition:transform 0.45s; }
+    .b-tile:hover img { transform:scale(1.06); }
+    .b-tile figcaption { position:absolute; bottom:10px; left:10px; padding:5px 12px; border-radius:999px; background:rgba(22,48,36,0.84); color:#fff; font-size:0.75rem; font-weight:600; }
+
+    .press-strip { padding:22px 0; border-top:1px solid var(--bdr); border-bottom:1px solid var(--bdr); background:var(--surf); }
+    .press-inner { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; }
+    .press-list { display:flex; flex-wrap:wrap; gap:10px; }
+    .press-pill { padding:8px 15px; border-radius:999px; background:var(--bg); border:1px solid var(--bdr); font-size:0.84rem; font-weight:600; }
+
+    .soc-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+    .soc-card { background:var(--surf); border:1px solid var(--bdr); border-radius:20px; overflow:hidden; text-decoration:none; color:var(--ink); display:flex; flex-direction:column; }
+    .soc-top { display:flex; justify-content:space-between; padding:12px 16px; border-bottom:1px solid var(--bdr); font-size:0.78rem; font-weight:700; }
+    .soc-media { aspect-ratio:4/3; overflow:hidden; }
+    .soc-media img { width:100%; height:100%; object-fit:cover; }
+    .soc-body { padding:16px; }
+    .soc-body p { color:var(--muted); font-size:0.88rem; margin-top:4px; }
+
+    .book-grid { display:grid; grid-template-columns:0.95fr 1.05fr; gap:24px; align-items:stretch; }
+    .book-form { background:var(--surf); border:1px solid var(--bdr); border-radius:24px; padding:28px; display:grid; gap:14px; }
+    .f-grp label { display:block; font-size:0.82rem; font-weight:700; text-transform:uppercase; margin-bottom:5px; }
+    .f-grp input, .f-grp select { width:100%; min-height:44px; padding:10px 12px; border:1px solid var(--bdr); border-radius:12px; background:var(--bg); color:var(--ink); font-family:inherit; font-size:16px; }
+    .loc-card { background:var(--surf); border:1px solid var(--bdr); border-radius:24px; overflow:hidden; display:flex; flex-direction:column; }
+    .loc-card iframe { width:100%; height:290px; border:0; display:block; }
+    .loc-meta { padding:24px; display:grid; gap:10px; }
+
+    .faq-list { display:grid; gap:12px; max-width:860px; }
+    .faq-item { background:var(--surf); border:1px solid var(--bdr); border-radius:16px; overflow:hidden; }
+    .faq-q { width:100%; display:flex; justify-content:space-between; align-items:center; gap:16px; padding:18px 20px; background:none; border:none; color:var(--ink); font-family:inherit; font-size:1rem; font-weight:600; text-align:left; cursor:pointer; min-height:44px; }
+    .faq-a { max-height:0; overflow:hidden; transition:max-height 0.25s ease; padding:0 20px; color:var(--muted); font-size:0.94rem; }
+    .faq-item.open .faq-a { max-height:200px; padding:0 20px 18px; }
+
+    footer { padding:40px 0 48px; border-top:1px solid var(--bdr); color:var(--muted); font-size:0.88rem; }
+    .foot-inner { display:flex; flex-wrap:wrap; justify-content:space-between; gap:16px; }
+
+    #lbModal { position:fixed; inset:0; background:rgba(22,48,36,0.94); z-index:200; display:none; align-items:center; justify-content:center; padding:24px; flex-direction:column; gap:12px; }
+    #lbModal.open { display:flex; }
+    #lbModal img { max-height:80vh; border-radius:16px; }
+    #lbCap { color:#fff; }
+    #lbClose { position:absolute; top:20px; right:20px; width:44px; height:44px; border-radius:50%; border:none; background:rgba(255,255,255,0.16); color:#fff; font-size:1.4rem; cursor:pointer; }
+
+    #hbBackdrop { position:fixed; inset:0; background:rgba(0,0,0,0.5); z-index:140; display:none; }
+    #hbBackdrop.open { display:block; }
+    #hbDrawer { position:fixed; top:0; right:-100%; width:min(320px,86vw); height:100dvh; background:var(--surf); color:var(--ink); z-index:150; padding:24px; transition:right 0.28s ease; display:flex; flex-direction:column; gap:16px; border-left:1px solid var(--bdr); }
+    #hbDrawer.open { right:0; }
+    #hbDrawer a { color:var(--ink); text-decoration:none; font-size:1.05rem; font-weight:600; padding:10px 0; border-bottom:1px solid var(--bdr); min-height:44px; display:flex; align-items:center; }
+
+    .reveal { opacity:0; transform:translateY(16px); transition:opacity 0.5s ease, transform 0.5s ease; }
+    .reveal.in { opacity:1; transform:none; }
+
+    @media (max-width:920px) {
+      .bot-grid, .fl-grid, .soc-grid, .book-grid { grid-template-columns:1fr; }
+      .bento-gal { grid-template-columns:1fr 1fr; grid-auto-rows:170px; }
+      .b-main, .b-wide { grid-column:span 2; grid-row:span 1; }
+    }
+    @media (max-width:920px) { .d-nav, .cta-pill, .hdr-loc, .wa-float { display:none !important; } .hb-btn { display:inline-flex !important; } }
+  </style>
+</head>
+<body>
+  <div class="progress" id="progBar"></div>
+  <header class="hdr">
+    <div class="wrap hdr-inner">
+      <a class="brand" href="#">Kelly Florist</a>
+      <nav class="d-nav">
+        <a href="#offerings">Collections</a>
+        <a href="#space">Studio</a>
+        <a href="#book">Order &amp; Visit</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="cta-pill" href="https://linktr.ee/kellyflorist" target="_blank" rel="noopener">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+        <span>Order via Linktree</span>
+      </a>
+      <button class="hb-btn" id="hbOpen" aria-label="Open menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div id="hbBackdrop"></div>
+  <aside id="hbDrawer">
+    <div style="display:flex;justify-content:space-between;align-items:center;">
+      <strong class="brand">Kelly Florist</strong>
+      <button id="hbClose" aria-label="Close menu" style="width:44px;height:44px;border-radius:12px;border:1px solid var(--bdr);background:var(--alt);color:var(--ink);font-size:1.3rem;cursor:pointer;">&times;</button>
+    </div>
+    <a href="#offerings" class="hb-link">Floral Collections</a>
+    <a href="#space" class="hb-link">Studio Gallery</a>
+    <a href="#book" class="hb-link">Order &amp; Icon City Map</a>
+    <a href="#faq" class="hb-link">FAQ</a>
+    <a class="btn-solid" style="margin-top:auto;" href="https://linktr.ee/kellyflorist" target="_blank" rel="noopener">Open WhatsApp via Linktree</a>
+  </aside>
+
+  <main>
+    <section class="hero-bot">
+      <div class="wrap bot-grid">
+        <div>
+          <span class="eyebrow">Icon City &middot; Petaling Jaya</span>
+          <h1>Handcrafted Occasion Blooms From Icon City.</h1>
+          <p>Based at P-3A-46, Pusat Perdagangan Icon City, Kelly Florist curates bespoke hand-tied bouquets, celebratory flower boxes, and grand opening floral stands crafted fresh to order across Petaling Jaya and the Klang Valley.</p>
+          <div class="btn-row">
+            <a class="btn-solid" href="#offerings">Explore Blooms</a>
+            <a class="btn-line" href="#book">Custom Bouquet Inquiry</a>
+          </div>
+        </div>
+        <div class="petal-frame">
+          <img src="./hero.jpg" alt="Kelly Florist bespoke floral bouquet in Petaling Jaya" />
+          <div class="bot-chip"><strong>P-3A-46, Icon City SS 8</strong><div style="font-size:0.82rem;color:var(--muted);">Custom Orders via @kellyflorist &amp; Linktree</div></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee-wrap">
+      <div class="marquee-track">
+        <span>Hand-Tied Occasion Bouquets</span><span>&bull;</span><span>Celebration Flower Boxes</span><span>&bull;</span><span>Grand Opening Stands</span><span>&bull;</span><span>Icon City Petaling Jaya</span><span>&bull;</span>
+        <span>Hand-Tied Occasion Bouquets</span><span>&bull;</span><span>Celebration Flower Boxes</span><span>&bull;</span><span>Grand Opening Stands</span><span>&bull;</span><span>Icon City Petaling Jaya</span><span>&bull;</span>
+      </div>
+    </div>
+
+    <section id="offerings" class="sec">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="eyebrow">Bespoke Arrangements</span>
+            <h2 class="sec-title">Curated Floral Studio</h2>
+          </div>
+          <div class="tab-row">
+            <button class="tab-btn active" data-cat="All">All</button>
+            <button class="tab-btn" data-cat="Bouquets">Bouquets</button>
+            <button class="tab-btn" data-cat="Events">Events &amp; Stands</button>
+          </div>
+        </div>
+        <div class="fl-grid">
+          <article class="fl-card reveal" data-cat="Bouquets"><img src="./gallery-1.jpg" alt="Hand-tied occasion bouquet" loading="lazy" decoding="async" /><div class="fl-body"><small>Bouquets</small><h3>Hand-Tied Occasion Bouquets</h3><p>Seasonal fresh and preserved floral wraps styled for birthdays, anniversaries, and graduations.</p></div></article>
+          <article class="fl-card reveal" data-cat="Bouquets"><img src="./gallery-2.jpg" alt="Curated flower gift box" loading="lazy" decoding="async" /><div class="fl-body"><small>Gift Boxes</small><h3>Celebration Flower Boxes</h3><p>Structured hatboxes and table arrangements tailored to your recipient&rsquo;s palette.</p></div></article>
+          <article class="fl-card reveal" data-cat="Events"><img src="./gallery-3.jpg" alt="Grand opening floral stand" loading="lazy" decoding="async" /><div class="fl-body"><small>Commercial</small><h3>Grand Opening &amp; Event Stands</h3><p>Statement floral stands and corporate gifting styled directly from our SS 8 studio.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="space" class="sec sec-alt">
+      <div class="wrap">
+        <div class="sec-head">
+          <div><span class="eyebrow">Floral Gallery</span><h2 class="sec-title">Seasonal Stems &amp; Color Stories</h2></div>
+        </div>
+        <div class="bento-gal">
+          <figure class="b-tile b-main gal-item reveal" data-src="./hero.jpg" data-cap="Kelly Florist — Bespoke Seasonal Bouquet"><img src="./hero.jpg" alt="Floral arrangement" loading="lazy" decoding="async" /><figcaption>Signature Bouquet</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-1.jpg" data-cap="Pastel Hand-Tied Wraps"><img src="./gallery-1.jpg" alt="Pastel bouquet" loading="lazy" decoding="async" /><figcaption>Occasion Wraps</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-2.jpg" data-cap="Curated Table & Gift Boxes"><img src="./gallery-2.jpg" alt="Flower box" loading="lazy" decoding="async" /><figcaption>Gift Boxes</figcaption></figure>
+          <figure class="b-tile b-wide gal-item reveal" data-src="./gallery-4.jpg" data-cap="Fresh Botanical Conditioning Table"><img src="./gallery-4.jpg" alt="Florist workspace" loading="lazy" decoding="async" /><figcaption>Icon City Studio</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-3.jpg" data-cap="Grand Opening Stands"><img src="./gallery-3.jpg" alt="Floral stand" loading="lazy" decoding="async" /><figcaption>Event Stands</figcaption></figure>
+          <figure class="b-tile gal-item reveal" data-src="./gallery-5.jpg" data-cap="Ribbon & Botanical Finishing"><img src="./gallery-5.jpg" alt="Floral finishing" loading="lazy" decoding="async" /><figcaption>Finishing Details</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="press-strip">
+      <div class="wrap press-inner">
+        <span style="font-size:0.76rem;font-weight:700;text-transform:uppercase;letter-spacing:0.12em;color:var(--muted);">Verified Studio Channels</span>
+        <div class="press-list">
+          <div class="press-pill">Instagram (@kellyflorist)</div>
+          <div class="press-pill">Linktree (linktr.ee/kellyflorist)</div>
+          <div class="press-pill">Icon City SS 8, Petaling Jaya</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="wrap">
+        <div class="sec-head">
+          <div><span class="eyebrow">Portfolio &amp; Reviews</span><h2 class="sec-title">Follow @kellyflorist</h2></div>
+          <a class="btn-line" href="https://www.instagram.com/kellyflorist/" target="_blank" rel="noopener">Open Instagram</a>
+        </div>
+        <div class="soc-grid">
+          <a class="soc-card reveal" href="https://www.instagram.com/kellyflorist/" target="_blank" rel="noopener">
+            <div class="soc-top"><span>@kellyflorist</span><span>Instagram</span></div>
+            <div class="soc-media"><img src="./gallery-1.jpg" alt="Kelly Florist Instagram" loading="lazy" decoding="async" /></div>
+            <div class="soc-body"><strong>Daily Bouquet Archive</strong><p>Browse recent custom wraps, color palettes, and seasonal blooms.</p></div>
+          </a>
+          <a class="soc-card reveal" href="https://linktr.ee/kellyflorist" target="_blank" rel="noopener">
+            <div class="soc-top"><span>Linktree Hub</span><span>Direct WhatsApp</span></div>
+            <div class="soc-media"><img src="./gallery-2.jpg" alt="Linktree WhatsApp" loading="lazy" decoding="async" /></div>
+            <div class="soc-body"><strong>Order &amp; Chat Portal</strong><p>Tap straight into Kelly Florist&rsquo;s WhatsApp consultation line via Linktree.</p></div>
+          </a>
+          <a class="soc-card reveal" href="https://www.google.com/maps/search/?api=1&query=Kelly+Florist+Icon+City+Jalan+SS+8%2F39+Petaling+Jaya" target="_blank" rel="noopener">
+            <div class="soc-top"><span>Google Maps</span><span>Live Reviews</span></div>
+            <div class="soc-media"><img src="./gallery-4.jpg" alt="Icon City maps" loading="lazy" decoding="async" /></div>
+            <div class="soc-body"><strong>Read Live Reviews</strong><p>View verified Petaling Jaya directions and live customer feedback on Maps.</p></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="book" class="sec sec-alt">
+      <div class="wrap book-grid">
+        <form class="book-form reveal" id="kellyForm">
+          <span class="eyebrow" style="margin-bottom:2px;">Custom Floral Request</span>
+          <h2 class="sec-title" style="font-size:2rem;">Prepare Bouquet Brief</h2>
+          <div class="f-grp"><label for="kName">Your Name</label><input id="kName" type="text" placeholder="e.g. Rachel Tan" required /></div>
+          <div class="f-grp"><label for="kOcc">Occasion</label><select id="kOcc"><option>Birthday / Anniversary Bouquet</option><option>Graduation / Celebration Box</option><option>Grand Opening / Corporate Stand</option></select></div>
+          <div class="f-grp"><label for="kDate">Delivery / Pick-up Date &amp; Budget</label><input id="kDate" type="text" placeholder="e.g. Friday 2 PM, Pastel Pink" required /></div>
+          <button class="btn-solid" type="submit">Copy Brief &amp; Open Linktree WhatsApp</button>
+          <p id="kellyStatus" style="font-size:0.86rem;color:var(--acc);font-weight:700;display:none;"></p>
+        </form>
+        <div class="loc-card reveal">
+          <iframe title="Map for Kelly Florist Icon City PJ" src="https://maps.google.com/maps?q=Icon+City+1B+Jalan+SS+8%2F39+47300+Petaling+Jaya+Selangor&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <div class="loc-meta">
+            <h3>Kelly Florist &middot; Icon City</h3>
+            <p style="font-size:0.9rem;color:var(--muted);">P-3A-46, Pusat Perdagangan Icon City, 1B, Jalan SS 8/39, SS 8, 47300 Petaling Jaya, Selangor</p>
+            <div class="btn-row" style="margin-top:6px;">
+              <a class="btn-solid" href="https://waze.com/ul?q=Icon+City+Jalan+SS+8%2F39+Petaling+Jaya&navigate=yes" target="_blank" rel="noopener">Open in Waze</a>
+              <a class="btn-line" href="https://www.google.com/maps/search/?api=1&query=Kelly+Florist+Icon+City+Jalan+SS+8%2F39+Petaling+Jaya" target="_blank" rel="noopener">Google Maps</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="sec">
+      <div class="wrap">
+        <h2 class="sec-title" style="margin-bottom:22px;">Frequently Asked Questions</h2>
+        <div class="faq-list">
+          <div class="faq-item"><button class="faq-q" type="button"><span>Where is Kelly Florist located?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>At P-3A-46, Pusat Perdagangan Icon City, 1B, Jalan SS 8/39, SS 8, 47300 Petaling Jaya, Selangor.</p></div></div>
+          <div class="faq-item"><button class="faq-q" type="button"><span>How do I place a custom bouquet order?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>Use the brief builder above or tap directly into our WhatsApp chat via linktr.ee/kellyflorist or @kellyflorist on Instagram.</p></div></div>
+          <div class="faq-item"><button class="faq-q" type="button"><span>What types of arrangements do you offer?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>Handcrafted occasion bouquets, celebration flower boxes, and grand opening / event floral stands.</p></div></div>
+          <div class="faq-item"><button class="faq-q" type="button"><span>Can I confirm studio pick-up hours beforehand?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-a"><p>Yes — reach out via our Linktree WhatsApp link or Instagram DM before visiting Icon City to confirm your collection window.</p></div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot-inner">
+      <div><strong>Kelly Florist</strong> &middot; P-3A-46, Pusat Perdagangan Icon City, 1B, Jalan SS 8/39, 47300 Petaling Jaya</div>
+      <div>@kellyflorist &middot; linktr.ee/kellyflorist</div>
+    </div>
+  </footer>
+
+  <div id="lbModal"><button id="lbClose" aria-label="Close">&times;</button><img id="lbImg" src="" alt="" /><div id="lbCap"></div></div>
+
+  <script>
+    window.addEventListener('scroll', () => {
+      const h = document.documentElement.scrollHeight - window.innerHeight;
+      document.getElementById('progBar').style.width = h > 0 ? (window.scrollY / h * 100) + '%' : '0%';
+    }, { passive: true });
+    const obs = new IntersectionObserver((es) => es.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); }), { threshold: 0.08 });
+    document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+    document.querySelectorAll('.tab-btn').forEach(b => b.addEventListener('click', () => {
+      document.querySelectorAll('.tab-btn').forEach(x => x.classList.remove('active'));
+      b.classList.add('active');
+      const cat = b.dataset.cat;
+      document.querySelectorAll('.fl-card').forEach(c => c.style.display = (cat === 'All' || c.dataset.cat === cat) ? '' : 'none');
+    }));
+    document.getElementById('kellyForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const txt = `Hi Kelly Florist! Name: ${document.getElementById('kName').value}, Occasion: ${document.getElementById('kOcc').value}, Details: ${document.getElementById('kDate').value}.`;
+      if (navigator.clipboard) navigator.clipboard.writeText(txt).catch(() => {});
+      const st = document.getElementById('kellyStatus');
+      st.textContent = 'Brief copied! Opening Linktree WhatsApp portal...';
+      st.style.display = 'block';
+      window.open('https://linktr.ee/kellyflorist', '_blank', 'noopener');
+    });
+    document.querySelectorAll('.faq-q').forEach(q => q.addEventListener('click', () => q.parentElement.classList.toggle('open')));
+    const lb = document.getElementById('lbModal'), lbImg = document.getElementById('lbImg'), lbCap = document.getElementById('lbCap');
+    document.querySelectorAll('.gal-item').forEach(it => it.addEventListener('click', () => {
+      lbImg.src = it.dataset.src; lbCap.textContent = it.dataset.cap; lb.classList.add('open');
+    }));
+    const closeLb = () => lb.classList.remove('open');
+    document.getElementById('lbClose').addEventListener('click', closeLb);
+    lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
+    const drw = document.getElementById('hbDrawer'), bkd = document.getElementById('hbBackdrop');
+    const toggleHb = (o) => { drw.classList.toggle('open', o); bkd.classList.toggle('open', o); };
+    document.getElementById('hbOpen').addEventListener('click', () => toggleHb(true));
+    document.getElementById('hbClose').addEventListener('click', () => toggleHb(false));
+    bkd.addEventListener('click', () => toggleHb(false));
+    document.querySelectorAll('.hb-link').forEach(a => a.addEventListener('click', () => toggleHb(false)));
+  </script>
+</body>
+</html>
