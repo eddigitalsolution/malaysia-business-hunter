@@ -1,0 +1,14 @@
+# Malaysia Business Opportunity Hunter — Leads (2026-12-26)
+
+| # | Business | Category | Location | Phone | Social | Pinterest Design | Live Website |
+|---|---|---|---|---|---|---|---|
+| 1 | **11 APT Cafe** | Local Business (Japanese-Inspired Cafe & Bakery) | Bandar Sri Damansara, Selangor | Not publicly listed | @11aptcafe | `P052` | [Open Site](https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-26/sample-websites/11-apt-cafe/) |
+| 2 | **Komichi Tea House** | Local Business (Authentic Japanese Matcha Teahouse) | George Town, Penang | Not publicly listed | #komichiteahouse | `P053` | [Open Site](https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-26/sample-websites/komichi-tea-house/) |
+| 3 | **Sweetbar Penang** | Local Business (Specialty Coffee Roaster & Dessert Bar) | George Town, Penang | Not publicly listed | #sweetbarpenang | `P054` | [Open Site](https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-26/sample-websites/sweetbar-penang/) |
+| 4 | **Khing Cafe** | Local Business (Minimalist Neighborhood Cafe) | Butterworth, Penang | Not publicly listed | #khingcafe | `P056` | [Open Site](https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-26/sample-websites/khing-cafe-butterworth/) |
+| 5 | **Oh Neul Studio** | Creative Studio (Korean-Style Self-Photo Studio) | Cheras, Kuala Lumpur | +60 16-503 1643 | @ohneul.studio | `P057` | [Open Site](https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-26/sample-websites/oh-neul-studio-kl/) |
+| 6 | **The Flower Affair** | Creative Studio (Floral Design & Hantaran Studio) | Shah Alam, Selangor | Not publicly listed | @thefloweraffair | `P058` | [Open Site](https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-26/sample-websites/the-flower-affair/) |
+| 7 | **Art Cave Subang** | Creative Studio (Art Jamming & Creative Healing Studio) | Subang Jaya, Selangor | +60 11-6525 5886 | +60 11-6525 5886 | `P059` | [Open Site](https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-26/sample-websites/art-cave-subang/) |
+| 8 | **Dewan Tengku Zara** | Wedding Hall / Event Venue (Indoor Sakura Garden Hall) | Kajang, Selangor | Not publicly listed | #dewantengkuzara | `P060` | [Open Site](https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-26/sample-websites/dewan-tengku-zara/) |
+| 9 | **Veillaris Bangi** | Wedding Hall / Event Venue (Modern White-Canvas Hall) | Bandar Baru Bangi, Selangor | Not publicly listed | #veillarisbangi | `P061` | [Open Site](https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-26/sample-websites/veillaris-bangi/) |
+| 10 | **Rumah Abang Jamil Prai** | Wedding Hall / Event Venue (Heritage Malay Wedding Venue) | Perai, Penang | Not publicly listed | @rumahabangjamil | `P062` | [Open Site](https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-26/sample-websites/rumah-abang-jamil-prai/) |

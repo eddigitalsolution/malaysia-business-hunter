@@ -488,5 +488,75 @@
     "state": "Selangor",
     "city": "Shah Alam",
     "dateAdded": "2026-12-25"
+  },
+  {
+    "name": "11 APT Cafe",
+    "category": "Local Business (Japanese-Inspired Cafe & Bakery)",
+    "state": "Selangor",
+    "city": "Bandar Sri Damansara",
+    "dateAdded": "2026-12-26"
+  },
+  {
+    "name": "Komichi Tea House",
+    "category": "Local Business (Authentic Japanese Matcha Teahouse)",
+    "state": "Penang",
+    "city": "George Town",
+    "dateAdded": "2026-12-26"
+  },
+  {
+    "name": "Sweetbar Penang",
+    "category": "Local Business (Specialty Coffee Roaster & Dessert Bar)",
+    "state": "Penang",
+    "city": "George Town",
+    "dateAdded": "2026-12-26"
+  },
+  {
+    "name": "Khing Cafe",
+    "category": "Local Business (Minimalist Neighborhood Cafe)",
+    "state": "Penang",
+    "city": "Butterworth",
+    "dateAdded": "2026-12-26"
+  },
+  {
+    "name": "Oh Neul Studio",
+    "category": "Creative Studio (Korean-Style Self-Photo Studio)",
+    "state": "Kuala Lumpur",
+    "city": "Cheras",
+    "dateAdded": "2026-12-26"
+  },
+  {
+    "name": "The Flower Affair",
+    "category": "Creative Studio (Floral Design & Hantaran Studio)",
+    "state": "Selangor",
+    "city": "Shah Alam",
+    "dateAdded": "2026-12-26"
+  },
+  {
+    "name": "Art Cave Subang",
+    "category": "Creative Studio (Art Jamming & Creative Healing Studio)",
+    "state": "Selangor",
+    "city": "Subang Jaya",
+    "dateAdded": "2026-12-26"
+  },
+  {
+    "name": "Dewan Tengku Zara",
+    "category": "Wedding Hall / Event Venue (Indoor Sakura Garden Hall)",
+    "state": "Selangor",
+    "city": "Kajang",
+    "dateAdded": "2026-12-26"
+  },
+  {
+    "name": "Veillaris Bangi",
+    "category": "Wedding Hall / Event Venue (Modern White-Canvas Hall)",
+    "state": "Selangor",
+    "city": "Bandar Baru Bangi",
+    "dateAdded": "2026-12-26"
+  },
+  {
+    "name": "Rumah Abang Jamil Prai",
+    "category": "Wedding Hall / Event Venue (Heritage Malay Wedding Venue)",
+    "state": "Penang",
+    "city": "Perai",
+    "dateAdded": "2026-12-26"
   }
 ]

@@ -1,18 +1,8 @@
 {
   "total_pinterest_designs": 300,
   "rule": "NEVER repeat a used Pinterest design ID, layout pattern, section structure, or font pairing until all 300 designs in pinterest-300-ideas.md have been used.",
-  "used_count": 70,
+  "used_count": 80,
   "remaining_unused_ids": [
-    "P052",
-    "P053",
-    "P054",
-    "P056",
-    "P057",
-    "P058",
-    "P059",
-    "P060",
-    "P061",
-    "P062",
     "P063",
     "P064",
     "P065",
@@ -654,6 +644,66 @@
       "slug": "urban-park-hall",
       "pin": "Graphite Architectural Interior Design — Concrete & Terracotta Hall",
       "date": "2026-12-25"
+    },
+    {
+      "id": "P052",
+      "slug": "11-apt-cafe",
+      "pin": "Humanitarian Story-First / Aquarela Botanical Warmth",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "P053",
+      "slug": "komichi-tea-house",
+      "pin": "2025 Creative Showcase / Ginger & White Heritage Bistro",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "P054",
+      "slug": "sweetbar-penang",
+      "pin": "Clean Typography Portfolio / Makai Sun-Washed Modern",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "P056",
+      "slug": "khing-cafe-butterworth",
+      "pin": "Modern Minimalist Sanctuary / Dark-Accent Coffee Bar",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "P057",
+      "slug": "oh-neul-studio-kl",
+      "pin": "Korean Editorial Studio Grid",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "P058",
+      "slug": "the-flower-affair",
+      "pin": "Botanical Luxury Floral Atelier",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "P059",
+      "slug": "art-cave-subang",
+      "pin": "Expressive Creative Studio Grid",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "P060",
+      "slug": "dewan-tengku-zara",
+      "pin": "Indoor Sakura Garden Wedding Palace",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "P061",
+      "slug": "veillaris-bangi",
+      "pin": "Architectural White-Canvas & Starlight Ballroom",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "P062",
+      "slug": "rumah-abang-jamil-prai",
+      "pin": "Classic 70s Malay Heritage Wedding Estate",
+      "date": "2026-12-26"
     }
   ]
 }
