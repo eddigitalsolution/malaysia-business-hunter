@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#FBF9F5" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="pinterest-design" content="P234 — Groveworks Vows Architectural Claret & Silk" />
+  <meta property="og:title" content="Bukit Dinding Event Hall | Taman Sri Keramat AU4, KL" />
+  <meta property="og:description" content="Modern air-conditioned wedding &amp; event hall in Keramat AU4, KL (300–1,500 pax) with 30–40ft pelamin, beriani catering, bridal suite &amp; free parking." />
+  <meta property="og:image" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-28/sample-websites/bukit-dinding-event-hall/hero.jpg" />
+  <meta property="og:url" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-28/sample-websites/bukit-dinding-event-hall/" />
+  <meta property="og:type" content="website" />
+  <title>Bukit Dinding Event Hall — Wedding &amp; Banquet Space | Keramat AU4, KL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#FBF9F5; --surf:#FFFFFF; --alt:#F2ECE6; --ink:#22181C; --muted:#68585E; --acc:#7D2E46; --acc-t:#FFFFFF; --bdr:rgba(125,46,70,0.18); --rad:14px; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    img { display:block; max-width:100%; }
+    html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; overflow-x:clip; }
+    body { font-family:'Inter',sans-serif; background:var(--bg); color:var(--ink); line-height:1.66; overflow-x:clip; }
+    h1,h2,h3,.brand { font-family:'Instrument Serif',Georgia,serif; letter-spacing:-0.01em; font-weight:400; }
+    .wrap { width:min(1200px,91%); margin:0 auto; }
+    #scrollProgress { position:fixed; top:0; left:0; height:3px; width:0; background:var(--acc); z-index:120; transition:width 0.08s linear; }
+    .eyebrow { display:inline-block; font-size:0.74rem; font-weight:700; text-transform:uppercase; letter-spacing:0.2em; color:var(--acc); margin-bottom:10px; }
+    .sec { padding:84px 0; }
+    .sec-alt { background:var(--alt); border-top:1px solid var(--bdr); border-bottom:1px solid var(--bdr); }
+    .sec-h2 { font-size:clamp(2.2rem,4.4vw,3.5rem); line-height:1.02; margin-bottom:22px; }
+    .hdr { position:sticky; top:0; z-index:80; background:rgba(251,249,245,0.94); backdrop-filter:blur(12px); border-bottom:1px solid var(--bdr); padding-top:env(safe-area-inset-top); }
+    .hdr-in { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:15px 0; }
+    .brand { font-size:1.5rem; color:var(--acc); text-decoration:none; white-space:nowrap; }
+    .d-nav { display:flex; gap:22px; }
+    .d-nav a { color:var(--muted); text-decoration:none; font-size:0.84rem; font-weight:600; transition:color 0.2s; }
+    .d-nav a:hover { color:var(--acc); }
+    .hdr-right { display:flex; align-items:center; gap:10px; }
+    .cta-pill { display:inline-flex; align-items:center; gap:8px; padding:10px 18px; border-radius:999px; background:var(--acc); color:var(--acc-t); font-size:0.82rem; font-weight:700; text-decoration:none; min-height:42px; }
+    .hb-btn { display:none; width:44px; height:44px; border-radius:10px; border:1px solid var(--bdr); background:var(--surf); color:var(--ink); align-items:center; justify-content:center; cursor:pointer; }
+    .hero-ruled { border-bottom:1px solid var(--bdr); }
+    .hr-grid { display:grid; grid-template-columns:1fr 1fr; }
+    .hr-left { padding:64px 42px 64px 0; border-right:1px solid var(--bdr); display:flex; flex-direction:column; justify-content:center; }
+    .hr-left h1 { font-size:clamp(3rem,6vw,5rem); line-height:0.96; margin-bottom:18px; }
+    .hr-left h1 em { font-style:italic; color:var(--acc); }
+    .lead-p { color:var(--muted); font-size:1.04rem; max-width:500px; }
+    .btn-row { display:flex; flex-wrap:wrap; gap:12px; margin-top:26px; }
+    .btn-solid, .btn-line { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:12px 22px; border-radius:999px; font-weight:700; font-size:0.86rem; text-decoration:none; min-height:46px; cursor:pointer; border:none; transition:transform 0.2s; }
+    .btn-solid { background:var(--acc); color:var(--acc-t); }
+    .btn-line { border:1px solid var(--bdr); color:var(--ink); background:var(--surf); }
+    .btn-solid:hover, .btn-line:hover { transform:translateY(-2px); }
+    .hr-specs { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin-top:32px; padding-top:20px; border-top:1px solid var(--bdr); }
+    .hr-specs small { display:block; font-size:0.7rem; font-weight:700; text-transform:uppercase; letter-spacing:0.12em; color:var(--acc); }
+    .hr-right { padding:36px 0 36px 42px; display:flex; align-items:center; }
+    .hr-frame { width:100%; height:min(520px,68dvh); border-radius:var(--rad); overflow:hidden; border:1px solid var(--bdr); }
+    .hr-frame img { width:100%; height:100%; object-fit:cover; animation:heroSlow 16s ease-in-out infinite alternate; }
+    @keyframes heroSlow { from { transform:scale(1); } to { transform:scale(1.06); } }
+    .marquee-wrap { overflow:hidden; background:var(--acc); color:var(--acc-t); padding:13px 0; }
+    .marquee-track { display:flex; gap:38px; white-space:nowrap; width:max-content; animation:tick 26s linear infinite; font-size:0.78rem; font-weight:700; text-transform:uppercase; letter-spacing:0.18em; }
+    @keyframes tick { from { transform:translateX(0); } to { transform:translateX(-50%); } }
+    .bento { display:grid; grid-template-columns:repeat(4,1fr); grid-auto-rows:200px; gap:16px; }
+    .b-t { position:relative; border-radius:var(--rad); overflow:hidden; cursor:zoom-in; border:1px solid var(--bdr); }
+    .b-m { grid-column:span 2; grid-row:span 2; }
+    .b-w { grid-column:span 2; }
+    .b-t img { width:100%; height:100%; object-fit:cover; transition:transform 0.35s; }
+    .b-t:hover img { transform:scale(1.05); }
+    .filter-tabs { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:26px; }
+    .f-btn { padding:9px 18px; border-radius:999px; border:1px solid var(--bdr); background:var(--surf); color:var(--muted); font-size:0.84rem; font-weight:600; cursor:pointer; min-height:44px; transition:all 0.2s; }
+    .f-btn.active, .f-btn:hover { background:var(--acc); color:var(--acc-t); border-color:var(--acc); }
+    .spec-matrix { display:grid; grid-template-columns:1fr 1fr; border-top:1px solid var(--bdr); border-left:1px solid var(--bdr); background:var(--surf); }
+    .sm-cell { padding:26px; border-right:1px solid var(--bdr); border-bottom:1px solid var(--bdr); }
+    .sm-cell.hidden { display:none; }
+    .sm-cell small { display:block; font-size:0.72rem; font-weight:700; text-transform:uppercase; letter-spacing:0.14em; color:var(--acc); margin-bottom:6px; }
+    .sm-cell h3 { font-size:1.6rem; margin-bottom:8px; }
+    .sm-cell p { color:var(--muted); font-size:0.9rem; }
+    .fac-g { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; }
+    .fac-c { background:var(--surf); border:1px solid var(--bdr); border-radius:var(--rad); padding:24px; }
+    .fac-c small { display:block; font-size:0.72rem; font-weight:700; letter-spacing:0.14em; color:var(--acc); margin-bottom:8px; text-transform:uppercase; }
+    .fac-c h3 { font-size:1.35rem; margin-bottom:6px; }
+    .fac-c p { color:var(--muted); font-size:0.88rem; }
+    .press-strip { padding:22px 0; border-top:1px solid var(--bdr); border-bottom:1px solid var(--bdr); background:var(--surf); }
+    .press-in { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px; }
+    .p-pill { padding:7px 14px; border-radius:999px; background:var(--bg); border:1px solid var(--bdr); font-size:0.8rem; font-weight:600; }
+    .g-rev-card { display:grid; grid-template-columns:1.25fr 0.75fr; gap:24px; align-items:center; background:var(--surf); border:1px solid var(--bdr); border-radius:var(--rad); padding:28px 32px; }
+    .g-rev-actions { display:flex; flex-wrap:wrap; gap:12px; justify-content:flex-end; }
+    .soc-feed-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+    .soc-post { display:flex; flex-direction:column; background:var(--surf); border:1px solid var(--bdr); border-radius:var(--rad); overflow:hidden; color:var(--ink); text-decoration:none; transition:border-color 0.2s, transform 0.2s; }
+    .soc-post:hover { border-color:var(--acc); transform:translateY(-3px); }
+    .soc-post-top { display:flex; align-items:center; justify-content:space-between; padding:12px 16px; font-size:0.78rem; font-weight:700; border-bottom:1px solid var(--bdr); }
+    .soc-post-handle { display:inline-flex; align-items:center; gap:7px; }
+    .soc-post-media { aspect-ratio:4/3; overflow:hidden; }
+    .soc-post-media img { width:100%; height:100%; object-fit:cover; }
+    .soc-post-body { padding:18px; display:flex; flex-direction:column; gap:8px; flex:1; }
+    .soc-post-body p { font-size:0.86rem; color:var(--muted); }
+    .soc-post-cta { margin-top:auto; display:inline-flex; align-items:center; gap:6px; font-size:0.78rem; font-weight:700; color:var(--acc); }
+    .book-box { background:var(--surf); border:1px solid var(--bdr); border-radius:var(--rad); padding:32px; display:grid; grid-template-columns:1fr 1fr; gap:28px; }
+    .form-grid { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+    .field label { display:block; font-size:0.74rem; font-weight:700; text-transform:uppercase; margin-bottom:6px; }
+    .field input, .field select { width:100%; padding:12px 14px; border:1px solid var(--bdr); border-radius:10px; font-size:16px; font-family:inherit; background:var(--bg); color:var(--ink); min-height:46px; }
+    .loc-grid { display:grid; grid-template-columns:0.9fr 1.1fr; gap:24px; align-items:stretch; }
+    .loc-card { background:var(--surf); border:1px solid var(--bdr); border-radius:var(--rad); padding:28px; display:flex; flex-direction:column; justify-content:space-between; }
+    .map-w { border-radius:var(--rad); overflow:hidden; border:1px solid var(--bdr); min-height:360px; }
+    .map-w iframe { width:100%; height:100%; min-height:360px; border:0; display:block; }
+    .faq-item { border-bottom:1px solid var(--bdr); padding:18px 0; }
+    .faq-item summary { font-weight:700; font-size:1.04rem; cursor:pointer; list-style:none; display:flex; justify-content:space-between; align-items:center; min-height:44px; }
+    .faq-item summary::after { content:'+'; color:var(--acc); font-size:1.3rem; }
+    .faq-item[open] summary::after { content:'−'; }
+    .faq-item p { color:var(--muted); margin-top:10px; font-size:0.93rem; }
+    footer { padding:46px 0 calc(46px + env(safe-area-inset-bottom)); border-top:1px solid var(--bdr); color:var(--muted); font-size:0.86rem; background:var(--surf); }
+    .foot-grid { display:grid; grid-template-columns:1.4fr 1fr 1fr; gap:24px; }
+    .foot-grid h4 { color:var(--ink); font-size:0.78rem; text-transform:uppercase; letter-spacing:0.14em; margin-bottom:10px; }
+    .foot-grid a { display:block; color:var(--muted); text-decoration:none; margin-bottom:6px; }
+    .foot-grid a:hover { color:var(--acc); }
+    .reveal { opacity:0; transform:translateY(18px); transition:opacity 0.55s ease, transform 0.55s ease; }
+    .reveal.in { opacity:1; transform:none; }
+    #lbModal { position:fixed; inset:0; background:rgba(0,0,0,0.9); z-index:200; display:none; align-items:center; justify-content:center; padding:24px; flex-direction:column; gap:12px; }
+    #lbModal.open { display:flex; }
+    #lbModal img { max-height:80vh; border-radius:10px; }
+    #lbClose { position:absolute; top:20px; right:20px; width:44px; height:44px; border-radius:50%; border:none; background:rgba(255,255,255,0.2); color:#fff; font-size:1.4rem; cursor:pointer; }
+    #hbBackdrop { position:fixed; inset:0; background:rgba(0,0,0,0.55); z-index:140; display:none; }
+    #hbBackdrop.open { display:block; }
+    #hbDrawer { position:fixed; top:0; right:-100%; width:min(320px,86vw); height:100dvh; background:var(--surf); color:var(--ink); z-index:150; padding:24px; transition:right 0.28s ease; display:flex; flex-direction:column; gap:14px; border-left:1px solid var(--bdr); }
+    #hbDrawer.open { right:0; }
+    #hbDrawer a { color:var(--ink); text-decoration:none; font-size:1.04rem; font-weight:600; padding:10px 0; border-bottom:1px solid var(--bdr); min-height:44px; display:flex; align-items:center; }
+    @media (max-width:920px) {
+      .d-nav, .cta-pill, .hdr-loc, .wa-float { display:none !important; }
+      .hb-btn { display:inline-flex !important; }
+      .hr-grid, .spec-matrix, .fac-g, .g-rev-card, .soc-feed-grid, .book-box, .form-grid, .loc-grid, .foot-grid { grid-template-columns:1fr; }
+      .hr-left { padding:36px 0; border-right:none; border-bottom:1px solid var(--bdr); }
+      .hr-right { padding:28px 0 36px; }
+      .hr-specs { grid-template-columns:1fr 1fr; }
+      .bento { grid-template-columns:1fr 1fr; grid-auto-rows:170px; }
+      .b-m, .b-w { grid-column:span 2; grid-row:span 1; }
+      .g-rev-actions { justify-content:flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <div id="scrollProgress"></div>
+  <header class="hdr">
+    <div class="wrap hdr-in">
+      <a class="brand" href="#">Bukit Dinding Event Hall</a>
+      <nav class="d-nav"><a href="#space">Gallery</a><a href="#packages">Packages</a><a href="#amenities">Amenities</a><a href="#inquire">Book Date</a><a href="#location">Keramat AU4</a></nav>
+      <div class="hdr-right">
+        <a class="cta-pill" href="#inquire">Inquire Date</a>
+        <button class="hb-btn" id="hbOpen" aria-label="Open menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero-ruled">
+    <div class="wrap hr-grid">
+      <div class="hr-left">
+        <span class="eyebrow">Taman Sri Keramat (AU4) &middot; Kuala Lumpur</span>
+        <h1>Modern Weddings Beside <em>Bukit Dinding</em>.</h1>
+        <p class="lead-p">A sleek, fully air-conditioned event hall at the foothills of Bukit Dinding hosting 300 to 1,500 guests with a 30–40ft modern pelamin, Nasi Beriani catering, bridal suite, and free parking.</p>
+        <div class="btn-row">
+          <a class="btn-solid" href="#inquire">Check Available Dates</a>
+          <a class="btn-line" href="tel:+60162274170">+60 16-227 4170</a>
+        </div>
+        <div class="hr-specs">
+          <div><small>Capacity</small><strong>300 &ndash; 1,500 Pax</strong></div>
+          <div><small>Pelamin</small><strong>30ft &ndash; 40ft Dais</strong></div>
+          <div><small>Comfort</small><strong>Full Air-Cond</strong></div>
+        </div>
+      </div>
+      <div class="hr-right">
+        <div class="hr-frame"><img src="./hero.jpg" alt="Bukit Dinding Event Hall modern wedding interior in Keramat KL" /></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>30ft–40ft Modern Pelamin</span><span>&bull;</span>
+      <span>80% Nasi Beriani &amp; 20% Nasi Putih</span><span>&bull;</span>
+      <span>Ayam Masak Merah &amp; Daging Masak Hitam</span><span>&bull;</span>
+      <span>Bridal Suite &amp; Surau</span><span>&bull;</span>
+      <span>Free On-Site Parking</span><span>&bull;</span>
+      <span>30ft–40ft Modern Pelamin</span><span>&bull;</span>
+      <span>80% Nasi Beriani &amp; 20% Nasi Putih</span><span>&bull;</span>
+      <span>Ayam Masak Merah &amp; Daging Masak Hitam</span><span>&bull;</span>
+      <span>Bridal Suite &amp; Surau</span><span>&bull;</span>
+      <span>Free On-Site Parking</span><span>&bull;</span>
+    </div>
+  </div>
+
+  <section class="sec reveal" id="space">
+    <div class="wrap">
+      <span class="eyebrow">Venue Showcase</span>
+      <h2 class="sec-h2">Fresh, Photogenic Hall Staging</h2>
+      <div class="bento">
+        <div class="b-t b-m" data-caption="Photogenic modern pelamin and entrance walkway decor"><img src="./gallery-1.jpg" alt="Pelamin and bridal arch" loading="lazy" decoding="async" /></div>
+        <div class="b-t" data-caption="Makan Beradap VIP bridal dining table"><img src="./gallery-2.jpg" alt="VIP table decor" loading="lazy" decoding="async" /></div>
+        <div class="b-t" data-caption="Air-conditioned banquet seating for 300–1,500 pax"><img src="./gallery-3.jpg" alt="Banquet guest seating" loading="lazy" decoding="async" /></div>
+        <div class="b-t b-w" data-caption="Sweet dessert table, gift station &amp; floral entrance gate"><img src="./gallery-4.jpg" alt="Dessert and entrance table" loading="lazy" decoding="async" /></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-alt reveal" id="packages">
+    <div class="wrap">
+      <span class="eyebrow">Package Specifications</span>
+      <h2 class="sec-h2">Complete Wedding &amp; Banquet Matrix</h2>
+      <div class="filter-tabs" role="tablist">
+        <button class="f-btn active" data-filter="all">Full Overview</button>
+        <button class="f-btn" data-filter="decor">Hall &amp; Pelamin</button>
+        <button class="f-btn" data-filter="catering">Beriani Catering</button>
+        <button class="f-btn" data-filter="facilities">Facilities</button>
+      </div>
+      <div class="spec-matrix">
+        <div class="sm-cell" data-cat="decor"><small>01 / Bridal Dais</small><h3>30ft &ndash; 40ft Pelamin Moden</h3><p>Statement modern dais paired with entrance archway, red carpet walkway, Makan Beradap VIP table, gift table &amp; dessert table.</p></div>
+        <div class="sm-cell" data-cat="catering"><small>02 / Banquet Menu</small><h3>Nasi Beriani &amp; Signature Mains</h3><p>80% Nasi Beriani &amp; 20% Nasi Putih served with Ayam Masak Merah / Goreng Berempah, Daging Masak Hitam / Kurma, Dalca / Pajeri Nenas, Acar Buah &amp; Papadom.</p></div>
+        <div class="sm-cell" data-cat="facilities"><small>03 / Preparation</small><h3>Bilik Persalinan &amp; Surau</h3><p>Private bridal changing room, on-site surau, clean restrooms, and full banquet tables &amp; chairs with centerpieces.</p></div>
+        <div class="sm-cell" data-cat="facilities"><small>04 / Sound &amp; Access</small><h3>PA System, DJ &amp; Free Parking</h3><p>In-house PA audio system, DJ/emcee support, air-conditioned comfort, and complimentary guest parking bays on the grounds.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec reveal" id="amenities">
+    <div class="wrap">
+      <span class="eyebrow">Guest Experience</span>
+      <h2 class="sec-h2">Designed Beyond Community Hall Standards</h2>
+      <div class="fac-g">
+        <div class="fac-c"><small>01 / Scale</small><h3>300 &ndash; 1,500 Guests</h3><p>Flexible hall configurations serving intimate solemnizations up to grand 1,000+ pax receptions.</p></div>
+        <div class="fac-c"><small>02 / Replenished</small><h3>Warm Late-Hour Food</h3><p>Guest reviews highlight attentive replenishment keeping rice, lauk, and optional soto stations warm.</p></div>
+        <div class="fac-c"><small>03 / Comfort</small><h3>Full Air-Conditioning</h3><p>Modern air-conditioned interior praised by guests as crisp, fresh, and noticeably more upscale.</p></div>
+        <div class="fac-c"><small>04 / Location</small><h3>Setiawangsa / Keramat</h3><p>Conveniently located off Jalan 6/27A near Taman Sri Keramat (AU4) and Setiawangsa access routes.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="press-strip">
+    <div class="wrap press-in">
+      <span style="font-size:0.76rem;font-weight:700;text-transform:uppercase;letter-spacing:0.16em;color:var(--muted);">Featured &amp; Verified On</span>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;">
+        <span class="p-pill">GOkahwin.MY</span>
+        <span class="p-pill">Miz Tapak Wedding</span>
+        <span class="p-pill">Facebook @bukitdindingeventhall</span>
+        <span class="p-pill">Trip.com Directory</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-alt reveal" id="reviews">
+    <div class="wrap">
+      <div class="g-rev-card">
+        <div>
+          <span class="eyebrow" style="margin-bottom:6px;">Verified Guest Feedback</span>
+          <h3 style="font-size:1.75rem;margin-bottom:8px;">Praised For Modern Decor &amp; Generous Catering</h3>
+          <p style="color:var(--muted);font-size:0.94rem;">Attendees highlight the luxurious interior aesthetic, photogenic bridal pelamin, cool air-conditioning, and warm catering dishes well-replenished throughout the afternoon.</p>
+        </div>
+        <div class="g-rev-actions">
+          <a class="btn-solid" href="https://www.google.com/maps/search/?api=1&query=Bukit+Dinding+Event+Hall+Taman+Sri+Keramat+AU4+Kuala+Lumpur" target="_blank" rel="noopener">View Google Maps</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec reveal" id="social">
+    <div class="wrap">
+      <span class="eyebrow">Real Event Galleries</span>
+      <h2 class="sec-h2">Updates on @bukitdindingeventhall</h2>
+      <div class="soc-feed-grid">
+        <a class="soc-post" href="https://www.facebook.com/bukitdindingeventhall" target="_blank" rel="noopener">
+          <div class="soc-post-top"><span class="soc-post-handle">@bukitdindingeventhall</span><span style="color:var(--acc);font-size:0.7rem;">Facebook</span></div>
+          <div class="soc-post-media"><img src="./gallery-5.jpg" alt="Keramat wedding setup" loading="lazy" decoding="async" /></div>
+          <div class="soc-post-body"><p>Browse real-wedding pelamin setups, table color themes, and hall availability posts.</p><span class="soc-post-cta">Visit Facebook Page &rarr;</span></div>
+        </a>
+        <a class="soc-post" href="https://www.gokahwin.my" target="_blank" rel="noopener">
+          <div class="soc-post-top"><span class="soc-post-handle">GOkahwin.MY</span><span style="color:var(--acc);font-size:0.7rem;">Packages</span></div>
+          <div class="soc-post-media"><img src="./gallery-6.jpg" alt="Banquet dining spread" loading="lazy" decoding="async" /></div>
+          <div class="soc-post-body"><p>Check partnered 300 to 1,000+ pax wedding catering &amp; pelamin package inclusions.</p><span class="soc-post-cta">Explore Packages &rarr;</span></div>
+        </a>
+        <a class="soc-post" href="https://wa.me/60162274170" target="_blank" rel="noopener">
+          <div class="soc-post-top"><span class="soc-post-handle">Direct Tour</span><span style="color:var(--acc);font-size:0.7rem;">+60 16-227 4170</span></div>
+          <div class="soc-post-media"><img src="./gallery-1.jpg" alt="Hall interior tour" loading="lazy" decoding="async" /></div>
+          <div class="soc-post-body"><p>Schedule an in-person walkthrough at Lot 15687 / 15689, Taman Sri Keramat AU4.</p><span class="soc-post-cta">Message on WhatsApp &rarr;</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-alt reveal" id="inquire">
+    <div class="wrap">
+      <div class="book-box">
+        <div>
+          <span class="eyebrow">Direct Venue Inquiry</span>
+          <h2 class="sec-h2">Check Date &amp; Request Quote</h2>
+          <p style="color:var(--muted);margin-bottom:16px;">Send your preferred reception date, pax estimate, and package interest directly to Bukit Dinding Event Hall via WhatsApp (+60 16-227 4170).</p>
+        </div>
+        <form id="waForm">
+          <div class="form-grid">
+            <div class="field"><label for="bName">Host / Couple Name</label><input id="bName" type="text" placeholder="e.g. Farah &amp; Danish" required /></div>
+            <div class="field"><label for="bPax">Guest Estimate</label><select id="bPax"><option>300–500 Pax</option><option>500–800 Pax</option><option>800–1,000+ Pax</option><option>1,200–1,500 Pax</option></select></div>
+            <div class="field"><label for="bDate">Preferred Date</label><input id="bDate" type="date" /></div>
+            <div class="field"><label for="bType">Event Type</label><select id="bType"><option>Wedding Reception (Sanding)</option><option>Nikah &amp; Reception</option><option>Corporate / Annual Dinner</option></select></div>
+          </div>
+          <button class="btn-solid" type="submit" style="width:100%;margin-top:16px;">Inquire via WhatsApp &rarr;</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec reveal" id="location">
+    <div class="wrap">
+      <span class="eyebrow">Taman Sri Keramat (AU4)</span>
+      <h2 class="sec-h2">Find Bukit Dinding Event Hall</h2>
+      <div class="loc-grid">
+        <div class="loc-card">
+          <div>
+            <p style="margin-bottom:12px;"><strong>Address:</strong> Lot 15687 / Lot 15689, Off Jalan 6/27A, Taman Sri Keramat (AU4), 54200 Kuala Lumpur</p>
+            <p style="margin-bottom:12px;"><strong>Phone / WhatsApp:</strong> +60 16-227 4170</p>
+            <p style="color:var(--muted);font-size:0.9rem;">On-site parking provided; carpooling or early arrival recommended for 800–1,000+ pax peak hours.</p>
+          </div>
+          <div class="btn-row">
+            <a class="btn-solid" href="https://waze.com/ul?q=Bukit+Dinding+Event+Hall+Taman+Sri+Keramat+Kuala+Lumpur&navigate=yes" target="_blank" rel="noopener">Open in Waze</a>
+            <a class="btn-line" href="https://maps.google.com/?q=Bukit+Dinding+Event+Hall+Taman+Sri+Keramat+Kuala+Lumpur" target="_blank" rel="noopener">Google Maps</a>
+          </div>
+        </div>
+        <div class="map-w"><iframe title="Bukit Dinding Event Hall Map" src="https://maps.google.com/maps?q=Bukit+Dinding+Event+Hall%2C+Taman+Sri+Keramat%2C+54200+Kuala+Lumpur&output=embed" loading="lazy"></iframe></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-alt reveal" id="faq">
+    <div class="wrap" style="max-width:840px;">
+      <span class="eyebrow">Planning FAQ</span>
+      <h2 class="sec-h2">Frequently Asked Questions</h2>
+      <details class="faq-item"><summary>What is the guest capacity at Bukit Dinding Event Hall?</summary><p>Packages scale from 300 pax up to 1,000–1,500 pax depending on table setup.</p></details>
+      <details class="faq-item"><summary>Does the hall include a pelamin and bridal room?</summary><p>Yes — packages include a 30ft–40ft modern pelamin, walkway styling, Makan Beradap VIP dining setup, and a private Bilik Persalinan Pengantin.</p></details>
+      <details class="faq-item"><summary>Are surau and parking available on site?</summary><p>Yes — on-site prayer rooms (surau), clean restrooms, and free guest parking spaces are available.</p></details>
+      <details class="faq-item"><summary>How do I schedule a hall viewing?</summary><p>Call or WhatsApp +60 16-227 4170 with your preferred date and guest estimate.</p></details>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap foot-grid">
+      <div><a class="brand" href="#" style="font-size:1.35rem;">Bukit Dinding Event Hall</a><p style="margin-top:8px;">Lot 15687 / Lot 15689, Off Jalan 6/27A, Taman Sri Keramat (AU4), 54200 Kuala Lumpur.</p></div>
+      <div><h4>Venue</h4><a href="#space">Gallery</a><a href="#packages">Packages</a><a href="#amenities">Amenities</a><a href="#inquire">Book Date</a></div>
+      <div><h4>Connect</h4><a href="https://www.facebook.com/bukitdindingeventhall" target="_blank" rel="noopener">Facebook @bukitdindingeventhall</a><a href="https://wa.me/60162274170" target="_blank" rel="noopener">WhatsApp +60 16-227 4170</a></div>
+    </div>
+  </footer>
+
+  <div id="lbModal"><button id="lbClose" aria-label="Close">&times;</button><img id="lbImg" src="" alt="" /><p id="lbCap" style="color:#fff;font-size:0.9rem;"></p></div>
+  <div id="hbBackdrop"></div>
+  <aside id="hbDrawer">
+    <div style="display:flex;justify-content:space-between;align-items:center;"><strong class="brand" style="font-size:1.25rem;">Bukit Dinding Hall</strong><button id="hbClose" style="width:44px;height:44px;border:1px solid var(--bdr);border-radius:10px;background:transparent;font-size:1.3rem;cursor:pointer;">&times;</button></div>
+    <a href="#space">Gallery</a><a href="#packages">Packages</a><a href="#amenities">Amenities</a><a href="#inquire">Check Date</a><a href="#location">Location</a>
+    <a class="btn-solid" style="margin-top:auto;justify-content:center;" href="https://wa.me/60162274170" target="_blank" rel="noopener">WhatsApp +60 16-227 4170</a>
+  </aside>
+
+  <script>
+    window.addEventListener('scroll', () => {
+      const s = document.documentElement;
+      document.getElementById('scrollProgress').style.width = (s.scrollTop / (s.scrollHeight - s.clientHeight) * 100) + '%';
+    });
+    const io = new IntersectionObserver(e => e.forEach(x => { if (x.isIntersecting) x.target.classList.add('in'); }), { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+    document.querySelectorAll('.f-btn').forEach(btn => btn.addEventListener('click', () => {
+      document.querySelectorAll('.f-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const f = btn.dataset.filter;
+      document.querySelectorAll('.sm-cell').forEach(c => c.classList.toggle('hidden', f !== 'all' && c.dataset.cat !== f));
+    }));
+    document.getElementById('waForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const n = document.getElementById('bName').value.trim();
+      const p = document.getElementById('bPax').value;
+      const d = document.getElementById('bDate').value || 'flexible date';
+      const t = document.getElementById('bType').value;
+      const msg = `Hi Bukit Dinding Event Hall! I'm ${n} inquiring for ${t} (${p}) on ${d}.`;
+      window.open(`https://wa.me/60162274170?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+    });
+    const lb = document.getElementById('lbModal'), lbImg = document.getElementById('lbImg'), lbCap = document.getElementById('lbCap');
+    document.querySelectorAll('.b-t').forEach(el => el.addEventListener('click', () => {
+      lbImg.src = el.querySelector('img').src; lbCap.textContent = el.dataset.caption || ''; lb.classList.add('open');
+    }));
+    const closeLb = () => lb.classList.remove('open');
+    document.getElementById('lbClose').onclick = closeLb;
+    lb.onclick = e => { if (e.target === lb) closeLb(); };
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
+    const dr = document.getElementById('hbDrawer'), bk = document.getElementById('hbBackdrop');
+    const toggleNav = open => { dr.classList.toggle('open', open); bk.classList.toggle('open', open); };
+    document.getElementById('hbOpen').onclick = () => toggleNav(true);
+    document.getElementById('hbClose').onclick = () => toggleNav(false);
+    bk.onclick = () => toggleNav(false);
+    dr.querySelectorAll('a').forEach(a => a.onclick = () => toggleNav(false));
+  </script>
+</body>
+</html>

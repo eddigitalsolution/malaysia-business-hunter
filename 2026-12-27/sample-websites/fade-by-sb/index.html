@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#121417" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="pinterest-design" content="P182 — Notes Coffee Refined Espresso & Bake Bar" />
+  <meta property="og:title" content="Fade by SB | Seksyen 16, Petaling Jaya" />
+  <meta property="og:description" content="Japanese-inspired neighborhood specialty coffee, Hojicha, and rotating house bakes in Seksyen 16, PJ." />
+  <meta property="og:image" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-27/sample-websites/fade-by-sb/hero.jpg" />
+  <meta property="og:url" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-27/sample-websites/fade-by-sb/" />
+  <meta property="og:type" content="website" />
+  <title>Fade by SB — Specialty Coffee &amp; House Bakes | Seksyen 16, Petaling Jaya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#121417; --surf:#1A1D22; --alt:#16191D; --ink:#F5F2EB; --muted:#A7A196; --acc:#C6A46C; --acc-t:#121417; --bdr:rgba(245,242,235,0.12); --rad:14px; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    img { display:block; max-width:100%; }
+    html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; overflow-x:clip; }
+    body { font-family:'Inter',sans-serif; background:var(--bg); color:var(--ink); line-height:1.68; overflow-x:clip; }
+    h1,h2,h3,.brand { font-family:'Bodoni Moda',Georgia,serif; letter-spacing:-0.01em; font-weight:600; }
+    .wrap { width:min(1200px,91%); margin:0 auto; }
+    #scrollProgress { position:fixed; top:0; left:0; height:3px; width:0; background:var(--acc); z-index:120; transition:width 0.08s linear; }
+    .eyebrow { display:inline-block; font-size:0.72rem; font-weight:600; text-transform:uppercase; letter-spacing:0.22em; color:var(--acc); margin-bottom:10px; }
+    .sec { padding:88px 0; }
+    .sec-alt { background:var(--alt); border-top:1px solid var(--bdr); border-bottom:1px solid var(--bdr); }
+    .sec-h2 { font-size:clamp(2.1rem,4.2vw,3.3rem); line-height:1.06; margin-bottom:24px; }
+    .hdr { position:sticky; top:0; z-index:80; background:rgba(18,20,23,0.9); backdrop-filter:blur(14px); border-bottom:1px solid var(--bdr); padding-top:env(safe-area-inset-top); }
+    .hdr-in { display:grid; grid-template-columns:1fr auto 1fr; align-items:center; gap:16px; padding:16px 0; }
+    .d-nav { display:flex; gap:24px; }
+    .d-nav a { color:var(--muted); text-decoration:none; font-size:0.8rem; font-weight:600; text-transform:uppercase; letter-spacing:0.12em; transition:color 0.2s; }
+    .d-nav a:hover { color:var(--acc); }
+    .brand { font-size:1.35rem; color:var(--ink); text-decoration:none; letter-spacing:0.06em; text-transform:uppercase; justify-self:center; white-space:nowrap; }
+    .hdr-right { display:flex; justify-content:flex-end; align-items:center; gap:10px; }
+    .cta-pill { display:inline-flex; align-items:center; gap:8px; padding:10px 18px; border-radius:999px; background:var(--acc); color:var(--acc-t); font-size:0.8rem; font-weight:700; text-decoration:none; min-height:42px; text-transform:uppercase; letter-spacing:0.06em; }
+    .hb-btn { display:none; width:44px; height:44px; border-radius:10px; border:1px solid var(--bdr); background:var(--surf); color:var(--ink); align-items:center; justify-content:center; cursor:pointer; }
+    .hero-split { padding:56px 0 80px; }
+    .hs-grid { display:grid; grid-template-columns:1.05fr 0.95fr; gap:48px; align-items:center; }
+    .hs-grid h1 { font-size:clamp(3rem,6.2vw,5.2rem); line-height:0.98; margin-bottom:18px; }
+    .hs-grid h1 em { font-style:italic; color:var(--acc); font-weight:400; }
+    .lead-p { color:var(--muted); font-size:1.04rem; max-width:520px; }
+    .hero-meta { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:28px; padding-top:22px; border-top:1px solid var(--bdr); }
+    .hero-meta small { display:block; font-size:0.68rem; text-transform:uppercase; letter-spacing:0.14em; color:var(--acc); }
+    .hero-meta strong { font-size:0.92rem; font-weight:600; }
+    .hs-frame { position:relative; height:min(540px,72dvh); border-radius:var(--rad); overflow:hidden; border:1px solid var(--bdr); }
+    .hs-frame img { width:100%; height:100%; object-fit:cover; animation:heroSlow 16s ease-in-out infinite alternate; }
+    @keyframes heroSlow { from { transform:scale(1); } to { transform:scale(1.06); } }
+    .btn-row { display:flex; flex-wrap:wrap; gap:12px; margin-top:26px; }
+    .btn-solid, .btn-line { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:13px 24px; border-radius:999px; font-weight:600; font-size:0.86rem; text-decoration:none; min-height:46px; cursor:pointer; transition:transform 0.2s, border-color 0.2s; }
+    .btn-solid { background:var(--acc); color:var(--acc-t); border:none; }
+    .btn-line { border:1px solid var(--bdr); color:var(--ink); background:transparent; }
+    .btn-solid:hover, .btn-line:hover { transform:translateY(-2px); border-color:var(--acc); }
+    .marquee-wrap { overflow:hidden; border-top:1px solid var(--bdr); border-bottom:1px solid var(--bdr); background:var(--surf); padding:14px 0; }
+    .marquee-track { display:flex; gap:40px; white-space:nowrap; width:max-content; animation:tick 28s linear infinite; font-size:0.78rem; text-transform:uppercase; letter-spacing:0.2em; color:var(--acc); }
+    @keyframes tick { from { transform:translateX(0); } to { transform:translateX(-50%); } }
+    .press-strip { padding:24px 0; border-bottom:1px solid var(--bdr); }
+    .press-in { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px; }
+    .p-pill { padding:7px 15px; border-radius:999px; background:var(--surf); border:1px solid var(--bdr); font-size:0.8rem; font-weight:600; color:var(--ink); }
+    .filter-tabs { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:28px; }
+    .f-btn { padding:9px 18px; border-radius:999px; border:1px solid var(--bdr); background:transparent; color:var(--muted); font-size:0.82rem; font-weight:600; cursor:pointer; min-height:44px; transition:all 0.2s; }
+    .f-btn.active, .f-btn:hover { background:var(--acc); color:var(--acc-t); border-color:var(--acc); }
+    .taste-list { border-top:1px solid var(--bdr); }
+    .taste-row { display:grid; grid-template-columns:68px 1fr auto; gap:20px; align-items:center; padding:24px 0; border-bottom:1px solid var(--bdr); transition:background 0.2s; }
+    .taste-row:hover { background:rgba(198,164,108,0.04); }
+    .taste-row.hidden { display:none; }
+    .t-idx { font-family:'Bodoni Moda',serif; font-size:1.5rem; color:var(--acc); }
+    .t-info h3 { font-size:1.25rem; margin-bottom:4px; }
+    .t-info p { color:var(--muted); font-size:0.9rem; }
+    .t-tag { padding:5px 12px; border:1px solid var(--bdr); border-radius:999px; font-size:0.72rem; text-transform:uppercase; letter-spacing:0.12em; color:var(--acc); white-space:nowrap; }
+    .bento { display:grid; grid-template-columns:repeat(4,1fr); grid-auto-rows:200px; gap:16px; }
+    .b-t { position:relative; border-radius:var(--rad); overflow:hidden; cursor:zoom-in; border:1px solid var(--bdr); }
+    .b-m { grid-column:span 2; grid-row:span 2; }
+    .b-w { grid-column:span 2; }
+    .b-t img { width:100%; height:100%; object-fit:cover; transition:transform 0.35s; }
+    .b-t:hover img { transform:scale(1.05); }
+    .fac-g { display:grid; grid-template-columns:repeat(4,1fr); gap:18px; }
+    .fac-c { background:var(--surf); border:1px solid var(--bdr); border-radius:var(--rad); padding:26px; transition:border-color 0.2s, transform 0.2s; }
+    .fac-c:hover { border-color:var(--acc); transform:translateY(-3px); }
+    .fac-c small { display:block; font-size:0.72rem; font-weight:700; letter-spacing:0.14em; color:var(--acc); margin-bottom:8px; }
+    .fac-c h3 { font-size:1.2rem; margin-bottom:6px; }
+    .fac-c p { color:var(--muted); font-size:0.88rem; }
+    .soc-rev-head { display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:18px; margin-bottom:28px; }
+    .soc-feed-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; margin-bottom:34px; }
+    .soc-post { display:flex; flex-direction:column; background:var(--surf); border:1px solid var(--bdr); border-radius:var(--rad); overflow:hidden; color:var(--ink); text-decoration:none; transition:border-color 0.2s, transform 0.2s; }
+    .soc-post:hover { border-color:var(--acc); transform:translateY(-3px); }
+    .soc-post-top { display:flex; align-items:center; justify-content:space-between; padding:12px 16px; font-size:0.78rem; font-weight:600; border-bottom:1px solid var(--bdr); }
+    .soc-post-handle { display:inline-flex; align-items:center; gap:7px; }
+    .soc-post-badge { font-size:0.68rem; text-transform:uppercase; color:var(--acc); letter-spacing:0.1em; }
+    .soc-post-media { aspect-ratio:4/3; overflow:hidden; }
+    .soc-post-media img { width:100%; height:100%; object-fit:cover; }
+    .soc-post-body { padding:18px; display:flex; flex-direction:column; gap:8px; flex:1; }
+    .soc-post-body p { font-size:0.86rem; color:var(--muted); }
+    .soc-post-cta { margin-top:auto; display:inline-flex; align-items:center; gap:6px; font-size:0.78rem; font-weight:700; color:var(--acc); }
+    .g-rev-card { display:grid; grid-template-columns:1.2fr 0.8fr; gap:24px; align-items:center; background:var(--surf); border:1px solid var(--bdr); border-radius:var(--rad); padding:28px 32px; }
+    .g-rev-stars { display:inline-flex; align-items:center; gap:4px; margin-bottom:8px; }
+    .g-rev-badge { font-size:0.72rem; font-weight:700; text-transform:uppercase; letter-spacing:0.14em; color:var(--acc); margin-left:10px; }
+    .g-rev-actions { display:flex; flex-wrap:wrap; gap:12px; justify-content:flex-end; }
+    .loc-rib { display:grid; grid-template-columns:1.1fr 0.9fr 1fr; gap:24px; background:var(--surf); border:1px solid var(--bdr); border-radius:var(--rad); padding:28px; margin-bottom:18px; }
+    .loc-rib small { display:block; font-size:0.7rem; font-weight:700; letter-spacing:0.14em; color:var(--acc); margin-bottom:6px; text-transform:uppercase; }
+    .map-w { border-radius:var(--rad); overflow:hidden; border:1px solid var(--bdr); height:360px; }
+    .map-w iframe { width:100%; height:100%; border:0; display:block; }
+    .faq-item { border-bottom:1px solid var(--bdr); padding:18px 0; }
+    .faq-item summary { font-weight:600; font-size:1.05rem; cursor:pointer; list-style:none; display:flex; justify-content:space-between; align-items:center; min-height:44px; }
+    .faq-item summary::after { content:'+'; color:var(--acc); font-size:1.3rem; }
+    .faq-item[open] summary::after { content:'−'; }
+    .faq-item p { color:var(--muted); margin-top:10px; font-size:0.93rem; }
+    footer { padding:46px 0 calc(46px + env(safe-area-inset-bottom)); border-top:1px solid var(--bdr); color:var(--muted); font-size:0.86rem; }
+    .foot-grid { display:grid; grid-template-columns:1.4fr 1fr 1fr; gap:24px; }
+    .foot-grid h4 { color:var(--ink); font-size:0.8rem; text-transform:uppercase; letter-spacing:0.14em; margin-bottom:10px; }
+    .foot-grid a { display:block; color:var(--muted); text-decoration:none; margin-bottom:6px; }
+    .foot-grid a:hover { color:var(--acc); }
+    .reveal { opacity:0; transform:translateY(18px); transition:opacity 0.55s ease, transform 0.55s ease; }
+    .reveal.in { opacity:1; transform:none; }
+    #lbModal { position:fixed; inset:0; background:rgba(0,0,0,0.92); z-index:200; display:none; align-items:center; justify-content:center; padding:24px; flex-direction:column; gap:12px; }
+    #lbModal.open { display:flex; }
+    #lbModal img { max-height:80vh; border-radius:10px; }
+    #lbClose { position:absolute; top:20px; right:20px; width:44px; height:44px; border-radius:50%; border:none; background:rgba(255,255,255,0.2); color:#fff; font-size:1.4rem; cursor:pointer; }
+    #hbBackdrop { position:fixed; inset:0; background:rgba(0,0,0,0.65); z-index:140; display:none; }
+    #hbBackdrop.open { display:block; }
+    #hbDrawer { position:fixed; top:0; right:-100%; width:min(320px,86vw); height:100dvh; background:var(--surf); color:var(--ink); z-index:150; padding:24px; transition:right 0.28s ease; display:flex; flex-direction:column; gap:14px; border-left:1px solid var(--bdr); }
+    #hbDrawer.open { right:0; }
+    #hbDrawer a { color:var(--ink); text-decoration:none; font-size:1.05rem; font-weight:600; padding:10px 0; border-bottom:1px solid var(--bdr); min-height:44px; display:flex; align-items:center; }
+    @media (max-width:920px) {
+      .d-nav, .cta-pill, .hdr-loc, .wa-float { display:none !important; }
+      .hb-btn { display:inline-flex !important; }
+      .hdr-in { grid-template-columns:1fr auto; }
+      .brand { justify-self:start; }
+      .hs-grid, .fac-g, .soc-feed-grid, .g-rev-card, .loc-rib, .foot-grid { grid-template-columns:1fr; }
+      .hero-meta { grid-template-columns:1fr 1fr; }
+      .taste-row { grid-template-columns:44px 1fr; }
+      .t-tag { grid-column:2; justify-self:start; }
+      .bento { grid-template-columns:1fr 1fr; grid-auto-rows:170px; }
+      .b-m, .b-w { grid-column:span 2; grid-row:span 1; }
+      .g-rev-actions { justify-content:flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <div id="scrollProgress"></div>
+  <header class="hdr">
+    <div class="wrap hdr-in">
+      <nav class="d-nav"><a href="#menu">Menu</a><a href="#space">Our Space</a><a href="#highlights">Craft</a><a href="#location">Visit</a><a href="#faq">FAQ</a></nav>
+      <a class="brand" href="#">Fade by SB</a>
+      <div class="hdr-right">
+        <a class="cta-pill" href="https://waze.com/ul?q=7%2C+Lorong+Universiti+C%2C+Seksyen+16%2C+46350+Petaling+Jaya%2C+Selangor&navigate=yes" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg><span>Waze Here</span></a>
+        <button class="hb-btn" id="hbOpen" aria-label="Open menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <div id="hbBackdrop"></div>
+  <aside id="hbDrawer">
+    <div style="display:flex;justify-content:space-between;align-items:center;"><strong class="brand" style="font-size:1.1rem;">Fade by SB</strong><button id="hbClose" aria-label="Close" style="width:44px;height:44px;border-radius:10px;border:1px solid var(--bdr);background:var(--bg);color:var(--ink);font-size:1.3rem;cursor:pointer;">&times;</button></div>
+    <a href="#menu" class="hb-link">Tasting Menu</a>
+    <a href="#space" class="hb-link">Our Space</a>
+    <a href="#highlights" class="hb-link">Hospitality</a>
+    <a href="#social-highlights" class="hb-link">Reviews &amp; IG</a>
+    <a href="#location" class="hb-link">Visit &amp; Hours</a>
+    <a href="#faq" class="hb-link">FAQ</a>
+    <a class="btn-solid" style="margin-top:auto;" href="https://waze.com/ul?q=7%2C+Lorong+Universiti+C%2C+Seksyen+16%2C+46350+Petaling+Jaya%2C+Selangor&navigate=yes" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg><span>Open in Waze</span></a>
+  </aside>
+
+  <main>
+    <section class="hero-split">
+      <div class="wrap hs-grid">
+        <div>
+          <span class="eyebrow">Seksyen 16 &middot; Petaling Jaya, Selangor</span>
+          <h1>Slow Mornings, <em>Quiet Brews.</em></h1>
+          <p class="lead-p">Run by Sam and Bernie along a quiet residential lane in Seksyen 16, Fade by SB pairs timber-lined calm, vintage ceramic plates, cold-brew-rich Ice Whites, and warm house bakes.</p>
+          <div class="btn-row">
+            <a class="btn-solid" href="#menu">Explore Tasting Menu</a>
+            <a class="btn-line" href="https://www.instagram.com/fadebysb/" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg><span>@fadebysb</span></a>
+          </div>
+          <div class="hero-meta">
+            <div><small>Google Sentiment</small><strong>4.9 / 5 Stars</strong></div>
+            <div><small>Wed &ndash; Fri</small><strong>9:00 AM &ndash; 5:00 PM</strong></div>
+            <div><small>Sat &ndash; Sun</small><strong>9:00 AM &ndash; 6:00 PM</strong></div>
+          </div>
+        </div>
+        <div class="hs-frame"><img src="./hero.jpg" alt="Fade by SB specialty coffee and warm timber cafe interior" /></div>
+      </div>
+    </section>
+
+    <div class="marquee-wrap" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Cold-Brew Ice White</span><span>&bull;</span><span>Roasted Hojicha</span><span>&bull;</span><span>Genmaicha Pineapple Soda</span><span>&bull;</span><span>Apple Banana Yogurt Cake</span><span>&bull;</span><span>Seksyen 16 Petaling Jaya</span><span>&bull;</span><span>Vintage Tableware</span><span>&bull;</span>
+        <span>Cold-Brew Ice White</span><span>&bull;</span><span>Roasted Hojicha</span><span>&bull;</span><span>Genmaicha Pineapple Soda</span><span>&bull;</span><span>Apple Banana Yogurt Cake</span><span>&bull;</span><span>Seksyen 16 Petaling Jaya</span><span>&bull;</span><span>Vintage Tableware</span><span>&bull;</span>
+      </div>
+    </div>
+
+    <section class="press-strip">
+      <div class="wrap press-in">
+        <span class="eyebrow" style="margin:0;">Featured &amp; Verified On</span>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;">
+          <span class="p-pill">Eat Drink KL</span>
+          <span class="p-pill">FirstClasse Malaysia</span>
+          <span class="p-pill">Cafes in KL</span>
+          <span class="p-pill">PJ Cafe Guide</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="sec reveal">
+      <div class="wrap">
+        <span class="eyebrow">Curated Bar &amp; Oven</span>
+        <h2 class="sec-h2">Numbered Tasting Menu</h2>
+        <div class="filter-tabs" role="tablist" aria-label="Menu Categories">
+          <button class="f-btn active" data-filter="all">All Signatures</button>
+          <button class="f-btn" data-filter="drinks">Coffee &amp; Tea</button>
+          <button class="f-btn" data-filter="bakes">House Bakes</button>
+        </div>
+        <div class="taste-list">
+          <article class="taste-row f-item" data-cat="drinks"><span class="t-idx">01</span><div class="t-info"><h3>Signature Ice White</h3><p>Rich, silky cold-brew coffee base poured over chilled milk for balanced sweetness and depth.</p></div><span class="t-tag">Coffee Bar</span></article>
+          <article class="taste-row f-item" data-cat="drinks"><span class="t-idx">02</span><div class="t-info"><h3>Hojicha &amp; Iced Moo</h3><p>Earthy roasted Japanese green tea lattes and comforting signature milk pours.</p></div><span class="t-tag">Tea &amp; Milk</span></article>
+          <article class="taste-row f-item" data-cat="drinks"><span class="t-idx">03</span><div class="t-info"><h3>Genmaicha Pineapple Soda</h3><p>Crisp roasted-rice green tea layered with bright tropical pineapple fizz.</p></div><span class="t-tag">Refresher</span></article>
+          <article class="taste-row f-item" data-cat="bakes"><span class="t-idx">04</span><div class="t-info"><h3>Apple Banana &amp; Blueberry Yogurt Cakes</h3><p>Moist, mildly sweet loaf cakes baked fresh in-house and plated on vintage florals.</p></div><span class="t-tag">Daily Bake</span></article>
+          <article class="taste-row f-item" data-cat="bakes"><span class="t-idx">05</span><div class="t-info"><h3>Chocolate Chunk Walnut Cookies &amp; Brownies</h3><p>Crisp-edged cookies and rich dark chocolate squares crafted for unhurried afternoons.</p></div><span class="t-tag">Pastry</span></article>
+          <article class="taste-row f-item" data-cat="bakes"><span class="t-idx">06</span><div class="t-info"><h3>Classic Banoffee Pie</h3><p>Rotating crowd-favorite dessert pairing buttery crust, caramelised banana, and soft cream.</p></div><span class="t-tag">Seasonal</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="space" class="sec sec-alt reveal">
+      <div class="wrap">
+        <span class="eyebrow">Atmosphere &amp; Space</span>
+        <h2 class="sec-h2">Inside 7, Lorong Universiti C</h2>
+        <div class="bento">
+          <figure class="b-t b-m gal-item" data-src="./hero.jpg" data-cap="Warm Timber Interior — Fade by SB"><img src="./hero.jpg" alt="Fade by SB interior seating" loading="lazy" decoding="async" /></figure>
+          <figure class="b-t gal-item" data-src="./gallery-1.jpg" data-cap="Signature Ice White &amp; Espresso Bar"><img src="./gallery-1.jpg" alt="Specialty espresso pour" loading="lazy" decoding="async" /></figure>
+          <figure class="b-t gal-item" data-src="./gallery-2.jpg" data-cap="Roasted Hojicha &amp; Tea Selection"><img src="./gallery-2.jpg" alt="Hojicha and tea drink" loading="lazy" decoding="async" /></figure>
+          <figure class="b-t b-w gal-item" data-src="./gallery-3.jpg" data-cap="In-House Yogurt Cakes &amp; Vintage Plates"><img src="./gallery-3.jpg" alt="Artisan house cake on vintage plate" loading="lazy" decoding="async" /></figure>
+          <figure class="b-t gal-item" data-src="./gallery-4.jpg" data-cap="Quiet Living Room Corners"><img src="./gallery-4.jpg" alt="Cozy wooden cafe corner" loading="lazy" decoding="async" /></figure>
+          <figure class="b-t gal-item" data-src="./gallery-5.jpg" data-cap="Rotating Daily Bakes &amp; Cookies"><img src="./gallery-5.jpg" alt="Freshly baked cafe cookies" loading="lazy" decoding="async" /></figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="highlights" class="sec reveal">
+      <div class="wrap">
+        <span class="eyebrow">Space Highlights</span>
+        <h2 class="sec-h2">Designed for Unhurried Visits</h2>
+        <div class="fac-g">
+          <div class="fac-c"><small>01 &middot; Ambiance</small><h3>Koenji-Style Warmth</h3><p>Timber floors, beamed ceilings, antique pieces, and gentle low lighting.</p></div>
+          <div class="fac-c"><small>02 &middot; Hospitality</small><h3>Heartfelt Service</h3><p>Run personally by Sam &amp; Bernie—known even for walking guests to cars with umbrellas in the rain.</p></div>
+          <div class="fac-c"><small>03 &middot; Pacing</small><h3>Solo &amp; Catch-Up Friendly</h3><p>Intimate seating best suited for quiet mornings, reading, and small-group coffee.</p></div>
+          <div class="fac-c"><small>04 &middot; Schedule</small><h3>Wed &ndash; Sun Ritual</h3><p>Open 9:00 AM Wednesday to Sunday; closed Mondays and Tuesdays to prep fresh bakes.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="social-highlights" class="sec sec-alt reveal">
+      <div class="wrap">
+        <div class="soc-rev-head">
+          <div><span class="eyebrow">Community &amp; Social</span><h2 class="sec-h2" style="margin-bottom:0;">Featured &middot; @fadebysb</h2></div>
+          <a class="btn-line" href="https://www.instagram.com/fadebysb/" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg><span>Follow @fadebysb</span></a>
+        </div>
+        <div class="soc-feed-grid">
+          <a class="soc-post" href="https://www.instagram.com/fadebysb/" target="_blank" rel="noopener">
+            <div class="soc-post-top"><span class="soc-post-handle"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/></svg>@fadebysb</span><span class="soc-post-badge">Space 2.0</span></div>
+            <div class="soc-post-media"><img src="./gallery-1.jpg" alt="Fade by SB Seksyen 16 space" loading="lazy" decoding="async" /></div>
+            <div class="soc-post-body"><strong>Seksyen 16 Living Room</strong><p>Relocated from PJ New Town into a sunlit timber sanctuary along Lorong Universiti C.</p><span class="soc-post-cta">View on Instagram &rarr;</span></div>
+          </a>
+          <a class="soc-post" href="https://www.instagram.com/fadebysb/" target="_blank" rel="noopener">
+            <div class="soc-post-top"><span class="soc-post-handle"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/></svg>@fadebysb</span><span class="soc-post-badge">Bakes</span></div>
+            <div class="soc-post-media"><img src="./gallery-3.jpg" alt="Fade by SB house cakes" loading="lazy" decoding="async" /></div>
+            <div class="soc-post-body"><strong>Rotating Cake Lineup</strong><p>Daily batches of banana yogurt cake, blueberry loaf, and walnut cookies.</p><span class="soc-post-cta">View on Instagram &rarr;</span></div>
+          </a>
+          <a class="soc-post" href="https://www.instagram.com/fadebysb/" target="_blank" rel="noopener">
+            <div class="soc-post-top"><span class="soc-post-handle"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/></svg>@fadebysb</span><span class="soc-post-badge">Bar</span></div>
+            <div class="soc-post-media"><img src="./gallery-2.jpg" alt="Fade by SB drinks" loading="lazy" decoding="async" /></div>
+            <div class="soc-post-body"><strong>Ice White &amp; Hojicha</strong><p>Check weekly IG stories for seasonal pours and Saturday closing updates.</p><span class="soc-post-cta">View on Instagram &rarr;</span></div>
+          </a>
+        </div>
+        <div class="g-rev-card">
+          <div>
+            <div class="g-rev-stars">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" style="color:#C6A46C"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" style="color:#C6A46C"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" style="color:#C6A46C"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" style="color:#C6A46C"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" style="color:#C6A46C"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <span class="g-rev-badge">4.9 / 5 Verified Rating</span>
+            </div>
+            <h3 style="font-size:1.5rem;margin-bottom:6px;">Loved Across Petaling Jaya</h3>
+            <p style="color:var(--muted);">Praised across hundreds of Google reviews and Eat Drink KL for serene meditative warmth, attentive founders, and unpretentious house bakes.</p>
+          </div>
+          <div class="g-rev-actions">
+            <a class="btn-solid" href="https://www.google.com/maps/search/?api=1&query=Fade+by+SB%2C+7+Lorong+Universiti+C%2C+Seksyen+16%2C+46350+Petaling+Jaya" target="_blank" rel="noopener"><span>Read Google Reviews</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="location" class="sec reveal">
+      <div class="wrap">
+        <span class="eyebrow">Visit &amp; Directions</span>
+        <h2 class="sec-h2">Find the Hidden Entrance</h2>
+        <div class="loc-rib">
+          <div><small>Address</small><strong>7, Lorong Universiti C, Seksyen 16, 46350 Petaling Jaya, Selangor</strong></div>
+          <div><small>Hours</small><strong>Wed&ndash;Fri 9 AM&ndash;5 PM &middot; Sat&ndash;Sun 9 AM&ndash;6 PM (Closed Mon&ndash;Tue)</strong></div>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:flex-end;">
+            <a class="btn-solid" href="https://waze.com/ul?q=7%2C+Lorong+Universiti+C%2C+Seksyen+16%2C+46350+Petaling+Jaya%2C+Selangor&navigate=yes" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg><span>Waze</span></a>
+            <a class="btn-line" href="https://www.google.com/maps/search/?api=1&query=Fade+by+SB%2C+7+Lorong+Universiti+C%2C+Seksyen+16%2C+46350+Petaling+Jaya" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Google Maps</span></a>
+          </div>
+        </div>
+        <div class="map-w"><iframe title="Fade by SB Map" src="https://maps.google.com/maps?q=7+Lorong+Universiti+C,+Seksyen+16,+46350+Petaling+Jaya,+Selangor&output=embed" loading="lazy"></iframe></div>
+      </div>
+    </section>
+
+    <section id="faq" class="sec sec-alt reveal">
+      <div class="wrap" style="max-width:820px;">
+        <span class="eyebrow">Quick Answers</span>
+        <h2 class="sec-h2">Frequently Asked Questions</h2>
+        <details class="faq-item"><summary>Do I need a reservation to visit Fade by SB?</summary><p>No booking is needed—Fade by SB welcomes walk-in guests Wednesday through Sunday. Seating is intimate, so arriving earlier on weekends is recommended.</p></details>
+        <details class="faq-item"><summary>Why is it hard to spot a big signboard?</summary><p>True to its quiet neighborhood living-room concept at 7, Lorong Universiti C, the storefront keeps an understated exterior. Tap Waze or Google Maps above for exact door-to-door directions.</p></details>
+        <details class="faq-item"><summary>Are the cakes and bakes the same every day?</summary><p>House bakes rotate regularly—expect comforting items like banana cake, apple or blueberry yogurt cakes, walnut cookies, brownies, and seasonal pies.</p></details>
+        <details class="faq-item"><summary>What days is Fade by SB closed?</summary><p>Closed every Monday and Tuesday. Open Wednesday to Friday (9:00 AM–5:00 PM) and Saturday to Sunday (9:00 AM–6:00 PM; check @fadebysb for occasional Saturday schedule notes).</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot-grid">
+      <div><strong class="brand" style="font-size:1.1rem;display:block;margin-bottom:8px;">Fade by SB</strong><p>7, Lorong Universiti C, Seksyen 16, 46350 Petaling Jaya, Selangor.</p></div>
+      <div><h4>Hours</h4><p>Wed&ndash;Fri: 9:00 AM &ndash; 5:00 PM</p><p>Sat&ndash;Sun: 9:00 AM &ndash; 6:00 PM</p><p>Mon&ndash;Tue: Closed</p></div>
+      <div><h4>Navigate &amp; Social</h4><a href="https://www.instagram.com/fadebysb/" target="_blank" rel="noopener">Instagram @fadebysb</a><a href="https://waze.com/ul?q=7%2C+Lorong+Universiti+C%2C+Seksyen+16%2C+46350+Petaling+Jaya%2C+Selangor&navigate=yes" target="_blank" rel="noopener">Open in Waze</a><a href="https://www.google.com/maps/search/?api=1&query=Fade+by+SB+Seksyen+16+PJ" target="_blank" rel="noopener">Google Maps</a></div>
+    </div>
+  </footer>
+
+  <div id="lbModal"><button id="lbClose" aria-label="Close">&times;</button><img id="lbImg" src="" alt="" /><div id="lbCap" style="color:#fff;"></div></div>
+  <script>
+    window.addEventListener('scroll', () => { const h = document.documentElement; document.getElementById('scrollProgress').style.width = ((h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100) + '%'; });
+    document.querySelectorAll('.f-btn').forEach(b => b.addEventListener('click', () => { document.querySelectorAll('.f-btn').forEach(x => x.classList.remove('active')); b.classList.add('active'); const f = b.dataset.filter; document.querySelectorAll('.f-item').forEach(it => it.classList.toggle('hidden', f !== 'all' && it.dataset.cat !== f)); }));
+    const lb = document.getElementById('lbModal'), lbImg = document.getElementById('lbImg'), lbCap = document.getElementById('lbCap');
+    document.querySelectorAll('.gal-item').forEach(el => el.addEventListener('click', () => { lbImg.src = el.dataset.src; lbCap.textContent = el.dataset.cap; lb.classList.add('open'); }));
+    const closeLb = () => lb.classList.remove('open');
+    document.getElementById('lbClose').addEventListener('click', closeLb);
+    lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
+    const drw = document.getElementById('hbDrawer'), bkd = document.getElementById('hbBackdrop');
+    const toggleHb = (o) => { drw.classList.toggle('open', o); bkd.classList.toggle('open', o); };
+    document.getElementById('hbOpen').addEventListener('click', () => toggleHb(true));
+    document.getElementById('hbClose').addEventListener('click', () => toggleHb(false));
+    bkd.addEventListener('click', () => toggleHb(false));
+    document.querySelectorAll('.hb-link').forEach(a => a.addEventListener('click', () => toggleHb(false)));
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); }), { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach(r => io.observe(r));
+  </script>
+</body>
+</html>

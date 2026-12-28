@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#FFF9F2" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="pinterest-design" content="P162 — Bold Editorial Typography & Hard-Shadow Poster Studio" />
+  <meta property="og:title" content="Tuft O'Clock | Plaza Arkadia, Desa ParkCity, KL" />
+  <meta property="og:description" content="5.0-star DIY rug tufting studio at Plaza Arkadia, Desa ParkCity. Guided 3-4hr tufting workshops with snacks, yarn wall &amp; finishing." />
+  <meta property="og:image" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-28/sample-websites/tuft-oclock/hero.jpg" />
+  <meta property="og:url" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-28/sample-websites/tuft-oclock/" />
+  <meta property="og:type" content="website" />
+  <title>Tuft O'Clock — DIY Rug Tufting Studio | Plaza Arkadia, Desa ParkCity</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#FFF9F2; --surf:#FFFFFF; --alt:#FDEFE4; --ink:#1A1715; --muted:#5D554F; --acc:#E65C3A; --acc-t:#FFFFFF; --leaf:#2D6A4F; --bdr:#1A1715; --rad:14px; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    img { display:block; max-width:100%; }
+    html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; overflow-x:clip; }
+    body { font-family:'DM Sans',sans-serif; background:var(--bg); color:var(--ink); line-height:1.62; overflow-x:clip; }
+    h1,h2,h3,.brand { font-family:'Bricolage Grotesque',sans-serif; letter-spacing:-0.02em; }
+    .wrap { width:min(1200px,91%); margin:0 auto; }
+    #scrollProgress { position:fixed; top:0; left:0; height:4px; width:0; background:var(--acc); z-index:120; transition:width 0.08s linear; }
+    .eyebrow { display:inline-block; font-size:0.74rem; font-weight:700; text-transform:uppercase; letter-spacing:0.18em; color:var(--acc); margin-bottom:10px; }
+    .sec { padding:82px 0; }
+    .sec-alt { background:var(--alt); border-top:2px solid var(--bdr); border-bottom:2px solid var(--bdr); }
+    .sec-h2 { font-size:clamp(2.1rem,4vw,3.15rem); line-height:1.05; margin-bottom:22px; }
+    .hdr { position:sticky; top:0; z-index:80; background:var(--bg); border-bottom:2px solid var(--bdr); padding-top:env(safe-area-inset-top); }
+    .hdr-in { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:14px 0; }
+    .brand { font-size:1.45rem; font-weight:800; color:var(--ink); text-decoration:none; white-space:nowrap; }
+    .d-nav { display:flex; gap:20px; }
+    .d-nav a { color:var(--ink); text-decoration:none; font-size:0.86rem; font-weight:700; transition:color 0.2s; }
+    .d-nav a:hover { color:var(--acc); }
+    .hdr-right { display:flex; align-items:center; gap:10px; }
+    .cta-pill { display:inline-flex; align-items:center; gap:8px; padding:10px 18px; border-radius:999px; background:var(--acc); color:var(--acc-t); font-size:0.82rem; font-weight:700; text-decoration:none; border:2px solid var(--bdr); box-shadow:3px 3px 0 var(--bdr); min-height:42px; }
+    .hb-btn { display:none; width:44px; height:44px; border-radius:10px; border:2px solid var(--bdr); background:var(--surf); color:var(--ink); align-items:center; justify-content:center; cursor:pointer; }
+    .hero-poster { padding:54px 0 74px; }
+    .hp-grid { display:grid; grid-template-columns:1.1fr 0.9fr; gap:36px; align-items:center; }
+    .hp-copy h1 { font-size:clamp(2.8rem,5.8vw,4.7rem); line-height:0.98; margin-bottom:18px; }
+    .inline-pill { display:inline-flex; align-items:center; justify-content:center; line-height:0; font-size:0; overflow:hidden; width:clamp(68px,8vw,108px); height:0.78em; border-radius:999px; vertical-align:middle; margin:0 4px; border:2px solid var(--bdr); }
+    .inline-pill img { display:block; width:100%; height:100%; object-fit:cover; object-position:center; }
+    .lead-p { color:var(--muted); font-size:1.05rem; max-width:520px; }
+    .btn-row { display:flex; flex-wrap:wrap; gap:12px; margin-top:24px; }
+    .btn-solid, .btn-line { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:12px 22px; border-radius:12px; font-weight:700; font-size:0.88rem; text-decoration:none; min-height:46px; border:2px solid var(--bdr); box-shadow:4px 4px 0 var(--bdr); cursor:pointer; transition:transform 0.16s, box-shadow 0.16s; }
+    .btn-solid { background:var(--acc); color:var(--acc-t); }
+    .btn-line { background:var(--surf); color:var(--ink); }
+    .btn-solid:hover, .btn-line:hover { transform:translate(-2px,-2px); box-shadow:6px 6px 0 var(--bdr); }
+    .hp-card { background:var(--surf); border:2px solid var(--bdr); border-radius:20px; overflow:hidden; box-shadow:8px 8px 0 var(--bdr); }
+    .hp-card img { width:100%; height:min(460px,64dvh); object-fit:cover; animation:heroSlow 16s ease-in-out infinite alternate; }
+    @keyframes heroSlow { from { transform:scale(1); } to { transform:scale(1.06); } }
+    .hp-cap { padding:14px 18px; border-top:2px solid var(--bdr); display:flex; justify-content:space-between; font-size:0.82rem; font-weight:700; background:var(--alt); }
+    .press-strip { padding:20px 0; border-top:2px solid var(--bdr); border-bottom:2px solid var(--bdr); background:var(--surf); }
+    .press-in { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px; }
+    .p-pill { padding:7px 14px; border-radius:999px; background:var(--bg); border:1.5px solid var(--bdr); font-size:0.8rem; font-weight:700; }
+    .filter-tabs { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:26px; }
+    .f-btn { padding:9px 18px; border-radius:999px; border:2px solid var(--bdr); background:var(--surf); color:var(--ink); font-size:0.82rem; font-weight:700; cursor:pointer; min-height:44px; transition:all 0.16s; }
+    .f-btn.active, .f-btn:hover { background:var(--acc); color:var(--acc-t); }
+    .tier-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+    .t-box { background:var(--surf); border:2px solid var(--bdr); border-radius:16px; padding:26px; box-shadow:5px 5px 0 var(--bdr); display:flex; flex-direction:column; gap:10px; }
+    .t-box.hidden { display:none; }
+    .t-badge { display:inline-block; align-self:flex-start; padding:4px 10px; border-radius:999px; background:var(--leaf); color:#fff; font-size:0.7rem; font-weight:700; text-transform:uppercase; }
+    .marquee-wrap { overflow:hidden; background:var(--ink); color:#FFF9F2; padding:13px 0; }
+    .marquee-track { display:flex; gap:36px; white-space:nowrap; width:max-content; animation:tick 24s linear infinite; font-size:0.78rem; font-weight:700; text-transform:uppercase; letter-spacing:0.18em; }
+    @keyframes tick { from { transform:translateX(0); } to { transform:translateX(-50%); } }
+    .fac-g { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; }
+    .fac-c { background:var(--surf); border:2px solid var(--bdr); border-radius:16px; padding:22px; box-shadow:4px 4px 0 var(--bdr); }
+    .fac-c small { display:block; font-size:0.7rem; font-weight:700; letter-spacing:0.14em; color:var(--acc); margin-bottom:8px; text-transform:uppercase; }
+    .fac-c h3 { font-size:1.12rem; margin-bottom:6px; }
+    .fac-c p { color:var(--muted); font-size:0.88rem; }
+    .bento { display:grid; grid-template-columns:repeat(4,1fr); grid-auto-rows:200px; gap:16px; }
+    .b-t { position:relative; border-radius:16px; overflow:hidden; cursor:zoom-in; border:2px solid var(--bdr); }
+    .b-m { grid-column:span 2; grid-row:span 2; }
+    .b-w { grid-column:span 2; }
+    .b-t img { width:100%; height:100%; object-fit:cover; transition:transform 0.35s; }
+    .b-t:hover img { transform:scale(1.05); }
+    .g-rev-card { display:grid; grid-template-columns:1.25fr 0.75fr; gap:24px; align-items:center; background:var(--surf); border:2px solid var(--bdr); border-radius:18px; padding:28px 32px; box-shadow:6px 6px 0 var(--bdr); }
+    .g-rev-stars { display:inline-flex; align-items:center; gap:4px; margin-bottom:8px; }
+    .g-rev-actions { display:flex; flex-wrap:wrap; gap:12px; justify-content:flex-end; }
+    .soc-feed-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+    .soc-post { display:flex; flex-direction:column; background:var(--surf); border:2px solid var(--bdr); border-radius:16px; overflow:hidden; color:var(--ink); text-decoration:none; box-shadow:4px 4px 0 var(--bdr); transition:transform 0.2s; }
+    .soc-post:hover { transform:translate(-2px,-2px); }
+    .soc-post-top { display:flex; align-items:center; justify-content:space-between; padding:12px 16px; font-size:0.78rem; font-weight:700; border-bottom:2px solid var(--bdr); }
+    .soc-post-handle { display:inline-flex; align-items:center; gap:7px; }
+    .soc-post-media { aspect-ratio:4/3; overflow:hidden; }
+    .soc-post-media img { width:100%; height:100%; object-fit:cover; }
+    .soc-post-body { padding:18px; display:flex; flex-direction:column; gap:8px; flex:1; }
+    .soc-post-body p { font-size:0.86rem; color:var(--muted); }
+    .soc-post-cta { margin-top:auto; display:inline-flex; align-items:center; gap:6px; font-size:0.8rem; font-weight:700; color:var(--acc); }
+    .book-box { background:var(--surf); border:2px solid var(--bdr); border-radius:18px; padding:32px; box-shadow:6px 6px 0 var(--bdr); display:grid; grid-template-columns:1fr 1fr; gap:28px; }
+    .form-grid { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+    .field label { display:block; font-size:0.74rem; font-weight:700; text-transform:uppercase; margin-bottom:6px; }
+    .field input, .field select { width:100%; padding:12px 14px; border:2px solid var(--bdr); border-radius:10px; font-size:16px; font-family:inherit; background:var(--bg); color:var(--ink); min-height:46px; }
+    .loc-grid { display:grid; grid-template-columns:0.9fr 1.1fr; gap:24px; align-items:stretch; }
+    .loc-card { background:var(--surf); border:2px solid var(--bdr); border-radius:18px; padding:28px; box-shadow:5px 5px 0 var(--bdr); display:flex; flex-direction:column; justify-content:space-between; }
+    .map-w { border-radius:18px; overflow:hidden; border:2px solid var(--bdr); min-height:360px; }
+    .map-w iframe { width:100%; height:100%; min-height:360px; border:0; display:block; }
+    .faq-item { border-bottom:2px solid rgba(26,23,21,0.14); padding:18px 0; }
+    .faq-item summary { font-weight:700; font-size:1.04rem; cursor:pointer; list-style:none; display:flex; justify-content:space-between; align-items:center; min-height:44px; }
+    .faq-item summary::after { content:'+'; color:var(--acc); font-size:1.3rem; }
+    .faq-item[open] summary::after { content:'−'; }
+    .faq-item p { color:var(--muted); margin-top:10px; font-size:0.93rem; }
+    footer { padding:46px 0 calc(46px + env(safe-area-inset-bottom)); border-top:2px solid var(--bdr); color:var(--muted); font-size:0.86rem; background:var(--surf); }
+    .foot-grid { display:grid; grid-template-columns:1.4fr 1fr 1fr; gap:24px; }
+    .foot-grid h4 { color:var(--ink); font-size:0.76rem; text-transform:uppercase; letter-spacing:0.14em; margin-bottom:10px; }
+    .foot-grid a { display:block; color:var(--muted); text-decoration:none; margin-bottom:6px; }
+    .foot-grid a:hover { color:var(--acc); }
+    .reveal { opacity:0; transform:translateY(18px); transition:opacity 0.55s ease, transform 0.55s ease; }
+    .reveal.in { opacity:1; transform:none; }
+    #lbModal { position:fixed; inset:0; background:rgba(0,0,0,0.9); z-index:200; display:none; align-items:center; justify-content:center; padding:24px; flex-direction:column; gap:12px; }
+    #lbModal.open { display:flex; }
+    #lbModal img { max-height:80vh; border-radius:10px; }
+    #lbClose { position:absolute; top:20px; right:20px; width:44px; height:44px; border-radius:50%; border:none; background:rgba(255,255,255,0.2); color:#fff; font-size:1.4rem; cursor:pointer; }
+    #hbBackdrop { position:fixed; inset:0; background:rgba(0,0,0,0.55); z-index:140; display:none; }
+    #hbBackdrop.open { display:block; }
+    #hbDrawer { position:fixed; top:0; right:-100%; width:min(320px,86vw); height:100dvh; background:var(--surf); color:var(--ink); z-index:150; padding:24px; transition:right 0.28s ease; display:flex; flex-direction:column; gap:14px; border-left:2px solid var(--bdr); }
+    #hbDrawer.open { right:0; }
+    #hbDrawer a { color:var(--ink); text-decoration:none; font-size:1.02rem; font-weight:700; padding:10px 0; border-bottom:1px solid rgba(26,23,21,0.12); min-height:44px; display:flex; align-items:center; }
+    @media (max-width:920px) {
+      .d-nav, .cta-pill, .hdr-loc, .wa-float { display:none !important; }
+      .hb-btn { display:inline-flex !important; }
+      .hp-grid, .tier-grid, .fac-g, .g-rev-card, .soc-feed-grid, .book-box, .form-grid, .loc-grid, .foot-grid { grid-template-columns:1fr; }
+      .bento { grid-template-columns:1fr 1fr; grid-auto-rows:170px; }
+      .b-m, .b-w { grid-column:span 2; grid-row:span 1; }
+      .g-rev-actions { justify-content:flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <div id="scrollProgress"></div>
+  <header class="hdr">
+    <div class="wrap hdr-in">
+      <a class="brand" href="#">Tuft O'Clock</a>
+      <nav class="d-nav"><a href="#workshops">Workshops</a><a href="#perks">Studio Perks</a><a href="#space">Gallery</a><a href="#book">Reserve Slot</a><a href="#location">Plaza Arkadia</a></nav>
+      <div class="hdr-right">
+        <a class="cta-pill" href="#book">Book Tufting</a>
+        <button class="hb-btn" id="hbOpen" aria-label="Open menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero-poster">
+    <div class="wrap hp-grid">
+      <div class="hp-copy">
+        <span class="eyebrow">Plaza Arkadia, Desa ParkCity &middot; Kepong, KL</span>
+        <h1>Tuft Your <span class="inline-pill"><img src="./gallery-1.jpg" alt="Tufted yarn texture" /></span> Own Rug Story.</h1>
+        <p class="lead-p">Beginner-friendly 3-to-4 hour guided rug tufting sessions in a cozy Desa ParkCity studio — step-by-step tracing, vibrant yarn wall, free snacks &amp; drinks, and hands-on finishing support.</p>
+        <div class="btn-row">
+          <a class="btn-solid" href="#book">Book via WhatsApp</a>
+          <a class="btn-line" href="https://www.instagram.com/tuftoclock9899/" target="_blank" rel="noopener">@tuftoclock9899</a>
+        </div>
+      </div>
+      <div class="hp-card">
+        <img src="./hero.jpg" alt="DIY Rug Tufting workshop at Tuft O'Clock Plaza Arkadia" />
+        <div class="hp-cap"><span>5.0 &#9733; Klook &amp; Directory Rating</span><span>Desa ParkCity, KL</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="press-strip">
+    <div class="wrap press-in">
+      <span style="font-size:0.78rem;font-weight:700;text-transform:uppercase;letter-spacing:0.16em;color:var(--muted);">Featured &amp; Verified On</span>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;">
+        <span class="p-pill">Klook 5.0&#9733;</span>
+        <span class="p-pill">KKday</span>
+        <span class="p-pill">Traveloka</span>
+        <span class="p-pill">TheSmartLocal MY</span>
+        <span class="p-pill">Pin Prestige</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec reveal" id="workshops">
+    <div class="wrap">
+      <span class="eyebrow">Craft Sessions</span>
+      <h2 class="sec-h2">Guided Rug Tufting Formats</h2>
+      <div class="filter-tabs" role="tablist">
+        <button class="f-btn active" data-filter="all">All Workshops</button>
+        <button class="f-btn" data-filter="solo">Solo &amp; Mini Rugs</button>
+        <button class="f-btn" data-filter="couple">Couple &amp; Group</button>
+        <button class="f-btn" data-filter="finish">Finishing &amp; Care</button>
+      </div>
+      <div class="tier-grid">
+        <article class="t-box" data-cat="solo"><span class="t-badge">Beginner Friendly</span><h3 style="font-size:1.35rem;">Mini &amp; Custom Rug Session</h3><p style="font-size:0.9rem;color:var(--muted);">Perfect for first-timers wanting to bring their favorite pet, illustration, or graphic design to life in yarn.</p></article>
+        <article class="t-box" data-cat="couple"><span class="t-badge">3&ndash;4 Hours</span><h3 style="font-size:1.35rem;">Date &amp; Bestie Tufting</h3><p style="font-size:0.9rem;color:var(--muted);">Side-by-side tufting frames with patient instructors guiding tracing, tufting gun control, and carving.</p></article>
+        <article class="t-box" data-cat="finish"><span class="t-badge">Full Service</span><h3 style="font-size:1.35rem;">Gluing, Backing &amp; Trimming</h3><p style="font-size:0.9rem;color:var(--muted);">Staff help step in for crisp edge trimming and neat backing so every finished rug looks gallery-ready.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>Custom Pattern Tracing</span><span>&bull;</span>
+      <span>Vibrant Yarn Palette Wall</span><span>&bull;</span>
+      <span>Patient 1-on-1 Guidance</span><span>&bull;</span>
+      <span>Free Snacks &amp; Cake</span><span>&bull;</span>
+      <span>Plaza Arkadia Desa ParkCity</span><span>&bull;</span>
+      <span>Custom Pattern Tracing</span><span>&bull;</span>
+      <span>Vibrant Yarn Palette Wall</span><span>&bull;</span>
+      <span>Patient 1-on-1 Guidance</span><span>&bull;</span>
+      <span>Free Snacks &amp; Cake</span><span>&bull;</span>
+      <span>Plaza Arkadia Desa ParkCity</span><span>&bull;</span>
+    </div>
+  </div>
+
+  <section class="sec sec-alt reveal" id="perks">
+    <div class="wrap">
+      <span class="eyebrow">Hospitality First</span>
+      <h2 class="sec-h2">Why Guests Rate Us 5.0 Stars</h2>
+      <div class="fac-g">
+        <div class="fac-c"><small>01 / Step-By-Step</small><h3>Zero Experience Needed</h3><p>Patient instructors guide you through pattern tracing, gun pressure, gluing, and final rug trimming.</p></div>
+        <div class="fac-c"><small>02 / Comfort</small><h3>Drinks &amp; Snacks Included</h3><p>Enjoy complimentary drinks and cake/snacks to recharge during 3-to-4 hour crafting sessions.</p></div>
+        <div class="fac-c"><small>03 / Support</small><h3>Arm-Rest Rescue</h3><p>Whenever your arms tire from the tufting gun, friendly staff assist with touch-ups so your rug turns out crisp.</p></div>
+        <div class="fac-c"><small>04 / Address</small><h3>Plaza Arkadia Lifestyle</h3><p>Surrounded by cafes, parking, and greenery at Block H, Desa ParkCity — ideal for weekend dates.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec reveal" id="space">
+    <div class="wrap">
+      <span class="eyebrow">Inside The Studio</span>
+      <h2 class="sec-h2">Yarn Wall &amp; Finished Pieces</h2>
+      <div class="bento">
+        <div class="b-t b-m" data-caption="Tufting frames and colorful yarn wall at Tuft O'Clock"><img src="./gallery-2.jpg" alt="Tufting workshop frames" loading="lazy" decoding="async" /></div>
+        <div class="b-t" data-caption="Lush custom yarn palette ready for rug tufting"><img src="./gallery-1.jpg" alt="Yarn colors" loading="lazy" decoding="async" /></div>
+        <div class="b-t" data-caption="Hands-on tufting gun guidance for beginners"><img src="./gallery-3.jpg" alt="Tufting craft in action" loading="lazy" decoding="async" /></div>
+        <div class="b-t b-w" data-caption="Trimmed, backed custom handmade rugs ready to take home"><img src="./gallery-4.jpg" alt="Finished handmade rugs" loading="lazy" decoding="async" /></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-alt reveal" id="reviews">
+    <div class="wrap">
+      <div class="g-rev-card">
+        <div>
+          <div class="g-rev-stars">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#D49A2A"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#D49A2A"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#D49A2A"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#D49A2A"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#D49A2A"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <span style="font-size:0.78rem;font-weight:700;color:var(--acc);margin-left:8px;">5.0 / 5 KLOOK &amp; DIRECTORY RATING</span>
+          </div>
+          <h3 style="font-size:1.5rem;margin-bottom:8px;">Cozy, Clean &amp; Patient Instructors</h3>
+          <p style="color:var(--muted);font-size:0.94rem;">Participants consistently highlight the attentive staff, thoughtful complimentary drinks and cake, and smooth beginner guidance from tracing to final rug trimming.</p>
+        </div>
+        <div class="g-rev-actions">
+          <a class="btn-solid" href="https://www.google.com/maps/search/?api=1&query=Tuft+O+Clock+Plaza+Arkadia+Desa+ParkCity" target="_blank" rel="noopener">View Google Reviews</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec reveal" id="social">
+    <div class="wrap">
+      <span class="eyebrow">Instagram &amp; Linktree</span>
+      <h2 class="sec-h2">Creations on @tuftoclock9899</h2>
+      <div class="soc-feed-grid">
+        <a class="soc-post" href="https://www.instagram.com/tuftoclock9899/" target="_blank" rel="noopener">
+          <div class="soc-post-top"><span class="soc-post-handle"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="flex-shrink:0"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/></svg>@tuftoclock9899</span><span style="color:var(--acc);font-size:0.7rem;">Student Rugs</span></div>
+          <div class="soc-post-media"><img src="./gallery-5.jpg" alt="Custom tufted designs" loading="lazy" decoding="async" /></div>
+          <div class="soc-post-body"><p>See custom cartoon, pet portrait, and botanical rug designs made by first-time guests.</p><span class="soc-post-cta">View @tuftoclock9899 &rarr;</span></div>
+        </a>
+        <a class="soc-post" href="https://www.instagram.com/tuftoclock9899/" target="_blank" rel="noopener">
+          <div class="soc-post-top"><span class="soc-post-handle"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="flex-shrink:0"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/></svg>@tuftoclock9899</span><span style="color:var(--acc);font-size:0.7rem;">Workshop Clips</span></div>
+          <div class="soc-post-media"><img src="./gallery-6.jpg" alt="Tufting gun workshop" loading="lazy" decoding="async" /></div>
+          <div class="soc-post-body"><p>Behind-the-scenes tufting reels, yarn restocks, and weekend group celebration sessions.</p><span class="soc-post-cta">View @tuftoclock9899 &rarr;</span></div>
+        </a>
+        <a class="soc-post" href="https://www.instagram.com/tuftoclock9899/" target="_blank" rel="noopener">
+          <div class="soc-post-top"><span class="soc-post-handle"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="flex-shrink:0"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/></svg>@tuftoclock9899</span><span style="color:var(--acc);font-size:0.7rem;">Plaza Arkadia</span></div>
+          <div class="soc-post-media"><img src="./gallery-4.jpg" alt="Desa ParkCity studio" loading="lazy" decoding="async" /></div>
+          <div class="soc-post-body"><p>Direct updates on promo slots, gift vouchers, and private team-building bookings.</p><span class="soc-post-cta">View @tuftoclock9899 &rarr;</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-alt reveal" id="book">
+    <div class="wrap">
+      <div class="book-box">
+        <div>
+          <span class="eyebrow">Commission-Free Direct Booking</span>
+          <h2 class="sec-h2">Reserve Your Tufting Frame</h2>
+          <p style="color:var(--muted);margin-bottom:16px;">Book directly via WhatsApp (+60 11-2612 4505) to confirm available frame sizes, group rates, and preferred session times.</p>
+          <p style="font-size:0.88rem;color:var(--muted);"><strong>Hotlines:</strong> +60 11-2612 4505 / +60 18-919 1948</p>
+        </div>
+        <form id="waForm">
+          <div class="form-grid">
+            <div class="field"><label for="tName">Your Name</label><input id="tName" type="text" placeholder="e.g. Mei / Amir" required /></div>
+            <div class="field"><label for="tPax">Guests</label><select id="tPax"><option>1 Guest (Solo)</option><option>2 Guests (Couple / Duo)</option><option>3–5 Friends</option><option>6+ Group / Team Building</option></select></div>
+            <div class="field"><label for="tDate">Preferred Date</label><input id="tDate" type="date" /></div>
+            <div class="field"><label for="tTheme">Design Idea</label><input id="tTheme" type="text" placeholder="e.g. Pet portrait, smiley, flower" /></div>
+          </div>
+          <button class="btn-solid" type="submit" style="width:100%;margin-top:16px;">Check Slot on WhatsApp &rarr;</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec reveal" id="location">
+    <div class="wrap">
+      <span class="eyebrow">Desa ParkCity, Kepong</span>
+      <h2 class="sec-h2">Find Us at Plaza Arkadia</h2>
+      <div class="loc-grid">
+        <div class="loc-card">
+          <div>
+            <p style="margin-bottom:12px;"><strong>Address:</strong> H-3-22, Block H, Plaza Arkadia, Jalan Intisari, Desa ParkCity, 52200 Kepong, Kuala Lumpur</p>
+            <p style="margin-bottom:12px;"><strong>WhatsApp / Phone:</strong> +60 11-2612 4505 / +60 18-919 1948</p>
+            <p style="color:var(--muted);font-size:0.9rem;">Advance reservation via WhatsApp or Instagram DM recommended for weekend sessions.</p>
+          </div>
+          <div class="btn-row">
+            <a class="btn-solid" href="https://waze.com/ul?q=Plaza+Arkadia+Desa+ParkCity+Kuala+Lumpur&navigate=yes" target="_blank" rel="noopener">Open in Waze</a>
+            <a class="btn-line" href="https://maps.google.com/?q=Plaza+Arkadia+Desa+ParkCity+Kuala+Lumpur" target="_blank" rel="noopener">Google Maps</a>
+          </div>
+        </div>
+        <div class="map-w"><iframe title="Tuft O'Clock Plaza Arkadia Map" src="https://maps.google.com/maps?q=Plaza+Arkadia%2C+Jalan+Intisari%2C+Desa+ParkCity%2C+52200+Kuala+Lumpur&output=embed" loading="lazy"></iframe></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-alt reveal" id="faq">
+    <div class="wrap" style="max-width:840px;">
+      <span class="eyebrow">Workshop FAQ</span>
+      <h2 class="sec-h2">Frequently Asked Questions</h2>
+      <details class="faq-item"><summary>How long does a typical rug tufting session take?</summary><p>Most sessions run 3 to 4 hours including design tracing, tufting, gluing, and backing trim support.</p></details>
+      <details class="faq-item"><summary>Is Tuft O'Clock beginner friendly?</summary><p>Yes — instructors guide every step patiently and even help with touch-ups if your arms get tired.</p></details>
+      <details class="faq-item"><summary>Are snacks or drinks provided?</summary><p>Reviews highlight complimentary drinks and snacks/cake served during workshops to keep guests refreshed.</p></details>
+      <details class="faq-item"><summary>How do I book directly?</summary><p>Use the WhatsApp builder above or message +60 11-2612 4505 / @tuftoclock9899 directly with your date and pax count.</p></details>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap foot-grid">
+      <div><a class="brand" href="#" style="font-size:1.3rem;">Tuft O'Clock</a><p style="margin-top:8px;">DIY rug tufting &amp; textile studio at H-3-22, Block H, Plaza Arkadia, Desa ParkCity, 52200 Kuala Lumpur.</p></div>
+      <div><h4>Studio</h4><a href="#workshops">Workshops</a><a href="#perks">Perks</a><a href="#space">Gallery</a><a href="#book">Reserve Slot</a></div>
+      <div><h4>Connect</h4><a href="https://www.instagram.com/tuftoclock9899/" target="_blank" rel="noopener">Instagram @tuftoclock9899</a><a href="https://wa.me/601126124505" target="_blank" rel="noopener">WhatsApp +60 11-2612 4505</a></div>
+    </div>
+  </footer>
+
+  <div id="lbModal"><button id="lbClose" aria-label="Close">&times;</button><img id="lbImg" src="" alt="" /><p id="lbCap" style="color:#fff;font-size:0.9rem;"></p></div>
+  <div id="hbBackdrop"></div>
+  <aside id="hbDrawer">
+    <div style="display:flex;justify-content:space-between;align-items:center;"><strong class="brand" style="font-size:1.25rem;">Tuft O'Clock</strong><button id="hbClose" style="width:44px;height:44px;border:2px solid var(--bdr);border-radius:10px;background:transparent;font-size:1.3rem;cursor:pointer;">&times;</button></div>
+    <a href="#workshops">Workshops</a><a href="#perks">Perks</a><a href="#space">Gallery</a><a href="#book">Reserve Slot</a><a href="#location">Location</a>
+    <a class="btn-solid" style="margin-top:auto;justify-content:center;" href="https://wa.me/601126124505" target="_blank" rel="noopener">WhatsApp +60 11-2612 4505</a>
+  </aside>
+
+  <script>
+    window.addEventListener('scroll', () => {
+      const s = document.documentElement;
+      document.getElementById('scrollProgress').style.width = (s.scrollTop / (s.scrollHeight - s.clientHeight) * 100) + '%';
+    });
+    const io = new IntersectionObserver(e => e.forEach(x => { if (x.isIntersecting) x.target.classList.add('in'); }), { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+    document.querySelectorAll('.f-btn').forEach(btn => btn.addEventListener('click', () => {
+      document.querySelectorAll('.f-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const f = btn.dataset.filter;
+      document.querySelectorAll('.t-box').forEach(c => c.classList.toggle('hidden', f !== 'all' && c.dataset.cat !== f));
+    }));
+    document.getElementById('waForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const n = document.getElementById('tName').value.trim();
+      const p = document.getElementById('tPax').value;
+      const d = document.getElementById('tDate').value || 'flexible date';
+      const th = document.getElementById('tTheme').value.trim() || 'custom rug design';
+      const msg = `Hi Tuft O'Clock! I'm ${n} looking to book a tufting session for ${p} on ${d} (idea: ${th}).`;
+      window.open(`https://wa.me/601126124505?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+    });
+    const lb = document.getElementById('lbModal'), lbImg = document.getElementById('lbImg'), lbCap = document.getElementById('lbCap');
+    document.querySelectorAll('.b-t').forEach(el => el.addEventListener('click', () => {
+      lbImg.src = el.querySelector('img').src; lbCap.textContent = el.dataset.caption || ''; lb.classList.add('open');
+    }));
+    const closeLb = () => lb.classList.remove('open');
+    document.getElementById('lbClose').onclick = closeLb;
+    lb.onclick = e => { if (e.target === lb) closeLb(); };
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
+    const dr = document.getElementById('hbDrawer'), bk = document.getElementById('hbBackdrop');
+    const toggleNav = open => { dr.classList.toggle('open', open); bk.classList.toggle('open', open); };
+    document.getElementById('hbOpen').onclick = () => toggleNav(true);
+    document.getElementById('hbClose').onclick = () => toggleNav(false);
+    bk.onclick = () => toggleNav(false);
+    dr.querySelectorAll('a').forEach(a => a.onclick = () => toggleNav(false));
+  </script>
+</body>
+</html>

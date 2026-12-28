@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#F4F6F1" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="pinterest-design" content="P261 — Florforme Studio Architectural Botanical Atelier" />
+  <meta property="og:title" content="Flower Plus Penang (花家) | Pengkalan Weld, George Town" />
+  <meta property="og:description" content="5.0-star bespoke floral studio on Pengkalan Weld, Penang — fresh hand bouquets, grand opening stands &amp; event floristry." />
+  <meta property="og:image" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-28/sample-websites/flower-plus-penang/hero.jpg" />
+  <meta property="og:url" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-28/sample-websites/flower-plus-penang/" />
+  <meta property="og:type" content="website" />
+  <title>Flower Plus Penang (花家) — Bespoke Florist | Pengkalan Weld, George Town</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#F4F6F1; --surf:#FFFFFF; --alt:#E8ECE3; --ink:#1B2A22; --muted:#56665C; --acc:#B85D43; --acc-t:#FFFFFF; --bdr:rgba(27,42,34,0.13); --rad:20px; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    img { display:block; max-width:100%; }
+    html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; overflow-x:clip; }
+    body { font-family:'Plus Jakarta Sans',sans-serif; background:var(--bg); color:var(--ink); line-height:1.66; overflow-x:clip; }
+    h1,h2,h3,.brand { font-family:'Cormorant Garamond',Georgia,serif; letter-spacing:-0.015em; font-weight:700; }
+    .wrap { width:min(1200px,91%); margin:0 auto; }
+    #scrollProgress { position:fixed; top:0; left:0; height:3px; width:0; background:var(--acc); z-index:120; transition:width 0.08s linear; }
+    .eyebrow { display:inline-block; font-size:0.74rem; font-weight:700; text-transform:uppercase; letter-spacing:0.2em; color:var(--acc); margin-bottom:10px; }
+    .sec { padding:84px 0; }
+    .sec-alt { background:var(--alt); border-top:1px solid var(--bdr); border-bottom:1px solid var(--bdr); }
+    .sec-h2 { font-size:clamp(2.2rem,4.2vw,3.4rem); line-height:1.05; margin-bottom:22px; }
+    .hdr { position:sticky; top:0; z-index:80; padding:12px 0; padding-top:calc(12px + env(safe-area-inset-top)); }
+    .hdr-glass { background:rgba(255,255,255,0.88); backdrop-filter:blur(14px); border:1px solid var(--bdr); border-radius:999px; padding:10px 22px; display:flex; align-items:center; justify-content:space-between; gap:16px; box-shadow:0 10px 30px rgba(27,42,34,0.06); }
+    .brand { font-size:1.45rem; color:var(--ink); text-decoration:none; white-space:nowrap; }
+    .d-nav { display:flex; gap:22px; }
+    .d-nav a { color:var(--muted); text-decoration:none; font-size:0.84rem; font-weight:600; transition:color 0.2s; }
+    .d-nav a:hover { color:var(--acc); }
+    .hdr-right { display:flex; align-items:center; gap:10px; }
+    .cta-pill { display:inline-flex; align-items:center; gap:8px; padding:10px 18px; border-radius:999px; background:var(--ink); color:#fff; font-size:0.82rem; font-weight:700; text-decoration:none; min-height:42px; }
+    .hb-btn { display:none; width:44px; height:44px; border-radius:999px; border:1px solid var(--bdr); background:var(--bg); color:var(--ink); align-items:center; justify-content:center; cursor:pointer; }
+    .hero-bot { padding:36px 0 76px; }
+    .hb-grid { display:grid; grid-template-columns:1.05fr 0.95fr; gap:44px; align-items:center; }
+    .hb-grid h1 { font-size:clamp(3rem,6vw,5rem); line-height:0.98; margin-bottom:18px; }
+    .hb-grid h1 em { font-style:italic; color:var(--acc); font-weight:500; }
+    .lead-p { color:var(--muted); font-size:1.04rem; max-width:500px; }
+    .btn-row { display:flex; flex-wrap:wrap; gap:12px; margin-top:26px; }
+    .btn-solid, .btn-line { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:13px 24px; border-radius:999px; font-weight:700; font-size:0.86rem; text-decoration:none; min-height:46px; cursor:pointer; border:none; transition:transform 0.2s; }
+    .btn-solid { background:var(--acc); color:var(--acc-t); }
+    .btn-line { border:1px solid var(--bdr); color:var(--ink); background:var(--surf); }
+    .btn-solid:hover, .btn-line:hover { transform:translateY(-2px); }
+    .hb-look { border-radius:var(--rad); overflow:hidden; border:1px solid var(--bdr); box-shadow:0 24px 56px rgba(27,42,34,0.12); height:min(560px,74dvh); position:relative; }
+    .hb-look img { width:100%; height:100%; object-fit:cover; animation:heroSlow 16s ease-in-out infinite alternate; }
+    @keyframes heroSlow { from { transform:scale(1); } to { transform:scale(1.06); } }
+    .marquee-wrap { overflow:hidden; background:var(--ink); color:#F4F6F1; padding:13px 0; }
+    .marquee-track { display:flex; gap:38px; white-space:nowrap; width:max-content; animation:tick 26s linear infinite; font-size:0.78rem; font-weight:600; text-transform:uppercase; letter-spacing:0.18em; }
+    @keyframes tick { from { transform:translateX(0); } to { transform:translateX(-50%); } }
+    .filter-tabs { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:28px; }
+    .f-btn { padding:9px 18px; border-radius:999px; border:1px solid var(--bdr); background:var(--surf); color:var(--muted); font-size:0.84rem; font-weight:600; cursor:pointer; min-height:44px; transition:all 0.2s; }
+    .f-btn.active, .f-btn:hover { background:var(--acc); color:var(--acc-t); border-color:var(--acc); }
+    .look-list { border-top:1px solid var(--bdr); }
+    .look-row { display:grid; grid-template-columns:64px 120px 1fr auto; gap:20px; align-items:center; padding:22px 0; border-bottom:1px solid var(--bdr); }
+    .look-row.hidden { display:none; }
+    .l-num { font-family:'Cormorant Garamond',serif; font-size:1.8rem; color:var(--acc); }
+    .l-thumb { width:120px; height:86px; border-radius:12px; overflow:hidden; }
+    .l-thumb img { width:100%; height:100%; object-fit:cover; }
+    .l-tag { padding:6px 14px; border-radius:999px; border:1px solid var(--bdr); font-size:0.74rem; font-weight:700; text-transform:uppercase; letter-spacing:0.1em; color:var(--ink); white-space:nowrap; }
+    .fac-g { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; }
+    .fac-c { background:var(--surf); border:1px solid var(--bdr); border-radius:var(--rad); padding:24px; }
+    .fac-c small { display:block; font-size:0.72rem; font-weight:700; letter-spacing:0.14em; color:var(--acc); margin-bottom:8px; text-transform:uppercase; }
+    .fac-c h3 { font-size:1.25rem; margin-bottom:6px; }
+    .fac-c p { color:var(--muted); font-size:0.88rem; }
+    .press-strip { padding:22px 0; border-top:1px solid var(--bdr); border-bottom:1px solid var(--bdr); background:var(--surf); }
+    .press-in { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px; }
+    .p-pill { padding:7px 14px; border-radius:999px; background:var(--bg); border:1px solid var(--bdr); font-size:0.8rem; font-weight:600; }
+    .g-rev-card { display:grid; grid-template-columns:1.25fr 0.75fr; gap:24px; align-items:center; background:var(--surf); border:1px solid var(--bdr); border-radius:var(--rad); padding:28px 32px; }
+    .g-rev-stars { display:inline-flex; align-items:center; gap:4px; margin-bottom:8px; }
+    .g-rev-actions { display:flex; flex-wrap:wrap; gap:12px; justify-content:flex-end; }
+    .bento { display:grid; grid-template-columns:repeat(4,1fr); grid-auto-rows:200px; gap:16px; }
+    .b-t { position:relative; border-radius:var(--rad); overflow:hidden; cursor:zoom-in; border:1px solid var(--bdr); }
+    .b-m { grid-column:span 2; grid-row:span 2; }
+    .b-w { grid-column:span 2; }
+    .b-t img { width:100%; height:100%; object-fit:cover; transition:transform 0.35s; }
+    .b-t:hover img { transform:scale(1.05); }
+    .soc-feed-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+    .soc-post { display:flex; flex-direction:column; background:var(--surf); border:1px solid var(--bdr); border-radius:var(--rad); overflow:hidden; color:var(--ink); text-decoration:none; transition:border-color 0.2s, transform 0.2s; }
+    .soc-post:hover { border-color:var(--acc); transform:translateY(-3px); }
+    .soc-post-top { display:flex; align-items:center; justify-content:space-between; padding:12px 16px; font-size:0.78rem; font-weight:700; border-bottom:1px solid var(--bdr); }
+    .soc-post-handle { display:inline-flex; align-items:center; gap:7px; }
+    .soc-post-media { aspect-ratio:4/3; overflow:hidden; }
+    .soc-post-media img { width:100%; height:100%; object-fit:cover; }
+    .soc-post-body { padding:18px; display:flex; flex-direction:column; gap:8px; flex:1; }
+    .soc-post-body p { font-size:0.86rem; color:var(--muted); }
+    .soc-post-cta { margin-top:auto; display:inline-flex; align-items:center; gap:6px; font-size:0.8rem; font-weight:700; color:var(--acc); }
+    .book-box { background:var(--surf); border:1px solid var(--bdr); border-radius:var(--rad); padding:32px; display:grid; grid-template-columns:1fr 1fr; gap:28px; }
+    .form-grid { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+    .field label { display:block; font-size:0.74rem; font-weight:700; text-transform:uppercase; margin-bottom:6px; }
+    .field input, .field select { width:100%; padding:12px 14px; border:1px solid var(--bdr); border-radius:12px; font-size:16px; font-family:inherit; background:var(--bg); color:var(--ink); min-height:46px; }
+    .loc-grid { display:grid; grid-template-columns:0.9fr 1.1fr; gap:24px; align-items:stretch; }
+    .loc-card { background:var(--surf); border:1px solid var(--bdr); border-radius:var(--rad); padding:28px; display:flex; flex-direction:column; justify-content:space-between; }
+    .map-w { border-radius:var(--rad); overflow:hidden; border:1px solid var(--bdr); min-height:360px; }
+    .map-w iframe { width:100%; height:100%; min-height:360px; border:0; display:block; }
+    .faq-item { border-bottom:1px solid var(--bdr); padding:18px 0; }
+    .faq-item summary { font-weight:700; font-size:1.04rem; cursor:pointer; list-style:none; display:flex; justify-content:space-between; align-items:center; min-height:44px; }
+    .faq-item summary::after { content:'+'; color:var(--acc); font-size:1.3rem; }
+    .faq-item[open] summary::after { content:'−'; }
+    .faq-item p { color:var(--muted); margin-top:10px; font-size:0.93rem; }
+    footer { padding:46px 0 calc(46px + env(safe-area-inset-bottom)); border-top:1px solid var(--bdr); color:var(--muted); font-size:0.86rem; background:var(--surf); }
+    .foot-grid { display:grid; grid-template-columns:1.4fr 1fr 1fr; gap:24px; }
+    .foot-grid h4 { color:var(--ink); font-size:0.78rem; text-transform:uppercase; letter-spacing:0.14em; margin-bottom:10px; }
+    .foot-grid a { display:block; color:var(--muted); text-decoration:none; margin-bottom:6px; }
+    .foot-grid a:hover { color:var(--acc); }
+    .reveal { opacity:0; transform:translateY(18px); transition:opacity 0.55s ease, transform 0.55s ease; }
+    .reveal.in { opacity:1; transform:none; }
+    #lbModal { position:fixed; inset:0; background:rgba(0,0,0,0.9); z-index:200; display:none; align-items:center; justify-content:center; padding:24px; flex-direction:column; gap:12px; }
+    #lbModal.open { display:flex; }
+    #lbModal img { max-height:80vh; border-radius:10px; }
+    #lbClose { position:absolute; top:20px; right:20px; width:44px; height:44px; border-radius:50%; border:none; background:rgba(255,255,255,0.2); color:#fff; font-size:1.4rem; cursor:pointer; }
+    #hbBackdrop { position:fixed; inset:0; background:rgba(0,0,0,0.55); z-index:140; display:none; }
+    #hbBackdrop.open { display:block; }
+    #hbDrawer { position:fixed; top:0; right:-100%; width:min(320px,86vw); height:100dvh; background:var(--surf); color:var(--ink); z-index:150; padding:24px; transition:right 0.28s ease; display:flex; flex-direction:column; gap:14px; border-left:1px solid var(--bdr); }
+    #hbDrawer.open { right:0; }
+    #hbDrawer a { color:var(--ink); text-decoration:none; font-size:1.04rem; font-weight:600; padding:10px 0; border-bottom:1px solid var(--bdr); min-height:44px; display:flex; align-items:center; }
+    @media (max-width:920px) {
+      .d-nav, .cta-pill, .hdr-loc, .wa-float { display:none !important; }
+      .hb-btn { display:inline-flex !important; }
+      .hb-grid, .fac-g, .g-rev-card, .soc-feed-grid, .book-box, .form-grid, .loc-grid, .foot-grid { grid-template-columns:1fr; }
+      .look-row { grid-template-columns:44px 80px 1fr; }
+      .l-thumb { width:80px; height:64px; }
+      .l-tag { grid-column:2 / 4; justify-self:start; }
+      .bento { grid-template-columns:1fr 1fr; grid-auto-rows:170px; }
+      .b-m, .b-w { grid-column:span 2; grid-row:span 1; }
+      .g-rev-actions { justify-content:flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <div id="scrollProgress"></div>
+  <header class="hdr">
+    <div class="wrap hdr-glass">
+      <a class="brand" href="#">Flower Plus Penang 花家</a>
+      <nav class="d-nav"><a href="#collections">Collections</a><a href="#craft">Atelier</a><a href="#space">Lookbook</a><a href="#order">Custom Order</a><a href="#location">George Town</a></nav>
+      <div class="hdr-right">
+        <a class="cta-pill" href="#order">Order Bouquet</a>
+        <button class="hb-btn" id="hbOpen" aria-label="Open menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero-bot">
+    <div class="wrap hb-grid">
+      <div>
+        <span class="eyebrow">Pengkalan Weld &middot; George Town, Penang</span>
+        <h1>Fresh Blooms, <em>Hand-Tied</em> Daily.</h1>
+        <p class="lead-p">A 5.0-star boutique florist along Penang's historic waterfront crafting seasonal rose bouquets, gift boxes, grand opening stands, and event florals seven days a week.</p>
+        <div class="btn-row">
+          <a class="btn-solid" href="#order">Custom WhatsApp Order</a>
+          <a class="btn-line" href="tel:+60169835888">+60 16-983 5888</a>
+        </div>
+        <p style="margin-top:20px;font-size:0.86rem;color:var(--muted);"><strong>Open Daily:</strong> Monday &ndash; Sunday, 10:30 AM &ndash; 7:30 PM</p>
+      </div>
+      <div class="hb-look"><img src="./hero.jpg" alt="Fresh seasonal floral bouquet at Flower Plus Penang" /></div>
+    </div>
+  </section>
+
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>Hand-Tied Rose Bouquets</span><span>&bull;</span>
+      <span>Grand Opening Flower Stands</span><span>&bull;</span>
+      <span>Custom Gift Boxes</span><span>&bull;</span>
+      <span>Wedding &amp; Event Styling</span><span>&bull;</span>
+      <span>Open Daily 10:30 AM &ndash; 7:30 PM</span><span>&bull;</span>
+      <span>Hand-Tied Rose Bouquets</span><span>&bull;</span>
+      <span>Grand Opening Flower Stands</span><span>&bull;</span>
+      <span>Custom Gift Boxes</span><span>&bull;</span>
+      <span>Wedding &amp; Event Styling</span><span>&bull;</span>
+      <span>Open Daily 10:30 AM &ndash; 7:30 PM</span><span>&bull;</span>
+    </div>
+  </div>
+
+  <section class="sec reveal" id="collections">
+    <div class="wrap">
+      <span class="eyebrow">Floral Lookbook</span>
+      <h2 class="sec-h2">Bespoke Arrangements For Every Occasion</h2>
+      <div class="filter-tabs" role="tablist">
+        <button class="f-btn active" data-filter="all">All Florals</button>
+        <button class="f-btn" data-filter="bouquet">Hand Bouquets</button>
+        <button class="f-btn" data-filter="opening">Grand Opening</button>
+        <button class="f-btn" data-filter="events">Events &amp; Tribute</button>
+      </div>
+      <div class="look-list">
+        <div class="look-row" data-cat="bouquet"><span class="l-num">01</span><div class="l-thumb"><img src="./gallery-1.jpg" alt="Fresh rose bouquet" loading="lazy" decoding="async" /></div><div><h3 style="font-size:1.35rem;">Fresh Rose &amp; Seasonal Hand Bouquets</h3><p style="font-size:0.88rem;color:var(--muted);">Conditioned stems wrapped in crisp Korean-style paper for birthdays, anniversaries, and graduations.</p></div><span class="l-tag">Daily Fresh</span></div>
+        <div class="look-row" data-cat="bouquet"><span class="l-num">02</span><div class="l-thumb"><img src="./gallery-2.jpg" alt="Floral gift box" loading="lazy" decoding="async" /></div><div><h3 style="font-size:1.35rem;">Curated Bloom Boxes &amp; Plush Add-Ons</h3><p style="font-size:0.88rem;color:var(--muted);">Custom color-matched floral boxes paired with plush keepsakes and handwritten message cards.</p></div><span class="l-tag">Gift Ready</span></div>
+        <div class="look-row" data-cat="opening"><span class="l-num">03</span><div class="l-thumb"><img src="./gallery-3.jpg" alt="Grand opening flower stand" loading="lazy" decoding="async" /></div><div><h3 style="font-size:1.35rem;">Grand Opening &amp; Congratulatory Stands</h3><p style="font-size:0.88rem;color:var(--muted);">Statement tripod flower boards and vibrant celebratory stands delivered punctually across Penang.</p></div><span class="l-tag">Business Launch</span></div>
+        <div class="look-row" data-cat="events"><span class="l-num">04</span><div class="l-thumb"><img src="./gallery-4.jpg" alt="Wedding and event floral styling" loading="lazy" decoding="async" /></div><div><h3 style="font-size:1.35rem;">Wedding, Event &amp; Sympathy Floristry</h3><p style="font-size:0.88rem;color:var(--muted);">Bespoke table arrangements, wedding floral styling, and dignified condolence wreaths crafted to order.</p></div><span class="l-tag">Custom Styling</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-alt reveal" id="craft">
+    <div class="wrap">
+      <span class="eyebrow">Atelier Standards</span>
+      <h2 class="sec-h2">Why Penang Chooses 花家</h2>
+      <div class="fac-g">
+        <div class="fac-c"><small>01 / Conditioning</small><h3>Peak Stem Freshness</h3><p>Carefully conditioned blooms arrive vibrant and long-lasting across George Town and mainland deliveries.</p></div>
+        <div class="fac-c"><small>02 / Reliability</small><h3>Punctual Delivery</h3><p>Praised for dependable scheduling — including responsive handling of last-minute floral requests.</p></div>
+        <div class="fac-c"><small>03 / Custom Palette</small><h3>True-To-Style Designs</h3><p>Clients note finished bouquets match or exceed reference palettes requested over WhatsApp.</p></div>
+        <div class="fac-c"><small>04 / Open 7 Days</small><h3>Mon&ndash;Sun Availability</h3><p>Open daily 10:30 AM &ndash; 7:30 PM at 38-01-03 Pengkalan Weld for pickups and deliveries.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="press-strip">
+    <div class="wrap press-in">
+      <span style="font-size:0.78rem;font-weight:700;text-transform:uppercase;letter-spacing:0.16em;color:var(--muted);">Verified On</span>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;">
+        <span class="p-pill">FloristNearMe MY</span>
+        <span class="p-pill">Maptons 5.0&#9733;</span>
+        <span class="p-pill">Magicpin Penang</span>
+        <span class="p-pill">Google Reviews</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec reveal" id="reviews">
+    <div class="wrap">
+      <div class="g-rev-card">
+        <div>
+          <div class="g-rev-stars">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#D49A2A"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#D49A2A"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#D49A2A"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#D49A2A"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#D49A2A"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <span style="font-size:0.78rem;font-weight:700;color:var(--acc);margin-left:8px;">5.0 / 5 VERIFIED LOCAL RATING</span>
+          </div>
+          <h3 style="font-size:1.55rem;margin-bottom:8px;">Praised For Fresh Blooms &amp; On-Time Penang Delivery</h3>
+          <p style="color:var(--muted);font-size:0.94rem;">Customers commend the responsive WhatsApp communication, vibrant floral conditioning, and custom designs that exceed expectations.</p>
+        </div>
+        <div class="g-rev-actions">
+          <a class="btn-solid" href="https://www.google.com/maps/search/?api=1&query=Flower+Plus+Penang+Pengkalan+Weld+George+Town" target="_blank" rel="noopener">Read Google Reviews</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-alt reveal" id="space">
+    <div class="wrap">
+      <span class="eyebrow">Atelier Gallery</span>
+      <h2 class="sec-h2">Seasonal Stem Archive</h2>
+      <div class="bento">
+        <div class="b-t b-m" data-caption="Hand-tied fresh seasonal bouquet"><img src="./gallery-1.jpg" alt="Rose bouquet" loading="lazy" decoding="async" /></div>
+        <div class="b-t" data-caption="Bespoke floral gift box presentation"><img src="./gallery-2.jpg" alt="Gift box" loading="lazy" decoding="async" /></div>
+        <div class="b-t" data-caption="Grand opening congratulatory flower stand"><img src="./gallery-5.jpg" alt="Floral arrangement" loading="lazy" decoding="async" /></div>
+        <div class="b-t b-w" data-caption="Freshly conditioned blooms inside our Pengkalan Weld studio"><img src="./gallery-6.jpg" alt="Florist workshop table" loading="lazy" decoding="async" /></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec reveal" id="social">
+    <div class="wrap">
+      <span class="eyebrow">Instagram Portfolio</span>
+      <h2 class="sec-h2">Latest Designs on @flowerpluspenang</h2>
+      <div class="soc-feed-grid">
+        <a class="soc-post" href="https://instagram.com/flowerpluspenang" target="_blank" rel="noopener">
+          <div class="soc-post-top"><span class="soc-post-handle"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="flex-shrink:0"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/></svg>@flowerpluspenang</span><span style="color:var(--acc);font-size:0.7rem;">Bouquets</span></div>
+          <div class="soc-post-media"><img src="./gallery-1.jpg" alt="Seasonal bouquets" loading="lazy" decoding="async" /></div>
+          <div class="soc-post-body"><p>Browse daily rose, baby's breath, and seasonal pastel bouquets wrapped to order in George Town.</p><span class="soc-post-cta">View Portfolio &rarr;</span></div>
+        </a>
+        <a class="soc-post" href="https://instagram.com/flowerpluspenang" target="_blank" rel="noopener">
+          <div class="soc-post-top"><span class="soc-post-handle"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="flex-shrink:0"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/></svg>@flowerpluspenang</span><span style="color:var(--acc);font-size:0.7rem;">Openings</span></div>
+          <div class="soc-post-media"><img src="./gallery-3.jpg" alt="Grand opening stands" loading="lazy" decoding="async" /></div>
+          <div class="soc-post-body"><p>Grand opening stands and celebratory boards delivered across Penang Island and Butterworth.</p><span class="soc-post-cta">View Portfolio &rarr;</span></div>
+        </a>
+        <a class="soc-post" href="https://instagram.com/flowerpluspenang" target="_blank" rel="noopener">
+          <div class="soc-post-top"><span class="soc-post-handle"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="flex-shrink:0"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/></svg>@flowerpluspenang</span><span style="color:var(--acc);font-size:0.7rem;">Events</span></div>
+          <div class="soc-post-media"><img src="./gallery-4.jpg" alt="Event floristry" loading="lazy" decoding="async" /></div>
+          <div class="soc-post-body"><p>Intimate wedding florals, gift boxes, and heartfelt tribute wreaths tailored by color mood.</p><span class="soc-post-cta">View Portfolio &rarr;</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-alt reveal" id="order">
+    <div class="wrap">
+      <div class="book-box">
+        <div>
+          <span class="eyebrow">Direct Floral Concierge</span>
+          <h2 class="sec-h2">Request a Custom Bouquet</h2>
+          <p style="color:var(--muted);margin-bottom:16px;">Select your occasion, floral palette, and delivery date to start a direct WhatsApp order with +60 16-983 5888.</p>
+          <p style="font-size:0.88rem;color:var(--muted);"><strong>Daily Hours:</strong> 10:30 AM &ndash; 7:30 PM (Monday &ndash; Sunday)</p>
+        </div>
+        <form id="waForm">
+          <div class="form-grid">
+            <div class="field"><label for="fName">Your Name</label><input id="fName" type="text" placeholder="e.g. Chloe / Wei Ming" required /></div>
+            <div class="field"><label for="fType">Arrangement</label><select id="fType"><option>Fresh Hand Bouquet</option><option>Bloom Gift Box</option><option>Grand Opening Stand</option><option>Wedding / Event Styling</option><option>Sympathy Wreath</option></select></div>
+            <div class="field"><label for="fDate">Delivery / Pickup Date</label><input id="fDate" type="date" /></div>
+            <div class="field"><label for="fMood">Preferred Colors</label><input id="fMood" type="text" placeholder="e.g. Pastel pink &amp; cream" /></div>
+          </div>
+          <button class="btn-solid" type="submit" style="width:100%;margin-top:16px;">Order via WhatsApp &rarr;</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec reveal" id="location">
+    <div class="wrap">
+      <span class="eyebrow">Pengkalan Weld, Penang</span>
+      <h2 class="sec-h2">Visit Flower Plus Penang (花家)</h2>
+      <div class="loc-grid">
+        <div class="loc-card">
+          <div>
+            <p style="margin-bottom:12px;"><strong>Address:</strong> 38-01-03, Pengkalan Weld, 10300 George Town, Pulau Pinang</p>
+            <p style="margin-bottom:12px;"><strong>Phone / WhatsApp:</strong> +60 16-983 5888</p>
+            <p style="color:var(--muted);font-size:0.9rem;">Open daily Monday to Sunday from 10:30 AM to 7:30 PM.</p>
+          </div>
+          <div class="btn-row">
+            <a class="btn-solid" href="https://waze.com/ul?q=38+Pengkalan+Weld+George+Town+Penang&navigate=yes" target="_blank" rel="noopener">Open in Waze</a>
+            <a class="btn-line" href="https://maps.google.com/?q=38+Pengkalan+Weld+George+Town+Penang" target="_blank" rel="noopener">Google Maps</a>
+          </div>
+        </div>
+        <div class="map-w"><iframe title="Flower Plus Penang Map" src="https://maps.google.com/maps?q=38%2C+Pengkalan+Weld%2C+10300+George+Town%2C+Pulau+Pinang&output=embed" loading="lazy"></iframe></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-alt reveal" id="faq">
+    <div class="wrap" style="max-width:840px;">
+      <span class="eyebrow">Ordering Guide</span>
+      <h2 class="sec-h2">Frequently Asked Questions</h2>
+      <details class="faq-item"><summary>What hours is Flower Plus Penang open?</summary><p>Open 7 days a week from Monday to Sunday, 10:30 AM to 7:30 PM.</p></details>
+      <details class="faq-item"><summary>Can I request urgent or same-day bouquets?</summary><p>Yes — reviewers highlight responsive handling of last-minute floral requests; WhatsApp +60 16-983 5888 directly to check daily fresh stem stock.</p></details>
+      <details class="faq-item"><summary>Do you make grand opening stands and sympathy wreaths?</summary><p>Yes — both grand opening congratulatory boards and condolence wreaths are crafted to order.</p></details>
+      <details class="faq-item"><summary>Can I add gift boxes or plush items to a bouquet?</summary><p>Yes — custom gift box pairings and plush add-ons are available upon request.</p></details>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap foot-grid">
+      <div><a class="brand" href="#" style="font-size:1.3rem;">Flower Plus Penang 花家</a><p style="margin-top:8px;">Bespoke floral studio at 38-01-03, Pengkalan Weld, 10300 George Town, Pulau Pinang.</p></div>
+      <div><h4>Atelier</h4><a href="#collections">Collections</a><a href="#craft">Standards</a><a href="#space">Lookbook</a><a href="#order">Custom Order</a></div>
+      <div><h4>Connect</h4><a href="https://instagram.com/flowerpluspenang" target="_blank" rel="noopener">Instagram @flowerpluspenang</a><a href="https://wa.me/60169835888" target="_blank" rel="noopener">WhatsApp +60 16-983 5888</a></div>
+    </div>
+  </footer>
+
+  <div id="lbModal"><button id="lbClose" aria-label="Close">&times;</button><img id="lbImg" src="" alt="" /><p id="lbCap" style="color:#fff;font-size:0.9rem;"></p></div>
+  <div id="hbBackdrop"></div>
+  <aside id="hbDrawer">
+    <div style="display:flex;justify-content:space-between;align-items:center;"><strong class="brand" style="font-size:1.2rem;">Flower Plus Penang</strong><button id="hbClose" style="width:44px;height:44px;border:1px solid var(--bdr);border-radius:10px;background:transparent;font-size:1.3rem;cursor:pointer;">&times;</button></div>
+    <a href="#collections">Collections</a><a href="#craft">Atelier</a><a href="#space">Lookbook</a><a href="#order">Custom Order</a><a href="#location">Location</a>
+    <a class="btn-solid" style="margin-top:auto;justify-content:center;" href="https://wa.me/60169835888" target="_blank" rel="noopener">WhatsApp +60 16-983 5888</a>
+  </aside>
+
+  <script>
+    window.addEventListener('scroll', () => {
+      const s = document.documentElement;
+      document.getElementById('scrollProgress').style.width = (s.scrollTop / (s.scrollHeight - s.clientHeight) * 100) + '%';
+    });
+    const io = new IntersectionObserver(e => e.forEach(x => { if (x.isIntersecting) x.target.classList.add('in'); }), { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+    document.querySelectorAll('.f-btn').forEach(btn => btn.addEventListener('click', () => {
+      document.querySelectorAll('.f-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const f = btn.dataset.filter;
+      document.querySelectorAll('.look-row').forEach(c => c.classList.toggle('hidden', f !== 'all' && c.dataset.cat !== f));
+    }));
+    document.getElementById('waForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const n = document.getElementById('fName').value.trim();
+      const t = document.getElementById('fType').value;
+      const d = document.getElementById('fDate').value || 'soon';
+      const m = document.getElementById('fMood').value.trim() || 'florist choice';
+      const msg = `Hi Flower Plus Penang! I'm ${n} and would like to order a ${t} for ${d} (palette: ${m}).`;
+      window.open(`https://wa.me/60169835888?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+    });
+    const lb = document.getElementById('lbModal'), lbImg = document.getElementById('lbImg'), lbCap = document.getElementById('lbCap');
+    document.querySelectorAll('.b-t').forEach(el => el.addEventListener('click', () => {
+      lbImg.src = el.querySelector('img').src; lbCap.textContent = el.dataset.caption || ''; lb.classList.add('open');
+    }));
+    const closeLb = () => lb.classList.remove('open');
+    document.getElementById('lbClose').onclick = closeLb;
+    lb.onclick = e => { if (e.target === lb) closeLb(); };
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
+    const dr = document.getElementById('hbDrawer'), bk = document.getElementById('hbBackdrop');
+    const toggleNav = open => { dr.classList.toggle('open', open); bk.classList.toggle('open', open); };
+    document.getElementById('hbOpen').onclick = () => toggleNav(true);
+    document.getElementById('hbClose').onclick = () => toggleNav(false);
+    bk.onclick = () => toggleNav(false);
+    dr.querySelectorAll('a').forEach(a => a.onclick = () => toggleNav(false));
+  </script>
+</body>
+</html>

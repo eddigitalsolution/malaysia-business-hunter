@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#F8F4EC" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="pinterest-design" content="P209 — Ginger & White Heritage Bistro & Tea Table" />
+  <meta property="og:title" content="Nui Kopi | Hin Bus Depot, George Town, Penang" />
+  <meta property="og:description" content="Retro Vietnamese-Malaysian reading-room cafe inside Hin Bus Depot, Penang — famous for Egg Coffee, Pandan Black Coffee &amp; Butter Cake." />
+  <meta property="og:image" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-28/sample-websites/nui-kopi/hero.jpg" />
+  <meta property="og:url" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-28/sample-websites/nui-kopi/" />
+  <meta property="og:type" content="website" />
+  <title>Nui Kopi — Vietnamese Egg Coffee &amp; Reading Room | George Town, Penang</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,700;1,400&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#F8F4EC; --surf:#FFFFFF; --alt:#EFE8DA; --ink:#241F1B; --muted:#6D6258; --acc:#C46D3B; --acc-t:#FFFFFF; --bdr:rgba(36,31,27,0.13); --rad:18px; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    img { display:block; max-width:100%; }
+    html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; overflow-x:clip; }
+    body { font-family:'Work Sans',sans-serif; background:var(--bg); color:var(--ink); line-height:1.66; overflow-x:clip; }
+    h1,h2,h3,.brand { font-family:'Lora',Georgia,serif; letter-spacing:-0.015em; }
+    .wrap { width:min(1180px,91%); margin:0 auto; }
+    #scrollProgress { position:fixed; top:0; left:0; height:3px; width:0; background:var(--acc); z-index:120; transition:width 0.08s linear; }
+    .eyebrow { display:inline-block; font-size:0.74rem; font-weight:700; text-transform:uppercase; letter-spacing:0.2em; color:var(--acc); margin-bottom:10px; }
+    .sec { padding:84px 0; }
+    .sec-alt { background:var(--alt); border-top:1px solid var(--bdr); border-bottom:1px solid var(--bdr); }
+    .sec-h2 { font-size:clamp(2.05rem,4vw,3.15rem); line-height:1.08; margin-bottom:22px; }
+    .hdr { position:sticky; top:0; z-index:80; background:rgba(248,244,236,0.92); backdrop-filter:blur(14px); border-bottom:1px solid var(--bdr); padding-top:env(safe-area-inset-top); }
+    .hdr-in { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:15px 0; }
+    .brand { font-size:1.45rem; font-weight:700; color:var(--ink); text-decoration:none; white-space:nowrap; }
+    .d-nav { display:flex; gap:24px; }
+    .d-nav a { color:var(--muted); text-decoration:none; font-size:0.86rem; font-weight:600; transition:color 0.2s; }
+    .d-nav a:hover { color:var(--acc); }
+    .hdr-right { display:flex; align-items:center; gap:10px; }
+    .cta-pill { display:inline-flex; align-items:center; gap:8px; padding:10px 18px; border-radius:999px; background:var(--acc); color:var(--acc-t); font-size:0.82rem; font-weight:700; text-decoration:none; min-height:42px; }
+    .hb-btn { display:none; width:44px; height:44px; border-radius:10px; border:1px solid var(--bdr); background:var(--surf); color:var(--ink); align-items:center; justify-content:center; cursor:pointer; }
+    .hero-retro { padding:64px 0 76px; }
+    .hr-top { max-width:920px; margin:0 auto 40px; text-align:center; }
+    .hr-top h1 { font-size:clamp(2.6rem,5.4vw,4.5rem); line-height:1.08; margin-bottom:18px; }
+    .inline-pill { display:inline-flex; align-items:center; justify-content:center; line-height:0; font-size:0; overflow:hidden; width:clamp(68px,8vw,108px); height:0.78em; border-radius:999px; vertical-align:middle; margin:0 6px; border:2px solid var(--acc); }
+    .inline-pill img { display:block; width:100%; height:100%; object-fit:cover; object-position:center; }
+    .lead-p { color:var(--muted); font-size:1.05rem; max-width:600px; margin:0 auto; }
+    .btn-row { display:flex; flex-wrap:wrap; gap:12px; justify-content:center; margin-top:24px; }
+    .btn-solid, .btn-line { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:13px 24px; border-radius:999px; font-weight:700; font-size:0.88rem; text-decoration:none; min-height:46px; transition:transform 0.2s, border-color 0.2s; }
+    .btn-solid { background:var(--acc); color:var(--acc-t); }
+    .btn-line { border:1px solid var(--bdr); color:var(--ink); background:var(--surf); }
+    .btn-solid:hover, .btn-line:hover { transform:translateY(-2px); border-color:var(--acc); }
+    .hr-banner { position:relative; height:min(460px,64dvh); border-radius:var(--rad); overflow:hidden; border:1px solid var(--bdr); box-shadow:0 22px 54px rgba(36,31,27,0.12); }
+    .hr-banner img { width:100%; height:100%; object-fit:cover; animation:heroSlow 16s ease-in-out infinite alternate; }
+    @keyframes heroSlow { from { transform:scale(1); } to { transform:scale(1.06); } }
+    .bento { display:grid; grid-template-columns:repeat(4,1fr); grid-auto-rows:200px; gap:16px; }
+    .b-t { position:relative; border-radius:var(--rad); overflow:hidden; cursor:zoom-in; border:1px solid var(--bdr); }
+    .b-m { grid-column:span 2; grid-row:span 2; }
+    .b-w { grid-column:span 2; }
+    .b-t img { width:100%; height:100%; object-fit:cover; transition:transform 0.35s; }
+    .b-t:hover img { transform:scale(1.05); }
+    .press-strip { padding:22px 0; border-top:1px solid var(--bdr); border-bottom:1px solid var(--bdr); background:var(--surf); }
+    .press-in { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px; }
+    .p-pill { padding:7px 14px; border-radius:999px; background:var(--bg); border:1px solid var(--bdr); font-size:0.8rem; font-weight:600; }
+    .filter-tabs { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:26px; }
+    .f-btn { padding:9px 18px; border-radius:999px; border:1px solid var(--bdr); background:var(--surf); color:var(--muted); font-size:0.84rem; font-weight:600; cursor:pointer; min-height:44px; transition:all 0.2s; }
+    .f-btn.active, .f-btn:hover { background:var(--acc); color:var(--acc-t); border-color:var(--acc); }
+    .snap-strip { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+    .t-card { background:var(--surf); border:1px solid var(--bdr); border-radius:var(--rad); overflow:hidden; display:flex; flex-direction:column; transition:transform 0.2s, border-color 0.2s; }
+    .t-card:hover { transform:translateY(-3px); border-color:var(--acc); }
+    .t-card.hidden { display:none; }
+    .t-card-img { height:190px; overflow:hidden; }
+    .t-card-img img { width:100%; height:100%; object-fit:cover; }
+    .t-card-body { padding:20px; }
+    .t-card-body small { display:block; font-size:0.72rem; font-weight:700; text-transform:uppercase; letter-spacing:0.12em; color:var(--acc); margin-bottom:4px; }
+    .t-card-body h3 { font-size:1.2rem; margin-bottom:6px; }
+    .t-card-body p { font-size:0.88rem; color:var(--muted); }
+    .marquee-wrap { overflow:hidden; border-top:1px solid var(--bdr); border-bottom:1px solid var(--bdr); background:var(--ink); color:var(--bg); padding:13px 0; }
+    .marquee-track { display:flex; gap:38px; white-space:nowrap; width:max-content; animation:tick 26s linear infinite; font-size:0.78rem; font-weight:600; text-transform:uppercase; letter-spacing:0.18em; }
+    @keyframes tick { from { transform:translateX(0); } to { transform:translateX(-50%); } }
+    .fac-g { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; }
+    .fac-c { background:var(--surf); border:1px solid var(--bdr); border-radius:var(--rad); padding:24px; }
+    .fac-c small { display:block; font-size:0.72rem; font-weight:700; letter-spacing:0.14em; color:var(--acc); margin-bottom:8px; text-transform:uppercase; }
+    .fac-c h3 { font-size:1.15rem; margin-bottom:6px; }
+    .fac-c p { color:var(--muted); font-size:0.88rem; }
+    .g-rev-card { display:grid; grid-template-columns:1.25fr 0.75fr; gap:24px; align-items:center; background:var(--surf); border:1px solid var(--bdr); border-radius:var(--rad); padding:28px 32px; }
+    .g-rev-stars { display:inline-flex; align-items:center; gap:4px; margin-bottom:8px; }
+    .g-rev-actions { display:flex; flex-wrap:wrap; gap:12px; justify-content:flex-end; }
+    .soc-feed-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+    .soc-post { display:flex; flex-direction:column; background:var(--surf); border:1px solid var(--bdr); border-radius:var(--rad); overflow:hidden; color:var(--ink); text-decoration:none; transition:border-color 0.2s, transform 0.2s; }
+    .soc-post:hover { border-color:var(--acc); transform:translateY(-3px); }
+    .soc-post-top { display:flex; align-items:center; justify-content:space-between; padding:12px 16px; font-size:0.78rem; font-weight:700; border-bottom:1px solid var(--bdr); }
+    .soc-post-handle { display:inline-flex; align-items:center; gap:7px; }
+    .soc-post-media { aspect-ratio:4/3; overflow:hidden; }
+    .soc-post-media img { width:100%; height:100%; object-fit:cover; }
+    .soc-post-body { padding:18px; display:flex; flex-direction:column; gap:8px; flex:1; }
+    .soc-post-body p { font-size:0.86rem; color:var(--muted); }
+    .soc-post-cta { margin-top:auto; display:inline-flex; align-items:center; gap:6px; font-size:0.78rem; font-weight:700; color:var(--acc); }
+    .pill-loc-bar { display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between; align-items:center; background:var(--surf); border:1px solid var(--bdr); border-radius:var(--rad); padding:24px 28px; margin-bottom:18px; }
+    .loc-pills { display:flex; flex-wrap:wrap; gap:10px; }
+    .map-w { border-radius:var(--rad); overflow:hidden; border:1px solid var(--bdr); height:360px; }
+    .map-w iframe { width:100%; height:100%; border:0; display:block; }
+    .faq-item { border-bottom:1px solid var(--bdr); padding:18px 0; }
+    .faq-item summary { font-weight:700; font-size:1.04rem; cursor:pointer; list-style:none; display:flex; justify-content:space-between; align-items:center; min-height:44px; }
+    .faq-item summary::after { content:'+'; color:var(--acc); font-size:1.3rem; }
+    .faq-item[open] summary::after { content:'−'; }
+    .faq-item p { color:var(--muted); margin-top:10px; font-size:0.93rem; }
+    footer { padding:46px 0 calc(46px + env(safe-area-inset-bottom)); border-top:1px solid var(--bdr); color:var(--muted); font-size:0.86rem; background:var(--surf); }
+    .foot-grid { display:grid; grid-template-columns:1.4fr 1fr 1fr; gap:24px; }
+    .foot-grid h4 { color:var(--ink); font-size:0.78rem; text-transform:uppercase; letter-spacing:0.14em; margin-bottom:10px; }
+    .foot-grid a { display:block; color:var(--muted); text-decoration:none; margin-bottom:6px; }
+    .foot-grid a:hover { color:var(--acc); }
+    .reveal { opacity:0; transform:translateY(18px); transition:opacity 0.55s ease, transform 0.55s ease; }
+    .reveal.in { opacity:1; transform:none; }
+    #lbModal { position:fixed; inset:0; background:rgba(0,0,0,0.9); z-index:200; display:none; align-items:center; justify-content:center; padding:24px; flex-direction:column; gap:12px; }
+    #lbModal.open { display:flex; }
+    #lbModal img { max-height:80vh; border-radius:10px; }
+    #lbClose { position:absolute; top:20px; right:20px; width:44px; height:44px; border-radius:50%; border:none; background:rgba(255,255,255,0.2); color:#fff; font-size:1.4rem; cursor:pointer; }
+    #hbBackdrop { position:fixed; inset:0; background:rgba(0,0,0,0.55); z-index:140; display:none; }
+    #hbBackdrop.open { display:block; }
+    #hbDrawer { position:fixed; top:0; right:-100%; width:min(320px,86vw); height:100dvh; background:var(--surf); color:var(--ink); z-index:150; padding:24px; transition:right 0.28s ease; display:flex; flex-direction:column; gap:14px; border-left:1px solid var(--bdr); }
+    #hbDrawer.open { right:0; }
+    #hbDrawer a { color:var(--ink); text-decoration:none; font-size:1.02rem; font-weight:600; padding:10px 0; border-bottom:1px solid var(--bdr); min-height:44px; display:flex; align-items:center; }
+    @media (max-width:920px) {
+      .d-nav, .cta-pill, .hdr-loc, .wa-float { display:none !important; }
+      .hb-btn { display:inline-flex !important; }
+      .snap-strip, .fac-g, .g-rev-card, .soc-feed-grid, .foot-grid { grid-template-columns:1fr; }
+      .bento { grid-template-columns:1fr 1fr; grid-auto-rows:170px; }
+      .b-m, .b-w { grid-column:span 2; grid-row:span 1; }
+      .g-rev-actions { justify-content:flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <div id="scrollProgress"></div>
+  <header class="hdr">
+    <div class="wrap hdr-in">
+      <a class="brand" href="#">Nui Kopi</a>
+      <nav class="d-nav"><a href="#space">Reading Room</a><a href="#menu">Brew Menu</a><a href="#highlights">Vibe</a><a href="#location">Hin Bus Depot</a><a href="#faq">FAQ</a></nav>
+      <div class="hdr-right">
+        <a class="cta-pill" href="https://waze.com/ul?q=125+Jalan+Timah+George+Town+Penang&navigate=yes" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="flex-shrink:0"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg><span>Waze Hin Bus</span></a>
+        <button class="hb-btn" id="hbOpen" aria-label="Open menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero-retro">
+    <div class="wrap">
+      <div class="hr-top">
+        <span class="eyebrow">Inside Hin Bus Depot &middot; 125 Jalan Timah, George Town</span>
+        <h1>Retro <span class="inline-pill"><img src="./gallery-1.jpg" alt="Vietnamese Egg Coffee" /></span> Egg Coffee &amp; Quiet Books.</h1>
+        <p class="lead-p">Tucked inside Penang's iconic creative courtyard, Nui Kopi pairs bold Vietnamese Ca Phe Trung, aromatic Pandan Black Coffee, and classic Butter Cake with a nostalgic reading room.</p>
+        <div class="btn-row">
+          <a class="btn-solid" href="#menu">Explore Brews &amp; Bakes</a>
+          <a class="btn-line" href="https://www.instagram.com/nui.kopi/" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="flex-shrink:0"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/></svg><span>@nui.kopi</span></a>
+        </div>
+      </div>
+      <div class="hr-banner"><img src="./hero.jpg" alt="Nui Kopi retro interior inside Hin Bus Depot, Penang" /></div>
+    </div>
+  </section>
+
+  <section class="sec sec-alt reveal" id="space">
+    <div class="wrap">
+      <span class="eyebrow">Our Space &amp; Bookshelf</span>
+      <h2 class="sec-h2">A Step Back In Time</h2>
+      <div class="bento">
+        <div class="b-t b-m" data-caption="Old-school furniture and cozy reading-room nook at Nui Kopi"><img src="./gallery-2.jpg" alt="Vintage cafe seating and bookshelf" loading="lazy" decoding="async" /></div>
+        <div class="b-t" data-caption="Velvety whipped egg foam atop strong Vietnamese roast"><img src="./gallery-1.jpg" alt="Vietnamese Egg Coffee" loading="lazy" decoding="async" /></div>
+        <div class="b-t" data-caption="Chilled Pandan Black Coffee &amp; tropical coolers"><img src="./gallery-3.jpg" alt="Iced Pandan Black Coffee" loading="lazy" decoding="async" /></div>
+        <div class="b-t b-w" data-caption="Warm traditional butter cake served beside slow brews"><img src="./gallery-4.jpg" alt="Classic Butter Cake" loading="lazy" decoding="async" /></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="press-strip">
+    <div class="wrap press-in">
+      <span style="font-size:0.78rem;font-weight:700;text-transform:uppercase;letter-spacing:0.16em;color:var(--muted);">Featured &amp; Verified On</span>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;">
+        <span class="p-pill">PenangTime</span>
+        <span class="p-pill">Trip.com Top Picks</span>
+        <span class="p-pill">Hin Bus Depot</span>
+        <span class="p-pill">Lemon8 Penang</span>
+        <span class="p-pill">Wheree 4.7&#9733;</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec reveal" id="menu">
+    <div class="wrap">
+      <span class="eyebrow">Tasting Board</span>
+      <h2 class="sec-h2">Vietnamese Brews &amp; Local Infusions</h2>
+      <div class="filter-tabs" role="tablist">
+        <button class="f-btn active" data-filter="all">All Offerings</button>
+        <button class="f-btn" data-filter="viet">Vietnamese Coffee</button>
+        <button class="f-btn" data-filter="local">Local Infusions</button>
+        <button class="f-btn" data-filter="bakes">Nostalgic Bakes</button>
+      </div>
+      <div class="snap-strip">
+        <article class="t-card" data-cat="viet">
+          <div class="t-card-img"><img src="./gallery-1.jpg" alt="Vietnamese Egg Coffee" loading="lazy" decoding="async" /></div>
+          <div class="t-card-body"><small>Signature Brew</small><h3>Vietnamese Egg Coffee</h3><p>Rich, bold Vietnamese coffee crowned with thick, velvety whipped egg custard foam.</p></div>
+        </article>
+        <article class="t-card" data-cat="local">
+          <div class="t-card-img"><img src="./gallery-3.jpg" alt="Pandan Black Coffee" loading="lazy" decoding="async" /></div>
+          <div class="t-card-body"><small>Penang Afternoon</small><h3>Pandan Black Coffee</h3><p>Crisp black coffee infused with fragrant pandan notes — cooling and aromatic in George Town heat.</p></div>
+        </article>
+        <article class="t-card" data-cat="local">
+          <div class="t-card-img"><img src="./gallery-5.jpg" alt="Nutmeg Kombucha &amp; Coconut Coffee" loading="lazy" decoding="async" /></div>
+          <div class="t-card-body"><small>Craft Coolers</small><h3>Nutmeg Kombucha &amp; Coconut Coffee</h3><p>Penang nutmeg-spiced kombucha alongside coconut water espresso specials and house kopi pours.</p></div>
+        </article>
+        <article class="t-card" data-cat="bakes">
+          <div class="t-card-img"><img src="./gallery-4.jpg" alt="Classic Butter Cake" loading="lazy" decoding="async" /></div>
+          <div class="t-card-body"><small>Tea Pairing</small><h3>Classic Butter Cake</h3><p>Golden, tender heritage butter cake sliced to complement strong Vietnamese brews.</p></div>
+        </article>
+        <article class="t-card" data-cat="viet">
+          <div class="t-card-img"><img src="./gallery-6.jpg" alt="Traditional Phin Drip Coffee" loading="lazy" decoding="async" /></div>
+          <div class="t-card-body"><small>Slow Drip</small><h3>House Phin &amp; Lattes</h3><p>Carefully brewed single pours and milk coffees served at an unhurried reading-room pace.</p></div>
+        </article>
+        <article class="t-card" data-cat="local">
+          <div class="t-card-img"><img src="./gallery-2.jpg" alt="Curated reading room playlist" loading="lazy" decoding="async" /></div>
+          <div class="t-card-body"><small>Weekend Ritual</small><h3>Hin Bus Market Break</h3><p>Your quiet air-conditioned refuge between browsing Hin Bus Depot weekend arts &amp; craft stalls.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>Ca Phe Trung Egg Coffee</span><span>&bull;</span>
+      <span>Pandan Black Coffee</span><span>&bull;</span>
+      <span>Penang Nutmeg Kombucha</span><span>&bull;</span>
+      <span>Quiet Reading Room</span><span>&bull;</span>
+      <span>Hin Bus Depot George Town</span><span>&bull;</span>
+      <span>Ca Phe Trung Egg Coffee</span><span>&bull;</span>
+      <span>Pandan Black Coffee</span><span>&bull;</span>
+      <span>Penang Nutmeg Kombucha</span><span>&bull;</span>
+      <span>Quiet Reading Room</span><span>&bull;</span>
+      <span>Hin Bus Depot George Town</span><span>&bull;</span>
+    </div>
+  </div>
+
+  <section class="sec sec-alt reveal" id="highlights">
+    <div class="wrap">
+      <span class="eyebrow">Reading Room Highlights</span>
+      <h2 class="sec-h2">Why Travelers Linger Here</h2>
+      <div class="fac-g">
+        <div class="fac-c"><small>01 / Reading Nook</small><h3>Curated Bookshelf</h3><p>Flip through art books, zines, and quiet reads in a sunlit retro corner away from street bustle.</p></div>
+        <div class="fac-c"><small>02 / Nostalgia</small><h3>Vintage Furniture</h3><p>Old-school wooden tables, vintage knick-knacks, and a thoughtful vinyl-era soundtrack.</p></div>
+        <div class="fac-c"><small>03 / Hospitality</small><h3>Owner-Run Warmth</h3><p>Known across Penang reviews for genuinely warm host hospitality and unhurried craft.</p></div>
+        <div class="fac-c"><small>04 / Schedule</small><h3>Thu &ndash; Sun Escape</h3><p>Open Thursday through Sunday 12:00 PM &ndash; 8:00 PM (Mon&ndash;Wed closed; check @nui.kopi before visiting).</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec reveal" id="reviews">
+    <div class="wrap">
+      <div class="g-rev-card">
+        <div>
+          <div class="g-rev-stars">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#D49A2A"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#D49A2A"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#D49A2A"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#D49A2A"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#D49A2A"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <span style="font-size:0.78rem;font-weight:700;color:var(--acc);margin-left:8px;">4.7 / 5 VERIFIED RATING</span>
+          </div>
+          <h3 style="font-size:1.5rem;margin-bottom:8px;">Loved by George Town Cafe Hoppers &amp; Hin Bus Visitors</h3>
+          <p style="color:var(--muted);font-size:0.94rem;">Visitors call Nui Kopi an essential mid-walk break in George Town, praising the thick whipped Egg Coffee, refreshing Pandan Black Coffee, and nostalgic reading-room calm.</p>
+        </div>
+        <div class="g-rev-actions">
+          <a class="btn-solid" href="https://www.google.com/maps/search/?api=1&query=Nui+Kopi+125+Jalan+Timah+George+Town+Penang" target="_blank" rel="noopener">Read Google Reviews</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-alt reveal" id="social">
+    <div class="wrap">
+      <span class="eyebrow">Instagram Showcase</span>
+      <h2 class="sec-h2">Updates on @nui.kopi</h2>
+      <div class="soc-feed-grid">
+        <a class="soc-post" href="https://www.instagram.com/nui.kopi/" target="_blank" rel="noopener">
+          <div class="soc-post-top"><span class="soc-post-handle"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="flex-shrink:0"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/></svg>@nui.kopi</span><span style="color:var(--acc);font-size:0.7rem;">Ca Phe Trung</span></div>
+          <div class="soc-post-media"><img src="./gallery-1.jpg" alt="Egg coffee on Instagram" loading="lazy" decoding="async" /></div>
+          <div class="soc-post-body"><p>Creamy whipped egg foam over bold Vietnamese roast — whipped fresh every Thursday to Sunday.</p><span class="soc-post-cta">Visit @nui.kopi &rarr;</span></div>
+        </a>
+        <a class="soc-post" href="https://www.instagram.com/nui.kopi/" target="_blank" rel="noopener">
+          <div class="soc-post-top"><span class="soc-post-handle"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="flex-shrink:0"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/></svg>@nui.kopi</span><span style="color:var(--acc);font-size:0.7rem;">Books &amp; Vinyl</span></div>
+          <div class="soc-post-media"><img src="./gallery-2.jpg" alt="Reading nook" loading="lazy" decoding="async" /></div>
+          <div class="soc-post-body"><p>Check weekly reading-room hours and pop-up bookshelf picks inside Hin Bus Depot.</p><span class="soc-post-cta">Visit @nui.kopi &rarr;</span></div>
+        </a>
+        <a class="soc-post" href="https://www.instagram.com/nui.kopi/" target="_blank" rel="noopener">
+          <div class="soc-post-top"><span class="soc-post-handle"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="flex-shrink:0"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/></svg>@nui.kopi</span><span style="color:var(--acc);font-size:0.7rem;">Penang Twist</span></div>
+          <div class="soc-post-media"><img src="./gallery-5.jpg" alt="Nutmeg kombucha" loading="lazy" decoding="async" /></div>
+          <div class="soc-post-body"><p>Nutmeg kombucha, coconut water espresso, and pandan black coffee brewed for warm afternoons.</p><span class="soc-post-cta">Visit @nui.kopi &rarr;</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec reveal" id="location">
+    <div class="wrap">
+      <span class="eyebrow">George Town, Penang</span>
+      <h2 class="sec-h2">Inside Hin Bus Depot</h2>
+      <div class="pill-loc-bar">
+        <div>
+          <strong style="font-size:1.15rem;display:block;margin-bottom:4px;">125, Jalan Timah, 10150 George Town, Pulau Pinang</strong>
+          <span style="color:var(--muted);font-size:0.9rem;">Thursday &ndash; Sunday: 12:00 PM &ndash; 8:00 PM (Closed Mon&ndash;Wed; confirm holiday hours on @nui.kopi)</span>
+        </div>
+        <div class="loc-pills">
+          <a class="btn-solid" style="padding:10px 18px;font-size:0.82rem;" href="https://waze.com/ul?q=125+Jalan+Timah+George+Town+Penang&navigate=yes" target="_blank" rel="noopener">Open in Waze</a>
+          <a class="btn-line" style="padding:10px 18px;font-size:0.82rem;" href="https://maps.google.com/?q=125+Jalan+Timah+George+Town+Penang" target="_blank" rel="noopener">Google Maps</a>
+        </div>
+      </div>
+      <div class="map-w"><iframe title="Nui Kopi Hin Bus Depot Map" src="https://maps.google.com/maps?q=125%2C+Jalan+Timah%2C+10150+George+Town%2C+Pulau+Pinang&output=embed" loading="lazy"></iframe></div>
+    </div>
+  </section>
+
+  <section class="sec sec-alt reveal" id="faq">
+    <div class="wrap" style="max-width:840px;">
+      <span class="eyebrow">Visitor Notes</span>
+      <h2 class="sec-h2">Frequently Asked Questions</h2>
+      <details class="faq-item"><summary>Where inside George Town is Nui Kopi located?</summary><p>At 125 Jalan Timah inside the Hin Bus Depot cultural courtyard — enter from Jalan Timah or through the weekend market lawn.</p></details>
+      <details class="faq-item"><summary>What days is Nui Kopi open?</summary><p>Typically Thursday to Sunday from 12:00 PM to 8:00 PM, closed Monday to Wednesday. Check @nui.kopi on Instagram for festive or seasonal updates.</p></details>
+      <details class="faq-item"><summary>What should I order for my first visit?</summary><p>The signature Vietnamese Egg Coffee (Ca Phe Trung) or Pandan Black Coffee paired with a slice of classic Butter Cake.</p></details>
+      <details class="faq-item"><summary>Can I read or relax quietly inside?</summary><p>Yes — Nui Kopi shares space with a cozy reading-room bookshelf stocked with books to flip through while sipping.</p></details>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap foot-grid">
+      <div><a class="brand" href="#">Nui Kopi</a><p style="margin-top:8px;">Retro Vietnamese coffee &amp; reading room at 125, Jalan Timah (Hin Bus Depot), 10150 George Town, Penang.</p></div>
+      <div><h4>Explore</h4><a href="#space">Reading Room</a><a href="#menu">Brew Menu</a><a href="#highlights">Highlights</a><a href="#location">Hin Bus Depot</a></div>
+      <div><h4>Connect</h4><a href="https://www.instagram.com/nui.kopi/" target="_blank" rel="noopener">Instagram @nui.kopi</a><a href="https://waze.com/ul?q=125+Jalan+Timah+George+Town+Penang&navigate=yes" target="_blank" rel="noopener">Navigate with Waze</a></div>
+    </div>
+  </footer>
+
+  <div id="lbModal"><button id="lbClose" aria-label="Close">&times;</button><img id="lbImg" src="" alt="" /><p id="lbCap" style="color:#fff;font-size:0.9rem;"></p></div>
+  <div id="hbBackdrop"></div>
+  <aside id="hbDrawer">
+    <div style="display:flex;justify-content:space-between;align-items:center;"><strong class="brand" style="font-size:1.25rem;">Nui Kopi</strong><button id="hbClose" style="width:44px;height:44px;border:1px solid var(--bdr);border-radius:10px;background:transparent;font-size:1.3rem;cursor:pointer;">&times;</button></div>
+    <a href="#space">Reading Room</a><a href="#menu">Brew Menu</a><a href="#highlights">Vibe</a><a href="#location">Visit</a><a href="#faq">FAQ</a>
+    <a class="btn-solid" style="margin-top:auto;justify-content:center;border:none;" href="https://waze.com/ul?q=125+Jalan+Timah+George+Town+Penang&navigate=yes" target="_blank" rel="noopener">Waze Hin Bus Depot</a>
+  </aside>
+
+  <script>
+    window.addEventListener('scroll', () => {
+      const s = document.documentElement;
+      document.getElementById('scrollProgress').style.width = (s.scrollTop / (s.scrollHeight - s.clientHeight) * 100) + '%';
+    });
+    const io = new IntersectionObserver(e => e.forEach(x => { if (x.isIntersecting) x.target.classList.add('in'); }), { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+    document.querySelectorAll('.f-btn').forEach(btn => btn.addEventListener('click', () => {
+      document.querySelectorAll('.f-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const f = btn.dataset.filter;
+      document.querySelectorAll('.t-card').forEach(c => c.classList.toggle('hidden', f !== 'all' && c.dataset.cat !== f));
+    }));
+    const lb = document.getElementById('lbModal'), lbImg = document.getElementById('lbImg'), lbCap = document.getElementById('lbCap');
+    document.querySelectorAll('.b-t').forEach(el => el.addEventListener('click', () => {
+      lbImg.src = el.querySelector('img').src; lbCap.textContent = el.dataset.caption || ''; lb.classList.add('open');
+    }));
+    const closeLb = () => lb.classList.remove('open');
+    document.getElementById('lbClose').onclick = closeLb;
+    lb.onclick = e => { if (e.target === lb) closeLb(); };
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
+    const dr = document.getElementById('hbDrawer'), bk = document.getElementById('hbBackdrop');
+    const toggleNav = open => { dr.classList.toggle('open', open); bk.classList.toggle('open', open); };
+    document.getElementById('hbOpen').onclick = () => toggleNav(true);
+    document.getElementById('hbClose').onclick = () => toggleNav(false);
+    bk.onclick = () => toggleNav(false);
+    dr.querySelectorAll('a').forEach(a => a.onclick = () => toggleNav(false));
+  </script>
+</body>
+</html>

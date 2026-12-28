@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#FFFFFF" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="pinterest-design" content="P275 — ARCHISTUDIO Monochrome Editorial Grid" />
+  <meta property="og:title" content="Ruang Puteh Studio | Alam Damai, Cheras KL" />
+  <meta property="og:description" content="4.6★ Self-shoot &amp; photographer-led portrait studio in Damai Circles, Alam Damai, Cheras. Shoot-It-Yourself &amp; commercial packages." />
+  <meta property="og:image" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-27/sample-websites/ruang-puteh-studio/hero.jpg" />
+  <meta property="og:url" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-27/sample-websites/ruang-puteh-studio/" />
+  <meta property="og:type" content="website" />
+  <title>Ruang Puteh Studio — Self-Shoot &amp; Portrait Studio | Alam Damai, Cheras</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,400&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#FFFFFF; --surf:#F4F4F5; --alt:#FAFAFA; --ink:#09090B; --muted:#52525B; --acc:#18181B; --acc-t:#FFFFFF; --bdr:#E4E4E7; --rad:8px; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    img { display:block; max-width:100%; }
+    html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; overflow-x:clip; }
+    body { font-family:'Outfit',sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; overflow-x:clip; }
+    h1,h2,h3,.brand { font-family:'Cormorant Garamond',Georgia,serif; font-weight:600; letter-spacing:-0.02em; }
+    .wrap { width:min(1220px,91%); margin:0 auto; }
+    #scrollProgress { position:fixed; top:0; left:0; height:2px; width:0; background:var(--ink); z-index:120; }
+    .eyebrow { display:inline-block; font-size:0.72rem; font-weight:600; text-transform:uppercase; letter-spacing:0.22em; color:var(--muted); margin-bottom:10px; }
+    .sec { padding:84px 0; }
+    .sec-alt { background:var(--surf); border-top:1px solid var(--bdr); border-bottom:1px solid var(--bdr); }
+    .sec-h2 { font-size:clamp(2.3rem,4.5vw,3.6rem); line-height:1.02; margin-bottom:24px; }
+    .hdr { position:sticky; top:0; z-index:80; background:rgba(255,255,255,0.94); backdrop-filter:blur(10px); border-bottom:1px solid var(--bdr); padding-top:env(safe-area-inset-top); }
+    .hdr-in { display:flex; align-items:center; justify-content:space-between; gap:18px; padding:15px 0; }
+    .brand { font-size:1.5rem; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:0.06em; text-transform:uppercase; white-space:nowrap; }
+    .d-nav { display:flex; gap:24px; }
+    .d-nav a { color:var(--ink); text-decoration:none; font-size:0.8rem; font-weight:600; text-transform:uppercase; letter-spacing:0.12em; }
+    .cta-pill { display:inline-flex; align-items:center; gap:8px; padding:10px 18px; background:var(--ink); color:#fff; font-size:0.78rem; font-weight:600; text-decoration:none; min-height:42px; text-transform:uppercase; letter-spacing:0.08em; }
+    .hb-btn { display:none; width:44px; height:44px; border:1px solid var(--ink); background:var(--bg); color:var(--ink); align-items:center; justify-content:center; cursor:pointer; }
+    .arch-grid-hero { padding:48px 0 72px; border-bottom:1px solid var(--bdr); }
+    .ag-cols { display:grid; grid-template-columns:1.1fr 0.9fr; border:1px solid var(--bdr); }
+    .ag-left { padding:44px; display:flex; flex-direction:column; justify-content:space-between; border-right:1px solid var(--bdr); }
+    .ag-left h1 { font-size:clamp(3rem,6vw,5.2rem); line-height:0.95; margin-bottom:18px; }
+    .ag-left h1 em { font-style:italic; font-weight:500; }
+    .lead-p { color:var(--muted); font-size:1.02rem; }
+    .ag-specs { display:grid; grid-template-columns:repeat(3,1fr); border-top:1px solid var(--bdr); margin-top:28px; padding-top:20px; gap:14px; }
+    .ag-specs small { display:block; font-size:0.68rem; text-transform:uppercase; letter-spacing:0.14em; color:var(--muted); }
+    .ag-right { height:500px; overflow:hidden; }
+    .ag-right img { width:100%; height:100%; object-fit:cover; animation:monoSlow 16s ease-in-out infinite alternate; }
+    @keyframes monoSlow { from { transform:scale(1); } to { transform:scale(1.06); } }
+    .btn-row { display:flex; flex-wrap:wrap; gap:12px; margin-top:22px; }
+    .btn-solid, .btn-line { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:13px 24px; font-weight:600; font-size:0.84rem; text-decoration:none; min-height:46px; text-transform:uppercase; letter-spacing:0.08em; cursor:pointer; }
+    .btn-solid { background:var(--ink); color:#fff; border:1px solid var(--ink); }
+    .btn-line { border:1px solid var(--ink); color:var(--ink); background:transparent; }
+    .press-strip { padding:24px 0; border-bottom:1px solid var(--bdr); }
+    .press-in { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px; }
+    .p-pill { padding:7px 14px; border:1px solid var(--bdr); font-size:0.8rem; font-weight:600; }
+    .filter-tabs { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:24px; }
+    .f-btn { padding:9px 18px; border:1px solid var(--bdr); background:var(--bg); color:var(--ink); font-size:0.8rem; font-weight:600; text-transform:uppercase; letter-spacing:0.08em; cursor:pointer; min-height:44px; }
+    .f-btn.active { background:var(--ink); color:#fff; border-color:var(--ink); }
+    .dir-pkg { border-top:1px solid var(--ink); }
+    .pkg-row { display:grid; grid-template-columns:80px 1fr auto; gap:20px; align-items:center; padding:24px 0; border-bottom:1px solid var(--bdr); }
+    .pkg-row.hidden { display:none; }
+    .pkg-row h3 { font-size:1.55rem; margin-bottom:4px; }
+    .pkg-row p { color:var(--muted); font-size:0.92rem; }
+    .pkg-price { font-size:1rem; font-weight:700; text-transform:uppercase; letter-spacing:0.06em; }
+    .bento { display:grid; grid-template-columns:repeat(4,1fr); grid-auto-rows:200px; gap:14px; }
+    .b-t { position:relative; overflow:hidden; cursor:zoom-in; border:1px solid var(--bdr); }
+    .b-m { grid-column:span 2; grid-row:span 2; }
+    .b-w { grid-column:span 2; }
+    .b-t img { width:100%; height:100%; object-fit:cover; filter:contrast(1.03); }
+    .fac-g { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; }
+    .fac-c { background:var(--bg); border:1px solid var(--bdr); padding:24px; }
+    .fac-c small { display:block; font-size:0.7rem; text-transform:uppercase; letter-spacing:0.14em; color:var(--muted); margin-bottom:8px; }
+    .fac-c h3 { font-size:1.45rem; margin-bottom:6px; }
+    .fac-c p { color:var(--muted); font-size:0.88rem; }
+    .soc-rev-head { display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:18px; margin-bottom:26px; }
+    .soc-feed-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; margin-bottom:32px; }
+    .soc-post { display:flex; flex-direction:column; background:var(--bg); border:1px solid var(--bdr); overflow:hidden; color:var(--ink); text-decoration:none; }
+    .soc-post-top { display:flex; align-items:center; justify-content:space-between; padding:12px 16px; font-size:0.78rem; font-weight:600; border-bottom:1px solid var(--bdr); }
+    .soc-post-media { aspect-ratio:4/3; overflow:hidden; }
+    .soc-post-media img { width:100%; height:100%; object-fit:cover; }
+    .soc-post-body { padding:18px; display:flex; flex-direction:column; gap:8px; flex:1; }
+    .soc-post-body p { font-size:0.86rem; color:var(--muted); }
+    .soc-post-cta { margin-top:auto; font-size:0.78rem; font-weight:700; text-transform:uppercase; letter-spacing:0.08em; }
+    .g-rev-card { display:grid; grid-template-columns:1.15fr 0.85fr; gap:24px; align-items:center; background:var(--surf); border:1px solid var(--bdr); padding:28px 32px; }
+    .g-rev-actions { display:flex; justify-content:flex-end; }
+    .book-box { background:var(--bg); border:1px solid var(--ink); padding:34px; display:grid; grid-template-columns:1fr 1fr; gap:32px; align-items:center; }
+    .wa-form { display:grid; gap:12px; }
+    .wa-form input, .wa-form select, .wa-form textarea { width:100%; padding:13px 16px; border:1px solid var(--bdr); background:var(--surf); color:var(--ink); font-family:inherit; font-size:16px; }
+    .loc-2 { display:grid; grid-template-columns:1fr 1fr; gap:32px; align-items:stretch; }
+    .map-t { border:1px solid var(--bdr); min-height:340px; }
+    .map-t iframe { width:100%; height:100%; min-height:340px; border:0; display:block; }
+    .marquee-wrap { overflow:hidden; background:var(--ink); color:#fff; padding:12px 0; }
+    .marquee-track { display:flex; gap:36px; white-space:nowrap; width:max-content; animation:tick 26s linear infinite; font-size:0.78rem; letter-spacing:0.2em; text-transform:uppercase; }
+    @keyframes tick { from { transform:translateX(0); } to { transform:translateX(-50%); } }
+    .faq-item { border-bottom:1px solid var(--bdr); padding:18px 0; }
+    .faq-item summary { font-weight:600; font-size:1.05rem; cursor:pointer; list-style:none; display:flex; justify-content:space-between; align-items:center; min-height:44px; }
+    .faq-item summary::after { content:'+'; font-size:1.3rem; }
+    .faq-item[open] summary::after { content:'−'; }
+    .faq-item p { color:var(--muted); margin-top:10px; font-size:0.93rem; }
+    footer { padding:46px 0 calc(46px + env(safe-area-inset-bottom)); background:var(--ink); color:#D4D4D8; font-size:0.86rem; }
+    .foot-grid { display:grid; grid-template-columns:1.3fr 1fr 1fr; gap:24px; }
+    .foot-grid h4 { color:#fff; font-size:0.95rem; text-transform:uppercase; letter-spacing:0.08em; margin-bottom:10px; }
+    .foot-grid a { display:block; color:#D4D4D8; text-decoration:none; margin-bottom:6px; }
+    .reveal { opacity:0; transform:translateY(18px); transition:opacity 0.55s ease, transform 0.55s ease; }
+    .reveal.in { opacity:1; transform:none; }
+    #lbModal { position:fixed; inset:0; background:rgba(0,0,0,0.92); z-index:200; display:none; align-items:center; justify-content:center; padding:24px; flex-direction:column; gap:12px; }
+    #lbModal.open { display:flex; }
+    #lbModal img { max-height:80vh; }
+    #lbClose { position:absolute; top:20px; right:20px; width:44px; height:44px; border-radius:50%; border:none; background:rgba(255,255,255,0.2); color:#fff; font-size:1.4rem; cursor:pointer; }
+    #hbBackdrop { position:fixed; inset:0; background:rgba(0,0,0,0.55); z-index:140; display:none; }
+    #hbBackdrop.open { display:block; }
+    #hbDrawer { position:fixed; top:0; right:-100%; width:min(320px,86vw); height:100dvh; background:var(--bg); color:var(--ink); z-index:150; padding:24px; transition:right 0.28s ease; display:flex; flex-direction:column; gap:14px; border-left:1px solid var(--ink); }
+    #hbDrawer.open { right:0; }
+    #hbDrawer a { color:var(--ink); text-decoration:none; font-size:1.05rem; font-weight:600; padding:10px 0; border-bottom:1px solid var(--bdr); min-height:44px; display:flex; align-items:center; }
+    @media (max-width:920px) {
+      .d-nav, .cta-pill, .hdr-loc, .wa-float { display:none !important; }
+      .hb-btn { display:inline-flex !important; }
+      .ag-cols, .fac-g, .soc-feed-grid, .g-rev-card, .book-box, .loc-2, .foot-grid { grid-template-columns:1fr; }
+      .ag-left { padding:26px; border-right:none; border-bottom:1px solid var(--bdr); }
+      .ag-right { height:320px; }
+      .pkg-row { grid-template-columns:44px 1fr; }
+      .bento { grid-template-columns:1fr 1fr; grid-auto-rows:170px; }
+      .b-m, .b-w { grid-column:span 2; grid-row:span 1; }
+      .g-rev-actions { justify-content:flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <div id="scrollProgress"></div>
+  <header class="hdr">
+    <div class="wrap hdr-in">
+      <a class="brand" href="#">Ruang Puteh</a>
+      <nav class="d-nav"><a href="#packages">Packages</a><a href="#space">Portfolio</a><a href="#amenities">Studio</a><a href="#booking">Book Shoot</a><a href="#location">Cheras</a></nav>
+      <a class="cta-pill" href="#booking">Book Session</a>
+      <button class="hb-btn" id="hbOpen" aria-label="Open menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+    </div>
+  </header>
+  <div id="hbBackdrop"></div>
+  <aside id="hbDrawer">
+    <div style="display:flex;justify-content:space-between;align-items:center;"><strong class="brand" style="font-size:1.2rem;">Ruang Puteh</strong><button id="hbClose" aria-label="Close" style="width:44px;height:44px;border:1px solid var(--ink);background:var(--surf);color:var(--ink);font-size:1.3rem;cursor:pointer;">&times;</button></div>
+    <a href="#packages" class="hb-link">Packages</a>
+    <a href="#space" class="hb-link">Studio Gallery</a>
+    <a href="#amenities" class="hb-link">Lighting &amp; Props</a>
+    <a href="#social-highlights" class="hb-link">4.6★ Reviews</a>
+    <a href="#booking" class="hb-link">WhatsApp Booking</a>
+    <a href="#location" class="hb-link">Alam Damai</a>
+    <a class="btn-solid" style="margin-top:auto;" href="https://wa.me/60189678456" target="_blank" rel="noopener">WhatsApp +60 18-967 8456</a>
+  </aside>
+
+  <main>
+    <section class="arch-grid-hero">
+      <div class="wrap ag-cols">
+        <div class="ag-left">
+          <div>
+            <span class="eyebrow">Alam Damai &middot; Cheras, Kuala Lumpur</span>
+            <h1>Clean Light, <em>Timeless</em> Portraits.</h1>
+            <p class="lead-p">A crisp photography sanctuary at Damai Circles offering Shoot-It-Yourself remote sessions alongside photographer-led portraiture, fashion, and commercial shoots.</p>
+            <div class="btn-row">
+              <a class="btn-solid" href="#booking">Book Shoot Slot</a>
+              <a class="btn-line" href="https://www.instagram.com/ruangputeh/" target="_blank" rel="noopener">@ruangputeh</a>
+            </div>
+          </div>
+          <div class="ag-specs">
+            <div><small>Rating</small><strong>4.6 / 5 Stars</strong></div>
+            <div><small>Hours</small><strong>Fri&ndash;Sun 10:30 AM&ndash;10 PM</strong></div>
+            <div><small>Starting Rate</small><strong>From RM160</strong></div>
+          </div>
+        </div>
+        <div class="ag-right"><img src="./hero.jpg" alt="Ruang Puteh Studio portrait photography setup" /></div>
+      </div>
+    </section>
+
+    <section class="press-strip">
+      <div class="wrap press-in">
+        <span class="eyebrow" style="margin:0;">Featured &amp; Verified On</span>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;"><span class="p-pill">SimplyBook Verified</span><span class="p-pill">Waze Cheras</span><span class="p-pill">Maptons KL</span><span class="p-pill">Lemon8 Malaysia</span></div>
+      </div>
+    </section>
+
+    <section id="packages" class="sec reveal">
+      <div class="wrap">
+        <span class="eyebrow">Session Directory</span>
+        <h2 class="sec-h2">Photography Packages</h2>
+        <div class="filter-tabs">
+          <button class="f-btn active" data-filter="all">All Sessions</button>
+          <button class="f-btn" data-filter="self">Shoot-It-Yourself</button>
+          <button class="f-btn" data-filter="pro">Photographer-Led</button>
+        </div>
+        <div class="dir-pkg">
+          <article class="pkg-row f-item" data-cat="self"><span>01</span><div><h3>Shoot-It-Yourself &ldquo;Sweet &amp; Fun&rdquo;</h3><p>Private shutter-clicker portrait sessions ideal for couples, best friends, and natural candid frames.</p></div><span class="pkg-price">Self-Shoot</span></article>
+          <article class="pkg-row f-item" data-cat="pro"><span>02</span><div><h3>Photographer-Led Portraiture</h3><p>Full posing guidance and studio lighting direction for graduation, Raya, family, and creative portraits.</p></div><span class="pkg-price">From RM160</span></article>
+          <article class="pkg-row f-item" data-cat="pro"><span>03</span><div><h3>Fashion &amp; Product Catalog</h3><p>Clean architectural white cyclorama &amp; editorial studio space for lookbooks and commercial shoots.</p></div><span class="pkg-price">Commercial</span></article>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee-wrap" aria-hidden="true">
+      <div class="marquee-track">
+        <span>SHOOT-IT-YOURSELF</span><span>&bull;</span><span>PHOTOGRAPHER-LED PORTRAITS</span><span>&bull;</span><span>ALAM DAMAI CHERAS</span><span>&bull;</span><span>4.6 STARS VERIFIED</span><span>&bull;</span>
+        <span>SHOOT-IT-YOURSELF</span><span>&bull;</span><span>PHOTOGRAPHER-LED PORTRAITS</span><span>&bull;</span><span>ALAM DAMAI CHERAS</span><span>&bull;</span><span>4.6 STARS VERIFIED</span><span>&bull;</span>
+      </div>
+    </div>
+
+    <section id="space" class="sec sec-alt reveal">
+      <div class="wrap">
+        <span class="eyebrow">Studio Showcase</span>
+        <h2 class="sec-h2">Inside Damai Circles</h2>
+        <div class="bento">
+          <figure class="b-t b-m gal-item" data-src="./hero.jpg" data-cap="Ruang Puteh Studio Main Floor"><img src="./hero.jpg" alt="Photography studio main floor" loading="lazy" decoding="async" /></figure>
+          <figure class="b-t gal-item" data-src="./gallery-1.jpg" data-cap="Studio Strobe &amp; Softbox Rig"><img src="./gallery-1.jpg" alt="Studio lighting equipment" loading="lazy" decoding="async" /></figure>
+          <figure class="b-t gal-item" data-src="./gallery-2.jpg" data-cap="Minimalist Couple Portraiture"><img src="./gallery-2.jpg" alt="Studio portrait session" loading="lazy" decoding="async" /></figure>
+          <figure class="b-t b-w gal-item" data-src="./gallery-3.jpg" data-cap="Editorial Lookbook Framing"><img src="./gallery-3.jpg" alt="Fashion studio shoot" loading="lazy" decoding="async" /></figure>
+          <figure class="b-t gal-item" data-src="./gallery-4.jpg" data-cap="Self-Shoot Remote Shutter"><img src="./gallery-4.jpg" alt="Camera and remote setup" loading="lazy" decoding="async" /></figure>
+          <figure class="b-t gal-item" data-src="./gallery-5.jpg" data-cap="Product &amp; Creative Setups"><img src="./gallery-5.jpg" alt="Clean studio backdrop" loading="lazy" decoding="async" /></figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="amenities" class="sec reveal">
+      <div class="wrap">
+        <span class="eyebrow">Studio Highlights</span>
+        <h2 class="sec-h2">Engineered for Effortless Frames</h2>
+        <div class="fac-g">
+          <div class="fac-c"><small>01 &middot; Guidance</small><h3>Posing Direction</h3><p>Reviewers praise friendly photographers who guide every pose naturally.</p></div>
+          <div class="fac-c"><small>02 &middot; Output</small><h3>Crisp Photo Quality</h3><p>Pro lighting and clean backdrops deliver crisp, publication-ready portraits.</p></div>
+          <div class="fac-c"><small>03 &middot; Pacing</small><h3>Smooth Scheduling</h3><p>Organized appointments so every session feels unhurried and comfortable.</p></div>
+          <div class="fac-c"><small>04 &middot; Weekend</small><h3>Fri&ndash;Sun Late Slots</h3><p>Open 10:30 AM to 10:00 PM Friday through Sunday for weekend convenience.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="social-highlights" class="sec sec-alt reveal">
+      <div class="wrap">
+        <div class="soc-rev-head">
+          <div><span class="eyebrow">Portfolio &amp; Reviews</span><h2 class="sec-h2" style="margin-bottom:0;">@ruangputeh</h2></div>
+          <a class="btn-line" href="https://www.instagram.com/ruangputeh/" target="_blank" rel="noopener">Instagram</a>
+        </div>
+        <div class="soc-feed-grid">
+          <a class="soc-post" href="https://www.instagram.com/ruangputeh/" target="_blank" rel="noopener"><div class="soc-post-top"><span>@ruangputeh</span><span>Self-Shoot</span></div><div class="soc-post-media"><img src="./gallery-4.jpg" alt="Self-shoot portrait" loading="lazy" decoding="async" /></div><div class="soc-post-body"><strong>Sweet &amp; Fun Packages</strong><p>Control the shutter clicker yourself inside a private studio room.</p><span class="soc-post-cta">View Profile &rarr;</span></div></a>
+          <a class="soc-post" href="https://www.instagram.com/ruangputeh/" target="_blank" rel="noopener"><div class="soc-post-top"><span>@ruangputeh</span><span>Portraits</span></div><div class="soc-post-media"><img src="./gallery-2.jpg" alt="Directed portrait" loading="lazy" decoding="async" /></div><div class="soc-post-body"><strong>Guided Sessions</strong><p>Full lighting and posing direction for milestone celebrations.</p><span class="soc-post-cta">View Profile &rarr;</span></div></a>
+          <a class="soc-post" href="https://rpstudio.simplybook.asia/" target="_blank" rel="noopener"><div class="soc-post-top"><span>SimplyBook</span><span>Live Slots</span></div><div class="soc-post-media"><img src="./gallery-3.jpg" alt="Lookbook studio" loading="lazy" decoding="async" /></div><div class="soc-post-body"><strong>Booking Calendar</strong><p>Check open Fri&ndash;Sun time slots or message directly on WhatsApp.</p><span class="soc-post-cta">Open Calendar &rarr;</span></div></a>
+        </div>
+        <div class="g-rev-card">
+          <div><span class="eyebrow">4.6 / 5 Verified Rating</span><h3 style="font-size:1.6rem;margin-bottom:6px;">Praised for Flawless Outputs &amp; Friendly Direction</h3><p style="color:var(--muted);">Clients consistently highlight crisp image quality, welcoming staff, and smooth session pacing.</p></div>
+          <div class="g-rev-actions"><a class="btn-solid" href="https://www.google.com/maps/search/?api=1&query=Ruang+Puteh+Studio+Damai+Circles+Alam+Damai+Cheras" target="_blank" rel="noopener">Google Reviews</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="booking" class="sec reveal">
+      <div class="wrap book-box">
+        <div>
+          <span class="eyebrow">Session Inquiry</span>
+          <h2 class="sec-h2">Reserve Your Studio Slot</h2>
+          <p class="lead-p">Select your shoot type and preferred weekend date to send a pre-filled inquiry straight to Ruang Puteh Studio on WhatsApp.</p>
+          <p style="margin-top:12px;font-weight:700;">Phone / WhatsApp: +60 18-967 8456</p>
+        </div>
+        <form class="wa-form" id="waForm">
+          <input type="text" id="fName" placeholder="Your Name" required />
+          <select id="fPkg"><option value="Shoot-It-Yourself (Sweet / Fun)">Shoot-It-Yourself (Sweet / Fun)</option><option value="Photographer-Led Portrait (From RM160)">Photographer-Led Portrait (From RM160)</option><option value="Fashion / Product Commercial Shoot">Fashion / Product Commercial Shoot</option></select>
+          <input type="date" id="fDate" required />
+          <textarea id="fNote" rows="2" placeholder="Number of pax &amp; preferred time (Fri–Sun 10:30 AM–10 PM)"></textarea>
+          <button type="submit" class="btn-solid">Send to WhatsApp</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="location" class="sec sec-alt reveal">
+      <div class="wrap loc-2">
+        <div>
+          <span class="eyebrow">Visit Cheras Studio</span>
+          <h2 class="sec-h2">136-2, Damai Circles, Alam Damai</h2>
+          <p class="lead-p" style="margin-bottom:16px;">Jalan Damai Raya 2, Alam Damai, 56000 Cheras, Kuala Lumpur. Open Fri&ndash;Sun 10:30 AM &ndash; 10:00 PM (Mon&ndash;Thu Closed / By Appointment).</p>
+          <div class="btn-row">
+            <a class="btn-solid" href="https://waze.com/ul?q=136-2%2C+Damai+Circles%2C+Jalan+Damai+Raya+2%2C+Alam+Damai%2C+56000+Cheras&navigate=yes" target="_blank" rel="noopener">Open in Waze</a>
+            <a class="btn-line" href="https://www.google.com/maps/search/?api=1&query=Ruang+Puteh+Studio+Alam+Damai+Cheras" target="_blank" rel="noopener">Google Maps</a>
+          </div>
+        </div>
+        <div class="map-t"><iframe title="Ruang Puteh Studio Map" src="https://maps.google.com/maps?q=136-2+Damai+Circles,+Jalan+Damai+Raya+2,+Alam+Damai,+56000+Cheras,+Kuala+Lumpur&output=embed" loading="lazy"></iframe></div>
+      </div>
+    </section>
+
+    <section id="faq" class="sec reveal">
+      <div class="wrap" style="max-width:820px;">
+        <span class="eyebrow">Quick Answers</span>
+        <h2 class="sec-h2">Frequently Asked Questions</h2>
+        <details class="faq-item"><summary>What is the difference between Shoot-It-Yourself and Photographer-Led?</summary><p>Shoot-It-Yourself lets you control the shutter via remote clicker in private; Photographer-Led sessions include full posing direction and lighting by an in-house photographer (starting around RM160).</p></details>
+        <details class="faq-item"><summary>What days is Ruang Puteh Studio open?</summary><p>Regular studio hours run Friday through Sunday from 10:30 AM to 10:00 PM (closed Monday to Thursday unless arranged by appointment).</p></details>
+        <details class="faq-item"><summary>Do staff help if I feel camera-shy?</summary><p>Yes! Verified reviews highlight how welcoming and helpful the photographers are with guiding natural poses.</p></details>
+        <details class="faq-item"><summary>How do I book a session?</summary><p>Use the WhatsApp inquiry form above (+60 18-967 8456) or reserve via their SimplyBook portal.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot-grid">
+      <div><h4>Ruang Puteh Studio</h4><p>136-2, Damai Circles, Jalan Damai Raya 2, Alam Damai, 56000 Cheras, Kuala Lumpur.</p></div>
+      <div><h4>Hours &amp; Phone</h4><p>Fri&ndash;Sun: 10:30 AM &ndash; 10:00 PM</p><p>+60 18-967 8456</p></div>
+      <div><h4>Connect</h4><a href="https://www.instagram.com/ruangputeh/" target="_blank" rel="noopener">Instagram @ruangputeh</a><a href="https://rpstudio.simplybook.asia/" target="_blank" rel="noopener">SimplyBook Calendar</a><a href="https://waze.com/ul?q=Damai+Circles+Alam+Damai+Cheras&navigate=yes" target="_blank" rel="noopener">Waze</a></div>
+    </div>
+  </footer>
+
+  <div id="lbModal"><button id="lbClose" aria-label="Close">&times;</button><img id="lbImg" src="" alt="" /><div id="lbCap" style="color:#fff;"></div></div>
+  <script>
+    window.addEventListener('scroll', () => { const h = document.documentElement; document.getElementById('scrollProgress').style.width = ((h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100) + '%'; });
+    document.querySelectorAll('.f-btn').forEach(b => b.addEventListener('click', () => { document.querySelectorAll('.f-btn').forEach(x => x.classList.remove('active')); b.classList.add('active'); const f = b.dataset.filter; document.querySelectorAll('.f-item').forEach(it => it.classList.toggle('hidden', f !== 'all' && it.dataset.cat !== f)); }));
+    const lb = document.getElementById('lbModal'), lbImg = document.getElementById('lbImg'), lbCap = document.getElementById('lbCap');
+    document.querySelectorAll('.gal-item').forEach(el => el.addEventListener('click', () => { lbImg.src = el.dataset.src; lbCap.textContent = el.dataset.cap; lb.classList.add('open'); }));
+    const closeLb = () => lb.classList.remove('open');
+    document.getElementById('lbClose').addEventListener('click', closeLb);
+    lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
+    const drw = document.getElementById('hbDrawer'), bkd = document.getElementById('hbBackdrop');
+    const toggleHb = (o) => { drw.classList.toggle('open', o); bkd.classList.toggle('open', o); };
+    document.getElementById('hbOpen').addEventListener('click', () => toggleHb(true));
+    document.getElementById('hbClose').addEventListener('click', () => toggleHb(false));
+    bkd.addEventListener('click', () => toggleHb(false));
+    document.querySelectorAll('.hb-link').forEach(a => a.addEventListener('click', () => toggleHb(false)));
+    document.getElementById('waForm').addEventListener('submit', (e) => { e.preventDefault(); const msg = `Hi Ruang Puteh Studio! Name: ${document.getElementById('fName').value}. Package: ${document.getElementById('fPkg').value}. Date: ${document.getElementById('fDate').value}. Notes: ${document.getElementById('fNote').value}`; window.open(`https://wa.me/60189678456?text=${encodeURIComponent(msg)}`, '_blank', 'noopener'); });
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); }), { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach(r => io.observe(r));
+  </script>
+</body>
+</html>

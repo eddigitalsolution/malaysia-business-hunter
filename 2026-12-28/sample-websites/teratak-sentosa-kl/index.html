@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#F3F5F0" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="pinterest-design" content="P239 — The Fortingall Estate Sage Floating Card Villa Venue" />
+  <meta property="og:title" content="Teratak Sentosa KL | Jalan Damai, Datuk Keramat (Near KLCC)" />
+  <meta property="og:description" content="Boutique house-concept wedding, nikah &amp; homestay villa on Jalan Damai, KL — up to 300 pax seated / 800 come-and-go plus 3-bedroom overnight stay." />
+  <meta property="og:image" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-28/sample-websites/teratak-sentosa-kl/hero.jpg" />
+  <meta property="og:url" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-28/sample-websites/teratak-sentosa-kl/" />
+  <meta property="og:type" content="website" />
+  <title>Teratak Sentosa KL — Intimate Villa Wedding &amp; Nikah Venue | Jalan Damai</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#F3F5F0; --surf:#FFFFFF; --alt:#E6EBE1; --ink:#1D261F; --muted:#57645A; --acc:#4A6B53; --acc-t:#FFFFFF; --bdr:rgba(29,38,31,0.14); --rad:20px; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    img { display:block; max-width:100%; }
+    html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; overflow-x:clip; }
+    body { font-family:'DM Sans',sans-serif; background:var(--bg); color:var(--ink); line-height:1.66; overflow-x:clip; }
+    h1,h2,h3,.brand { font-family:'Newsreader',Georgia,serif; letter-spacing:-0.015em; }
+    .wrap { width:min(1180px,91%); margin:0 auto; }
+    #scrollProgress { position:fixed; top:0; left:0; height:3px; width:0; background:var(--acc); z-index:120; transition:width 0.08s linear; }
+    .eyebrow { display:inline-block; font-size:0.74rem; font-weight:700; text-transform:uppercase; letter-spacing:0.2em; color:var(--acc); margin-bottom:10px; }
+    .sec { padding:84px 0; }
+    .sec-alt { background:var(--alt); border-top:1px solid var(--bdr); border-bottom:1px solid var(--bdr); }
+    .sec-h2 { font-size:clamp(2.1rem,4vw,3.2rem); line-height:1.06; margin-bottom:22px; }
+    .hdr { position:sticky; top:0; z-index:80; background:rgba(243,245,240,0.92); backdrop-filter:blur(12px); border-bottom:1px solid var(--bdr); padding-top:env(safe-area-inset-top); }
+    .hdr-in { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:15px 0; }
+    .brand { font-size:1.45rem; font-weight:700; color:var(--ink); text-decoration:none; white-space:nowrap; }
+    .d-nav { display:flex; gap:22px; }
+    .d-nav a { color:var(--muted); text-decoration:none; font-size:0.84rem; font-weight:600; transition:color 0.2s; }
+    .d-nav a:hover { color:var(--acc); }
+    .hdr-right { display:flex; align-items:center; gap:10px; }
+    .cta-pill { display:inline-flex; align-items:center; gap:8px; padding:10px 18px; border-radius:999px; background:var(--acc); color:var(--acc-t); font-size:0.82rem; font-weight:700; text-decoration:none; min-height:42px; }
+    .hb-btn { display:none; width:44px; height:44px; border-radius:10px; border:1px solid var(--bdr); background:var(--surf); color:var(--ink); align-items:center; justify-content:center; cursor:pointer; }
+    .hero-estate { position:relative; min-height:min(84dvh,740px); display:flex; align-items:center; padding:54px 0; overflow:hidden; border-bottom:1px solid var(--bdr); }
+    .hero-estate > img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; animation:heroSlow 16s ease-in-out infinite alternate; }
+    @keyframes heroSlow { from { transform:scale(1); } to { transform:scale(1.06); } }
+    .he-card { position:relative; z-index:2; width:min(590px,100%); background:rgba(255,255,255,0.94); backdrop-filter:blur(14px); border:1px solid var(--bdr); border-radius:24px; padding:42px; box-shadow:0 24px 60px rgba(29,38,31,0.18); }
+    .he-card h1 { font-size:clamp(2.7rem,5vw,4.2rem); line-height:1.02; margin-bottom:14px; }
+    .he-card h1 em { font-style:italic; color:var(--acc); font-weight:400; }
+    .lead-p { color:var(--muted); font-size:1.02rem; }
+    .btn-row { display:flex; flex-wrap:wrap; gap:12px; margin-top:24px; }
+    .btn-solid, .btn-line { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:12px 22px; border-radius:999px; font-weight:700; font-size:0.86rem; text-decoration:none; min-height:46px; cursor:pointer; border:none; transition:transform 0.2s; }
+    .btn-solid { background:var(--acc); color:var(--acc-t); }
+    .btn-line { border:1px solid var(--bdr); color:var(--ink); background:var(--bg); }
+    .btn-solid:hover, .btn-line:hover { transform:translateY(-2px); }
+    .press-strip { padding:22px 0; border-bottom:1px solid var(--bdr); background:var(--surf); }
+    .press-in { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px; }
+    .p-pill { padding:7px 14px; border-radius:999px; background:var(--bg); border:1px solid var(--bdr); font-size:0.8rem; font-weight:600; }
+    .filter-tabs { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:26px; }
+    .f-btn { padding:9px 18px; border-radius:999px; border:1px solid var(--bdr); background:var(--surf); color:var(--muted); font-size:0.84rem; font-weight:600; cursor:pointer; min-height:44px; transition:all 0.2s; }
+    .f-btn.active, .f-btn:hover { background:var(--acc); color:var(--acc-t); border-color:var(--acc); }
+    .pkg-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+    .p-card { background:var(--surf); border:1px solid var(--bdr); border-radius:var(--rad); padding:28px; display:flex; flex-direction:column; gap:10px; }
+    .p-card.hidden { display:none; }
+    .p-price { font-family:'Newsreader',serif; font-size:1.95rem; font-weight:700; color:var(--acc); }
+    .p-card ul { list-style:none; display:flex; flex-direction:column; gap:6px; font-size:0.88rem; color:var(--muted); }
+    .fac-g { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; }
+    .fac-c { background:var(--surf); border:1px solid var(--bdr); border-radius:var(--rad); padding:24px; }
+    .fac-c small { display:block; font-size:0.72rem; font-weight:700; letter-spacing:0.14em; color:var(--acc); margin-bottom:8px; text-transform:uppercase; }
+    .fac-c h3 { font-size:1.25rem; margin-bottom:6px; }
+    .fac-c p { color:var(--muted); font-size:0.88rem; }
+    .marquee-wrap { overflow:hidden; background:var(--ink); color:#F3F5F0; padding:13px 0; }
+    .marquee-track { display:flex; gap:38px; white-space:nowrap; width:max-content; animation:tick 26s linear infinite; font-size:0.78rem; font-weight:600; text-transform:uppercase; letter-spacing:0.18em; }
+    @keyframes tick { from { transform:translateX(0); } to { transform:translateX(-50%); } }
+    .bento { display:grid; grid-template-columns:repeat(4,1fr); grid-auto-rows:200px; gap:16px; }
+    .b-t { position:relative; border-radius:var(--rad); overflow:hidden; cursor:zoom-in; border:1px solid var(--bdr); }
+    .b-m { grid-column:span 2; grid-row:span 2; }
+    .b-w { grid-column:span 2; }
+    .b-t img { width:100%; height:100%; object-fit:cover; transition:transform 0.35s; }
+    .b-t:hover img { transform:scale(1.05); }
+    .g-rev-card { display:grid; grid-template-columns:1.25fr 0.75fr; gap:24px; align-items:center; background:var(--surf); border:1px solid var(--bdr); border-radius:var(--rad); padding:28px 32px; }
+    .g-rev-stars { display:inline-flex; align-items:center; gap:4px; margin-bottom:8px; }
+    .g-rev-actions { display:flex; flex-wrap:wrap; gap:12px; justify-content:flex-end; }
+    .soc-feed-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+    .soc-post { display:flex; flex-direction:column; background:var(--surf); border:1px solid var(--bdr); border-radius:var(--rad); overflow:hidden; color:var(--ink); text-decoration:none; transition:border-color 0.2s, transform 0.2s; }
+    .soc-post:hover { border-color:var(--acc); transform:translateY(-3px); }
+    .soc-post-top { display:flex; align-items:center; justify-content:space-between; padding:12px 16px; font-size:0.78rem; font-weight:700; border-bottom:1px solid var(--bdr); }
+    .soc-post-handle { display:inline-flex; align-items:center; gap:7px; }
+    .soc-post-media { aspect-ratio:4/3; overflow:hidden; }
+    .soc-post-media img { width:100%; height:100%; object-fit:cover; }
+    .soc-post-body { padding:18px; display:flex; flex-direction:column; gap:8px; flex:1; }
+    .soc-post-body p { font-size:0.86rem; color:var(--muted); }
+    .soc-post-cta { margin-top:auto; display:inline-flex; align-items:center; gap:6px; font-size:0.78rem; font-weight:700; color:var(--acc); }
+    .book-box { background:var(--surf); border:1px solid var(--bdr); border-radius:var(--rad); padding:32px; display:grid; grid-template-columns:1fr 1fr; gap:28px; }
+    .form-grid { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+    .field label { display:block; font-size:0.74rem; font-weight:700; text-transform:uppercase; margin-bottom:6px; }
+    .field input, .field select { width:100%; padding:12px 14px; border:1px solid var(--bdr); border-radius:10px; font-size:16px; font-family:inherit; background:var(--bg); color:var(--ink); min-height:46px; }
+    .loc-grid { display:grid; grid-template-columns:0.9fr 1.1fr; gap:24px; align-items:stretch; }
+    .loc-card { background:var(--surf); border:1px solid var(--bdr); border-radius:var(--rad); padding:28px; display:flex; flex-direction:column; justify-content:space-between; }
+    .map-w { border-radius:var(--rad); overflow:hidden; border:1px solid var(--bdr); min-height:360px; }
+    .map-w iframe { width:100%; height:100%; min-height:360px; border:0; display:block; }
+    .faq-item { border-bottom:1px solid var(--bdr); padding:18px 0; }
+    .faq-item summary { font-weight:700; font-size:1.04rem; cursor:pointer; list-style:none; display:flex; justify-content:space-between; align-items:center; min-height:44px; }
+    .faq-item summary::after { content:'+'; color:var(--acc); font-size:1.3rem; }
+    .faq-item[open] summary::after { content:'−'; }
+    .faq-item p { color:var(--muted); margin-top:10px; font-size:0.93rem; }
+    footer { padding:46px 0 calc(46px + env(safe-area-inset-bottom)); border-top:1px solid var(--bdr); color:var(--muted); font-size:0.86rem; background:var(--surf); }
+    .foot-grid { display:grid; grid-template-columns:1.4fr 1fr 1fr; gap:24px; }
+    .foot-grid h4 { color:var(--ink); font-size:0.78rem; text-transform:uppercase; letter-spacing:0.14em; margin-bottom:10px; }
+    .foot-grid a { display:block; color:var(--muted); text-decoration:none; margin-bottom:6px; }
+    .foot-grid a:hover { color:var(--acc); }
+    .reveal { opacity:0; transform:translateY(18px); transition:opacity 0.55s ease, transform 0.55s ease; }
+    .reveal.in { opacity:1; transform:none; }
+    #lbModal { position:fixed; inset:0; background:rgba(0,0,0,0.9); z-index:200; display:none; align-items:center; justify-content:center; padding:24px; flex-direction:column; gap:12px; }
+    #lbModal.open { display:flex; }
+    #lbModal img { max-height:80vh; border-radius:10px; }
+    #lbClose { position:absolute; top:20px; right:20px; width:44px; height:44px; border-radius:50%; border:none; background:rgba(255,255,255,0.2); color:#fff; font-size:1.4rem; cursor:pointer; }
+    #hbBackdrop { position:fixed; inset:0; background:rgba(0,0,0,0.55); z-index:140; display:none; }
+    #hbBackdrop.open { display:block; }
+    #hbDrawer { position:fixed; top:0; right:-100%; width:min(320px,86vw); height:100dvh; background:var(--surf); color:var(--ink); z-index:150; padding:24px; transition:right 0.28s ease; display:flex; flex-direction:column; gap:14px; border-left:1px solid var(--bdr); }
+    #hbDrawer.open { right:0; }
+    #hbDrawer a { color:var(--ink); text-decoration:none; font-size:1.04rem; font-weight:600; padding:10px 0; border-bottom:1px solid var(--bdr); min-height:44px; display:flex; align-items:center; }
+    @media (max-width:920px) {
+      .d-nav, .cta-pill, .hdr-loc, .wa-float { display:none !important; }
+      .hb-btn { display:inline-flex !important; }
+      .he-card { padding:28px 22px; }
+      .pkg-grid, .fac-g, .g-rev-card, .soc-feed-grid, .book-box, .form-grid, .loc-grid, .foot-grid { grid-template-columns:1fr; }
+      .bento { grid-template-columns:1fr 1fr; grid-auto-rows:170px; }
+      .b-m, .b-w { grid-column:span 2; grid-row:span 1; }
+      .g-rev-actions { justify-content:flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <div id="scrollProgress"></div>
+  <header class="hdr">
+    <div class="wrap hdr-in">
+      <a class="brand" href="#">Teratak Sentosa KL</a>
+      <nav class="d-nav"><a href="#packages">Rates &amp; Packages</a><a href="#amenities">Villa Stay</a><a href="#space">Estate</a><a href="#inquire">Book Date</a><a href="#location">Jalan Damai</a></nav>
+      <div class="hdr-right">
+        <a class="cta-pill" href="#inquire">Book Viewing</a>
+        <button class="hb-btn" id="hbOpen" aria-label="Open menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero-estate">
+    <img src="./hero.jpg" alt="Teratak Sentosa KL intimate villa wedding and garden venue" />
+    <div class="wrap">
+      <div class="he-card">
+        <span class="eyebrow">67, Jalan Damai &middot; Near KLCC &amp; Intermark</span>
+        <h1>Intimate <em>Villa Weddings</em> in Heart of KL.</h1>
+        <p class="lead-p">A modern-classic house &amp; garden venue in Kampung Datuk Keramat hosting up to 300 pax seated (500–800 come-and-go) with a 3-bedroom family homestay right on site.</p>
+        <div class="btn-row">
+          <a class="btn-solid" href="#inquire">Check Date via WhatsApp</a>
+          <a class="btn-line" href="https://linktr.ee/rilaksmy" target="_blank" rel="noopener">Rilaks Brochure Link</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="press-strip">
+    <div class="wrap press-in">
+      <span style="font-size:0.78rem;font-weight:700;text-transform:uppercase;letter-spacing:0.16em;color:var(--muted);">Managed &amp; Verified On</span>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;">
+        <span class="p-pill">Rilaks.my (linktr.ee/rilaksmy)</span>
+        <span class="p-pill">Google Maps 4.1&#9733;</span>
+        <span class="p-pill">Trip.com Directory</span>
+        <span class="p-pill">Minutes from KLCC</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec reveal" id="packages">
+    <div class="wrap">
+      <span class="eyebrow">Transparent Pricing</span>
+      <h2 class="sec-h2">Venue-Only, 2D1N Villa &amp; All-In Packages</h2>
+      <div class="filter-tabs" role="tablist">
+        <button class="f-btn active" data-filter="all">All Options</button>
+        <button class="f-btn" data-filter="space">Event-Only &amp; 2D1N</button>
+        <button class="f-btn" data-filter="allin">All-Inclusive</button>
+        <button class="f-btn" data-filter="stay">3BR Homestay</button>
+      </div>
+      <div class="pkg-grid">
+        <article class="p-card" data-cat="space"><span class="eyebrow">Under 100 Pax / Nikah</span><h3>Intimate Event &amp; Villa</h3><div class="p-price">RM2,500 &ndash; RM3,500</div><ul><li>&bull; ~RM2,500 Event-only (external vendors welcome)</li><li>&bull; ~RM3,500 for 2 Days / 1 Night including 3-bedroom villa</li><li>&bull; Ideal for morning akad nikah &amp; family prep</li></ul></article>
+        <article class="p-card" data-cat="space"><span class="eyebrow">100+ Pax Events</span><h3>Full Estate &amp; 2D1N Stay</h3><div class="p-price">RM5,000 &ndash; RM6,000</div><ul><li>&bull; ~RM5,000 Event-only (up to 300 seated / 500–800 come-and-go)</li><li>&bull; ~RM6,000 for 2 Days / 1 Night including family villa stay</li><li>&bull; Garden-like &amp; canopy layout options</li></ul></article>
+        <article class="p-card" data-cat="allin"><span class="eyebrow">Turnkey Celebration</span><h3>All-Inclusive Wedding Packages</h3><div class="p-price">From RM11,200</div><ul><li>&bull; ~RM11,200 (100 pax) &amp; ~RM12,700 (200 pax) reference tiers</li><li>&bull; Includes catering, basic styling / tent setup &amp; coordination</li><li>&bull; Stress-free intimate kenduri near KLCC</li></ul></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-alt reveal" id="amenities">
+    <div class="wrap">
+      <span class="eyebrow">Home-Style Comfort</span>
+      <h2 class="sec-h2">Stay Together Before The Big Day</h2>
+      <div class="fac-g">
+        <div class="fac-c"><small>01 / 3BR Villa</small><h3>Overnight Family Stay</h3><p>3 bedrooms sleeping up to 6 pax overnight so bride, groom, and immediate family prep without morning traffic.</p></div>
+        <div class="fac-c"><small>02 / KLCC Proximity</small><h3>Opposite Roti by D'Tandoor</h3><p>Prime Jalan Damai, Kampung Datuk Keramat location minutes from Intermark Mall and KLCC.</p></div>
+        <div class="fac-c"><small>03 / Atmosphere</small><h3>Warm Photo Backdrop</h3><p>Home-style garden &amp; villa architecture offers natural, intimate wedding photography without rigid hotel vibes.</p></div>
+        <div class="fac-c"><small>04 / Guest Flow</small><h3>Up To 800 Come-And-Go</h3><p>300 pax comfortable seated capacity scaling up to 500–800 pax for open-house kenduri flow.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>Jalan Damai Near KLCC</span><span>&bull;</span>
+      <span>3-Bedroom Overnight Villa</span><span>&bull;</span>
+      <span>300 Seated / 800 Come-And-Go</span><span>&bull;</span>
+      <span>Event-Only Or All-Inclusive</span><span>&bull;</span>
+      <span>Akad Nikah &amp; Garden Kenduri</span><span>&bull;</span>
+      <span>Jalan Damai Near KLCC</span><span>&bull;</span>
+      <span>3-Bedroom Overnight Villa</span><span>&bull;</span>
+      <span>300 Seated / 800 Come-And-Go</span><span>&bull;</span>
+      <span>Event-Only Or All-Inclusive</span><span>&bull;</span>
+      <span>Akad Nikah &amp; Garden Kenduri</span><span>&bull;</span>
+    </div>
+  </div>
+
+  <section class="sec reveal" id="space">
+    <div class="wrap">
+      <span class="eyebrow">Estate Gallery</span>
+      <h2 class="sec-h2">Inside Teratak Sentosa KL</h2>
+      <div class="bento">
+        <div class="b-t b-m" data-caption="Garden villa grounds for intimate nikah &amp; kenduri setups"><img src="./gallery-1.jpg" alt="Garden wedding setup" loading="lazy" decoding="async" /></div>
+        <div class="b-t" data-caption="Canopy &amp; cozy outdoor dining seating"><img src="./gallery-2.jpg" alt="Outdoor reception tables" loading="lazy" decoding="async" /></div>
+        <div class="b-t" data-caption="Bright 3-bedroom family preparation villa"><img src="./gallery-3.jpg" alt="Villa homestay suite" loading="lazy" decoding="async" /></div>
+        <div class="b-t b-w" data-caption="Warm fairy-lit evening reception moments on Jalan Damai"><img src="./gallery-4.jpg" alt="Evening garden celebration" loading="lazy" decoding="async" /></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-alt reveal" id="reviews">
+    <div class="wrap">
+      <div class="g-rev-card">
+        <div>
+          <div class="g-rev-stars">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#D49A2A"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#D49A2A"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#D49A2A"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#D49A2A"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#D49A2A" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <span style="font-size:0.78rem;font-weight:700;color:var(--acc);margin-left:8px;">4.1 / 5 PUBLIC MAP RATING</span>
+          </div>
+          <h3 style="font-size:1.5rem;margin-bottom:8px;">Loved For Central KL Convenience &amp; Cozy Family Vibe</h3>
+          <p style="color:var(--muted);font-size:0.94rem;">Couples praise the strategic Jalan Damai location near KLCC, picturesque home-style garden backdrop, and relaxed intimacy without massive hotel crowds.</p>
+        </div>
+        <div class="g-rev-actions">
+          <a class="btn-solid" href="https://www.google.com/maps/search/?api=1&query=Teratak+Sentosa+KL+67+Jalan+Damai+Datuk+Keramat" target="_blank" rel="noopener">Read Google Reviews</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec reveal" id="social">
+    <div class="wrap">
+      <span class="eyebrow">Rilaks.my Showcase</span>
+      <h2 class="sec-h2">Highlights from @rilaks.my</h2>
+      <div class="soc-feed-grid">
+        <a class="soc-post" href="https://linktr.ee/rilaksmy" target="_blank" rel="noopener">
+          <div class="soc-post-top"><span class="soc-post-handle">@rilaks.my</span><span style="color:var(--acc);font-size:0.7rem;">PDF Brochure</span></div>
+          <div class="soc-post-media"><img src="./gallery-5.jpg" alt="Nikah lawn setup" loading="lazy" decoding="async" /></div>
+          <div class="soc-post-body"><p>Download updated floorplans, canopy layouts, and nikah-to-kenduri package sheets.</p><span class="soc-post-cta">Open Linktree &rarr;</span></div>
+        </a>
+        <a class="soc-post" href="https://wa.me/60124297370" target="_blank" rel="noopener">
+          <div class="soc-post-top"><span class="soc-post-handle">Venue Team</span><span style="color:var(--acc);font-size:0.7rem;">+60 12-429 7370</span></div>
+          <div class="soc-post-media"><img src="./gallery-6.jpg" alt="Family villa dining" loading="lazy" decoding="async" /></div>
+          <div class="soc-post-body"><p>Coordinate 2D1N homestay check-in and shuttle/parking guidance directly with management.</p><span class="soc-post-cta">Message Host &rarr;</span></div>
+        </a>
+        <a class="soc-post" href="https://linktr.ee/rilaksmy" target="_blank" rel="noopener">
+          <div class="soc-post-top"><span class="soc-post-handle">Real Weddings</span><span style="color:var(--acc);font-size:0.7rem;">Jalan Damai</span></div>
+          <div class="soc-post-media"><img src="./gallery-1.jpg" alt="Garden ceremony" loading="lazy" decoding="async" /></div>
+          <div class="soc-post-body"><p>See seasonal Malay wedding styling, intimate garden tents, and family celebrations near KLCC.</p><span class="soc-post-cta">Explore Rilaks.my &rarr;</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-alt reveal" id="inquire">
+    <div class="wrap">
+      <div class="book-box">
+        <div>
+          <span class="eyebrow">Direct WhatsApp Inquiry</span>
+          <h2 class="sec-h2">Check Date &amp; Villa Availability</h2>
+          <p style="color:var(--muted);margin-bottom:16px;">Choose event-only, 2D1N villa stay, or an all-inclusive wedding package to message +60 12-429 7370 directly.</p>
+          <p style="font-size:0.88rem;color:var(--muted);"><strong>Lines:</strong> +60 12-429 7370 / +60 12-652 0737 / +60 12-326 1922</p>
+        </div>
+        <form id="waForm">
+          <div class="form-grid">
+            <div class="field"><label for="tsName">Your Name</label><input id="tsName" type="text" placeholder="e.g. Nadia &amp; Hafiz" required /></div>
+            <div class="field"><label for="tsPkg">Package Option</label><select id="tsPkg"><option>Under 100 Pax Event-Only (~RM2,500)</option><option>Under 100 Pax + 2D1N Villa (~RM3,500)</option><option>100+ Pax Event-Only (~RM5,000)</option><option>100+ Pax + 2D1N Villa (~RM6,000)</option><option>All-Inclusive Package (From RM11,200)</option></select></div>
+            <div class="field"><label for="tsDate">Preferred Date</label><input id="tsDate" type="date" /></div>
+            <div class="field"><label for="tsPax">Estimated Guests</label><input id="tsPax" type="text" placeholder="e.g. 250 pax come-and-go" /></div>
+          </div>
+          <button class="btn-solid" type="submit" style="width:100%;margin-top:16px;">Send Inquiry via WhatsApp &rarr;</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec reveal" id="location">
+    <div class="wrap">
+      <span class="eyebrow">Kampung Datuk Keramat</span>
+      <h2 class="sec-h2">Visit Teratak Sentosa KL</h2>
+      <div class="loc-grid">
+        <div class="loc-card">
+          <div>
+            <p style="margin-bottom:12px;"><strong>Address:</strong> No. 67, Jalan Damai, Kampung Datuk Keramat, 55000 Kuala Lumpur (Opposite Roti by D'Tandoor, near Intermark &amp; KLCC)</p>
+            <p style="margin-bottom:12px;"><strong>Phone / WhatsApp:</strong> +60 12-429 7370 / +60 12-652 0737</p>
+            <p style="color:var(--muted);font-size:0.9rem;">Designated parking coordination and shuttle guidance arranged with management for event days.</p>
+          </div>
+          <div class="btn-row">
+            <a class="btn-solid" href="https://waze.com/ul?q=67+Jalan+Damai+Kampung+Datuk+Keramat+Kuala+Lumpur&navigate=yes" target="_blank" rel="noopener">Open in Waze</a>
+            <a class="btn-line" href="https://maps.google.com/?q=67+Jalan+Damai+Kampung+Datuk+Keramat+Kuala+Lumpur" target="_blank" rel="noopener">Google Maps</a>
+          </div>
+        </div>
+        <div class="map-w"><iframe title="Teratak Sentosa KL Map" src="https://maps.google.com/maps?q=67%2C+Jalan+Damai%2C+Kampung+Datuk+Keramat%2C+55000+Kuala+Lumpur&output=embed" loading="lazy"></iframe></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-alt reveal" id="faq">
+    <div class="wrap" style="max-width:840px;">
+      <span class="eyebrow">Estate Guide</span>
+      <h2 class="sec-h2">Frequently Asked Questions</h2>
+      <details class="faq-item"><summary>Can our family stay overnight before the nikah or wedding?</summary><p>Yes — the 2D1N package includes the 3-bedroom homestay villa accommodating up to 6 guests overnight.</p></details>
+      <details class="faq-item"><summary>Can we bring our own caterer or decorator?</summary><p>Yes — both Event-Only (~RM2,500 / ~RM5,000) and All-Inclusive packages (starting ~RM11,200 for 100 pax) are offered.</p></details>
+      <details class="faq-item"><summary>How many guests fit at Teratak Sentosa KL?</summary><p>Up to 300 pax seated per sitting and up to 500–800 pax come-and-go for kenduri events.</p></details>
+      <details class="faq-item"><summary>How close is the venue to KLCC?</summary><p>Just minutes away from Intermark Mall and KLCC on Jalan Damai, opposite Roti by D'Tandoor.</p></details>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap foot-grid">
+      <div><a class="brand" href="#" style="font-size:1.3rem;">Teratak Sentosa KL</a><p style="margin-top:8px;">Boutique event villa &amp; homestay at No. 67, Jalan Damai, Kampung Datuk Keramat, 55000 Kuala Lumpur.</p></div>
+      <div><h4>Estate</h4><a href="#packages">Rates &amp; Packages</a><a href="#amenities">3BR Villa</a><a href="#space">Gallery</a><a href="#inquire">Book Date</a></div>
+      <div><h4>Connect</h4><a href="https://linktr.ee/rilaksmy" target="_blank" rel="noopener">Rilaks Linktree</a><a href="https://wa.me/60124297370" target="_blank" rel="noopener">WhatsApp +60 12-429 7370</a></div>
+    </div>
+  </footer>
+
+  <div id="lbModal"><button id="lbClose" aria-label="Close">&times;</button><img id="lbImg" src="" alt="" /><p id="lbCap" style="color:#fff;font-size:0.9rem;"></p></div>
+  <div id="hbBackdrop"></div>
+  <aside id="hbDrawer">
+    <div style="display:flex;justify-content:space-between;align-items:center;"><strong class="brand" style="font-size:1.2rem;">Teratak Sentosa KL</strong><button id="hbClose" style="width:44px;height:44px;border:1px solid var(--bdr);border-radius:10px;background:transparent;font-size:1.3rem;cursor:pointer;">&times;</button></div>
+    <a href="#packages">Rates &amp; Packages</a><a href="#amenities">Villa Stay</a><a href="#space">Gallery</a><a href="#inquire">Book Date</a><a href="#location">Jalan Damai</a>
+    <a class="btn-solid" style="margin-top:auto;justify-content:center;" href="https://wa.me/60124297370" target="_blank" rel="noopener">WhatsApp +60 12-429 7370</a>
+  </aside>
+
+  <script>
+    window.addEventListener('scroll', () => {
+      const s = document.documentElement;
+      document.getElementById('scrollProgress').style.width = (s.scrollTop / (s.scrollHeight - s.clientHeight) * 100) + '%';
+    });
+    const io = new IntersectionObserver(e => e.forEach(x => { if (x.isIntersecting) x.target.classList.add('in'); }), { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+    document.querySelectorAll('.f-btn').forEach(btn => btn.addEventListener('click', () => {
+      document.querySelectorAll('.f-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const f = btn.dataset.filter;
+      document.querySelectorAll('.p-card').forEach(c => c.classList.toggle('hidden', f !== 'all' && c.dataset.cat !== f));
+    }));
+    document.getElementById('waForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const n = document.getElementById('tsName').value.trim();
+      const pk = document.getElementById('tsPkg').value;
+      const d = document.getElementById('tsDate').value || 'flexible date';
+      const px = document.getElementById('tsPax').value.trim() || 'TBD pax';
+      const msg = `Hi Teratak Sentosa KL! I'm ${n} inquiring about ${pk} for ${px} on ${d}.`;
+      window.open(`https://wa.me/60124297370?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+    });
+    const lb = document.getElementById('lbModal'), lbImg = document.getElementById('lbImg'), lbCap = document.getElementById('lbCap');
+    document.querySelectorAll('.b-t').forEach(el => el.addEventListener('click', () => {
+      lbImg.src = el.querySelector('img').src; lbCap.textContent = el.dataset.caption || ''; lb.classList.add('open');
+    }));
+    const closeLb = () => lb.classList.remove('open');
+    document.getElementById('lbClose').onclick = closeLb;
+    lb.onclick = e => { if (e.target === lb) closeLb(); };
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
+    const dr = document.getElementById('hbDrawer'), bk = document.getElementById('hbBackdrop');
+    const toggleNav = open => { dr.classList.toggle('open', open); bk.classList.toggle('open', open); };
+    document.getElementById('hbOpen').onclick = () => toggleNav(true);
+    document.getElementById('hbClose').onclick = () => toggleNav(false);
+    bk.onclick = () => toggleNav(false);
+    dr.querySelectorAll('a').forEach(a => a.onclick = () => toggleNav(false));
+  </script>
+</body>
+</html>

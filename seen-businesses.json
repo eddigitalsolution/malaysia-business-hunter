@@ -558,5 +558,145 @@
     "state": "Penang",
     "city": "Perai",
     "dateAdded": "2026-12-26"
+  },
+  {
+    "name": "Fade by SB",
+    "category": "Local Business (Specialty Cafe & House Bakes)",
+    "state": "Selangor",
+    "city": "Petaling Jaya",
+    "dateAdded": "2026-12-27"
+  },
+  {
+    "name": "Douhao",
+    "category": "Local Business (Pet-Friendly Neighborhood Cafe & Bakery)",
+    "state": "Selangor",
+    "city": "Petaling Jaya",
+    "dateAdded": "2026-12-27"
+  },
+  {
+    "name": "Monkey Coffee Cup",
+    "category": "Local Business (Korean-Italian Fusion Cafe & Coffee)",
+    "state": "Kuala Lumpur",
+    "city": "Taman Tun Dr Ismail",
+    "dateAdded": "2026-12-27"
+  },
+  {
+    "name": "YD Coffee Lab (水云阁)",
+    "category": "Local Business (Zen Specialty Coffee Lab & Teahouse)",
+    "state": "Penang",
+    "city": "George Town",
+    "dateAdded": "2026-12-27"
+  },
+  {
+    "name": "Toui Studio",
+    "category": "Creative Studio (Rug Tufting & Painting Studio)",
+    "state": "Selangor",
+    "city": "Kota Damansara",
+    "dateAdded": "2026-12-27"
+  },
+  {
+    "name": "DoDoMe Tufting",
+    "category": "Creative Studio (DIY Rug Tufting Studio)",
+    "state": "Kuala Lumpur",
+    "city": "Kepong",
+    "dateAdded": "2026-12-27"
+  },
+  {
+    "name": "Ruang Puteh Studio",
+    "category": "Creative Studio (Self-Shoot & Portrait Photography Studio)",
+    "state": "Kuala Lumpur",
+    "city": "Cheras",
+    "dateAdded": "2026-12-27"
+  },
+  {
+    "name": "Matahari Event Space",
+    "category": "Wedding Hall / Event Venue (Intimate Event & Nikah Space)",
+    "state": "Selangor",
+    "city": "Kajang",
+    "dateAdded": "2026-12-27"
+  },
+  {
+    "name": "Demi Chinta Event Hall",
+    "category": "Wedding Hall / Event Venue (All-Inclusive Wedding Hall)",
+    "state": "Selangor",
+    "city": "Kajang",
+    "dateAdded": "2026-12-27"
+  },
+  {
+    "name": "ARUARU@Rooftop KL",
+    "category": "Wedding Hall / Event Venue (Rooftop Community & Event Space)",
+    "state": "Kuala Lumpur",
+    "city": "Kampung Kuantan",
+    "dateAdded": "2026-12-27"
+  },
+  {
+    "name": "Salt Bake",
+    "category": "Local Business (Artisanal Shio Pan & Bagel Bakery)",
+    "state": "Selangor",
+    "city": "Petaling Jaya",
+    "dateAdded": "2026-12-28"
+  },
+  {
+    "name": "Confit",
+    "category": "Local Business (French-Asian Cafe & Sourdough Bakehouse)",
+    "state": "Selangor",
+    "city": "Petaling Jaya",
+    "dateAdded": "2026-12-28"
+  },
+  {
+    "name": "Coal Coffee & Drinkery",
+    "category": "Local Business (Daytime Coffee & Mocktail Bar)",
+    "state": "Kuala Lumpur",
+    "city": "Bangsar",
+    "dateAdded": "2026-12-28"
+  },
+  {
+    "name": "Nui Kopi",
+    "category": "Local Business (Retro Vietnamese-Malaysian Reading Cafe)",
+    "state": "Penang",
+    "city": "George Town",
+    "dateAdded": "2026-12-28"
+  },
+  {
+    "name": "MEERS Studio",
+    "category": "Creative Studio (Korean-Style Self-Photo Studio)",
+    "state": "Kuala Lumpur",
+    "city": "Jalan Ampang / Shah Alam",
+    "dateAdded": "2026-12-28"
+  },
+  {
+    "name": "Tuft O'Clock",
+    "category": "Creative Studio (DIY Rug Tufting Studio)",
+    "state": "Kuala Lumpur",
+    "city": "Kepong",
+    "dateAdded": "2026-12-28"
+  },
+  {
+    "name": "Flower Plus Penang (花家)",
+    "category": "Creative Studio (Bespoke Floral & Bouquet Studio)",
+    "state": "Penang",
+    "city": "George Town",
+    "dateAdded": "2026-12-28"
+  },
+  {
+    "name": "Fatimah Grand Hall",
+    "category": "Wedding Hall / Event Venue (Indoor Wedding & Banquet Hall)",
+    "state": "Selangor",
+    "city": "Puchong",
+    "dateAdded": "2026-12-28"
+  },
+  {
+    "name": "Bukit Dinding Event Hall",
+    "category": "Wedding Hall / Event Venue (Air-Conditioned Wedding Hall)",
+    "state": "Kuala Lumpur",
+    "city": "Taman Sri Keramat",
+    "dateAdded": "2026-12-28"
+  },
+  {
+    "name": "Teratak Sentosa KL",
+    "category": "Wedding Hall / Event Venue (Intimate Villa & Nikah Venue)",
+    "state": "Kuala Lumpur",
+    "city": "Kampung Datuk Keramat",
+    "dateAdded": "2026-12-28"
   }
 ]

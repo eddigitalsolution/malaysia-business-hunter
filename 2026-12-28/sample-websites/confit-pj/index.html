@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#F5EFE4" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="pinterest-design" content="P218 — Culture Espresso Warm Vintage Neighborhood Heritage" />
+  <meta property="og:title" content="Confit | PJ Old Town, Petaling Jaya" />
+  <meta property="og:description" content="French-Asian cafe and sourdough bakehouse in PJ Old Town serving Duck Confit, compound butter toast, and Natsu roast coffee." />
+  <meta property="og:image" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-28/sample-websites/confit-pj/hero.jpg" />
+  <meta property="og:url" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-28/sample-websites/confit-pj/" />
+  <meta property="og:type" content="website" />
+  <title>Confit — French-Asian Cafe &amp; Sourdough | PJ Old Town</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,400&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#F5EFE4; --surf:#FFFDF9; --alt:#EAE1D1; --ink:#2B1E17; --muted:#6D5D52; --acc:#A84A28; --acc-t:#FFFDF9; --mosaic:#1D4E6E; --bdr:rgba(43,30,23,0.14); --rad:14px; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    img { display:block; max-width:100%; }
+    html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; overflow-x:clip; }
+    body { font-family:'Source Sans 3',sans-serif; background:var(--bg); color:var(--ink); line-height:1.68; overflow-x:clip; }
+    h1,h2,h3,.brand { font-family:'Fraunces',Georgia,serif; letter-spacing:-0.015em; }
+    .wrap { width:min(1180px,91%); margin:0 auto; }
+    #scrollProgress { position:fixed; top:0; left:0; height:3px; width:0; background:var(--acc); z-index:120; transition:width 0.08s linear; }
+    .eyebrow { display:inline-block; font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.2em; color:var(--acc); margin-bottom:10px; }
+    .sec { padding:84px 0; }
+    .sec-alt { background:var(--alt); border-top:1px solid var(--bdr); border-bottom:1px solid var(--bdr); }
+    .sec-h2 { font-size:clamp(2.1rem,4vw,3.3rem); line-height:1.06; margin-bottom:22px; }
+    .hdr { position:sticky; top:0; z-index:80; background:rgba(245,239,228,0.94); backdrop-filter:blur(12px); border-bottom:1px solid var(--bdr); padding-top:env(safe-area-inset-top); }
+    .hdr-in { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:15px 0; }
+    .brand-grp { display:flex; align-items:center; gap:12px; }
+    .brand { font-size:1.5rem; font-weight:700; color:var(--ink); text-decoration:none; white-space:nowrap; }
+    .hdr-loc { font-size:0.74rem; font-weight:700; padding:4px 10px; border-radius:999px; background:var(--mosaic); color:#fff; letter-spacing:0.06em; }
+    .d-nav { display:flex; gap:24px; }
+    .d-nav a { color:var(--muted); text-decoration:none; font-size:0.86rem; font-weight:600; transition:color 0.2s; }
+    .d-nav a:hover { color:var(--acc); }
+    .hdr-right { display:flex; align-items:center; gap:10px; }
+    .cta-pill { display:inline-flex; align-items:center; gap:8px; padding:10px 18px; border-radius:999px; background:var(--acc); color:var(--acc-t); font-size:0.84rem; font-weight:700; text-decoration:none; min-height:42px; }
+    .hb-btn { display:none; width:44px; height:44px; border-radius:10px; border:1px solid var(--bdr); background:var(--surf); color:var(--ink); align-items:center; justify-content:center; cursor:pointer; }
+    .hero-win { padding:44px 0 76px; }
+    .hw-card { background:var(--surf); border:1px solid var(--bdr); border-radius:22px; overflow:hidden; display:grid; grid-template-columns:0.95fr 1.05fr; box-shadow:0 24px 60px rgba(43,30,23,0.08); }
+    .hw-copy { padding:48px 44px; display:flex; flex-direction:column; justify-content:center; }
+    .hw-copy h1 { font-size:clamp(2.7rem,5vw,4.35rem); line-height:1.03; margin-bottom:16px; }
+    .hw-copy h1 em { font-style:italic; color:var(--acc); font-weight:400; }
+    .lead-p { color:var(--muted); font-size:1.06rem; }
+    .btn-row { display:flex; flex-wrap:wrap; gap:12px; margin-top:26px; }
+    .btn-solid, .btn-line { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:12px 22px; border-radius:999px; font-weight:700; font-size:0.88rem; text-decoration:none; min-height:46px; transition:transform 0.2s, border-color 0.2s; }
+    .btn-solid { background:var(--acc); color:var(--acc-t); }
+    .btn-line { border:1px solid var(--bdr); color:var(--ink); background:var(--bg); }
+    .btn-solid:hover, .btn-line:hover { transform:translateY(-2px); border-color:var(--acc); }
+    .hw-photo { position:relative; min-height:480px; overflow:hidden; }
+    .hw-photo img { width:100%; height:100%; object-fit:cover; animation:heroSlow 16s ease-in-out infinite alternate; }
+    @keyframes heroSlow { from { transform:scale(1); } to { transform:scale(1.06); } }
+    .hw-strip { position:absolute; bottom:18px; left:18px; right:18px; background:rgba(255,253,249,0.92); backdrop-filter:blur(10px); border-radius:12px; padding:12px 16px; display:flex; justify-content:space-between; gap:12px; font-size:0.82rem; border:1px solid var(--bdr); }
+    .marquee-wrap { overflow:hidden; border-top:1px solid var(--bdr); border-bottom:1px solid var(--bdr); background:var(--ink); color:var(--bg); padding:13px 0; }
+    .marquee-track { display:flex; gap:38px; white-space:nowrap; width:max-content; animation:tick 28s linear infinite; font-size:0.78rem; font-weight:600; text-transform:uppercase; letter-spacing:0.18em; }
+    @keyframes tick { from { transform:translateX(0); } to { transform:translateX(-50%); } }
+    .bento { display:grid; grid-template-columns:repeat(4,1fr); grid-auto-rows:200px; gap:16px; }
+    .b-t { position:relative; border-radius:var(--rad); overflow:hidden; cursor:zoom-in; border:1px solid var(--bdr); }
+    .b-m { grid-column:span 2; grid-row:span 2; }
+    .b-w { grid-column:span 2; }
+    .b-t img { width:100%; height:100%; object-fit:cover; transition:transform 0.35s; }
+    .b-t:hover img { transform:scale(1.05); }
+    .press-strip { padding:24px 0; border-top:1px solid var(--bdr); border-bottom:1px solid var(--bdr); background:var(--surf); }
+    .press-in { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px; }
+    .p-pill { padding:7px 14px; border-radius:999px; background:var(--bg); border:1px solid var(--bdr); font-size:0.82rem; font-weight:600; }
+    .filter-tabs { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:28px; }
+    .f-btn { padding:9px 18px; border-radius:999px; border:1px solid var(--bdr); background:var(--surf); color:var(--muted); font-size:0.85rem; font-weight:600; cursor:pointer; min-height:44px; transition:all 0.2s; }
+    .f-btn.active, .f-btn:hover { background:var(--acc); color:var(--acc-t); border-color:var(--acc); }
+    .board-grid { display:grid; grid-template-columns:1fr 1fr; gap:18px 36px; background:var(--surf); border:1px solid var(--bdr); border-radius:var(--rad); padding:34px; }
+    .board-item { padding-bottom:16px; border-bottom:1px dashed var(--bdr); }
+    .board-item.hidden { display:none; }
+    .board-head { display:flex; align-items:baseline; gap:10px; margin-bottom:4px; }
+    .board-head h3 { font-size:1.2rem; white-space:nowrap; }
+    .board-dots { flex:1; border-bottom:2px dotted var(--bdr); }
+    .board-cat { font-size:0.74rem; font-weight:700; text-transform:uppercase; letter-spacing:0.1em; color:var(--acc); white-space:nowrap; }
+    .board-item p { font-size:0.9rem; color:var(--muted); }
+    .fac-g { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; }
+    .fac-c { background:var(--surf); border:1px solid var(--bdr); border-radius:var(--rad); padding:24px; transition:border-color 0.2s, transform 0.2s; }
+    .fac-c:hover { border-color:var(--acc); transform:translateY(-3px); }
+    .fac-c small { display:block; font-size:0.72rem; font-weight:700; letter-spacing:0.14em; color:var(--acc); margin-bottom:8px; text-transform:uppercase; }
+    .fac-c h3 { font-size:1.18rem; margin-bottom:6px; }
+    .fac-c p { color:var(--muted); font-size:0.9rem; }
+    .g-rev-card { display:grid; grid-template-columns:1.25fr 0.75fr; gap:24px; align-items:center; background:var(--surf); border:1px solid var(--bdr); border-radius:var(--rad); padding:28px 32px; }
+    .g-rev-stars { display:inline-flex; align-items:center; gap:4px; margin-bottom:8px; }
+    .g-rev-actions { display:flex; flex-wrap:wrap; gap:12px; justify-content:flex-end; }
+    .soc-feed-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+    .soc-post { display:flex; flex-direction:column; background:var(--surf); border:1px solid var(--bdr); border-radius:var(--rad); overflow:hidden; color:var(--ink); text-decoration:none; transition:border-color 0.2s, transform 0.2s; }
+    .soc-post:hover { border-color:var(--acc); transform:translateY(-3px); }
+    .soc-post-top { display:flex; align-items:center; justify-content:space-between; padding:12px 16px; font-size:0.8rem; font-weight:700; border-bottom:1px solid var(--bdr); }
+    .soc-post-handle { display:inline-flex; align-items:center; gap:7px; }
+    .soc-post-media { aspect-ratio:4/3; overflow:hidden; }
+    .soc-post-media img { width:100%; height:100%; object-fit:cover; }
+    .soc-post-body { padding:18px; display:flex; flex-direction:column; gap:8px; flex:1; }
+    .soc-post-body p { font-size:0.88rem; color:var(--muted); }
+    .soc-post-cta { margin-top:auto; display:inline-flex; align-items:center; gap:6px; font-size:0.8rem; font-weight:700; color:var(--acc); }
+    .dir-split { display:grid; grid-template-columns:0.95fr 1.05fr; gap:24px; align-items:stretch; }
+    .dir-list { background:var(--surf); border:1px solid var(--bdr); border-radius:var(--rad); padding:28px; display:flex; flex-direction:column; justify-content:space-between; }
+    .dir-row { padding:14px 0; border-bottom:1px solid var(--bdr); display:flex; gap:12px; align-items:flex-start; }
+    .dir-row:last-of-type { border-bottom:none; }
+    .dir-row small { display:block; font-size:0.72rem; font-weight:700; text-transform:uppercase; letter-spacing:0.12em; color:var(--acc); }
+    .map-w { border-radius:var(--rad); overflow:hidden; border:1px solid var(--bdr); min-height:360px; }
+    .map-w iframe { width:100%; height:100%; min-height:360px; border:0; display:block; }
+    .faq-item { border-bottom:1px solid var(--bdr); padding:18px 0; }
+    .faq-item summary { font-weight:700; font-size:1.05rem; cursor:pointer; list-style:none; display:flex; justify-content:space-between; align-items:center; min-height:44px; }
+    .faq-item summary::after { content:'+'; color:var(--acc); font-size:1.3rem; }
+    .faq-item[open] summary::after { content:'−'; }
+    .faq-item p { color:var(--muted); margin-top:10px; font-size:0.95rem; }
+    footer { padding:46px 0 calc(46px + env(safe-area-inset-bottom)); border-top:1px solid var(--bdr); color:var(--muted); font-size:0.9rem; background:var(--surf); }
+    .foot-grid { display:grid; grid-template-columns:1.4fr 1fr 1fr; gap:24px; }
+    .foot-grid h4 { color:var(--ink); font-size:0.78rem; text-transform:uppercase; letter-spacing:0.14em; margin-bottom:10px; }
+    .foot-grid a { display:block; color:var(--muted); text-decoration:none; margin-bottom:6px; }
+    .foot-grid a:hover { color:var(--acc); }
+    .reveal { opacity:0; transform:translateY(18px); transition:opacity 0.55s ease, transform 0.55s ease; }
+    .reveal.in { opacity:1; transform:none; }
+    #lbModal { position:fixed; inset:0; background:rgba(0,0,0,0.9); z-index:200; display:none; align-items:center; justify-content:center; padding:24px; flex-direction:column; gap:12px; }
+    #lbModal.open { display:flex; }
+    #lbModal img { max-height:80vh; border-radius:10px; }
+    #lbClose { position:absolute; top:20px; right:20px; width:44px; height:44px; border-radius:50%; border:none; background:rgba(255,255,255,0.2); color:#fff; font-size:1.4rem; cursor:pointer; }
+    #hbBackdrop { position:fixed; inset:0; background:rgba(0,0,0,0.55); z-index:140; display:none; }
+    #hbBackdrop.open { display:block; }
+    #hbDrawer { position:fixed; top:0; right:-100%; width:min(320px,86vw); height:100dvh; background:var(--surf); color:var(--ink); z-index:150; padding:24px; transition:right 0.28s ease; display:flex; flex-direction:column; gap:14px; border-left:1px solid var(--bdr); }
+    #hbDrawer.open { right:0; }
+    #hbDrawer a { color:var(--ink); text-decoration:none; font-size:1.05rem; font-weight:600; padding:10px 0; border-bottom:1px solid var(--bdr); min-height:44px; display:flex; align-items:center; }
+    @media (max-width:920px) {
+      .d-nav, .cta-pill, .hdr-loc, .wa-float { display:none !important; }
+      .hb-btn { display:inline-flex !important; }
+      .hw-card, .board-grid, .fac-g, .g-rev-card, .soc-feed-grid, .dir-split, .foot-grid { grid-template-columns:1fr; }
+      .hw-copy { padding:32px 24px; }
+      .hw-photo { min-height:340px; }
+      .hw-strip { flex-direction:column; gap:4px; }
+      .bento { grid-template-columns:1fr 1fr; grid-auto-rows:170px; }
+      .b-m, .b-w { grid-column:span 2; grid-row:span 1; }
+      .g-rev-actions { justify-content:flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <div id="scrollProgress"></div>
+  <header class="hdr">
+    <div class="wrap hdr-in">
+      <div class="brand-grp"><a class="brand" href="#">Confit</a><span class="hdr-loc">PJ Old Town</span></div>
+      <nav class="d-nav"><a href="#space">Our Space</a><a href="#menu">Menu Board</a><a href="#highlights">Craft</a><a href="#location">Visit</a><a href="#faq">FAQ</a></nav>
+      <div class="hdr-right">
+        <a class="cta-pill" href="https://waze.com/ul?q=50+Jalan+1%2F14+PJ+Old+Town+Petaling+Jaya&navigate=yes" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="flex-shrink:0"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg><span>Waze PJ Old Town</span></a>
+        <button class="hb-btn" id="hbOpen" aria-label="Open menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero-win">
+    <div class="wrap">
+      <div class="hw-card">
+        <div class="hw-copy">
+          <span class="eyebrow">50, Jalan 1/14 &middot; Petaling Jaya</span>
+          <h1>French Craft, <em>PJ Old Town</em> Soul.</h1>
+          <p class="lead-p">A tranquil shophouse sanctuary with arched doorways, deep blue mosaic tilework, slow-braised Duck Confit, sourdough with compound butter trios, and nutty Natsu roast coffee.</p>
+          <div class="btn-row">
+            <a class="btn-solid" href="#menu">View Menu Board</a>
+            <a class="btn-line" href="tel:+60123044833"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="flex-shrink:0"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>+60 12-304 4833</span></a>
+          </div>
+        </div>
+        <div class="hw-photo">
+          <img src="./hero.jpg" alt="French-Asian dishes and coffee at Confit PJ Old Town" />
+          <div class="hw-strip">
+            <span><strong>Tue &ndash; Sun:</strong> 8:00 AM &ndash; 6:00 PM</span>
+            <span><strong>Closed:</strong> Mondays</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>Orange Demi-Glace Duck Confit</span><span>&bull;</span>
+      <span>Limau Kasturi Herb Butter</span><span>&bull;</span>
+      <span>Honey Garlic Confit Butter</span><span>&bull;</span>
+      <span>Natsu Roast Espresso</span><span>&bull;</span>
+      <span>Madeleines &amp; Financiers</span><span>&bull;</span>
+      <span>Orange Demi-Glace Duck Confit</span><span>&bull;</span>
+      <span>Limau Kasturi Herb Butter</span><span>&bull;</span>
+      <span>Honey Garlic Confit Butter</span><span>&bull;</span>
+      <span>Natsu Roast Espresso</span><span>&bull;</span>
+      <span>Madeleines &amp; Financiers</span><span>&bull;</span>
+    </div>
+  </div>
+
+  <section class="sec reveal" id="space">
+    <div class="wrap">
+      <span class="eyebrow">Our Space &amp; Table</span>
+      <h2 class="sec-h2">Arched Calm in Heritage PJ</h2>
+      <div class="bento">
+        <div class="b-t b-m" data-caption="Arched doorways and warm timber seating at Confit"><img src="./gallery-1.jpg" alt="Confit cafe interior" loading="lazy" decoding="async" /></div>
+        <div class="b-t" data-caption="House sourdough paired with three infused compound butters"><img src="./gallery-2.jpg" alt="Sourdough and compound butters" loading="lazy" decoding="async" /></div>
+        <div class="b-t" data-caption="Natsu roast flat white with detailed latte art"><img src="./gallery-3.jpg" alt="Natsu coffee latte art" loading="lazy" decoding="async" /></div>
+        <div class="b-t b-w" data-caption="Signature French comfort plates and warm pastries"><img src="./gallery-4.jpg" alt="French bistro brunch" loading="lazy" decoding="async" /></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="press-strip">
+    <div class="wrap press-in">
+      <span style="font-size:0.78rem;font-weight:700;text-transform:uppercase;letter-spacing:0.16em;color:var(--muted);">Featured &amp; Verified On</span>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;">
+        <span class="p-pill">Eat Drink KL</span>
+        <span class="p-pill">Lifestyle Asia</span>
+        <span class="p-pill">Grazia Malaysia</span>
+        <span class="p-pill">ChiefEater</span>
+        <span class="p-pill">FirstClasse</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-alt reveal" id="menu">
+    <div class="wrap">
+      <span class="eyebrow">House Menu Board</span>
+      <h2 class="sec-h2">French Classics, Malaysian Warmth</h2>
+      <div class="filter-tabs" role="tablist">
+        <button class="f-btn active" data-filter="all">All Plates</button>
+        <button class="f-btn" data-filter="mains">French Comfort</button>
+        <button class="f-btn" data-filter="sourdough">Sourdough &amp; Butters</button>
+        <button class="f-btn" data-filter="coffee">Coffee &amp; Bakes</button>
+      </div>
+      <div class="board-grid">
+        <div class="board-item" data-cat="mains"><div class="board-head"><h3>Duck Confit</h3><span class="board-dots"></span><span class="board-cat">Signature</span></div><p>Slow-cooked duck served chunky with bright orange demi-glace, crisp rosemary potatoes, and golden croutons.</p></div>
+        <div class="board-item" data-cat="mains"><div class="board-head"><h3>Beef Bourguignon &amp; Onion Soup</h3><span class="board-dots"></span><span class="board-cat">Bistro Warmth</span></div><p>Comforting slow-simmered beef stew, traditional French onion soup, ratatouille, and braised chicken plates.</p></div>
+        <div class="board-item" data-cat="mains"><div class="board-head"><h3>Croque Monsieur</h3><span class="board-dots"></span><span class="board-cat">Brunch Classic</span></div><p>Toasted artisanal sandwich layered with savory melted cheese and rich béchamel sauce.</p></div>
+        <div class="board-item" data-cat="sourdough"><div class="board-head"><h3>Sourdough &amp; Infused Butter Trio</h3><span class="board-dots"></span><span class="board-cat">House Bake</span></div><p>Thick slices of crusty house-baked sourdough served with ratatouille butter, limau kasturi herb butter, and honey garlic confit butter.</p></div>
+        <div class="board-item" data-cat="coffee"><div class="board-head"><h3>Natsu Roast Coffee</h3><span class="board-dots"></span><span class="board-cat">Specialty Pour</span></div><p>Robust, chocolatey and nutty espresso profile celebrated for balanced body and crisp latte art.</p></div>
+        <div class="board-item" data-cat="coffee"><div class="board-head"><h3>Crème Brûlée, Madeleines &amp; Cakes</h3><span class="board-dots"></span><span class="board-cat">Patisserie</span></div><p>Torched vanilla crème brûlée alongside French madeleines, financiers, and Chocolate Sour Cream Banana Cake.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec reveal" id="highlights">
+    <div class="wrap">
+      <span class="eyebrow">Atmosphere &amp; Details</span>
+      <h2 class="sec-h2">Built For Slow PJ Mornings</h2>
+      <div class="fac-g">
+        <div class="fac-c"><small>01 / Interiors</small><h3>Mosaic &amp; Arches</h3><p>Bright plaster walls, arched doorways, and a deep blue mosaic counter bring calm contrast to Jalan 1/14.</p></div>
+        <div class="fac-c"><small>02 / Work Friendly</small><h3>Quiet Corner Tables</h3><p>Recommended by regulars for quiet reading, remote work sessions, and unhurried weekday coffee catch-ups.</p></div>
+        <div class="fac-c"><small>03 / Bread Program</small><h3>Small-Batch Sourdough</h3><p>Crusty house loaves paired with uniquely Malaysian limau kasturi and honey garlic compound butters.</p></div>
+        <div class="fac-c"><small>04 / Heritage Hub</small><h3>PJ Old Town Charm</h3><p>Steps away from classic PJ Old Town kopitiams and morning market streets with straightforward street parking.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-alt reveal" id="reviews">
+    <div class="wrap">
+      <div class="g-rev-card">
+        <div>
+          <div class="g-rev-stars">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#D49A2A"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#D49A2A"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#D49A2A"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#D49A2A"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#D49A2A" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <span style="font-size:0.78rem;font-weight:700;color:var(--acc);margin-left:8px;">4.1 &ndash; 4.2 &#9733; LOCAL DIRECTORY RATING</span>
+          </div>
+          <h3 style="font-size:1.5rem;margin-bottom:8px;">Featured on Eat Drink KL, Lifestyle Asia &amp; Grazia</h3>
+          <p style="color:var(--muted);font-size:0.95rem;">Guests commend the tranquil aesthetic, balanced Natsu roast coffee, and French comfort classics served inside PJ Old Town's historic streetscape.</p>
+        </div>
+        <div class="g-rev-actions">
+          <a class="btn-solid" href="https://www.google.com/maps/search/?api=1&query=Confit+50+Jalan+1%2F14+PJ+Old+Town+Petaling+Jaya" target="_blank" rel="noopener">Read Google Reviews</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec reveal" id="social">
+    <div class="wrap">
+      <span class="eyebrow">Instagram Showcase</span>
+      <h2 class="sec-h2">On @confit_pj</h2>
+      <div class="soc-feed-grid">
+        <a class="soc-post" href="https://www.instagram.com/confit_pj/" target="_blank" rel="noopener">
+          <div class="soc-post-top"><span class="soc-post-handle"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="flex-shrink:0"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/></svg>@confit_pj</span><span style="color:var(--acc);font-size:0.72rem;">Kitchen</span></div>
+          <div class="soc-post-media"><img src="./gallery-5.jpg" alt="Duck Confit and Bistro Plates" loading="lazy" decoding="async" /></div>
+          <div class="soc-post-body"><p>French comfort classics with orange demi-glace, ratatouille, and warm bistro plates cooked to order.</p><span class="soc-post-cta">Follow @confit_pj &rarr;</span></div>
+        </a>
+        <a class="soc-post" href="https://www.instagram.com/confit_pj/" target="_blank" rel="noopener">
+          <div class="soc-post-top"><span class="soc-post-handle"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="flex-shrink:0"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/></svg>@confit_pj</span><span style="color:var(--acc);font-size:0.72rem;">Bakehouse</span></div>
+          <div class="soc-post-media"><img src="./gallery-6.jpg" alt="Madeleines, Financiers and Cake" loading="lazy" decoding="async" /></div>
+          <div class="soc-post-body"><p>Morning trays of madeleines, financiers, and Chocolate Sour Cream Banana Cake alongside sourdough.</p><span class="soc-post-cta">Follow @confit_pj &rarr;</span></div>
+        </a>
+        <a class="soc-post" href="https://www.instagram.com/confit_pj/" target="_blank" rel="noopener">
+          <div class="soc-post-top"><span class="soc-post-handle"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="flex-shrink:0"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/></svg>@confit_pj</span><span style="color:var(--acc);font-size:0.72rem;">Coffee Bar</span></div>
+          <div class="soc-post-media"><img src="./gallery-3.jpg" alt="Natsu espresso pours" loading="lazy" decoding="async" /></div>
+          <div class="soc-post-body"><p>Blue mosaic bar pours featuring nutty Natsu roast lattes, espresso tonics, and calm morning vibes.</p><span class="soc-post-cta">Follow @confit_pj &rarr;</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-alt reveal" id="location">
+    <div class="wrap">
+      <span class="eyebrow">Plan Your Visit</span>
+      <h2 class="sec-h2">Find Confit in PJ Old Town</h2>
+      <div class="dir-split">
+        <div class="dir-list">
+          <div>
+            <div class="dir-row"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="flex-shrink:0;margin-top:3px"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><div><small>Address</small><span>50, Jalan 1/14, PJ Old Town, 46000 Petaling Jaya, Selangor</span></div></div>
+            <div class="dir-row"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="flex-shrink:0;margin-top:3px"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><div><small>Hours</small><span>Tuesday &ndash; Sunday: 8:00 AM &ndash; 6:00 PM / 7:00 PM (Closed Mondays)</span></div></div>
+            <div class="dir-row"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="flex-shrink:0;margin-top:3px"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><div><small>Phone / Inquiries</small><span>+60 12-304 4833 &middot; @confit_pj</span></div></div>
+          </div>
+          <div class="btn-row" style="margin-top:20px;">
+            <a class="btn-solid" href="https://waze.com/ul?q=50+Jalan+1%2F14+PJ+Old+Town+Petaling+Jaya&navigate=yes" target="_blank" rel="noopener">Open in Waze</a>
+            <a class="btn-line" href="https://maps.google.com/?q=50+Jalan+1%2F14+PJ+Old+Town+Petaling+Jaya" target="_blank" rel="noopener">Google Maps</a>
+          </div>
+        </div>
+        <div class="map-w"><iframe title="Confit PJ Old Town Map" src="https://maps.google.com/maps?q=50%2C+Jalan+1%2F14%2C+PJ+Old+Town%2C+46000+Petaling+Jaya%2C+Selangor&output=embed" loading="lazy"></iframe></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec reveal" id="faq">
+    <div class="wrap" style="max-width:840px;">
+      <span class="eyebrow">Visitor Info</span>
+      <h2 class="sec-h2">Frequently Asked Questions</h2>
+      <details class="faq-item"><summary>What are Confit's must-try signature dishes?</summary><p>Regulars rave about the Duck Confit with orange demi-glace, house sourdough served with ratatouille, limau kasturi herb, and honey garlic confit butters, plus the Croque Monsieur and crème brûlée.</p></details>
+      <details class="faq-item"><summary>When is Confit open in PJ Old Town?</summary><p>Tuesday through Sunday starting at 8:00 AM until 6:00 PM / 7:00 PM. Confit is closed every Monday.</p></details>
+      <details class="faq-item"><summary>Is it suitable for quiet work or reading?</summary><p>Yes — the bright interior, arched nooks, and calm neighborhood pace make it a favorite PJ Old Town refuge for remote work, reading, and coffee dates.</p></details>
+      <details class="faq-item"><summary>What coffee roast is served?</summary><p>The espresso bar pulls the nutty, chocolate-forward Natsu roast profile, paired with madeleines, financiers, and house cakes.</p></details>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap foot-grid">
+      <div><a class="brand" href="#" style="font-size:1.35rem;">Confit</a><p style="margin-top:8px;">French-Asian cafe &amp; sourdough bakehouse at 50, Jalan 1/14, PJ Old Town, 46000 Petaling Jaya, Selangor.</p></div>
+      <div><h4>Navigation</h4><a href="#space">Our Space</a><a href="#menu">Menu Board</a><a href="#highlights">Atmosphere</a><a href="#location">Directions</a></div>
+      <div><h4>Connect</h4><a href="https://www.instagram.com/confit_pj/" target="_blank" rel="noopener">Instagram @confit_pj</a><a href="tel:+60123044833">Call +60 12-304 4833</a></div>
+    </div>
+  </footer>
+
+  <div id="lbModal"><button id="lbClose" aria-label="Close">&times;</button><img id="lbImg" src="" alt="" /><p id="lbCap" style="color:#fff;font-size:0.9rem;"></p></div>
+  <div id="hbBackdrop"></div>
+  <aside id="hbDrawer">
+    <div style="display:flex;justify-content:space-between;align-items:center;"><strong class="brand" style="font-size:1.25rem;">Confit</strong><button id="hbClose" style="width:44px;height:44px;border:1px solid var(--bdr);border-radius:10px;background:transparent;font-size:1.3rem;cursor:pointer;">&times;</button></div>
+    <a href="#space">Our Space</a><a href="#menu">Menu Board</a><a href="#highlights">Craft</a><a href="#location">Visit</a><a href="#faq">FAQ</a>
+    <a class="btn-solid" style="margin-top:auto;justify-content:center;border:none;" href="https://waze.com/ul?q=50+Jalan+1%2F14+PJ+Old+Town+Petaling+Jaya&navigate=yes" target="_blank" rel="noopener">Waze PJ Old Town</a>
+  </aside>
+
+  <script>
+    window.addEventListener('scroll', () => {
+      const s = document.documentElement;
+      document.getElementById('scrollProgress').style.width = (s.scrollTop / (s.scrollHeight - s.clientHeight) * 100) + '%';
+    });
+    const io = new IntersectionObserver(e => e.forEach(x => { if (x.isIntersecting) x.target.classList.add('in'); }), { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+    document.querySelectorAll('.f-btn').forEach(btn => btn.addEventListener('click', () => {
+      document.querySelectorAll('.f-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const f = btn.dataset.filter;
+      document.querySelectorAll('.board-item').forEach(c => c.classList.toggle('hidden', f !== 'all' && c.dataset.cat !== f));
+    }));
+    const lb = document.getElementById('lbModal'), lbImg = document.getElementById('lbImg'), lbCap = document.getElementById('lbCap');
+    document.querySelectorAll('.b-t').forEach(el => el.addEventListener('click', () => {
+      lbImg.src = el.querySelector('img').src; lbCap.textContent = el.dataset.caption || ''; lb.classList.add('open');
+    }));
+    const closeLb = () => lb.classList.remove('open');
+    document.getElementById('lbClose').onclick = closeLb;
+    lb.onclick = e => { if (e.target === lb) closeLb(); };
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
+    const dr = document.getElementById('hbDrawer'), bk = document.getElementById('hbBackdrop');
+    const toggleNav = open => { dr.classList.toggle('open', open); bk.classList.toggle('open', open); };
+    document.getElementById('hbOpen').onclick = () => toggleNav(true);
+    document.getElementById('hbClose').onclick = () => toggleNav(false);
+    bk.onclick = () => toggleNav(false);
+    dr.querySelectorAll('a').forEach(a => a.onclick = () => toggleNav(false));
+  </script>
+</body>
+</html>

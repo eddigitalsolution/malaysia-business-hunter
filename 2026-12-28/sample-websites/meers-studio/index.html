@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#FAFAFA" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="pinterest-design" content="P074 — Magazine-Cover Lifestyle Studio UI" />
+  <meta property="og:title" content="MEERS Studio | Korean Self-Photo Studio (KL &amp; Shah Alam)" />
+  <meta property="og:description" content="Private Korean-style self-photo booths in 3 Towers Jalan Ampang, KL &amp; Seksyen 13 Shah Alam. Unlimited shots, props &amp; instant AirDrop softcopies." />
+  <meta property="og:image" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-28/sample-websites/meers-studio/hero.jpg" />
+  <meta property="og:url" content="https://eddigitalsolution.github.io/malaysia-business-hunter/2026-12-28/sample-websites/meers-studio/" />
+  <meta property="og:type" content="website" />
+  <title>MEERS Studio — Korean Self-Photo Studio | Jalan Ampang KL &amp; Shah Alam</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#FAFAFA; --surf:#FFFFFF; --alt:#F0F0F2; --ink:#111111; --muted:#5C5C66; --acc:#FF4D2D; --acc-t:#FFFFFF; --bdr:rgba(17,17,17,0.12); --rad:16px; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    img { display:block; max-width:100%; }
+    html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; overflow-x:clip; }
+    body { font-family:'Inter',sans-serif; background:var(--bg); color:var(--ink); line-height:1.62; overflow-x:clip; }
+    h1,h2,h3,.brand { font-family:'Syne',sans-serif; letter-spacing:-0.02em; }
+    .wrap { width:min(1220px,91%); margin:0 auto; }
+    #scrollProgress { position:fixed; top:0; left:0; height:3px; width:0; background:var(--acc); z-index:120; transition:width 0.08s linear; }
+    .eyebrow { display:inline-block; font-size:0.74rem; font-weight:700; text-transform:uppercase; letter-spacing:0.2em; color:var(--acc); margin-bottom:10px; }
+    .sec { padding:84px 0; }
+    .sec-alt { background:var(--alt); border-top:1px solid var(--bdr); border-bottom:1px solid var(--bdr); }
+    .sec-h2 { font-size:clamp(2rem,4vw,3.1rem); line-height:1.05; margin-bottom:22px; }
+    .hdr { position:sticky; top:0; z-index:80; background:rgba(250,250,250,0.92); backdrop-filter:blur(12px); border-bottom:1px solid var(--bdr); padding-top:env(safe-area-inset-top); }
+    .hdr-in { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:14px 0; }
+    .brand { font-size:1.35rem; font-weight:800; color:var(--ink); text-decoration:none; letter-spacing:0.06em; text-transform:uppercase; white-space:nowrap; }
+    .d-nav { display:flex; gap:22px; }
+    .d-nav a { color:var(--muted); text-decoration:none; font-size:0.84rem; font-weight:600; transition:color 0.2s; }
+    .d-nav a:hover { color:var(--acc); }
+    .hdr-right { display:flex; align-items:center; gap:10px; }
+    .cta-pill { display:inline-flex; align-items:center; gap:8px; padding:10px 18px; border-radius:999px; background:var(--acc); color:var(--acc-t); font-size:0.82rem; font-weight:700; text-decoration:none; min-height:42px; }
+    .hb-btn { display:none; width:44px; height:44px; border-radius:10px; border:1px solid var(--bdr); background:var(--surf); color:var(--ink); align-items:center; justify-content:center; cursor:pointer; }
+    .hero-mag { padding:32px 0 64px; }
+    .mag-cover { position:relative; min-height:min(82dvh,720px); border-radius:24px; overflow:hidden; background:#141417; color:#fff; display:flex; flex-direction:column; justify-content:space-between; padding:34px; }
+    .mag-cover > img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; opacity:0.62; animation:heroSlow 16s ease-in-out infinite alternate; }
+    @keyframes heroSlow { from { transform:scale(1); } to { transform:scale(1.06); } }
+    .mag-top { position:relative; z-index:2; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; }
+    .mag-pill { background:rgba(255,255,255,0.14); backdrop-filter:blur(10px); border:1px solid rgba(255,255,255,0.24); padding:6px 14px; border-radius:999px; font-size:0.74rem; font-weight:700; text-transform:uppercase; letter-spacing:0.14em; }
+    .mag-title { position:relative; z-index:2; font-size:clamp(3.6rem,11vw,8.2rem); line-height:0.88; font-weight:800; letter-spacing:-0.04em; text-align:center; margin:24px 0; }
+    .mag-bottom { position:relative; z-index:2; display:grid; grid-template-columns:1.2fr 0.8fr; gap:24px; align-items:end; background:rgba(17,17,17,0.72); backdrop-filter:blur(14px); border:1px solid rgba(255,255,255,0.16); border-radius:16px; padding:24px; }
+    .btn-row { display:flex; flex-wrap:wrap; gap:12px; }
+    .btn-solid, .btn-line { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:12px 22px; border-radius:999px; font-weight:700; font-size:0.86rem; text-decoration:none; min-height:46px; cursor:pointer; border:none; transition:transform 0.2s; }
+    .btn-solid { background:var(--acc); color:var(--acc-t); }
+    .btn-line { border:1px solid var(--bdr); color:var(--ink); background:var(--surf); }
+    .btn-solid:hover, .btn-line:hover { transform:translateY(-2px); }
+    .marquee-wrap { overflow:hidden; background:var(--ink); color:#fff; padding:13px 0; }
+    .marquee-track { display:flex; gap:38px; white-space:nowrap; width:max-content; animation:tick 24s linear infinite; font-size:0.78rem; font-weight:700; text-transform:uppercase; letter-spacing:0.18em; }
+    @keyframes tick { from { transform:translateX(0); } to { transform:translateX(-50%); } }
+    .filter-tabs { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:26px; }
+    .f-btn { padding:9px 18px; border-radius:999px; border:1px solid var(--bdr); background:var(--surf); color:var(--muted); font-size:0.82rem; font-weight:700; cursor:pointer; min-height:44px; transition:all 0.2s; }
+    .f-btn.active, .f-btn:hover { background:var(--acc); color:var(--acc-t); border-color:var(--acc); }
+    .pkg-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+    .p-card { background:var(--surf); border:1px solid var(--bdr); border-radius:var(--rad); padding:26px; display:flex; flex-direction:column; gap:10px; transition:border-color 0.2s, transform 0.2s; }
+    .p-card:hover { border-color:var(--acc); transform:translateY(-3px); }
+    .p-card.hidden { display:none; }
+    .p-price { font-family:'Syne',sans-serif; font-size:2rem; font-weight:800; color:var(--acc); }
+    .p-card ul { list-style:none; margin-top:6px; display:flex; flex-direction:column; gap:6px; font-size:0.88rem; color:var(--muted); }
+    .fac-g { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; }
+    .fac-c { background:var(--surf); border:1px solid var(--bdr); border-radius:var(--rad); padding:24px; }
+    .fac-c small { display:block; font-size:0.72rem; font-weight:700; letter-spacing:0.14em; color:var(--acc); margin-bottom:8px; text-transform:uppercase; }
+    .fac-c h3 { font-size:1.12rem; margin-bottom:6px; }
+    .fac-c p { color:var(--muted); font-size:0.88rem; }
+    .bento { display:grid; grid-template-columns:repeat(4,1fr); grid-auto-rows:200px; gap:16px; }
+    .b-t { position:relative; border-radius:var(--rad); overflow:hidden; cursor:zoom-in; border:1px solid var(--bdr); }
+    .b-m { grid-column:span 2; grid-row:span 2; }
+    .b-w { grid-column:span 2; }
+    .b-t img { width:100%; height:100%; object-fit:cover; transition:transform 0.35s; }
+    .b-t:hover img { transform:scale(1.05); }
+    .press-strip { padding:22px 0; border-top:1px solid var(--bdr); border-bottom:1px solid var(--bdr); background:var(--surf); }
+    .press-in { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px; }
+    .p-pill { padding:7px 14px; border-radius:999px; background:var(--bg); border:1px solid var(--bdr); font-size:0.8rem; font-weight:600; }
+    .g-rev-card { display:grid; grid-template-columns:1.25fr 0.75fr; gap:24px; align-items:center; background:var(--surf); border:1px solid var(--bdr); border-radius:var(--rad); padding:28px 32px; }
+    .g-rev-actions { display:flex; flex-wrap:wrap; gap:12px; justify-content:flex-end; }
+    .soc-feed-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+    .soc-post { display:flex; flex-direction:column; background:var(--surf); border:1px solid var(--bdr); border-radius:var(--rad); overflow:hidden; color:var(--ink); text-decoration:none; transition:border-color 0.2s, transform 0.2s; }
+    .soc-post:hover { border-color:var(--acc); transform:translateY(-3px); }
+    .soc-post-top { display:flex; align-items:center; justify-content:space-between; padding:12px 16px; font-size:0.78rem; font-weight:700; border-bottom:1px solid var(--bdr); }
+    .soc-post-handle { display:inline-flex; align-items:center; gap:7px; }
+    .soc-post-media { aspect-ratio:4/3; overflow:hidden; }
+    .soc-post-media img { width:100%; height:100%; object-fit:cover; }
+    .soc-post-body { padding:18px; display:flex; flex-direction:column; gap:8px; flex:1; }
+    .soc-post-body p { font-size:0.86rem; color:var(--muted); }
+    .soc-post-cta { margin-top:auto; display:inline-flex; align-items:center; gap:6px; font-size:0.78rem; font-weight:700; color:var(--acc); }
+    .book-box { background:var(--surf); border:2px solid var(--ink); border-radius:var(--rad); padding:32px; display:grid; grid-template-columns:1fr 1fr; gap:28px; }
+    .form-grid { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+    .field label { display:block; font-size:0.74rem; font-weight:700; text-transform:uppercase; letter-spacing:0.1em; margin-bottom:6px; }
+    .field input, .field select { width:100%; padding:12px 14px; border:1px solid var(--bdr); border-radius:10px; font-size:16px; font-family:inherit; background:var(--bg); color:var(--ink); min-height:46px; }
+    .branch-grid { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin-bottom:20px; }
+    .br-card { background:var(--surf); border:1px solid var(--bdr); border-radius:var(--rad); padding:24px; }
+    .br-card small { display:block; font-size:0.72rem; font-weight:700; text-transform:uppercase; letter-spacing:0.14em; color:var(--acc); margin-bottom:6px; }
+    .map-w { border-radius:var(--rad); overflow:hidden; border:1px solid var(--bdr); height:350px; }
+    .map-w iframe { width:100%; height:100%; border:0; display:block; }
+    .faq-item { border-bottom:1px solid var(--bdr); padding:18px 0; }
+    .faq-item summary { font-weight:700; font-size:1.02rem; cursor:pointer; list-style:none; display:flex; justify-content:space-between; align-items:center; min-height:44px; }
+    .faq-item summary::after { content:'+'; color:var(--acc); font-size:1.3rem; }
+    .faq-item[open] summary::after { content:'−'; }
+    .faq-item p { color:var(--muted); margin-top:10px; font-size:0.93rem; }
+    footer { padding:46px 0 calc(46px + env(safe-area-inset-bottom)); border-top:1px solid var(--bdr); color:var(--muted); font-size:0.86rem; background:var(--surf); }
+    .foot-grid { display:grid; grid-template-columns:1.4fr 1fr 1fr; gap:24px; }
+    .foot-grid h4 { color:var(--ink); font-size:0.76rem; text-transform:uppercase; letter-spacing:0.14em; margin-bottom:10px; }
+    .foot-grid a { display:block; color:var(--muted); text-decoration:none; margin-bottom:6px; }
+    .foot-grid a:hover { color:var(--acc); }
+    .reveal { opacity:0; transform:translateY(18px); transition:opacity 0.55s ease, transform 0.55s ease; }
+    .reveal.in { opacity:1; transform:none; }
+    #lbModal { position:fixed; inset:0; background:rgba(0,0,0,0.9); z-index:200; display:none; align-items:center; justify-content:center; padding:24px; flex-direction:column; gap:12px; }
+    #lbModal.open { display:flex; }
+    #lbModal img { max-height:80vh; border-radius:10px; }
+    #lbClose { position:absolute; top:20px; right:20px; width:44px; height:44px; border-radius:50%; border:none; background:rgba(255,255,255,0.2); color:#fff; font-size:1.4rem; cursor:pointer; }
+    #hbBackdrop { position:fixed; inset:0; background:rgba(0,0,0,0.55); z-index:140; display:none; }
+    #hbBackdrop.open { display:block; }
+    #hbDrawer { position:fixed; top:0; right:-100%; width:min(320px,86vw); height:100dvh; background:var(--surf); color:var(--ink); z-index:150; padding:24px; transition:right 0.28s ease; display:flex; flex-direction:column; gap:14px; border-left:1px solid var(--bdr); }
+    #hbDrawer.open { right:0; }
+    #hbDrawer a { color:var(--ink); text-decoration:none; font-size:1.02rem; font-weight:600; padding:10px 0; border-bottom:1px solid var(--bdr); min-height:44px; display:flex; align-items:center; }
+    @media (max-width:920px) {
+      .d-nav, .cta-pill, .hdr-loc, .wa-float { display:none !important; }
+      .hb-btn { display:inline-flex !important; }
+      .mag-bottom, .pkg-grid, .fac-g, .g-rev-card, .soc-feed-grid, .book-box, .form-grid, .branch-grid, .foot-grid { grid-template-columns:1fr; }
+      .mag-cover { padding:22px; min-height:540px; }
+      .bento { grid-template-columns:1fr 1fr; grid-auto-rows:170px; }
+      .b-m, .b-w { grid-column:span 2; grid-row:span 1; }
+      .g-rev-actions { justify-content:flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <div id="scrollProgress"></div>
+  <header class="hdr">
+    <div class="wrap hdr-in">
+      <a class="brand" href="#">MEERS Studio</a>
+      <nav class="d-nav"><a href="#packages">Rooms</a><a href="#amenities">Gear</a><a href="#space">Gallery</a><a href="#book">Book Slot</a><a href="#location">Locations</a></nav>
+      <div class="hdr-right">
+        <a class="cta-pill" href="#book">Book Session</a>
+        <button class="hb-btn" id="hbOpen" aria-label="Open menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero-mag">
+    <div class="wrap">
+      <div class="mag-cover">
+        <img src="./hero.jpg" alt="MEERS Studio Korean self-photo booth portrait" />
+        <div class="mag-top">
+          <span class="mag-pill">KL (3 Towers Ampang) &middot; Shah Alam (Seksyen 13)</span>
+          <span class="mag-pill">Self-Shoot Korean Portrait Studio</span>
+        </div>
+        <h1 class="mag-title">MEERS</h1>
+        <div class="mag-bottom">
+          <div>
+            <p style="font-size:1.05rem;color:#F4F4F6;">Be your own photographer in a private, introvert-friendly studio fitted with pro lighting, wireless shutter remotes, themed rooms &amp; instant softcopy transfers.</p>
+          </div>
+          <div class="btn-row" style="justify-content:flex-end;">
+            <a class="btn-solid" href="#book">Reserve WhatsApp Slot</a>
+            <a class="btn-line" style="background:rgba(255,255,255,0.14);color:#fff;border-color:rgba(255,255,255,0.28);" href="#packages">From RM40</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>15-Min Mini (RM40)</span><span>&bull;</span>
+      <span>30-Min Standard (RM80)</span><span>&bull;</span>
+      <span>Yearbook &amp; Vintage B&amp;W Rooms</span><span>&bull;</span>
+      <span>Unlimited Shots + Free AirDrop / Drive</span><span>&bull;</span>
+      <span>Pet &amp; Introvert Friendly</span><span>&bull;</span>
+      <span>15-Min Mini (RM40)</span><span>&bull;</span>
+      <span>30-Min Standard (RM80)</span><span>&bull;</span>
+      <span>Yearbook &amp; Vintage B&amp;W Rooms</span><span>&bull;</span>
+      <span>Unlimited Shots + Free AirDrop / Drive</span><span>&bull;</span>
+      <span>Pet &amp; Introvert Friendly</span><span>&bull;</span>
+    </div>
+  </div>
+
+  <section class="sec reveal" id="packages">
+    <div class="wrap">
+      <span class="eyebrow">Private Studio Sessions</span>
+      <h2 class="sec-h2">Transparent Packages &amp; Concept Rooms</h2>
+      <div class="filter-tabs" role="tablist">
+        <button class="f-btn active" data-filter="all">All Rooms</button>
+        <button class="f-btn" data-filter="mini">15-Min Mini</button>
+        <button class="f-btn" data-filter="std">30-Min Standard</button>
+        <button class="f-btn" data-filter="concept">Concept Rooms</button>
+      </div>
+      <div class="pkg-grid">
+        <article class="p-card" data-cat="mini"><span class="eyebrow">15 Minutes</span><h3>Mini Self-Shoot</h3><div class="p-price">RM40</div><p style="font-size:0.88rem;color:var(--muted);">Quick, focused portrait session ideal for couples or duos (~2 pax).</p><ul><li>&bull; Unlimited shutter clicks in 15 mins</li><li>&bull; Pro strobe lighting &amp; wireless trigger</li><li>&bull; All softcopies via AirDrop / Google Drive</li></ul></article>
+        <article class="p-card" data-cat="std"><span class="eyebrow">30 Minutes</span><h3>Standard Self-Shoot</h3><div class="p-price">RM80</div><p style="font-size:0.88rem;color:var(--muted);">Spacious 30-minute session for up to 4 pax (+RM10 per additional guest).</p><ul><li>&bull; Unlimited photos + outfit changes</li><li>&bull; Props, stools &amp; full-length mirror</li><li>&bull; Instant softcopy delivery &amp; print collage add-ons</li></ul></article>
+        <article class="p-card" data-cat="concept"><span class="eyebrow">Themed Booths</span><h3>Yearbook, Vintage B&amp;W &amp; Pop!</h3><div class="p-price">Custom</div><p style="font-size:0.88rem;color:var(--muted);">Choose from Plain Backdrop, Yearbook Concept, Vintage B&amp;W, or colorful Pop! setups.</p><ul><li>&bull; Available across KL &amp; Mini Meers Shah Alam</li><li>&bull; Curated sunglasses, florals &amp; retro props</li><li>&bull; Private lockable booth with zero awkwardness</li></ul></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-alt reveal" id="amenities">
+    <div class="wrap">
+      <span class="eyebrow">Studio Setup</span>
+      <h2 class="sec-h2">Pro Gear, Zero Camera Anxiety</h2>
+      <div class="fac-g">
+        <div class="fac-c"><small>01 / Introvert Safe</small><h3>No Photographer Inside</h3><p>Click at your own pace in a completely private room using a handheld wireless remote trigger.</p></div>
+        <div class="fac-c"><small>02 / Delivery</small><h3>Free All Softcopies</h3><p>Receive every single captured photo immediately via AirDrop or Google Drive transfer after your session.</p></div>
+        <div class="fac-c"><small>03 / Transit Access</small><h3>Near LRT Jelatek</h3><p>3 Towers Jalan Ampang is accessible via LRT Ampang Park / Jelatek, plus Shah Alam Seksyen 13.</p></div>
+        <div class="fac-c"><small>04 / Hours</small><h3>Late Evening Slots</h3><p>Tue&ndash;Fri 3:00 PM &ndash; 9:00 PM; Sat&ndash;Sun 11:00 AM &ndash; 9:00 PM for after-work and weekend shoots.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec reveal" id="space">
+    <div class="wrap">
+      <span class="eyebrow">Behind The Shutter</span>
+      <h2 class="sec-h2">Studio Portraits &amp; Backdrops</h2>
+      <div class="bento">
+        <div class="b-t b-m" data-caption="Editorial studio lighting and monochrome portrait framing"><img src="./gallery-1.jpg" alt="Studio portrait lighting" loading="lazy" decoding="async" /></div>
+        <div class="b-t" data-caption="Playful group &amp; couple self-shoot sessions"><img src="./gallery-2.jpg" alt="Couple self photo session" loading="lazy" decoding="async" /></div>
+        <div class="b-t" data-caption="Pro studio camera &amp; wireless remote trigger setup"><img src="./gallery-3.jpg" alt="Studio camera lighting" loading="lazy" decoding="async" /></div>
+        <div class="b-t b-w" data-caption="Crisp backdrops and instant keepsake print strips"><img src="./gallery-4.jpg" alt="Minimalist backdrop portrait" loading="lazy" decoding="async" /></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="press-strip">
+    <div class="wrap press-in">
+      <span style="font-size:0.78rem;font-weight:700;text-transform:uppercase;letter-spacing:0.16em;color:var(--muted);">Featured &amp; Verified On</span>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;">
+        <span class="p-pill">SAYS Malaysia</span>
+        <span class="p-pill">TheSmartLocal MY</span>
+        <span class="p-pill">Lemon8 KL</span>
+        <span class="p-pill">Google Maps</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-alt reveal" id="reviews">
+    <div class="wrap">
+      <div class="g-rev-card">
+        <div>
+          <span class="eyebrow" style="margin-bottom:6px;">Verified Community Feedback</span>
+          <h3 style="font-size:1.5rem;margin-bottom:8px;">Loved on SAYS, TheSmartLocal MY &amp; Lemon8</h3>
+          <p style="color:var(--muted);font-size:0.94rem;">Visitors highlight the studio's introvert-friendly privacy, crisp studio lighting, generous unlimited shots, and instant AirDrop/Google Drive delivery.</p>
+        </div>
+        <div class="g-rev-actions">
+          <a class="btn-solid" href="https://www.google.com/maps/search/?api=1&query=MEERS+Studio+3+Towers+Jalan+Ampang+Kuala+Lumpur" target="_blank" rel="noopener">View Google Reviews</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec reveal" id="social">
+    <div class="wrap">
+      <span class="eyebrow">Instagram Showcase</span>
+      <h2 class="sec-h2">Poses &amp; Drops on @meers.studiokl</h2>
+      <div class="soc-feed-grid">
+        <a class="soc-post" href="https://www.instagram.com/meers.studiokl/" target="_blank" rel="noopener">
+          <div class="soc-post-top"><span class="soc-post-handle"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="flex-shrink:0"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/></svg>@meers.studiokl</span><span style="color:var(--acc);font-size:0.7rem;">Yearbook Room</span></div>
+          <div class="soc-post-media"><img src="./gallery-5.jpg" alt="Yearbook concept shoot" loading="lazy" decoding="async" /></div>
+          <div class="soc-post-body"><p>Explore our Yearbook, Vintage B&amp;W, and Pop! concept rooms across Ampang KL and Shah Alam.</p><span class="soc-post-cta">See @meers.studiokl &rarr;</span></div>
+        </a>
+        <a class="soc-post" href="https://www.instagram.com/meers.studiokl/" target="_blank" rel="noopener">
+          <div class="soc-post-top"><span class="soc-post-handle"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="flex-shrink:0"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/></svg>@meers.studiokl</span><span style="color:var(--acc);font-size:0.7rem;">Pose Inspo</span></div>
+          <div class="soc-post-media"><img src="./gallery-6.jpg" alt="Friends group photoshoot" loading="lazy" decoding="async" /></div>
+          <div class="soc-post-body"><p>Couple, grad, pet, and bestie pose references ready before your 15-minute or 30-minute timer starts.</p><span class="soc-post-cta">See @meers.studiokl &rarr;</span></div>
+        </a>
+        <a class="soc-post" href="https://www.instagram.com/meers.studiokl/" target="_blank" rel="noopener">
+          <div class="soc-post-top"><span class="soc-post-handle"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="flex-shrink:0"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/></svg>@meers.studiokl</span><span style="color:var(--acc);font-size:0.7rem;">Mini Meers</span></div>
+          <div class="soc-post-media"><img src="./gallery-2.jpg" alt="Shah Alam branch" loading="lazy" decoding="async" /></div>
+          <div class="soc-post-body"><p>Visit our Shah Alam Mini Meers studio at Tempat Kita, Dian Residency Seksyen 13.</p><span class="soc-post-cta">See @meers.studiokl &rarr;</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-alt reveal" id="book">
+    <div class="wrap">
+      <div class="book-box">
+        <div>
+          <span class="eyebrow">Direct WhatsApp Slot Request</span>
+          <h2 class="sec-h2">Book Your Self-Photo Session</h2>
+          <p style="color:var(--muted);margin-bottom:18px;">Pick your preferred branch, room concept, pax, and date to send a pre-filled WhatsApp inquiry straight to +60 12-683 3372.</p>
+          <p style="font-size:0.86rem;color:var(--muted);"><strong>Hours:</strong> Tue&ndash;Fri 3:00 PM &ndash; 9:00 PM &middot; Sat&ndash;Sun 11:00 AM &ndash; 9:00 PM</p>
+        </div>
+        <form id="waForm">
+          <div class="form-grid">
+            <div class="field"><label for="bName">Your Name</label><input id="bName" type="text" placeholder="e.g. Aina / Daniel" required /></div>
+            <div class="field"><label for="bBranch">Branch</label><select id="bBranch"><option>KL — 3 Towers, Jalan Ampang</option><option>Shah Alam — Seksyen 13 (Dian Residency)</option></select></div>
+            <div class="field"><label for="bPkg">Package</label><select id="bPkg"><option>15-Min Mini (RM40)</option><option>30-Min Standard (RM80)</option><option>Concept Room (Yearbook / Vintage / Pop!)</option></select></div>
+            <div class="field"><label for="bDate">Preferred Date</label><input id="bDate" type="date" /></div>
+          </div>
+          <button class="btn-solid" type="submit" style="width:100%;margin-top:16px;">Send Booking via WhatsApp &rarr;</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec reveal" id="location">
+    <div class="wrap">
+      <span class="eyebrow">Two Klang Valley Branches</span>
+      <h2 class="sec-h2">KL &amp; Shah Alam Studios</h2>
+      <div class="branch-grid">
+        <div class="br-card">
+          <small>Kuala Lumpur Flagship</small>
+          <h3>3 Towers, Jalan Ampang</h3>
+          <p style="color:var(--muted);font-size:0.9rem;margin:6px 0 12px;">3 Towers, T3-19-08, Jalan Ampang, Kampung Berembang, 55000 Kuala Lumpur (Near LRT Jelatek / Ampang Park)</p>
+          <a class="btn-line" style="padding:9px 16px;font-size:0.8rem;" href="https://waze.com/ul?q=3+Towers+Jalan+Ampang+Kuala+Lumpur&navigate=yes" target="_blank" rel="noopener">Waze KL Branch</a>
+        </div>
+        <div class="br-card">
+          <small>Shah Alam Branch (Mini Meers)</small>
+          <h3>Tempat Kita, Seksyen 13</h3>
+          <p style="color:var(--muted);font-size:0.9rem;margin:6px 0 12px;">Tempat Kita, Dian Residency, Persiaran Sukan, Seksyen 13, 40100 Shah Alam, Selangor</p>
+          <a class="btn-line" style="padding:9px 16px;font-size:0.8rem;" href="https://waze.com/ul?q=Dian+Residency+Seksyen+13+Shah+Alam&navigate=yes" target="_blank" rel="noopener">Waze Shah Alam</a>
+        </div>
+      </div>
+      <div class="map-w"><iframe title="MEERS Studio 3 Towers Map" src="https://maps.google.com/maps?q=3+Towers%2C+Jalan+Ampang%2C+55000+Kuala+Lumpur&output=embed" loading="lazy"></iframe></div>
+    </div>
+  </section>
+
+  <section class="sec sec-alt reveal" id="faq">
+    <div class="wrap" style="max-width:840px;">
+      <span class="eyebrow">Session Guide</span>
+      <h2 class="sec-h2">Frequently Asked Questions</h2>
+      <details class="faq-item"><summary>Do we receive all the digital photos after the session?</summary><p>Yes — unlimited shots are taken during your 15 or 30 minutes, and all softcopies are transferred free via AirDrop or Google Drive.</p></details>
+      <details class="faq-item"><summary>How many people fit in the 30-minute standard room?</summary><p>Up to 4 guests are included in the RM80 standard 30-minute room, with a small add-on (around RM10) per additional guest.</p></details>
+      <details class="faq-item"><summary>What should we prepare before arriving at 3 Towers?</summary><p>Arrive 10 minutes early with pose references ready, and consider LRT Jelatek / e-hailing during peak parking hours.</p></details>
+      <details class="faq-item"><summary>Are pets welcome in the studio?</summary><p>Yes, MEERS Studio is popular for couples, friends, families, and pet portraits — mention your pet when messaging +60 12-683 3372.</p></details>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap foot-grid">
+      <div><a class="brand" href="#" style="font-size:1.2rem;">MEERS Studio</a><p style="margin-top:8px;">Korean-style self-photo studio at 3 Towers Jalan Ampang, KL &amp; Dian Residency Seksyen 13, Shah Alam.</p></div>
+      <div><h4>Studio</h4><a href="#packages">Rooms &amp; Rates</a><a href="#amenities">Equipment</a><a href="#space">Gallery</a><a href="#book">Book Session</a></div>
+      <div><h4>Connect</h4><a href="https://www.instagram.com/meers.studiokl/" target="_blank" rel="noopener">Instagram @meers.studiokl</a><a href="https://wa.me/60126833372" target="_blank" rel="noopener">WhatsApp +60 12-683 3372</a></div>
+    </div>
+  </footer>
+
+  <div id="lbModal"><button id="lbClose" aria-label="Close">&times;</button><img id="lbImg" src="" alt="" /><p id="lbCap" style="color:#fff;font-size:0.9rem;"></p></div>
+  <div id="hbBackdrop"></div>
+  <aside id="hbDrawer">
+    <div style="display:flex;justify-content:space-between;align-items:center;"><strong class="brand" style="font-size:1.15rem;">MEERS Studio</strong><button id="hbClose" style="width:44px;height:44px;border:1px solid var(--bdr);border-radius:10px;background:transparent;font-size:1.3rem;cursor:pointer;">&times;</button></div>
+    <a href="#packages">Rooms &amp; Rates</a><a href="#amenities">Gear</a><a href="#space">Gallery</a><a href="#book">Book Slot</a><a href="#location">Locations</a>
+    <a class="btn-solid" style="margin-top:auto;justify-content:center;border:none;" href="https://wa.me/60126833372" target="_blank" rel="noopener">WhatsApp +60 12-683 3372</a>
+  </aside>
+
+  <script>
+    window.addEventListener('scroll', () => {
+      const s = document.documentElement;
+      document.getElementById('scrollProgress').style.width = (s.scrollTop / (s.scrollHeight - s.clientHeight) * 100) + '%';
+    });
+    const io = new IntersectionObserver(e => e.forEach(x => { if (x.isIntersecting) x.target.classList.add('in'); }), { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+    document.querySelectorAll('.f-btn').forEach(btn => btn.addEventListener('click', () => {
+      document.querySelectorAll('.f-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const f = btn.dataset.filter;
+      document.querySelectorAll('.p-card').forEach(c => c.classList.toggle('hidden', f !== 'all' && c.dataset.cat !== f));
+    }));
+    document.getElementById('waForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const n = document.getElementById('bName').value.trim();
+      const br = document.getElementById('bBranch').value;
+      const pk = document.getElementById('bPkg').value;
+      const dt = document.getElementById('bDate').value || 'flexible date';
+      const msg = `Hi MEERS Studio! I'm ${n} and would like to book ${pk} at ${br} on ${dt}.`;
+      window.open(`https://wa.me/60126833372?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+    });
+    const lb = document.getElementById('lbModal'), lbImg = document.getElementById('lbImg'), lbCap = document.getElementById('lbCap');
+    document.querySelectorAll('.b-t').forEach(el => el.addEventListener('click', () => {
+      lbImg.src = el.querySelector('img').src; lbCap.textContent = el.dataset.caption || ''; lb.classList.add('open');
+    }));
+    const closeLb = () => lb.classList.remove('open');
+    document.getElementById('lbClose').onclick = closeLb;
+    lb.onclick = e => { if (e.target === lb) closeLb(); };
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
+    const dr = document.getElementById('hbDrawer'), bk = document.getElementById('hbBackdrop');
+    const toggleNav = open => { dr.classList.toggle('open', open); bk.classList.toggle('open', open); };
+    document.getElementById('hbOpen').onclick = () => toggleNav(true);
+    document.getElementById('hbClose').onclick = () => toggleNav(false);
+    bk.onclick = () => toggleNav(false);
+    dr.querySelectorAll('a').forEach(a => a.onclick = () => toggleNav(false));
+  </script>
+</body>
+</html>

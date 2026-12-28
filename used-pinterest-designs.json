@@ -1,7 +1,7 @@
 {
   "total_pinterest_designs": 300,
   "rule": "NEVER repeat a used Pinterest design ID, layout pattern, section structure, or font pairing until all 300 designs in pinterest-300-ideas.md have been used.",
-  "used_count": 80,
+  "used_count": 100,
   "remaining_unused_ids": [
     "P063",
     "P064",
@@ -9,12 +9,8 @@
     "P066",
     "P067",
     "P068",
-    "P071",
     "P072",
-    "P073",
-    "P074",
     "P075",
-    "P076",
     "P077",
     "P078",
     "P079",
@@ -96,7 +92,6 @@
     "P159",
     "P160",
     "P161",
-    "P162",
     "P163",
     "P164",
     "P166",
@@ -112,17 +107,12 @@
     "P179",
     "P180",
     "P181",
-    "P182",
-    "P184",
     "P185",
-    "P186",
     "P187",
     "P188",
-    "P189",
     "P190",
     "P191",
     "P192",
-    "P193",
     "P195",
     "P197",
     "P198",
@@ -136,33 +126,25 @@
     "P206",
     "P207",
     "P208",
-    "P209",
     "P210",
     "P211",
     "P212",
     "P213",
-    "P214",
     "P215",
     "P216",
     "P217",
-    "P218",
     "P219",
     "P220",
     "P222",
-    "P223",
     "P224",
-    "P225",
     "P226",
     "P227",
     "P228",
     "P231",
     "P232",
-    "P233",
-    "P234",
     "P235",
     "P236",
     "P238",
-    "P239",
     "P240",
     "P241",
     "P242",
@@ -184,7 +166,6 @@
     "P258",
     "P259",
     "P260",
-    "P261",
     "P262",
     "P263",
     "P264",
@@ -197,7 +178,6 @@
     "P272",
     "P273",
     "P274",
-    "P275",
     "P276",
     "P277",
     "P278",
@@ -704,6 +684,126 @@
       "slug": "rumah-abang-jamil-prai",
       "pin": "Classic 70s Malay Heritage Wedding Estate",
       "date": "2026-12-26"
+    },
+    {
+      "id": "P182",
+      "slug": "fade-by-sb",
+      "pin": "Editorial restaurant website design / Notes Coffee Espresso Bar",
+      "date": "2026-12-27"
+    },
+    {
+      "id": "P186",
+      "slug": "douhao-cafe",
+      "pin": "Stunning Café Website Design / Campos Emerald Specialty",
+      "date": "2026-12-27"
+    },
+    {
+      "id": "P184",
+      "slug": "monkey-coffee-cup",
+      "pin": "Plately restaurant website / Stumptown Craft Roaster",
+      "date": "2026-12-27"
+    },
+    {
+      "id": "P189",
+      "slug": "yd-coffee-lab",
+      "pin": "ROOT / TABLE / WatchHouse Architectural Limestone",
+      "date": "2026-12-27"
+    },
+    {
+      "id": "P071",
+      "slug": "toui-studio",
+      "pin": "Studio Koba — Editorial Creative Studio",
+      "date": "2026-12-27"
+    },
+    {
+      "id": "P073",
+      "slug": "dodome-tufting",
+      "pin": "Vibrant Multi-Color Display Showcase",
+      "date": "2026-12-27"
+    },
+    {
+      "id": "P275",
+      "slug": "ruang-puteh-studio",
+      "pin": "ARCHISTUDIO — monochrome editorial grid layout",
+      "date": "2026-12-27"
+    },
+    {
+      "id": "P233",
+      "slug": "matahari-event-space",
+      "pin": "Wedding Venue Website Template The Grand Oak Estate",
+      "date": "2026-12-27"
+    },
+    {
+      "id": "P223",
+      "slug": "demi-chinta-event-hall",
+      "pin": "Cream-and-Claret Heritage Event Venue Website Design",
+      "date": "2026-12-27"
+    },
+    {
+      "id": "P076",
+      "slug": "aruaru-rooftop-kl",
+      "pin": "Dark Adventure + Forest/Neon Green Accents",
+      "date": "2026-12-27"
+    },
+    {
+      "id": "P214",
+      "slug": "salt-bake",
+      "pin": "Split-section bakery & croissant UI/UX editorial / Maman NYC Toile Blue",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "P218",
+      "slug": "confit-pj",
+      "pin": "French coffee shop landing page / Culture Espresso Heritage",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "P193",
+      "slug": "coal-coffee-drinkery",
+      "pin": "Hospitality Culinary Landing Page / Truth Coffee Brass & Charcoal",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "P209",
+      "slug": "nui-kopi",
+      "pin": "Editorial culinary cookbook & tea table / Ginger & White Retro",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "P074",
+      "slug": "meers-studio",
+      "pin": "Magazine-Cover Sports & Lifestyle UI",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "P162",
+      "slug": "tuft-oclock",
+      "pin": "Bold editorial landing page with varied typography & hard shadows",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "P261",
+      "slug": "flower-plus-penang",
+      "pin": "Florforme Studio Architecture — Botanical Atelier",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "P225",
+      "slug": "fatimah-grand-hall",
+      "pin": "Harlenbridge Vows: Midnight Ballroom Booking Hero",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "P234",
+      "slug": "bukit-dinding-event-hall",
+      "pin": "Groveworks Vows: Architectural Claret & Alabaster Matrix",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "P239",
+      "slug": "teratak-sentosa-kl",
+      "pin": "The Fortingall Estate — Sage Floating Card Villa Venue",
+      "date": "2026-12-28"
     }
   ]
 }
