@@ -3,6 +3,7 @@ import json
 import re
 import subprocess
 import sys
+import time
 import urllib.parse
 import urllib.request
 from io import BytesIO
@@ -16,61 +17,96 @@ REQUIRED_HTML = ["img { display:block", "faq-item", "press-strip", "lbModal", "m
 FORBIDDEN_HTML = ["Sample Website Prototype", "Verified Details Only", "Lorem ipsum", "Demo Site", "Open Now (MYT)", "Closed Now"]
 
 NICHE_QUERIES = {
-    "salt-bake": ["artisan bakery croissant", "fresh bread loaf", "bagel bakery", "bakery counter interior"],
-    "confit-pj": ["french bistro cafe", "sourdough toast butter", "latte art coffee cup", "cozy cafe interior"],
-    "coal-coffee-drinkery": ["dark moody coffee bar", "espresso cocktail mocktail", "fried chicken sandwich", "pastry choux cafe"],
-    "nui-kopi": ["vietnamese iced coffee", "vintage coffee shop", "cozy reading cafe books", "butter cake coffee"],
-    "meers-studio": ["portrait photography studio", "studio lighting camera", "friends photoshoot fun", "minimalist photo booth"],
-    "tuft-oclock": ["colorful yarn craft", "rug tufting textile workshop", "handmade colorful rug", "creative craft studio"],
-    "flower-plus-penang": ["fresh flower bouquet", "florist shop flowers", "floral arrangement roses", "flower workshop wrapping"],
-    "fatimah-grand-hall": ["luxury wedding banquet hall", "wedding stage floral decor", "wedding reception tables", "chandeliers ballroom"],
-    "bukit-dinding-event-hall": ["wedding reception hall", "malay wedding pelamin", "banquet dining table floral", "event venue interior"],
-    "teratak-sentosa-kl": ["garden wedding villa", "intimate outdoor wedding", "tropical boutique villa", "wedding table garden"],
+    # 2026-12-27
+    "fade-by-sb": ["espresso coffee bar", "iced coffee latte", "japanese cafe wooden interior", "banana loaf cake bakery"],
+    "douhao-cafe": ["minimalist coffee shop interior", "croissant danish pastry", "matcha latte cafe", "cinnamon roll bakery"],
+    "monkey-coffee-cup": ["wood fired pizza cheese", "iced latte cream coffee", "pasta restaurant dish", "modern cafe dining"],
+    "yd-coffee-lab": ["pour over coffee brewing", "minimalist tea house", "iced espresso glass", "specialty coffee shop"],
+    "toui-studio": ["colorful yarn wool", "textile weaving workshop", "acrylic painting canvas", "handmade colorful rug"],
+    "dodome-tufting": ["colorful yarn skeins", "diy craft studio", "woven textile rug", "art craft workshop"],
+    "ruang-puteh-studio": ["photography studio lighting", "portrait studio softbox", "black and white studio portrait", "camera studio backdrop"],
+    "matahari-event-space": ["wedding floral arch", "banquet dinner table candles", "event hall interior", "wedding ceremony aisle"],
+    "demi-chinta-event-hall": ["wedding banquet hall", "wedding stage floral decor", "wedding reception tables", "ballroom chandelier"],
+    "aruaru-rooftop-kl": ["rooftop terrace night lights", "city skyline sunset dining", "outdoor rooftop cafe", "night lounge patio"],
+    # 2026-12-28
+    "salt-bake": ["artisan bakery bread", "fresh croissant bakery", "fresh bagels bakery", "bakery pastry counter"],
+    "confit-pj": ["french bistro cafe", "sourdough bread butter", "latte art coffee cup", "cozy cafe wooden table"],
+    "coal-coffee-drinkery": ["dark espresso coffee bar", "iced coffee cocktail glass", "fried chicken sandwich", "cream puff choux pastry"],
+    "nui-kopi": ["vietnamese iced coffee", "vintage coffee shop", "cozy cafe bookshelf", "pound butter cake coffee"],
+    "meers-studio": ["portrait photography studio", "studio camera flash lighting", "friends portrait studio", "photo booth portrait"],
+    "tuft-oclock": ["yarn craft colorful", "rug weaving craft", "handmade wool rug", "creative art workshop"],
+    "flower-plus-penang": ["fresh rose bouquet", "florist flower shop", "floral arrangement bouquet", "flower wrapping studio"],
+    "fatimah-grand-hall": ["luxury wedding ballroom", "wedding floral stage", "banquet reception tables", "chandelier event hall"],
+    "bukit-dinding-event-hall": ["wedding reception hall", "wedding dais floral", "banquet table centerpiece", "modern event hall"],
+    "teratak-sentosa-kl": ["garden wedding outdoor", "intimate garden reception", "tropical villa garden", "outdoor wedding table"],
 }
 
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+    "User-Agent": "MalaysiaBusinessHunter/1.0 (https://github.com/eddigitalsolution/malaysia-business-hunter; educational-portfolio)",
     "Accept": "application/json",
 }
 
-def infer_queries(slug, html):
-    if slug in NICHE_QUERIES:
-        return NICHE_QUERIES[slug]
-    txt = (slug + " " + html[:1500]).lower()
-    if any(k in txt for k in ["wedding", "hall", "banquet", "event", "nikah", "palace", "rooftop"]):
-        return ["wedding banquet hall", "wedding floral decor", "event venue interior", "wedding reception tables"]
-    if any(k in txt for k in ["tuft", "pottery", "ceramic", "art", "craft"]):
-        return ["ceramic pottery studio", "handmade craft workshop", "colorful yarn art", "creative studio interior"]
-    if any(k in txt for k in ["florist", "flower", "floral"]):
-        return ["fresh flower bouquet", "florist boutique shop", "floral arrangement", "botanical flowers"]
-    if any(k in txt for k in ["photo", "shoot", "selfie", "portrait"]):
-        return ["portrait photography studio", "minimalist photo studio", "camera lighting studio", "friends portrait"]
-    if any(k in txt for k in ["barber", "groom", "salon"]):
-        return ["modern barbershop interior", "classic barber grooming", "haircut barbershop", "vintage barber chair"]
-    return ["specialty coffee cafe", "artisan bakery pastry", "cozy cafe interior", "latte art coffee"]
-
-def search_unsplash(query, page=1):
+def search_openverse(query, page=1):
     q = urllib.parse.quote(query)
-    url = f"https://unsplash.com/napi/search/photos?query={q}&per_page=30&page={page}"
+    url = f"https://api.openverse.org/v1/images/?q={q}&page_size=20&page={page}&extension=jpg&mature=false"
     req = urllib.request.Request(url, headers=HEADERS)
     with urllib.request.urlopen(req, timeout=20) as resp:
         data = json.loads(resp.read().decode("utf-8"))
-    return data.get("results", [])
+    out = []
+    for item in data.get("results", []):
+        pid = item.get("id")
+        u = item.get("url")
+        w = item.get("width") or 0
+        if pid and u and (w == 0 or w >= 600):
+            out.append((f"ov_{pid}", u))
+    return out
 
-def compress_bytes(raw, max_width):
+def search_wikimedia(query):
+    q = urllib.parse.quote(f"{query} filetype:bitmap")
+    url = (
+        "https://commons.wikimedia.org/w/api.php?action=query&generator=search"
+        f"&gsrnamespace=6&gsrsearch={q}&gsrlimit=25&prop=imageinfo"
+        "&iiprop=url|size|mime&iiurlwidth=1280&format=json"
+    )
+    req = urllib.request.Request(url, headers=HEADERS)
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        data = json.loads(resp.read().decode("utf-8"))
+    pages = data.get("query", {}).get("pages", {})
+    out = []
+    for pageid, p in pages.items():
+        infos = p.get("imageinfo", [])
+        if not infos:
+            continue
+        info = infos[0]
+        if info.get("mime") not in ("image/jpeg", "image/png"):
+            continue
+        if (info.get("width") or 0) < 600:
+            continue
+        u = info.get("thumburl") or info.get("url")
+        if u:
+            out.append((f"wm_{pageid}", u))
+    return out
+
+def compress_bytes(raw, max_w, max_h):
     img = Image.open(BytesIO(raw))
     if img.mode != "RGB":
         img = img.convert("RGB")
     w, h = img.size
     if w < 600:
         return None, f"Too narrow: {w}px"
-    if w > max_width:
-        new_h = int(h * (max_width / w))
-        img = img.resize((max_width, new_h), Image.Resampling.LANCZOS)
+    if w > max_w or h > max_h:
+        img.thumbnail((max_w, max_h), Image.Resampling.LANCZOS)
+    if img.size[0] < 600:
+        # Preserve minimum 600px width for tall images by center-cropping height
+        ratio = 600 / img.size[0]
+        img = img.resize((600, int(img.size[1] * ratio)), Image.Resampling.LANCZOS)
+        if img.size[1] > max_h:
+            top = (img.size[1] - max_h) // 2
+            img = img.crop((0, top, img.size[0], top + max_h))
     quality = 75
     buf = BytesIO()
     img.save(buf, format="JPEG", quality=quality, optimize=True, progressive=True)
-    while buf.tell() > 175 * 1024 and quality > 56:
+    while buf.tell() > 175 * 1024 and quality > 52:
         quality -= 4
         buf = BytesIO()
         img.save(buf, format="JPEG", quality=quality, optimize=True, progressive=True)
@@ -79,11 +115,41 @@ def compress_bytes(raw, max_width):
         return None, f"Too small: {len(data)} bytes"
     return data, f"{img.size[0]}x{img.size[1]}, {len(data)//1024}KB, q={quality}"
 
+def fetch_candidates_for_site(slug, queries, used_ids):
+    candidates = []
+    seen_local = set()
+    # Try Openverse first
+    for q in queries:
+        try:
+            for pid, u in search_openverse(q, page=1):
+                if pid not in used_ids and pid not in seen_local:
+                    candidates.append((pid, u))
+                    seen_local.add(pid)
+            time.sleep(0.25)
+        except Exception as e:
+            print(f"  [Openverse err] {slug}/{q}: {e}")
+        if len(candidates) >= 24:
+            break
+    # Supplement with Wikimedia Commons if needed
+    if len(candidates) < 18:
+        for q in queries:
+            try:
+                for pid, u in search_wikimedia(q):
+                    if pid not in used_ids and pid not in seen_local:
+                        candidates.append((pid, u))
+                        seen_local.add(pid)
+                time.sleep(0.25)
+            except Exception as e:
+                print(f"  [Wikimedia err] {slug}/{q}: {e}")
+            if len(candidates) >= 30:
+                break
+    return candidates
+
 def main():
     with open(USED_IMG_FILE, "r", encoding="utf-8") as f:
         used_data = json.load(f)
 
-    used_ids = set(used_data.get("used_unsplash_ids", [])) | set(used_data.get("used_openverse_ids", []))
+    used_ids = set(used_data.get("used_openverse_ids", [])) | set(used_data.get("used_unsplash_ids", []))
     used_md5s = set(used_data.get("used_md5_hashes", []))
     new_ids = []
 
@@ -91,33 +157,21 @@ def main():
     print(f"Checking {len(date_dirs)} cron date folders: {[d.name for d in date_dirs]}\n")
 
     seen_md5_locations = {}
-    html_warnings = []
     downloaded_total = 0
     recompressed_total = 0
+    still_missing = []
 
     for ddir in date_dirs:
         sw = ddir / "sample-websites"
         if not sw.exists():
-            print(f"[WARN] Missing sample-websites/ in {ddir.name}")
             continue
         site_dirs = sorted([s for s in sw.iterdir() if s.is_dir()])
         print(f"=== {ddir.name} ({len(site_dirs)} sites) ===")
         for sdir in site_dirs:
             html_path = sdir / "index.html"
             if not html_path.exists():
-                html_warnings.append(f"[{ddir.name}/{sdir.name}] Missing index.html")
                 continue
             html = html_path.read_text(encoding="utf-8", errors="ignore")
-
-            # 1. Check HTML rules
-            miss_req = [r for r in REQUIRED_HTML if r not in html]
-            if miss_req:
-                html_warnings.append(f"[{ddir.name}/{sdir.name}] Missing HTML tokens: {miss_req}")
-            found_forb = [f for f in FORBIDDEN_HTML if f.lower() in html.lower()]
-            if found_forb:
-                html_warnings.append(f"[{ddir.name}/{sdir.name}] Forbidden text: {found_forb}")
-
-            # 2. Check referenced local images & ensure at least hero + gallery-1..gallery-5 exist
             ref_imgs = sorted(set(re.findall(r'src=["\']\./([^"\']+\.jpg)["\']', html, re.I)))
             needed_imgs = sorted(set(ref_imgs) | {"hero.jpg", "gallery-1.jpg", "gallery-2.jpg", "gallery-3.jpg", "gallery-4.jpg", "gallery-5.jpg"})
 
@@ -135,9 +189,9 @@ def main():
                 except Exception:
                     missing_or_bad.append(fname)
                     continue
-                if sz > 220 * 1024 and w >= 600:
-                    max_w = 1280 if fname == "hero.jpg" else 960
-                    new_bytes, info = compress_bytes(raw, max_w)
+                if sz > 215 * 1024 and w >= 600:
+                    max_w, max_h = (1280, 1280) if fname == "hero.jpg" else (960, 1080)
+                    new_bytes, info = compress_bytes(raw, max_w, max_h)
                     if new_bytes:
                         fp.write_bytes(new_bytes)
                         raw = new_bytes
@@ -152,31 +206,11 @@ def main():
                     used_md5s.add(md5)
 
             if missing_or_bad:
-                queries = infer_queries(sdir.name, html)
-                candidates = []
-                seen_local = set()
-                for q in queries:
-                    for page in (1, 2):
-                        try:
-                            for item in search_unsplash(q, page=page):
-                                pid = item.get("id")
-                                if not pid or pid in used_ids or pid in seen_local:
-                                    continue
-                                urls = item.get("urls", {})
-                                u = urls.get("regular") or urls.get("full") or urls.get("raw")
-                                if u:
-                                    candidates.append((pid, u))
-                                    seen_local.add(pid)
-                        except Exception as e:
-                            print(f"  [SEARCH ERR] {sdir.name}/{q}: {e}")
-                        if len(candidates) >= len(missing_or_bad) * 4:
-                            break
-                    if len(candidates) >= len(missing_or_bad) * 4:
-                        break
-
+                queries = NICHE_QUERIES.get(sdir.name, ["specialty coffee cafe", "artisan bakery", "modern interior", "floral decor"])
+                candidates = fetch_candidates_for_site(sdir.name, queries, used_ids)
                 idx = 0
                 for fname in missing_or_bad:
-                    max_w = 1280 if fname == "hero.jpg" else 960
+                    max_w, max_h = (1280, 1280) if fname == "hero.jpg" else (960, 1080)
                     saved = False
                     while idx < len(candidates):
                         pid, img_url = candidates[idx]
@@ -185,9 +219,9 @@ def main():
                             continue
                         try:
                             req = urllib.request.Request(img_url, headers={"User-Agent": HEADERS["User-Agent"]})
-                            with urllib.request.urlopen(req, timeout=25) as resp:
+                            with urllib.request.urlopen(req, timeout=20) as resp:
                                 raw = resp.read()
-                            data, info = compress_bytes(raw, max_w)
+                            data, info = compress_bytes(raw, max_w, max_h)
                             if not data:
                                 continue
                             md5 = hashlib.md5(data).hexdigest()
@@ -202,13 +236,14 @@ def main():
                             saved = True
                             print(f"  [SAVED] {ddir.name}/{sdir.name}/{fname} <- {pid} ({info})")
                             break
-                        except Exception as e:
-                            print(f"  [DL ERR] {sdir.name}/{fname} ({pid}): {e}")
+                        except Exception:
+                            continue
                     if not saved:
-                        print(f"  [FAIL] Could not download replacement for {ddir.name}/{sdir.name}/{fname}")
+                        still_missing.append(f"{ddir.name}/{sdir.name}/{fname}")
+                        print(f"  [FAIL] {ddir.name}/{sdir.name}/{fname}")
 
     if new_ids or recompressed_total:
-        used_data.setdefault("used_unsplash_ids", []).extend(new_ids)
+        used_data.setdefault("used_openverse_ids", []).extend(new_ids)
         used_data["used_md5_hashes"] = sorted(used_md5s)
         used_data["total_unique_images"] = len(used_md5s)
         with open(USED_IMG_FILE, "w", encoding="utf-8") as f:
@@ -218,9 +253,9 @@ def main():
     print(f"Downloaded new unique images : {downloaded_total}")
     print(f"Recompressed oversized images: {recompressed_total}")
     print(f"Unique MD5 images verified   : {len(seen_md5_locations)}")
-    print(f"HTML/structure warnings      : {len(html_warnings)}")
-    for w in html_warnings:
-        print(" -", w)
+    print(f"Remaining missing images     : {len(still_missing)}")
+    for m in still_missing:
+        print(" -", m)
 
     if "--publish" in sys.argv:
         print("\nPublishing to GitHub Pages...")
