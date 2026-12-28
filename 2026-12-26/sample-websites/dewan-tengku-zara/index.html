@@ -143,6 +143,45 @@
       .loc-ov iframe { height:260px; }
       .g-rev-actions { justify-content:flex-start; }
     }
+  
+    /* === IMPECCABLE CRAFT FLOOR & POLISH === */
+    html { scrollbar-color: var(--acc, #888) var(--bg, transparent); scrollbar-width: thin; }
+    ::selection { background: var(--acc, #111); color: var(--acc-t, #fff); }
+    input, textarea, select { caret-color: var(--acc, currentColor); }
+    img { display: block; max-width: 100%; }
+    h1, h2, h3 { text-wrap: balance; }
+    p { text-wrap: pretty; }
+    a { text-underline-offset: 4px; }
+    time, .loc-hrs, .dir-r strong, .m-num, .fac-idx, .m-ed-num, .c-meta { font-variant-numeric: tabular-nums; }
+    section[id] { scroll-margin-top: 84px; }
+    a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible {
+      outline: 2px solid var(--acc, currentColor);
+      outline-offset: 3px;
+    }
+    .btn-solid:active, .btn-line:active, .pill-cta:active, .cta-pill:active, .tab-btn:active {
+      transform: scale(0.98);
+    }
+    .skip-link {
+      position: fixed; top: -100px; left: 16px; z-index: 999;
+      background: var(--acc, #111); color: var(--acc-t, #fff);
+      padding: 10px 18px; border-radius: 999px; font-weight: 700; font-size: 0.86rem;
+      text-decoration: none; transition: top 0.2s ease;
+    }
+    .skip-link:focus { top: 16px; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+    /* Final Mobile Header Guard (Zero Double CTA on Mobile) */
+    @media (max-width:920px) {
+      .d-nav, .cta-pill, .hdr-loc, .wa-float { display: none !important; }
+      .hb-btn { display: inline-flex !important; }
+    }
+
   </style>
 </head>
 <body>
@@ -164,7 +203,7 @@
     <a href="#location" class="hb-link">Visit &amp; Waze</a>
     <a class="btn-solid" style="margin-top:auto;border:none;" href="https://waze.com/ul?q=Dewan+Tengku+Zara%2C+Lot+1513+B%2C+Batu+18+1%2F2%2C+Jalan+Bangi%2C+Kampung+Sungai+Tangkas%2C+43000+Kajang%2C+Selangor&navigate=yes" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg><span>Open in Waze</span></a>
   </aside>
-  <main>
+  <main id="main-content">
     <section class="h-full"><img src="./hero.jpg" alt="Dewan Tengku Zara" class="h-bg" /><div class="h-scrim"></div><div class="wrap h-in"><span class="eyebrow">Kajang, Selangor</span><h1>Dewan Tengku Zara</h1><p>Draped in romantic overhead sakura blossoms at Kampung Sungai Tangkas, Dewan Tengku Zara delivers dreamy indoor-garden elegance with full air-conditioned comfort for Kajang & Bangi weddings.</p><div class="btn-row"><a class="btn-solid" href="#menu">View Packages</a><a class="btn-line" style="border-color:#fff;color:#fff;" href="https://waze.com/ul?q=Dewan+Tengku+Zara%2C+Lot+1513+B%2C+Batu+18+1%2F2%2C+Jalan+Bangi%2C+Kampung+Sungai+Tangkas%2C+43000+Kajang%2C+Selangor&navigate=yes" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg><span>Waze</span></a></div></div></section>
     <section class="press-strip"><div class="wrap press-in"><span class="eyebrow" style="margin:0;">Featured &amp; Verified On</span><div style="display:flex;flex-wrap:wrap;gap:10px;"><span class="p-pill">PengantinBaru.my</span><span class="p-pill">Kajang / Bangi Garden Hall</span></div></div></section>
     <section id="menu" class="sec"><div class="wrap"><span class="eyebrow">Offerings</span><h2 class="sec-h2">Signature Highlights</h2><div class="m-pc-grid"><article class="m-pc"><div class="m-pc-img"><img src="./hero.jpg" alt="Indoor Sakura Wedding Reception" loading="lazy" decoding="async" /><span class="m-pc-tag">Weddings</span></div><div class="m-pc-b"><h3>Indoor Sakura Wedding Reception</h3><p>Air-conditioned hall adorned with overhead floral sakura canopies.</p></div></article><article class="m-pc"><div class="m-pc-img"><img src="./gallery-1.jpg" alt="Complete Walimatulurus Package" loading="lazy" decoding="async" /><span class="m-pc-tag">All-In-One</span></div><div class="m-pc-b"><h3>Complete Walimatulurus Package</h3><p>Hall rental paired with pelamin, banquet seating, catering, and sound.</p></div></article><article class="m-pc"><div class="m-pc-img"><img src="./gallery-2.jpg" alt="Akad Nikah & Engagement" loading="lazy" decoding="async" /><span class="m-pc-tag">Ceremony</span></div><div class="m-pc-b"><h3>Akad Nikah & Engagement</h3><p>Romantic floral backdrop tailored for solemnizations and portraits.</p></div></article><article class="m-pc"><div class="m-pc-img"><img src="./gallery-3.jpg" alt="Family & Corporate Banquets" loading="lazy" decoding="async" /><span class="m-pc-tag">Events</span></div><div class="m-pc-b"><h3>Family & Corporate Banquets</h3><p>Welcoming Kajang/Bangi venue for milestone celebrations.</p></div></article></div></div></section>

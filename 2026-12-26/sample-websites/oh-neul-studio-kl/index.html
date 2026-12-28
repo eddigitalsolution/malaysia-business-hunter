@@ -143,6 +143,45 @@
       .loc-ov iframe { height:260px; }
       .g-rev-actions { justify-content:flex-start; }
     }
+  
+    /* === IMPECCABLE CRAFT FLOOR & POLISH === */
+    html { scrollbar-color: var(--acc, #888) var(--bg, transparent); scrollbar-width: thin; }
+    ::selection { background: var(--acc, #111); color: var(--acc-t, #fff); }
+    input, textarea, select { caret-color: var(--acc, currentColor); }
+    img { display: block; max-width: 100%; }
+    h1, h2, h3 { text-wrap: balance; }
+    p { text-wrap: pretty; }
+    a { text-underline-offset: 4px; }
+    time, .loc-hrs, .dir-r strong, .m-num, .fac-idx, .m-ed-num, .c-meta { font-variant-numeric: tabular-nums; }
+    section[id] { scroll-margin-top: 84px; }
+    a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible {
+      outline: 2px solid var(--acc, currentColor);
+      outline-offset: 3px;
+    }
+    .btn-solid:active, .btn-line:active, .pill-cta:active, .cta-pill:active, .tab-btn:active {
+      transform: scale(0.98);
+    }
+    .skip-link {
+      position: fixed; top: -100px; left: 16px; z-index: 999;
+      background: var(--acc, #111); color: var(--acc-t, #fff);
+      padding: 10px 18px; border-radius: 999px; font-weight: 700; font-size: 0.86rem;
+      text-decoration: none; transition: top 0.2s ease;
+    }
+    .skip-link:focus { top: 16px; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+    /* Final Mobile Header Guard (Zero Double CTA on Mobile) */
+    @media (max-width:920px) {
+      .d-nav, .cta-pill, .hdr-loc, .wa-float { display: none !important; }
+      .hb-btn { display: inline-flex !important; }
+    }
+
   </style>
 </head>
 <body>
@@ -164,7 +203,7 @@
     <a href="#location" class="hb-link">Visit &amp; Waze</a>
     <a class="btn-solid" style="margin-top:auto;border:none;" href="https://waze.com/ul?q=Oh+Neul+Studio%2C+Level+3%2C+near+Kaison%2C+MyTOWN+Shopping+Centre%2C+6%2C+Jalan+Cochrane%2C+Seksyen+90%2C+55100+Kuala+Lumpur&navigate=yes" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg><span>Open in Waze</span></a>
   </aside>
-  <main>
+  <main id="main-content">
     <section class="h-ed"><div class="wrap"><div class="ed-box"><div class="ed-top"><span>Creative Studio (Korean-Style Self-Photo Studio)</span><span>Cheras, Kuala Lumpur</span></div><h1>Oh Neul Studio</h1><p class="lead-p" style="max-width:640px;margin:0 auto 28px;">Step into Oh Neul Studio at MyTOWN Shopping Centre for playful Korean-style self-photo rooms, curated props, flattering studio filters, and instant dual-sized printouts.</p><div class="ed-img"><img src="./hero.jpg" alt="Oh Neul Studio" /></div></div></div></section>
     <section class="press-strip"><div class="wrap press-in"><span class="eyebrow" style="margin:0;">Featured &amp; Verified On</span><div style="display:flex;flex-wrap:wrap;gap:10px;"><span class="p-pill">TheSmartLocal Malaysia</span><span class="p-pill">Malaysia Food & Travel</span></div></div></section>
     <section id="menu" class="sec"><div class="wrap"><span class="eyebrow">Offerings</span><h2 class="sec-h2">Signature Highlights</h2><div class="m-pc-grid"><article class="m-pc"><div class="m-pc-img"><img src="./hero.jpg" alt="Korean Self-Photo Booth" loading="lazy" decoding="async" /><span class="m-pc-tag">Walk-In</span></div><div class="m-pc-b"><h3>Korean Self-Photo Booth</h3><p>Flattering filters, curated accessories, and instant dual-sized prints.</p></div></article><article class="m-pc"><div class="m-pc-img"><img src="./gallery-1.jpg" alt="Besties & Couple Session" loading="lazy" decoding="async" /><span class="m-pc-tag">Groups</span></div><div class="m-pc-b"><h3>Besties & Couple Session</h3><p>Fun private booth moments right in MyTOWN KL.</p></div></article><article class="m-pc"><div class="m-pc-img"><img src="./gallery-2.jpg" alt="Curated Props Wall" loading="lazy" decoding="async" /><span class="m-pc-tag">Styling</span></div><div class="m-pc-b"><h3>Curated Props Wall</h3><p>Playful sunglasses, headbands, and Korean-style frames.</p></div></article><article class="m-pc"><div class="m-pc-img"><img src="./gallery-3.jpg" alt="Instant Digital + Print" loading="lazy" decoding="async" /><span class="m-pc-tag">Deliverables</span></div><div class="m-pc-b"><h3>Instant Digital + Print</h3><p>Keep physical strips and download crisp softcopies on the spot.</p></div></article></div></div></section>

@@ -143,6 +143,45 @@
       .loc-ov iframe { height:260px; }
       .g-rev-actions { justify-content:flex-start; }
     }
+  
+    /* === IMPECCABLE CRAFT FLOOR & POLISH === */
+    html { scrollbar-color: var(--acc, #888) var(--bg, transparent); scrollbar-width: thin; }
+    ::selection { background: var(--acc, #111); color: var(--acc-t, #fff); }
+    input, textarea, select { caret-color: var(--acc, currentColor); }
+    img { display: block; max-width: 100%; }
+    h1, h2, h3 { text-wrap: balance; }
+    p { text-wrap: pretty; }
+    a { text-underline-offset: 4px; }
+    time, .loc-hrs, .dir-r strong, .m-num, .fac-idx, .m-ed-num, .c-meta { font-variant-numeric: tabular-nums; }
+    section[id] { scroll-margin-top: 84px; }
+    a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible {
+      outline: 2px solid var(--acc, currentColor);
+      outline-offset: 3px;
+    }
+    .btn-solid:active, .btn-line:active, .pill-cta:active, .cta-pill:active, .tab-btn:active {
+      transform: scale(0.98);
+    }
+    .skip-link {
+      position: fixed; top: -100px; left: 16px; z-index: 999;
+      background: var(--acc, #111); color: var(--acc-t, #fff);
+      padding: 10px 18px; border-radius: 999px; font-weight: 700; font-size: 0.86rem;
+      text-decoration: none; transition: top 0.2s ease;
+    }
+    .skip-link:focus { top: 16px; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+    /* Final Mobile Header Guard (Zero Double CTA on Mobile) */
+    @media (max-width:920px) {
+      .d-nav, .cta-pill, .hdr-loc, .wa-float { display: none !important; }
+      .hb-btn { display: inline-flex !important; }
+    }
+
   </style>
 </head>
 <body>
@@ -164,7 +203,7 @@
     <a href="#location" class="hb-link">Visit &amp; Waze</a>
     <a class="btn-solid" style="margin-top:auto;border:none;" href="https://waze.com/ul?q=Rumah+Abang+Jamil+Prai%2C+Perai%2C+Seberang+Perai%2C+Penang&navigate=yes" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg><span>Open in Waze</span></a>
   </aside>
-  <main>
+  <main id="main-content">
     <section class="h-sp"><div class="wrap sp-grid"><div><span class="eyebrow">Perai &middot; Penang</span><h1>Rumah Abang Jamil Prai</h1><p class="lead-p">Bringing nostalgic 70s Malay architectural warmth and private-estate hospitality to Perai, Penang — complete with pelamin styling, traditional northern kenduri catering, and full event coordination.</p><div class="btn-row"><a class="btn-solid" href="#menu">Explore Packages</a><a class="btn-line" href="https://waze.com/ul?q=Rumah+Abang+Jamil+Prai%2C+Perai%2C+Seberang+Perai%2C+Penang&navigate=yes" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg><span>Open in Waze</span></a></div></div><div class="sp-img"><img src="./hero.jpg" alt="Rumah Abang Jamil Prai" /></div></div></section>
     <section class="press-strip"><div class="wrap press-in"><span class="eyebrow" style="margin:0;">Featured &amp; Verified On</span><div style="display:flex;flex-wrap:wrap;gap:10px;"><span class="p-pill">NikahSatu Official</span><span class="p-pill">Pakej.my Penang</span></div></div></section>
     <section id="menu" class="sec"><div class="wrap"><div class="m-board"><span class="eyebrow">Packages</span><h2 class="sec-h2">Crafted Daily</h2><div class="m-dot-row"><div class="m-dot-top"><h3>Complete Northern Kenduri</h3><span class="m-dots"></span><span class="m-tag">All-In-One</span></div><p>Full Malay wedding package with traditional northern menu & service.</p></div><div class="m-dot-row"><div class="m-dot-top"><h3>Classic 70s Pelamin & Decor</h3><span class="m-dots"></span><span class="m-tag">Heritage</span></div><p>Warm retro-Malay heritage styling with modern comfort.</p></div><div class="m-dot-row"><div class="m-dot-top"><h3>Private Family Solemnization</h3><span class="m-dots"></span><span class="m-tag">Ceremony</span></div><p>High-privacy setting ideal for akad nikah and close family feasts.</p></div><div class="m-dot-row"><div class="m-dot-top"><h3>Full A-to-Z Coordination</h3><span class="m-dots"></span><span class="m-tag">Planning</span></div><p>Dedicated crew managing venue, catering, dais, and guest flow.</p></div></div></div></section>

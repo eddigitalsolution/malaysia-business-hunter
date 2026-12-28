@@ -4,6 +4,7 @@ import re
 import subprocess
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from io import BytesIO
@@ -46,20 +47,31 @@ HEADERS = {
     "Accept": "application/json",
 }
 
-def search_openverse(query, page=1):
+def search_openverse(query, page=1, retries=3):
     q = urllib.parse.quote(query)
     url = f"https://api.openverse.org/v1/images/?q={q}&page_size=20&page={page}&extension=jpg&mature=false"
-    req = urllib.request.Request(url, headers=HEADERS)
-    with urllib.request.urlopen(req, timeout=20) as resp:
-        data = json.loads(resp.read().decode("utf-8"))
-    out = []
-    for item in data.get("results", []):
-        pid = item.get("id")
-        u = item.get("url")
-        w = item.get("width") or 0
-        if pid and u and (w == 0 or w >= 600):
-            out.append((f"ov_{pid}", u))
-    return out
+    for attempt in range(retries):
+        req = urllib.request.Request(url, headers=HEADERS)
+        try:
+            with urllib.request.urlopen(req, timeout=20) as resp:
+                data = json.loads(resp.read().decode("utf-8"))
+            out = []
+            for item in data.get("results", []):
+                pid = item.get("id")
+                u = item.get("url")
+                w = item.get("width") or 0
+                if pid and u and (w == 0 or w >= 600):
+                    out.append((f"ov_{pid}", u))
+            return out
+        except urllib.error.HTTPError as e:
+            if e.code == 429 and attempt < retries - 1:
+                wait_s = int(e.headers.get("Retry-After", "65") or "65")
+                wait_s = max(15, min(wait_s + 2, 90))
+                print(f"  [Openverse 429] Rate limited on '{query}' — waiting {wait_s}s before retry {attempt+2}/{retries}...")
+                time.sleep(wait_s)
+                continue
+            raise
+    return []
 
 def search_wikimedia(query):
     q = urllib.parse.quote(f"{query} filetype:bitmap")
@@ -118,31 +130,18 @@ def compress_bytes(raw, max_w, max_h):
 def fetch_candidates_for_site(slug, queries, used_ids):
     candidates = []
     seen_local = set()
-    # Try Openverse first
     for q in queries:
         try:
             for pid, u in search_openverse(q, page=1):
                 if pid not in used_ids and pid not in seen_local:
                     candidates.append((pid, u))
                     seen_local.add(pid)
-            time.sleep(0.25)
+            time.sleep(7.0)
         except Exception as e:
             print(f"  [Openverse err] {slug}/{q}: {e}")
-        if len(candidates) >= 24:
+            time.sleep(10.0)
+        if len(candidates) >= 14:
             break
-    # Supplement with Wikimedia Commons if needed
-    if len(candidates) < 18:
-        for q in queries:
-            try:
-                for pid, u in search_wikimedia(q):
-                    if pid not in used_ids and pid not in seen_local:
-                        candidates.append((pid, u))
-                        seen_local.add(pid)
-                time.sleep(0.25)
-            except Exception as e:
-                print(f"  [Wikimedia err] {slug}/{q}: {e}")
-            if len(candidates) >= 30:
-                break
     return candidates
 
 def main():

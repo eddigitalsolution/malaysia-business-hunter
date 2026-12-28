@@ -143,6 +143,45 @@
       .loc-ov iframe { height:260px; }
       .g-rev-actions { justify-content:flex-start; }
     }
+  
+    /* === IMPECCABLE CRAFT FLOOR & POLISH === */
+    html { scrollbar-color: var(--acc, #888) var(--bg, transparent); scrollbar-width: thin; }
+    ::selection { background: var(--acc, #111); color: var(--acc-t, #fff); }
+    input, textarea, select { caret-color: var(--acc, currentColor); }
+    img { display: block; max-width: 100%; }
+    h1, h2, h3 { text-wrap: balance; }
+    p { text-wrap: pretty; }
+    a { text-underline-offset: 4px; }
+    time, .loc-hrs, .dir-r strong, .m-num, .fac-idx, .m-ed-num, .c-meta { font-variant-numeric: tabular-nums; }
+    section[id] { scroll-margin-top: 84px; }
+    a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible {
+      outline: 2px solid var(--acc, currentColor);
+      outline-offset: 3px;
+    }
+    .btn-solid:active, .btn-line:active, .pill-cta:active, .cta-pill:active, .tab-btn:active {
+      transform: scale(0.98);
+    }
+    .skip-link {
+      position: fixed; top: -100px; left: 16px; z-index: 999;
+      background: var(--acc, #111); color: var(--acc-t, #fff);
+      padding: 10px 18px; border-radius: 999px; font-weight: 700; font-size: 0.86rem;
+      text-decoration: none; transition: top 0.2s ease;
+    }
+    .skip-link:focus { top: 16px; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+    /* Final Mobile Header Guard (Zero Double CTA on Mobile) */
+    @media (max-width:920px) {
+      .d-nav, .cta-pill, .hdr-loc, .wa-float { display: none !important; }
+      .hb-btn { display: inline-flex !important; }
+    }
+
   </style>
 </head>
 <body>
@@ -164,7 +203,7 @@
     <a href="#location" class="hb-link">Visit &amp; Waze</a>
     <a class="btn-solid" style="margin-top:auto;border:none;" href="https://waze.com/ul?q=Veillaris+Bangi%2C+Bandar+Baru+Bangi%2C+Selangor&navigate=yes" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg><span>Open in Waze</span></a>
   </aside>
-  <main>
+  <main id="main-content">
     <section class="h-ed"><div class="wrap"><div class="ed-box"><div class="ed-top"><span>Wedding Hall / Event Venue (Modern White-Canvas Hall)</span><span>Bandar Baru Bangi, Selangor</span></div><h1>Veillaris Bangi</h1><p class="lead-p" style="max-width:640px;margin:0 auto 28px;">Designed as a crisp, modern white-canvas venue in Bandar Baru Bangi accommodating up to 1,000 guests — transforming effortlessly from bright daytime receptions to twinkling starlight dinners.</p><div class="ed-img"><img src="./hero.jpg" alt="Veillaris Bangi" /></div></div></div></section>
     <section class="press-strip"><div class="wrap press-in"><span class="eyebrow" style="margin:0;">Featured &amp; Verified On</span><div style="display:flex;flex-wrap:wrap;gap:10px;"><span class="p-pill">PengantinBaru.my</span><span class="p-pill">Bangi 1,000-Pax Wedding Venue</span></div></div></section>
     <section id="menu" class="sec"><div class="wrap"><span class="eyebrow">Packages</span><h2 class="sec-h2">House Selections</h2><div class="m-hair"><div class="m-hair-row"><span class="m-num">01</span><div><h3>Grand 1,000-Pax Reception</h3><p>Spacious modern white-canvas hall built for large Malaysian weddings.</p></div><span class="m-tag">Weddings</span></div><div class="m-hair-row"><span class="m-num">02</span><div><h3>Evening Starlight Ambiance</h3><p>Twinkling starlight lighting setup for unforgettable night banquets.</p></div><span class="m-tag">Night Events</span></div><div class="m-hair-row"><span class="m-num">03</span><div><h3>Bespoke Theme Styling</h3><p>Clean architectural canvas ready for any floral or color palette.</p></div><span class="m-tag">Styling</span></div><div class="m-hair-row"><span class="m-num">04</span><div><h3>Corporate & Gala Dinners</h3><p>Refined ballroom setting in Bandar Baru Bangi.</p></div><span class="m-tag">Corporate</span></div></div></div></section>

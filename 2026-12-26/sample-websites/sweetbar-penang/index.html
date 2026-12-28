@@ -143,6 +143,45 @@
       .loc-ov iframe { height:260px; }
       .g-rev-actions { justify-content:flex-start; }
     }
+  
+    /* === IMPECCABLE CRAFT FLOOR & POLISH === */
+    html { scrollbar-color: var(--acc, #888) var(--bg, transparent); scrollbar-width: thin; }
+    ::selection { background: var(--acc, #111); color: var(--acc-t, #fff); }
+    input, textarea, select { caret-color: var(--acc, currentColor); }
+    img { display: block; max-width: 100%; }
+    h1, h2, h3 { text-wrap: balance; }
+    p { text-wrap: pretty; }
+    a { text-underline-offset: 4px; }
+    time, .loc-hrs, .dir-r strong, .m-num, .fac-idx, .m-ed-num, .c-meta { font-variant-numeric: tabular-nums; }
+    section[id] { scroll-margin-top: 84px; }
+    a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible {
+      outline: 2px solid var(--acc, currentColor);
+      outline-offset: 3px;
+    }
+    .btn-solid:active, .btn-line:active, .pill-cta:active, .cta-pill:active, .tab-btn:active {
+      transform: scale(0.98);
+    }
+    .skip-link {
+      position: fixed; top: -100px; left: 16px; z-index: 999;
+      background: var(--acc, #111); color: var(--acc-t, #fff);
+      padding: 10px 18px; border-radius: 999px; font-weight: 700; font-size: 0.86rem;
+      text-decoration: none; transition: top 0.2s ease;
+    }
+    .skip-link:focus { top: 16px; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+    /* Final Mobile Header Guard (Zero Double CTA on Mobile) */
+    @media (max-width:920px) {
+      .d-nav, .cta-pill, .hdr-loc, .wa-float { display: none !important; }
+      .hb-btn { display: inline-flex !important; }
+    }
+
   </style>
 </head>
 <body>
@@ -164,7 +203,7 @@
     <a href="#location" class="hb-link">Visit &amp; Waze</a>
     <a class="btn-solid" style="margin-top:auto;border:none;" href="https://waze.com/ul?q=Sweetbar+Penang%2C+38B%2C+Lebuh+Tye+Sin%2C+10300+George+Town%2C+Penang&navigate=yes" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg><span>Open in Waze</span></a>
   </aside>
-  <main>
+  <main id="main-content">
     <section class="h-sp"><div class="wrap sp-grid"><div class="sp-img"><img src="./hero.jpg" alt="Sweetbar Penang" /></div><div><span class="eyebrow">George Town &middot; Penang</span><h1>Sweetbar Penang</h1><p class="lead-p">Led by award-winning Penang baristas at 38B Lebuh Tye Sin, Sweetbar pairs precision in-house roasted specialty coffee with velvety burnt cheesecakes and fudgy brownies.</p><div class="btn-row"><a class="btn-solid" href="#menu">See Menu</a><a class="btn-line" href="https://waze.com/ul?q=Sweetbar+Penang%2C+38B%2C+Lebuh+Tye+Sin%2C+10300+George+Town%2C+Penang&navigate=yes" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg><span>Open in Waze</span></a></div></div></div></section>
     <section class="press-strip"><div class="wrap press-in"><span class="eyebrow" style="margin:0;">Featured &amp; Verified On</span><div style="display:flex;flex-wrap:wrap;gap:10px;"><span class="p-pill">Penang Foodie</span><span class="p-pill">Award-Winning Baristas</span></div></div></section>
     <section id="menu" class="sec"><div class="wrap"><span class="eyebrow">Curated Menu</span><h2 class="sec-h2">House Selections</h2><div class="m-hair"><div class="m-hair-row"><span class="m-num">01</span><div><h3>In-House Roasted Espresso</h3><p>Dialed specialty espresso crafted by award-winning baristas.</p></div><span class="m-tag">Roastery</span></div><div class="m-hair-row"><span class="m-num">02</span><div><h3>Signature Burnt Cheesecake</h3><p>Caramelized top with a rich, creamy molten center.</p></div><span class="m-tag">Dessert</span></div><div class="m-hair-row"><span class="m-num">03</span><div><h3>Fudgy House Brownies</h3><p>Deep chocolate brownies baked fresh to pair with black coffee.</p></div><span class="m-tag">Dessert</span></div><div class="m-hair-row"><span class="m-num">04</span><div><h3>Filter & Iced Brews</h3><p>Clean single-origin pour-overs and chilled lattes.</p></div><span class="m-tag">Coffee</span></div></div></div></section>

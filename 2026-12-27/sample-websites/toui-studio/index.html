@@ -119,6 +119,45 @@
       .b-m, .b-w { grid-column:span 2; grid-row:span 1; }
       .g-rev-actions { justify-content:flex-start; }
     }
+  
+    /* === IMPECCABLE CRAFT FLOOR & POLISH === */
+    html { scrollbar-color: var(--acc, #888) var(--bg, transparent); scrollbar-width: thin; }
+    ::selection { background: var(--acc, #111); color: var(--acc-t, #fff); }
+    input, textarea, select { caret-color: var(--acc, currentColor); }
+    img { display: block; max-width: 100%; }
+    h1, h2, h3 { text-wrap: balance; }
+    p { text-wrap: pretty; }
+    a { text-underline-offset: 4px; }
+    time, .loc-hrs, .dir-r strong, .m-num, .fac-idx, .m-ed-num, .c-meta { font-variant-numeric: tabular-nums; }
+    section[id] { scroll-margin-top: 84px; }
+    a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible {
+      outline: 2px solid var(--acc, currentColor);
+      outline-offset: 3px;
+    }
+    .btn-solid:active, .btn-line:active, .pill-cta:active, .cta-pill:active, .tab-btn:active {
+      transform: scale(0.98);
+    }
+    .skip-link {
+      position: fixed; top: -100px; left: 16px; z-index: 999;
+      background: var(--acc, #111); color: var(--acc-t, #fff);
+      padding: 10px 18px; border-radius: 999px; font-weight: 700; font-size: 0.86rem;
+      text-decoration: none; transition: top 0.2s ease;
+    }
+    .skip-link:focus { top: 16px; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+    /* Final Mobile Header Guard (Zero Double CTA on Mobile) */
+    @media (max-width:920px) {
+      .d-nav, .cta-pill, .hdr-loc, .wa-float { display: none !important; }
+      .hb-btn { display: inline-flex !important; }
+    }
+
   </style>
 </head>
 <body>
@@ -143,11 +182,11 @@
     <a class="btn-solid" style="margin-top:auto;" href="https://wa.me/601161179691" target="_blank" rel="noopener">WhatsApp +60 11-6117 9691</a>
   </aside>
 
-  <main>
+  <main id="main-content">
     <section class="pill-hero">
       <div class="wrap">
         <span class="eyebrow">Kota Damansara &middot; 4.7★ Creative Workshop</span>
-        <h1>Tuft Your Own <span class="inline-pill"><img src="./gallery-1.jpg" alt="Yarn texture" /></span> Custom Rug &amp; Art.</h1>
+        <h1>Tuft Your Own <span class="inline-pill"><img src="./gallery-1.jpg" alt="Yarn texture" loading="lazy" decoding="async" /></span> Custom Rug &amp; Art.</h1>
         <div class="hero-subgrid">
           <div>
             <p class="lead-p">Located at R-2-23 Emporis, Persiaran Surian, Toui Studio welcomes beginners, couples, and teams for guided rug tufting and painting workshops—take your handmade piece home the very same day.</p>
